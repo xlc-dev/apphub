@@ -8,6 +8,36 @@
       "releaseId": "443083180",
       "artifacts": [
         {
+          "architecture": "x86_64",
+          "name": "Obsidian-1.15.1.AppImage",
+          "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.AppImage",
+          "assetId": "739932991",
+          "size": 138240796,
+          "sha256": "515ff49bb263d08841069adc46002dae94562e5041fb7762b3a1dcb7be10a51a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 188392,
+              "bytesUsed": 137905381,
+              "inodes": 131,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1"
+          }
+        },
+        {
           "architecture": "aarch64",
           "name": "Obsidian-1.15.1-arm64.AppImage",
           "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1-arm64.AppImage",
