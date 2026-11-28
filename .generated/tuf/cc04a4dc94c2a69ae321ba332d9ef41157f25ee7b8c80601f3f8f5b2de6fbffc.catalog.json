@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "69f000c2ccecd93dabc0b5f1d5db9d4089a7979d0c236bb159fff41daef302c9",
-  "generatedAt": "2026-11-28T12:51:22.644Z",
+  "revision": "7b11429343e0f9f1088202258f9d0523df76f8ca5438293870ff0e2eae732563",
+  "generatedAt": "2026-11-28T18:02:24.197Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -1498,7 +1498,7 @@
     {
       "id": "md.obsidian.Obsidian",
       "slug": "obsidian",
-      "status": "quarantined",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"65011256\",\"projectId\":\"262342594\",\"configuredUrl\":\"https://github.com/obsidianmd/obsidian-releases\"}",
         "evidence": "https://github.com/obsidianmd/obsidian-releases"
@@ -1581,6 +1581,26 @@
         "publishedAt": "2026-11-12T15:43:18Z",
         "artifacts": [
           {
+            "architecture": "x86_64",
+            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.AppImage",
+            "size": 138240796,
+            "sha256": "515ff49bb263d08841069adc46002dae94562e5041fb7762b3a1dcb7be10a51a",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 137905381,
+                "inodes": 131,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
             "architecture": "aarch64",
             "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1-arm64.AppImage",
             "size": 139388112,
@@ -1598,7 +1618,7 @@
                 "blockSize": 131072
               }
             },
-            "installable": false
+            "installable": true
           }
         ]
       }
@@ -2226,7 +2246,7 @@
     {
       "id": "app.zen_browser.zen",
       "slug": "zen-browser",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"165225155\",\"projectId\":\"778556932\",\"configuredUrl\":\"https://github.com/zen-browser/desktop\"}",
         "evidence": "https://github.com/zen-browser/desktop"
