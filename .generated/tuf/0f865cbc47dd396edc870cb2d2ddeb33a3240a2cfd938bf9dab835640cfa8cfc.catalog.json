@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "7b11429343e0f9f1088202258f9d0523df76f8ca5438293870ff0e2eae732563",
-  "generatedAt": "2026-11-28T18:02:24.197Z",
+  "revision": "2d65a8d766ddeab2e841d394e3276b595d63b688ac7d62202aefcb844ace50d8",
+  "generatedAt": "2026-11-28T18:55:55.344Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -69,6 +69,106 @@
                 "format": "dwarfs",
                 "offset": 1373592,
                 "bytesUsed": 54730252
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.bitwarden.desktop",
+      "slug": "bitwarden",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"15990069\",\"projectId\":\"53538899\",\"configuredUrl\":\"https://github.com/bitwarden/clients\"}",
+        "evidence": "https://github.com/bitwarden/clients"
+      },
+      "sandbox": {
+        "sha256": "a5d7e98a8805996e541102665c0fe20927200b284a1ccf714be2f7b1c12e4834",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.Bitwarden",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.PolicyKit1",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "desktop-v2026.11.0",
+        "publishedAt": "2026-11-19T20:49:07Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-x86_64.AppImage",
+            "size": 166915052,
+            "sha256": "a3a26a08d74577310d499c739026ebfb60864570d5be18d1aecdf43f4127bad2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 166548446,
+                "inodes": 122,
+                "blockSize": 131072
               }
             },
             "installable": true

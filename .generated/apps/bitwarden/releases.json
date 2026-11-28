@@ -1,0 +1,43 @@
+{
+  "appId": "com.bitwarden.desktop",
+  "releases": [
+    {
+      "version": "desktop-v2026.11.0",
+      "publishedAt": "2026-11-19T20:49:07Z",
+      "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
+      "releaseId": "450474580",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "oss-Bitwarden-2026.11.0-x86_64.AppImage",
+          "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-x86_64.AppImage",
+          "assetId": "764758533",
+          "size": 166915052,
+          "sha256": "a3a26a08d74577310d499c739026ebfb60864570d5be18d1aecdf43f4127bad2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 188392,
+              "bytesUsed": 166548446,
+              "inodes": 122,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0"
+          }
+        }
+      ]
+    }
+  ]
+}
