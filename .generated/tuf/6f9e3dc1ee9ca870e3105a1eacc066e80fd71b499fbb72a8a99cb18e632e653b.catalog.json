@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "2d65a8d766ddeab2e841d394e3276b595d63b688ac7d62202aefcb844ace50d8",
-  "generatedAt": "2026-11-28T18:55:55.344Z",
+  "revision": "c7babd33da1530fee8ebbf8be48a0fe75826eccbb2974c0fcf967a8807de675e",
+  "generatedAt": "2026-11-30T15:07:43.239Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -2397,14 +2397,14 @@
         }
       },
       "release": {
-        "version": "1.24.3b",
-        "publishedAt": "2026-11-18T19:27:04Z",
+        "version": "1.25b",
+        "publishedAt": "2026-11-29T19:28:25Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen-x86_64.AppImage",
-            "size": 149678528,
-            "sha256": "4fdbf6a99911b240062366c0ecb0b4c683346a9041fe317069d767053563fa15",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen-x86_64.AppImage",
+            "size": 150096000,
+            "sha256": "bd6e44716e5c88e0537465f4d6404b1650d142c1fd438b11ad368b39f2616e44",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2412,8 +2412,8 @@
               "elfMachine": 62,
               "archive": {
                 "format": "squashfs",
-                "offset": 1223104,
-                "bytesUsed": 148452252,
+                "offset": 1218688,
+                "bytesUsed": 148875529,
                 "inodes": 69,
                 "blockSize": 131072
               }
@@ -2422,9 +2422,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen-aarch64.AppImage",
-            "size": 137871728,
-            "sha256": "a04917abc108762dbce78dce0afb46d09428c45f7264aa770ee7418297895225",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen-aarch64.AppImage",
+            "size": 138560448,
+            "sha256": "e3c7c625144f0eb50b7e87cfb61640fb3fcb6af538aae9cec8ab814ec0bb356a",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2432,8 +2432,8 @@
               "elfMachine": 183,
               "archive": {
                 "format": "squashfs",
-                "offset": 1167728,
-                "bytesUsed": 136701790,
+                "offset": 1164224,
+                "bytesUsed": 137394936,
                 "inodes": 69,
                 "blockSize": 131072
               }
