@@ -5,8 +5,15 @@ website. Every JavaScript job uses Node.js and pnpm with the committed lockfile.
 
 ## Continuous integration
 
-The `CI` workflow runs for pull requests. A newer run cancels an older run for the same pull
-request.
+The `CI` workflow runs for pull requests and for merge queue groups. A newer pull request run
+cancels an older run for the same pull request. Merge queue runs are never cancelled, because a
+cancelled group reports a failed required check and removes its pull requests from the queue.
+
+Pull requests merge through the merge queue. The queue builds each group against the latest `main`
+and the pull requests ahead of it, so authors never update their branch or wait for a second run
+before merging. Enabling it requires the `validate` check to be required and the
+`Require merge queue` branch protection setting to be on. The workflow must keep its `merge_group`
+trigger, and it derives the comparison base from `merge_group.base_sha` or `pull_request.base.sha`.
 
 The workflow:
 

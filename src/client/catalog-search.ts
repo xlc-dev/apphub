@@ -70,7 +70,7 @@ function appCard(app: SearchIndexEntry, template: HTMLTemplateElement, locale: L
   }
   originLabel.textContent = translate(
     locale,
-    app.origin === "upstream" ? "origin.upstream" : "origin.thirdParty"
+    app.origin === "upstream" ? "origin.official" : "origin.community"
   );
   categories.textContent = app.categories
     .slice(0, 2)
