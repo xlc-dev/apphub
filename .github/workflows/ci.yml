@@ -2,17 +2,19 @@ name: CI
 
 on:
   pull_request:
+  merge_group:
 
 permissions: {}
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate:
     env:
       APPHUB_ASSET_REPOSITORY: ${{ github.repository }}
+      BASE_SHA: ${{ github.event.merge_group.base_sha || github.event.pull_request.base.sha }}
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -21,7 +23,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Set up pnpm
@@ -37,8 +39,6 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Reject submitted generated files
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           changes=$(git diff --name-status "$BASE_SHA" HEAD -- .generated)
           invalid=$(printf '%s\n' "$changes" | grep -Ev '^D[[:space:]]+\.generated/media/[a-f0-9]{64}\.webp$' || true)
@@ -49,8 +49,6 @@ jobs:
           fi
 
       - name: Generate changed applications
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: sh scripts/generate-changed-apps.sh "$BASE_SHA"
 
       - name: Validate
