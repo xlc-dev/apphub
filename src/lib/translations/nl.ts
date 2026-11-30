@@ -64,9 +64,9 @@ export const nl: Record<MessageKey, string> = {
   "filters.host.session-bus": "Sessiebus",
   "filters.host.system-bus": "Systeembus",
   "origin.upstream": "Officiële AppImage",
-  "origin.thirdParty": "Community-AppImage",
+  "origin.thirdParty": "Onofficiële AppImage",
   "origin.official": "Officieel",
-  "origin.community": "Community",
+  "origin.community": "Onofficieel",
   "origin.upstreamMeaning":
     "Officieel betekent gepubliceerd door de oorspronkelijke ontwikkelaar. Het betekent niet gecontroleerd of veilig.",
   "origin.officialNotice":

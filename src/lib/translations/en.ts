@@ -62,9 +62,9 @@ export const en = {
   "filters.host.session-bus": "Session bus",
   "filters.host.system-bus": "System bus",
   "origin.upstream": "Official AppImage",
-  "origin.thirdParty": "Community AppImage",
+  "origin.thirdParty": "Unofficial AppImage",
   "origin.official": "Official",
-  "origin.community": "Community",
+  "origin.community": "Unofficial",
   "origin.upstreamMeaning":
     "Official means published by the upstream developer. It does not mean audited or safe.",
   "origin.officialNotice":
