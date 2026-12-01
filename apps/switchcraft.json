@@ -9,7 +9,8 @@
   },
   "addedAt": "2026-12-01",
   "origin": {
-    "type": "third-party"
+    "type": "upstream",
+    "evidence": { "method": "upstream-link", "url": "https://github.com/kem-a/switchcraft/releases" }
   },
   "releaseSource": {
     "type": "github",
