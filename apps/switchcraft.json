@@ -20,8 +20,8 @@
     "repository": "kem-a/switchcraft"
   },
   "sandbox": {
-    "network": "full",
-    "audio": "full",
+    "network": "none",
+    "audio": "none",
     "display": "wayland-or-x11",
     "processes": "isolated",
     "ipc": false,
@@ -29,6 +29,10 @@
       {
         "location": "downloads",
         "access": "read-write"
+      },
+      {
+        "location": "pictures",
+        "access": "read-only"
       }
     ],
     "devices": ["gpu"],
