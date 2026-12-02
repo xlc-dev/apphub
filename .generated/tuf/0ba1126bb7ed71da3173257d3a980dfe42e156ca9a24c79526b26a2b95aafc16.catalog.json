@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "39b11450b9a96b67136465a7acdb56b3974b9a2971553eddc7e998a0b64331ce",
-  "generatedAt": "2026-12-01T22:26:12.615Z",
+  "revision": "36544fd54bc3808a31833ce249d0dc2b3b3ab63d7624ecd4f888706231099dac",
+  "generatedAt": "2026-12-02T08:24:50.086Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -1385,14 +1385,19 @@
         "evidence": "https://github.com/pkgforge-dev/LocalSend-AppImage"
       },
       "sandbox": {
-        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
+        "sha256": "cfcc464113cfceb1648f205bb6e8673597ef739442977fbd68e603738c2f1fd0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
           "audio": "none",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
           "devices": [
             "gpu"
           ],
