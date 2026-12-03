@@ -4,7 +4,7 @@ import { sandboxV1Schema } from "#catalog/sandbox-v1";
 
 const apiPathSchema = z.string().min(1);
 const httpsUrlSchema = z.url().refine((value) => new URL(value).protocol === "https:", {
-  message: "Must use HTTPS",
+  error: "Must use HTTPS",
 });
 const appIdSchema = z
   .string()
@@ -84,7 +84,7 @@ const contentRatingSchema = z
   })
   .strict()
   .refine((rating) => Object.values(rating).some((value) => value !== undefined), {
-    message: "Content rating must not be empty",
+    error: "Content rating must not be empty",
   });
 
 const translationSchema = z
@@ -104,7 +104,7 @@ const translationSchema = z
   })
   .strict()
   .refine((translation) => Object.values(translation).some((value) => value !== undefined), {
-    message: "Translation must not be empty",
+    error: "Translation must not be empty",
   });
 
 const originSchema = z.discriminatedUnion("type", [
@@ -293,7 +293,7 @@ export const apiAppResourceSchema = z
       .min(1)
       .max(20)
       .refine((categories) => new Set(categories).size === categories.length, {
-        message: "Categories must be unique",
+        error: "Categories must be unique",
       }),
     mimeTypes: z
       .array(z.string().regex(/^[a-z0-9][a-z0-9!#$&^_.+-]*\/[a-z0-9][a-z0-9!#$&^_.+-]*$/i))
