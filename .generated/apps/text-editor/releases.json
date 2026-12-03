@@ -2,18 +2,18 @@
   "appId": "org.gnome.TextEditor",
   "releases": [
     {
-      "version": "51.0-1@2026-11-22_1795372935",
-      "publishedAt": "2026-11-22T18:42:16Z",
-      "page": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-1%402026-11-22_1795372935",
-      "releaseId": "454665246",
+      "version": "51.0-2@2026-12-02_1796197217",
+      "publishedAt": "2026-12-02T07:40:18Z",
+      "page": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-2%402026-12-02_1796197217",
+      "releaseId": "465961154",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Text_Editor-51.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-1%402026-11-22_1795372935/Text_Editor-51.0-1-anylinux-x86_64.AppImage",
-          "assetId": "780070516",
-          "size": 33264103,
-          "sha256": "92910bcf7fa6e388b0cbd557d84138039bc639e97ecb0a87944ab11c950a9b8d",
+          "name": "Text_Editor-51.0-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-02_1796197217/Text_Editor-51.0-2-anylinux-x86_64.AppImage",
+          "assetId": "821165851",
+          "size": 33330064,
+          "sha256": "c1b8c51b86a9d9675f2ddd4a412bba113a914c75155e506ef9d361010da46c10",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 31763711
+              "bytesUsed": 6711,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-1%402026-11-22_1795372935"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-2%402026-12-02_1796197217"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Text_Editor-51.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-1%402026-11-22_1795372935/Text_Editor-51.0-1-anylinux-aarch64.AppImage",
-          "assetId": "780070521",
-          "size": 32813441,
-          "sha256": "b789481ff6868170a64c2e64be6d8c93b866c92d6f1cffb226a4e2fd0bb8b255",
+          "name": "Text_Editor-51.0-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-02_1796197217/Text_Editor-51.0-2-anylinux-aarch64.AppImage",
+          "assetId": "821165855",
+          "size": 32979767,
+          "sha256": "647de25080fa6376115cb5f08b69ffe3fe6c8803ee79d7bbc4f22d1fcf4df5b2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 31439849
+              "bytesUsed": 6709,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-1%402026-11-22_1795372935"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/tag/51.0-2%402026-12-02_1796197217"
           }
         }
       ]

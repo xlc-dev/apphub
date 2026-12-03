@@ -2,18 +2,18 @@
   "appId": "org.gnome.gitlab.YaLTeR.VideoTrimmer",
   "releases": [
     {
-      "version": "26.03.1-1@2026-11-22_1795373014",
-      "publishedAt": "2026-11-22T18:43:35Z",
-      "page": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-1%402026-11-22_1795373014",
-      "releaseId": "454665985",
+      "version": "26.03.1-2@2026-12-02_1796197224",
+      "publishedAt": "2026-12-02T07:40:26Z",
+      "page": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-2%402026-12-02_1796197224",
+      "releaseId": "465961259",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Video_Trimmer-26.03.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-1%402026-11-22_1795373014/Video_Trimmer-26.03.1-1-anylinux-x86_64.AppImage",
-          "assetId": "780074083",
-          "size": 109464903,
-          "sha256": "d9b67505a681cfef585b402003171f61b93384323559118566876f8decd91d9c",
+          "name": "Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage",
+          "assetId": "821166410",
+          "size": 109942373,
+          "sha256": "1afdfdeb0748e7bab36c0ed821f17620c3b91615b43e762febcea928596f3816",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 107964511
+              "bytesUsed": 5986,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-1%402026-11-22_1795373014"
+            "sourceUrl": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-2%402026-12-02_1796197224"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Video_Trimmer-26.03.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-1%402026-11-22_1795373014/Video_Trimmer-26.03.1-1-anylinux-aarch64.AppImage",
-          "assetId": "780074094",
-          "size": 100111134,
-          "sha256": "ea7afa1006b357ecd240f48752c6c314c11f508f88b6a3db18241aa2bad5eb7c",
+          "name": "Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage",
+          "assetId": "821166409",
+          "size": 100666851,
+          "sha256": "747b86567aee7fc07cf958df22b973e51cbfe371856abd6d76a94f2ea3790848",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 98737542
+              "bytesUsed": 5986,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-1%402026-11-22_1795373014"
+            "sourceUrl": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/tag/26.03.1-2%402026-12-02_1796197224"
           }
         }
       ]
