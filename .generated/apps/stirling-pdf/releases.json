@@ -2,18 +2,18 @@
   "appId": "io.github.stirling_tools.stirling_pdf",
   "releases": [
     {
-      "version": "v3.5.0@2026-11-22_1795372866",
-      "publishedAt": "2026-11-22T18:41:08Z",
-      "page": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.5.0%402026-11-22_1795372866",
-      "releaseId": "454664496",
+      "version": "v3.5.0@2026-12-02_1796196827",
+      "publishedAt": "2026-12-02T07:33:49Z",
+      "page": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.5.0%402026-12-02_1796196827",
+      "releaseId": "465955491",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Stirling-PDF-v3.5.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/download/v3.5.0%402026-11-22_1795372866/Stirling-PDF-v3.5.0-anylinux-x86_64.AppImage",
-          "assetId": "780067405",
-          "size": 315729675,
-          "sha256": "636f0117baf99d1114f1c1674760c40d3bd625fd77a8d9d61e05dc58b7a77d1c",
+          "url": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/download/v3.5.0%402026-12-02_1796196827/Stirling-PDF-v3.5.0-anylinux-x86_64.AppImage",
+          "assetId": "821144279",
+          "size": 315862986,
+          "sha256": "24ca61063b632f3f89c9207d077f7d93a96bc05270d62026801ac4a87ee85232",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 314229283
+              "bytesUsed": 15405,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.5.0%402026-11-22_1795372866"
+            "sourceUrl": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.5.0%402026-12-02_1796196827"
           }
         }
       ]

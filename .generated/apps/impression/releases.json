@@ -2,18 +2,18 @@
   "appId": "io.gitlab.adhami3310.Impression",
   "releases": [
     {
-      "version": "3.8.0-2@2026-11-22_1795373138",
-      "publishedAt": "2026-11-22T18:45:39Z",
-      "page": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-11-22_1795373138",
-      "releaseId": "454667305",
+      "version": "3.8.0-2@2026-12-02_1796197138",
+      "publishedAt": "2026-12-02T07:38:59Z",
+      "page": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-12-02_1796197138",
+      "releaseId": "465960011",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Impression-3.8.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-11-22_1795373138/Impression-3.8.0-2-anylinux-x86_64.AppImage",
-          "assetId": "780079459",
-          "size": 35897457,
-          "sha256": "9eba32a01aedebdd8d3907f70c71c5bf99889d3cc9923fc26e4938b4425291a4",
+          "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-02_1796197138/Impression-3.8.0-2-anylinux-x86_64.AppImage",
+          "assetId": "821161793",
+          "size": 35976569,
+          "sha256": "867b0f46c4e42a418a9f31ae90b14cef751de07b6f700b396a7dcb5ebec7a927",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 34397065
+              "bytesUsed": 5927,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-11-22_1795373138"
+            "sourceUrl": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-12-02_1796197138"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Impression-3.8.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-11-22_1795373138/Impression-3.8.0-2-anylinux-aarch64.AppImage",
-          "assetId": "780079455",
-          "size": 35606203,
-          "sha256": "84d8f0cf45ff1754175f90f2b3677c977e3c8f0d4fd5cc7d1a97462b4c16bcec",
+          "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-02_1796197138/Impression-3.8.0-2-anylinux-aarch64.AppImage",
+          "assetId": "821161794",
+          "size": 35761263,
+          "sha256": "879e6b30eab7e9f34813b40c4b115abc03b4c64751004cf3bdd2b6e0b3e41351",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
+              "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 34232611
+              "bytesUsed": 5928,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-11-22_1795373138"
+            "sourceUrl": "https://github.com/pkgforge-dev/Impression-AppImage/releases/tag/3.8.0-2%402026-12-02_1796197138"
           }
         }
       ]
