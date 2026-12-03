@@ -5,7 +5,7 @@ import { httpValidatorSchema, successfulRefreshStateSchema } from "#catalog/refr
 import { sandboxV1Schema } from "#catalog/sandbox-v1";
 
 export const httpsUrlSchema = z.url().refine((value) => new URL(value).protocol === "https:", {
-  message: "Must use HTTPS",
+  error: "Must use HTTPS",
 });
 
 export const architectureSchema = z
@@ -196,7 +196,7 @@ const contentRatingSchema = z
   })
   .strict()
   .refine((rating) => Object.values(rating).some((value) => value !== undefined), {
-    message: "Content rating must not be empty",
+    error: "Content rating must not be empty",
   });
 
 const localeTagSchema = z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/);
@@ -218,7 +218,7 @@ const appstreamTranslationSchema = z
   })
   .strict()
   .refine((translation) => Object.values(translation).some((value) => value !== undefined), {
-    message: "Translation must not be empty",
+    error: "Translation must not be empty",
   });
 
 const generatedAppstreamFields = {
@@ -258,7 +258,7 @@ const generatedAppstreamFields = {
     .min(1)
     .max(20)
     .refine((categories) => new Set(categories).size === categories.length, {
-      message: "Categories must be unique",
+      error: "Categories must be unique",
     })
     .refine(
       (categories) => categories.some((category) => mainCategories.has(category)),
