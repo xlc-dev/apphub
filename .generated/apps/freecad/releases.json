@@ -2,18 +2,18 @@
   "appId": "org.freecad.FreeCAD",
   "releases": [
     {
-      "version": "1.1.4",
-      "publishedAt": "2026-09-28T13:58:35Z",
-      "page": "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.4",
-      "releaseId": "398304099",
+      "version": "26.3",
+      "publishedAt": "2026-12-03T15:07:52Z",
+      "page": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "releaseId": "466465002",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "FreeCAD_1.1.4-Linux-x86_64-py311.AppImage",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage",
-          "assetId": "595913165",
-          "size": 820812280,
-          "sha256": "f6dc6ba676e5ac96a565ebc8d657232f94c6158e85b4352141bd1a46f6b43434",
+          "name": "FreeCAD_26.3-Linux-x86_64.AppImage",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage",
+          "assetId": "827986047",
+          "size": 767343096,
+          "sha256": "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 944632,
-              "bytesUsed": 819863768,
-              "inodes": 35522,
+              "bytesUsed": 766394406,
+              "inodes": 34161,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.4"
+            "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "FreeCAD_1.1.4-Linux-aarch64-py311.AppImage",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-aarch64-py311.AppImage",
-          "assetId": "595863129",
-          "size": 755591688,
-          "sha256": "675d1a4295b2183e0e1d816a4b5557dcb63aeced4e60aaa28d6c3686f4c71dc9",
+          "name": "FreeCAD_26.3-Linux-aarch64.AppImage",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-aarch64.AppImage",
+          "assetId": "828001690",
+          "size": 697035272,
+          "sha256": "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 936456,
-              "bytesUsed": 754654896,
-              "inodes": 35068,
+              "bytesUsed": 696097347,
+              "inodes": 33765,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.4"
+            "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
           }
         }
       ]

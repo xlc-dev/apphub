@@ -2,18 +2,18 @@
   "appId": "io.github.htop_dev.htop",
   "releases": [
     {
-      "version": "3.5.3@2026-11-02_1793637778",
-      "publishedAt": "2026-11-02T16:42:59Z",
-      "page": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-11-02_1793637778",
-      "releaseId": "431709764",
+      "version": "3.5.3@2026-12-03_1796286513",
+      "publishedAt": "2026-12-03T08:28:35Z",
+      "page": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-12-03_1796286513",
+      "releaseId": "467444024",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Htop-3.5.3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-x86_64.AppImage",
-          "assetId": "702443539",
-          "size": 2493975,
-          "sha256": "3d9de04f3406af8e20aa8c24b3826f38a44145663c25a927e199d6d9b6c97054",
+          "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-12-03_1796286513/Htop-3.5.3-anylinux-x86_64.AppImage",
+          "assetId": "826273720",
+          "size": 2628224,
+          "sha256": "2488440599db566cf49c5fd652b0ea782ba397c43fb12734725e2c9493e30a40",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 986959
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 4191,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-11-02_1793637778"
+            "sourceUrl": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-12-03_1796286513"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Htop-3.5.3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-aarch64.AppImage",
-          "assetId": "702443544",
-          "size": 2233671,
-          "sha256": "8a2a8705706293dbc934576f86c61c9db443565794571de2566e15440f0296ef",
+          "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-12-03_1796286513/Htop-3.5.3-anylinux-aarch64.AppImage",
+          "assetId": "826273716",
+          "size": 2385977,
+          "sha256": "316849707cb467941e4f3fefb7b5f3f869f7d52bf92f40a0820075f4ce6d50db",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 855623
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 4191,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-11-02_1793637778"
+            "sourceUrl": "https://github.com/pkgforge-dev/htop-AppImage/releases/tag/3.5.3%402026-12-03_1796286513"
           }
         }
       ]

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "5e112ab516ae29cd1b10361656f23c70b49a444531dae48699183200bf53a064",
-  "generatedAt": "2026-12-03T03:37:39.377Z",
+  "revision": "37b89c22ee168b2474a92a8aec79ed88fa4171554044a3fe8d9d2cfbdf2ccee6",
+  "generatedAt": "2026-12-04T05:05:39.138Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -780,14 +780,14 @@
         }
       },
       "release": {
-        "version": "1.1.4",
-        "publishedAt": "2026-09-28T13:58:35Z",
+        "version": "26.3",
+        "publishedAt": "2026-12-03T15:07:52Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage",
-            "size": 820812280,
-            "sha256": "f6dc6ba676e5ac96a565ebc8d657232f94c6158e85b4352141bd1a46f6b43434",
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage",
+            "size": 767343096,
+            "sha256": "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -796,8 +796,8 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 944632,
-                "bytesUsed": 819863768,
-                "inodes": 35522,
+                "bytesUsed": 766394406,
+                "inodes": 34161,
                 "blockSize": 131072
               }
             },
@@ -805,9 +805,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-aarch64-py311.AppImage",
-            "size": 755591688,
-            "sha256": "675d1a4295b2183e0e1d816a4b5557dcb63aeced4e60aaa28d6c3686f4c71dc9",
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-aarch64.AppImage",
+            "size": 697035272,
+            "sha256": "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -816,8 +816,8 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 936456,
-                "bytesUsed": 754654896,
-                "inodes": 35068,
+                "bytesUsed": 696097347,
+                "inodes": 33765,
                 "blockSize": 131072
               }
             },
@@ -1140,41 +1140,45 @@
         }
       },
       "release": {
-        "version": "3.5.3@2026-11-02_1793637778",
-        "publishedAt": "2026-11-02T16:42:59Z",
+        "version": "3.5.3@2026-12-03_1796286513",
+        "publishedAt": "2026-12-03T08:28:35Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-x86_64.AppImage",
-            "size": 2493975,
-            "sha256": "3d9de04f3406af8e20aa8c24b3826f38a44145663c25a927e199d6d9b6c97054",
+            "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-12-03_1796286513/Htop-3.5.3-anylinux-x86_64.AppImage",
+            "size": 2628224,
+            "sha256": "2488440599db566cf49c5fd652b0ea782ba397c43fb12734725e2c9493e30a40",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 986959
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 4191,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-11-02_1793637778/Htop-3.5.3-anylinux-aarch64.AppImage",
-            "size": 2233671,
-            "sha256": "8a2a8705706293dbc934576f86c61c9db443565794571de2566e15440f0296ef",
+            "url": "https://github.com/pkgforge-dev/htop-AppImage/releases/download/3.5.3%402026-12-03_1796286513/Htop-3.5.3-anylinux-aarch64.AppImage",
+            "size": 2385977,
+            "sha256": "316849707cb467941e4f3fefb7b5f3f869f7d52bf92f40a0820075f4ce6d50db",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 855623
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 4191,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -1923,23 +1927,25 @@
         }
       },
       "release": {
-        "version": "3.1.2@2026-11-02_1793638846",
-        "publishedAt": "2026-11-02T17:00:48Z",
+        "version": "3.1.2@2026-12-03_1796288121",
+        "publishedAt": "2026-12-03T08:55:22Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Pinta-AppImage/releases/download/3.1.2%402026-11-02_1793638846/Pinta-3.1.2-anylinux-x86_64.AppImage",
-            "size": 46337640,
-            "sha256": "d47cbfb71c359bb2da3e1427b8b2d1896ba941da3df518be5eaad6a7a7191071",
+            "url": "https://github.com/pkgforge-dev/Pinta-AppImage/releases/download/3.1.2%402026-12-03_1796288121/Pinta-3.1.2-anylinux-x86_64.AppImage",
+            "size": 46794779,
+            "sha256": "39f9dd99de16c9a328a41cbedee1b6511c16c3d5ad2b11241bf07f3e84a65dbb",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 44830624
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 5668,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
