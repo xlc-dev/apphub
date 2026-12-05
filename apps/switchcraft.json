@@ -1,0 +1,57 @@
+{
+  "appstream": {
+    "type": "url",
+    "id": "com.github.Switchcraft",
+    "url": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/com.github.Switchcraft.metainfo.xml.in",
+    "media": {
+      "icon": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/icons/com.github.Switchcraft.png"
+    }
+  },
+  "addedAt": "2026-12-01",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-link",
+      "url": "https://github.com/kem-a/switchcraft/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "kem-a/switchcraft"
+  },
+  "sandbox": {
+    "network": "none",
+    "audio": "none",
+    "display": "wayland-or-x11",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      },
+      {
+        "location": "pictures",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "full",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.GeoClue2",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
