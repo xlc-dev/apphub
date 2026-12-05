@@ -2,18 +2,18 @@
   "appId": "app.zen_browser.zen",
   "releases": [
     {
-      "version": "1.25b",
-      "publishedAt": "2026-11-29T19:28:25Z",
-      "page": "https://github.com/zen-browser/desktop/releases/tag/1.25b",
-      "releaseId": "462606764",
+      "version": "1.25.1b",
+      "publishedAt": "2026-12-05T10:53:24Z",
+      "page": "https://github.com/zen-browser/desktop/releases/tag/1.25.1b",
+      "releaseId": "470240534",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "zen-x86_64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen-x86_64.AppImage",
-          "assetId": "809589990",
-          "size": 150096000,
-          "sha256": "bd6e44716e5c88e0537465f4d6404b1650d142c1fd438b11ad368b39f2616e44",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage",
+          "assetId": "836311944",
+          "size": 149944448,
+          "sha256": "96c62138995ebc5f13fd7c97bec8a0871848bc78dd732dcc88898e4010405644",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1218688,
-              "bytesUsed": 148875529,
+              "bytesUsed": 148723204,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.25b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.25.1b"
           }
         },
         {
           "architecture": "aarch64",
           "name": "zen-aarch64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen-aarch64.AppImage",
-          "assetId": "809589987",
-          "size": 138560448,
-          "sha256": "e3c7c625144f0eb50b7e87cfb61640fb3fcb6af538aae9cec8ab814ec0bb356a",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-aarch64.AppImage",
+          "assetId": "836311945",
+          "size": 138568640,
+          "sha256": "8d3c74472e558e5bc5711d029a5275cdc0d77383680d3ec962d4e3d080c5cf29",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1164224,
-              "bytesUsed": 137394936,
+              "bytesUsed": 137402832,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.25b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.25.1b"
           }
         }
       ]
