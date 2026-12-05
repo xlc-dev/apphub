@@ -38,9 +38,17 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      # Diffing the base branch tip would flag catalog commits that landed on the
+      # base branch after the pull request branched off.
+      - name: Resolve merge base
+        run: |
+          merge_base=$(git merge-base "$BASE_SHA" HEAD)
+          echo "Merge base: $merge_base"
+          echo "MERGE_BASE_SHA=$merge_base" >> "$GITHUB_ENV"
+
       - name: Reject submitted generated files
         run: |
-          changes=$(git diff --name-status "$BASE_SHA" HEAD -- .generated)
+          changes=$(git diff --name-status "$MERGE_BASE_SHA" HEAD -- .generated)
           invalid=$(printf '%s\n' "$changes" | grep -Ev '^D[[:space:]]+\.generated/media/[a-f0-9]{64}\.webp$' || true)
           if test -n "$invalid"; then
             echo "Do not submit generated changes."
@@ -49,7 +57,7 @@ jobs:
           fi
 
       - name: Generate changed applications
-        run: sh scripts/generate-changed-apps.sh "$BASE_SHA"
+        run: sh scripts/generate-changed-apps.sh "$MERGE_BASE_SHA"
 
       - name: Validate
         env:
