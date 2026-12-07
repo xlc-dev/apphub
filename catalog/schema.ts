@@ -173,7 +173,7 @@ const descriptionBlockSchema = z.discriminatedUnion("type", [
     .strict(),
 ]);
 
-const developerSchema = z
+const personSchema = z
   .object({ name: z.string().min(1).max(100), url: httpsUrlSchema.optional() })
   .strict();
 
@@ -239,7 +239,7 @@ const generatedAppstreamFields = {
     .transform(withoutLicenseLink)
     .pipe(z.string().min(1).max(100))
     .refine(isSpdxExpression, "Must be a valid SPDX license expression"),
-  developer: developerSchema,
+  developer: personSchema,
   homepage: httpsUrlSchema,
   repository: httpsUrlSchema.optional(),
   links: z.partialRecord(projectLinkTypeSchema, httpsUrlSchema).optional(),
@@ -347,6 +347,7 @@ export const appManifestSchema = z
   .object({
     appstream: appstreamSourceSchema,
     addedAt: z.iso.date(),
+    submittedBy: personSchema.optional(),
     origin: originSchema,
     releaseSource: releaseSourceSchema,
     sandbox: sandboxV1Schema,
@@ -362,6 +363,7 @@ export const appSchema = z
   .object({
     ...generatedAppstreamFields,
     addedAt: z.iso.date(),
+    submittedBy: personSchema.optional(),
     origin: originSchema,
     provenance: catalogProvenanceSchema,
     releaseSource: releaseSourceSchema,
@@ -433,11 +435,20 @@ export const artifactSchema = z
   })
   .strict();
 
+export const maximumReleaseNotesLength = 4000;
+
+export const releaseNotesSchema = z
+  .string()
+  .min(1)
+  .max(maximumReleaseNotesLength)
+  .describe("Plain-text release notes published by the release source");
+
 export const releaseSchema = z
   .object({
     version: z.string().min(1).max(200),
     publishedAt: z.iso.datetime(),
     page: httpsUrlSchema,
+    notes: releaseNotesSchema.optional(),
     releaseId: z.string().min(1).max(255).optional(),
     artifacts: z.array(artifactSchema).min(1).max(10),
   })

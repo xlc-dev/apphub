@@ -5,6 +5,7 @@ import { httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
 import { getJson, getPages, releaseListJsonSizeLimit } from "#scripts/releases/http";
 import {
   normalizeDate,
+  releaseNotes,
   selectCurrent,
   tagFilter,
   type SourceRelease,
@@ -24,6 +25,7 @@ const releaseSchema = z.object({
   tag_name: z.string().min(1),
   published_at: z.iso.datetime({ offset: true }).nullable(),
   html_url: httpsUrlSchema,
+  body: z.string().nullable().optional(),
   draft: z.boolean(),
   prerelease: z.boolean(),
   assets: z.array(assetSchema),
@@ -156,30 +158,35 @@ export function forgeSourceReleases(app: App, lock: ReleaseLock, releases: Forge
 
   return ordered
     .filter((release) => versions.has(release.tag_name))
-    .map((release): SourceRelease => ({
-      version: release.tag_name,
-      publishedAt: normalizeDate(release.published_at),
-      page: release.html_url,
-      ...(release.id !== undefined ? { releaseId: String(release.id) } : {}),
-      artifacts: selectAssets(app, release.assets).map(({ architecture, asset }) => {
-        const digest = asset.digest?.startsWith("sha256:")
-          ? asset.digest.slice("sha256:".length)
-          : undefined;
+    .map((release): SourceRelease => {
+      const notes = releaseNotes(release.body);
 
-        return {
-          architecture,
-          name: asset.name,
-          url: asset.browser_download_url,
-          ...(asset.id !== undefined ? { assetId: String(asset.id) } : {}),
-          size: asset.size,
-          ...(digest
-            ? {
-                publishedSha256: { value: digest, sourceUrl: release.html_url },
-              }
-            : {}),
-        };
-      }),
-    }));
+      return {
+        version: release.tag_name,
+        publishedAt: normalizeDate(release.published_at),
+        page: release.html_url,
+        ...(notes ? { notes } : {}),
+        ...(release.id !== undefined ? { releaseId: String(release.id) } : {}),
+        artifacts: selectAssets(app, release.assets).map(({ architecture, asset }) => {
+          const digest = asset.digest?.startsWith("sha256:")
+            ? asset.digest.slice("sha256:".length)
+            : undefined;
+
+          return {
+            architecture,
+            name: asset.name,
+            url: asset.browser_download_url,
+            ...(asset.id !== undefined ? { assetId: String(asset.id) } : {}),
+            size: asset.size,
+            ...(digest
+              ? {
+                  publishedSha256: { value: digest, sourceUrl: release.html_url },
+                }
+              : {}),
+          };
+        }),
+      };
+    });
 }
 
 export async function fetchForgeReleases(app: App, lock: ReleaseLock) {

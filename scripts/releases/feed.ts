@@ -2,7 +2,7 @@ import { z } from "zod";
 import { architectureSchema, httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
 import type { HttpValidator } from "#catalog/refresh";
 import { getJsonConditional } from "#scripts/releases/http";
-import { normalizeDate, selectCurrent } from "#scripts/releases/model";
+import { normalizeDate, releaseNotes, selectCurrent } from "#scripts/releases/model";
 
 const feedSchema = z
   .object({
@@ -13,6 +13,7 @@ const feedSchema = z
             version: z.string().min(1).max(200),
             publishedAt: z.iso.datetime({ offset: true }),
             page: httpsUrlSchema,
+            notes: z.string().optional(),
             artifacts: z
               .array(
                 z
@@ -54,19 +55,24 @@ function feedUrl(app: App) {
 export function feedSourceReleases(app: App, lock: ReleaseLock, input: unknown) {
   const source = feedUrl(app);
   const data = feedSchema.parse(input);
-  const releases = data.releases.map((release) => ({
-    ...release,
-    publishedAt: normalizeDate(release.publishedAt),
-    artifacts: release.artifacts.map(({ sha256, signatures, ...artifact }) => ({
-      ...artifact,
-      ...(sha256
-        ? {
-            publishedSha256: { value: sha256, sourceUrl: source },
-          }
-        : {}),
-      ...(signatures ? { signatures } : {}),
-    })),
-  }));
+  const releases = data.releases.map(({ notes: rawNotes, ...release }) => {
+    const notes = releaseNotes(rawNotes);
+
+    return {
+      ...release,
+      ...(notes ? { notes } : {}),
+      publishedAt: normalizeDate(release.publishedAt),
+      artifacts: release.artifacts.map(({ sha256, signatures, ...artifact }) => ({
+        ...artifact,
+        ...(sha256
+          ? {
+              publishedSha256: { value: sha256, sourceUrl: source },
+            }
+          : {}),
+        ...(signatures ? { signatures } : {}),
+      })),
+    };
+  });
 
   return selectCurrent(releases, lock, source);
 }

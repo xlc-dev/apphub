@@ -1,7 +1,7 @@
 import { globRegex } from "#catalog/artifacts";
 import type { HttpValidator } from "#catalog/refresh";
 import { RefreshError } from "#catalog/refresh";
-import type { Architecture, ReleaseLock } from "#catalog/schema";
+import { maximumReleaseNotesLength, type Architecture, type ReleaseLock } from "#catalog/schema";
 
 interface SourceArtifact {
   architecture: Architecture;
@@ -17,6 +17,7 @@ export interface SourceRelease {
   version: string;
   publishedAt: string;
   page: string;
+  notes?: string;
   releaseId?: string;
   artifacts: SourceArtifact[];
 }
@@ -43,6 +44,16 @@ interface ReleaseBoundary {
 
 export function normalizeDate(value: string) {
   return value.endsWith("Z") ? value : new Date(value).toISOString();
+}
+
+export function releaseNotes(value: string | null | undefined) {
+  const text = value?.replace(/\r\n/g, "\n").trim();
+
+  if (!text) return undefined;
+
+  if (text.length <= maximumReleaseNotesLength) return text;
+
+  return `${text.slice(0, maximumReleaseNotesLength - 3).trimEnd()}...`;
 }
 
 export function tagFilter(tags: string | undefined) {

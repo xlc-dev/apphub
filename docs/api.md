@@ -104,9 +104,11 @@ latest release. They do not include descriptions, screenshots, sandbox rules, or
 `/api/v1/apps/{id}.json` contains the full app record. This includes descriptions, translations,
 screenshots, sandbox permissions, provenance, statistics, and the latest release. Downloads include
 their size, the SHA-256 calculated by AppHub, inspection evidence, and an `installable` decision.
-Artifact URLs can remain in the machine-readable record for review and auditing. A client must never
-use API v1 alone to authorize an installation: it must verify the signed TUF catalog and require an
-installable `current` or `stale` target that exactly matches the artifact and sandbox policy.
+`latestRelease.notes` contains the latest release notes as plain text when the source provides them.
+`submittedBy` names the reviewed listing submitter when the manifest records one. Artifact URLs can
+remain in the machine-readable record for review and auditing. A client must never use API v1 alone
+to authorize an installation: it must verify the signed TUF catalog and require an installable
+`current` or `stale` target that exactly matches the artifact and sandbox policy.
 
 API v1 contains only the latest release. It does not provide release history. The AppStream ID is
 the app's stable identity. A website slug can change without a redirect.
