@@ -14,8 +14,13 @@ Every app has one reviewed AppImage origin:
 An upstream claim needs an evidence URL reviewed in the catalog pull request. It does not mean
 AppHub controls or audits the upstream project.
 
-The pull request records who submitted the listing. That person is not necessarily the app developer
-or AppImage publisher.
+The pull request records who submitted the listing, and the reviewed manifest can store that person
+as `submittedBy`. That person is not necessarily the app developer or AppImage publisher.
+
+The app page also names the account or group that owns the release source as the publisher. AppHub
+derives it from the recorded source URL: the first path segment for GitHub and Codeberg, the
+namespace without the project for GitLab, and the host for a release feed. This is a description of
+the release source, not an endorsement.
 
 ## Recorded provenance
 

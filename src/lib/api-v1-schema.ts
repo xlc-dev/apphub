@@ -244,6 +244,7 @@ const releaseSchema = z
     version: z.string().min(1).max(200),
     publishedAt: z.iso.datetime(),
     page: httpsUrlSchema,
+    notes: z.string().min(1).max(4000).optional(),
     releaseId: z.string().min(1).max(255).optional(),
     artifacts: z.array(artifactSchema).min(1).max(10),
   })
@@ -270,6 +271,10 @@ export const apiAppResourceSchema = z
       .max(100)
       .refine(isSpdxExpression, "Must be a valid SPDX license expression"),
     developer: z.object({ name: z.string().min(1).max(100), url: httpsUrlSchema }).strict(),
+    submittedBy: z
+      .object({ name: z.string().min(1).max(100), url: httpsUrlSchema.optional() })
+      .strict()
+      .optional(),
     homepage: httpsUrlSchema,
     repository: httpsUrlSchema.optional(),
     links: z

@@ -32,6 +32,9 @@ Do not add optional fields unless they apply:
 
 - `assets` overrides automatic AppImage architecture detection when filenames are ambiguous.
 - `releaseSource.tags` limits a GitHub, GitLab, or Codeberg source to one release channel.
+- `submittedBy` records the person who submitted the listing, as `{ "name": "...", "url": "..." }`.
+  The name is required and the URL is optional. Use the contributor's own profile or homepage, and
+  keep the field consistent with the pull request author. It is attribution, not a trust statement.
 
 The generator gets names, descriptions, links, media, releases, and checksums from the configured
 sources. Do not add generated data to the pull request.
@@ -94,7 +97,10 @@ To request a correction or removal, open an issue naming the app, the image, the
 authoritative replacement when one exists.
 
 The generator also finds the latest release and records the size and SHA-256 of each AppImage. The
-files remain hosted by their release source.
+files remain hosted by their release source. Release notes come from the release body on GitHub and
+Codeberg, the description on GitLab, and `notes` in a release feed. They are normalized to plain
+text, capped at 4000 characters, and stored with the release. The catalog keeps only the latest
+release, so earlier notes are not retained.
 
 Run the same generation step without building the site with:
 

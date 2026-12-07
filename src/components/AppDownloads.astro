@@ -47,6 +47,19 @@ const releaseDate = latest
           </>
         )}
       </p>
+      {latest.notes && (
+        <details class="group mt-2 text-sm">
+          <DisclosureSummary class="justify-between gap-2 rounded-sm text-[var(--muted)]">
+            {t("downloads.whatsNew", { version: formatVersion(latest.version) })}
+          </DisclosureSummary>
+          <p class="mt-2 whitespace-pre-line break-words">{latest.notes}</p>
+          <p class="mt-2">
+            <Link accent href={latest.page}>
+              {t("downloads.fullNotes")}
+            </Link>
+          </p>
+        </details>
+      )}
       <div class="mt-4 divide-y divide-[var(--border)]">
         {latest.artifacts.map((artifact) => (
           <div class="py-4 first:pt-0 last:pb-0">

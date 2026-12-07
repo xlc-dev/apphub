@@ -49,6 +49,55 @@ test("validates and normalizes feed releases", () => {
   ]);
 });
 
+test("preserves feed release notes", () => {
+  const releases = feedSourceReleases(app, lock, {
+    releases: [
+      {
+        version: "1.0",
+        publishedAt: "2026-08-20T10:49:50Z",
+        page: "https://example.org/releases/1.0",
+        notes: "Fixed the tray icon.\n\nImproved startup time.",
+        artifacts: [
+          {
+            architecture: "x86_64",
+            name: "Example-x86_64.AppImage",
+            url: "https://example.org/Example-x86_64.AppImage",
+            size: 100,
+          },
+        ],
+      },
+    ],
+  });
+
+  assert.equal(releases[0]?.notes, "Fixed the tray icon.\n\nImproved startup time.");
+});
+
+test("truncates oversized feed release notes", () => {
+  const releases = feedSourceReleases(app, lock, {
+    releases: [
+      {
+        version: "1.0",
+        publishedAt: "2026-08-20T10:49:50Z",
+        page: "https://example.org/releases/1.0",
+        notes: "a".repeat(5000),
+        artifacts: [
+          {
+            architecture: "x86_64",
+            name: "Example-x86_64.AppImage",
+            url: "https://example.org/Example-x86_64.AppImage",
+            size: 100,
+          },
+        ],
+      },
+    ],
+  });
+
+  const notes = releases[0]?.notes ?? "";
+
+  assert.equal(notes.length, 4000);
+  assert.ok(notes.endsWith("..."));
+});
+
 test("rejects hostile feed structures", () => {
   const artifact = {
     architecture: "x86_64",

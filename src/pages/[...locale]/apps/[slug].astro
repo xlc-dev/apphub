@@ -18,6 +18,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getAppDownloads, getApps } from "@/lib/catalog-loader";
 import { isAppIndexable } from "@/lib/catalog-model";
 import { getLocale, translate } from "@/lib/i18n";
+import { releasePublisher } from "@/lib/publisher";
 import { getRepositoryStars } from "@/lib/repository-stars";
 import { formatVersion } from "@/lib/format";
 import { localePaths } from "@/lib/static-pages";
@@ -69,6 +70,7 @@ const ageLabelWithDescription = app.contentRating?.label
   ? `${ageLabel}, ${app.contentRating.label}`
   : ageLabel;
 const developerHref = app.developer.url ?? developerUrl(app.repository, app.homepage);
+const publisher = releasePublisher(app.provenance.releaseSource);
 ---
 
 <BaseLayout
@@ -97,6 +99,20 @@ const developerHref = app.developer.url ?? developerUrl(app.repository, app.home
           <Link accent href={developerHref}>
             {app.developer.name}
           </Link>
+        </p>
+        <p class="mt-1 text-xs text-[var(--muted)]">
+          {t("app.publishedBy")} <Link href={publisher.url}>{publisher.name}</Link>
+          {app.submittedBy && (
+            <>
+              {" · "}
+              {t("app.submittedBy")}{" "}
+              {app.submittedBy.url ? (
+                <Link href={app.submittedBy.url}>{app.submittedBy.name}</Link>
+              ) : (
+                app.submittedBy.name
+              )}
+            </>
+          )}
         </p>
         <div class="mt-3 flex flex-wrap items-center gap-2">
           <SourceBadge origin={app.origin.type} />

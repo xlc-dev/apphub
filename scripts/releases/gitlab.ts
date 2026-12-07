@@ -4,6 +4,7 @@ import { httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
 import { getJson, getPages, releaseListJsonSizeLimit } from "#scripts/releases/http";
 import {
   normalizeDate,
+  releaseNotes,
   selectCurrent,
   tagFilter,
   type SourceRelease,
@@ -13,6 +14,7 @@ const releaseSchema = z.object({
   tag_name: z.string().min(1),
   released_at: z.iso.datetime({ offset: true }),
   upcoming_release: z.boolean().optional(),
+  description: z.string().nullable().optional(),
   _links: z.object({ self: httpsUrlSchema }),
   assets: z.object({
     links: z.array(
@@ -63,19 +65,24 @@ export function gitlabSourceReleases(app: App, lock: ReleaseLock, releases: GitL
 
   return ordered
     .filter((release) => versions.has(release.tag_name))
-    .map((release): SourceRelease => ({
-      version: release.tag_name,
-      publishedAt: normalizeDate(release.released_at),
-      page: release._links.self,
-      artifacts: selectAssets(app, release.assets.links).map(({ architecture, asset }) => {
-        return {
-          architecture,
-          name: asset.name,
-          url: asset.direct_asset_url,
-          ...(asset.id !== undefined ? { assetId: String(asset.id) } : {}),
-        };
-      }),
-    }));
+    .map((release): SourceRelease => {
+      const notes = releaseNotes(release.description);
+
+      return {
+        version: release.tag_name,
+        publishedAt: normalizeDate(release.released_at),
+        page: release._links.self,
+        ...(notes ? { notes } : {}),
+        artifacts: selectAssets(app, release.assets.links).map(({ architecture, asset }) => {
+          return {
+            architecture,
+            name: asset.name,
+            url: asset.direct_asset_url,
+            ...(asset.id !== undefined ? { assetId: String(asset.id) } : {}),
+          };
+        }),
+      };
+    });
 }
 
 export async function fetchGitLabReleases(app: App, lock: ReleaseLock) {

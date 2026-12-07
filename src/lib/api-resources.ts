@@ -35,6 +35,7 @@ function apiAppResource(app: CatalogAppResource) {
       name: app.developer.name,
       url: app.developer.url ?? developerUrl(app.repository, app.homepage),
     },
+    submittedBy: app.submittedBy,
     homepage: app.homepage,
     repository: app.repository,
     links: app.links,

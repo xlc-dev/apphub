@@ -86,6 +86,7 @@ describe("API v1 contract", () => {
       "slug",
       "statistics",
       "status",
+      "submittedBy",
       "summary",
       "translations",
       "url",
@@ -93,6 +94,7 @@ describe("API v1 contract", () => {
     ]);
     assert.deepEqual(release.keyof().options.sort(), [
       "artifacts",
+      "notes",
       "page",
       "publishedAt",
       "releaseId",
