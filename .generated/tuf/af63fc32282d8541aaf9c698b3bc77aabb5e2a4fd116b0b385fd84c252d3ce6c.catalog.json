@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "e85dbc6e6daaaa4ad7d4dcc2530027125ddc8beb6e78d95e82a23e48775dcc1d",
-  "generatedAt": "2026-12-06T13:09:26.603Z",
+  "revision": "69d0370abc4742667cd52edf1eab04e19d76af1309dd5b1de6bdcab6ae088cca",
+  "generatedAt": "2026-12-07T07:26:22.877Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -2188,6 +2188,101 @@
                 "format": "squashfs",
                 "offset": 1500392,
                 "bytesUsed": 15405,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.Switchcraft",
+      "slug": "switchcraft",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"33252703\",\"projectId\":\"1083194630\",\"configuredUrl\":\"https://github.com/kem-a/switchcraft\"}",
+        "evidence": "https://github.com/kem-a/switchcraft"
+      },
+      "sandbox": {
+        "sha256": "47e85fedb8afc3215a2e855ff683a60a1485543758c7dac819bae4a709b58bcb",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            },
+            {
+              "location": "pictures",
+              "access": "read-only"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "full",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.GeoClue2",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "v3.0.2",
+        "publishedAt": "2026-12-01T08:36:14Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-x86_64.AppImage",
+            "size": 31582669,
+            "sha256": "cf6e8ca8c0bd83b74986a92af9718b7b9ddaade27ae7e8c019ada3a884ff13c4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8299,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-aarch64.AppImage",
+            "size": 31216584,
+            "sha256": "1458643ce3cb47ded9bbbadda4578fa92212bb290eea1102754ecb8cb9b3e8a1",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8296,
                 "inodes": 4,
                 "blockSize": 131072
               }

@@ -1,0 +1,73 @@
+{
+  "appId": "com.github.Switchcraft",
+  "releases": [
+    {
+      "version": "v3.0.2",
+      "publishedAt": "2026-12-01T08:36:14Z",
+      "page": "https://github.com/kem-a/switchcraft/releases/tag/v3.0.2",
+      "releaseId": "464478967",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Switchcraft-3.0.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-x86_64.AppImage",
+          "assetId": "816515885",
+          "size": 31582669,
+          "sha256": "cf6e8ca8c0bd83b74986a92af9718b7b9ddaade27ae7e8c019ada3a884ff13c4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8299,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.0.2"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Switchcraft-3.0.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-aarch64.AppImage",
+          "assetId": "816515917",
+          "size": 31216584,
+          "sha256": "1458643ce3cb47ded9bbbadda4578fa92212bb290eea1102754ecb8cb9b3e8a1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8296,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.0.2"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "com.github.Switchcraft",
+  "name": "Switchcraft",
+  "summary": "Automate light and dark theme switching",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Switchcraft follows the light and dark style of GNOME and KDE Plasma. On every switch it runs your shell commands and applies per-theme settings such as the wallpaper, icon, GTK and Kvantum themes. Applications that do not follow the system style stay in sync."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It can also switch the style for you at sunset and sunrise or at custom times."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Arnis Kemlers",
+    "url": "https://github.com/kem-a/switchcraft"
+  },
+  "homepage": "https://github.com/kem-a/switchcraft",
+  "links": {
+    "bugtracker": "https://github.com/kem-a/switchcraft/issues",
+    "contribute": "https://github.com/kem-a/switchcraft/graphs/contributors"
+  },
+  "contentRating": {
+    "scheme": "oars-1.1"
+  },
+  "categories": [
+    "Utility"
+  ]
+}
