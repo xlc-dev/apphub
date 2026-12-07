@@ -2,18 +2,18 @@
   "appId": "be.alexandervanhee.gradia",
   "releases": [
     {
-      "version": "1.13.0@2026-12-02_1796188341",
-      "publishedAt": "2026-12-02T05:12:22Z",
-      "page": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-02_1796188341",
-      "releaseId": "465845169",
+      "version": "1.13.0@2026-12-06_1796575520",
+      "publishedAt": "2026-12-06T16:45:22Z",
+      "page": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-06_1796575520",
+      "releaseId": "471356634",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Gradia-1.13.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-02_1796188341/Gradia-1.13.0-anylinux-x86_64.AppImage",
-          "assetId": "820722122",
-          "size": 70844510,
-          "sha256": "62c9b73728b6c126cb0d17e3a1b8060f6bc2f3f9796c74d0aeff10b51f1bd8ad",
+          "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-06_1796575520/Gradia-1.13.0-anylinux-x86_64.AppImage",
+          "assetId": "841728352",
+          "size": 71254043,
+          "sha256": "1806fef5dd75b0eb1366ceb3d99633ab8b2655effe953ee3d5d28156c49b6cfc",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-02_1796188341"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-06_1796575520"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Gradia-1.13.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-02_1796188341/Gradia-1.13.0-anylinux-aarch64.AppImage",
-          "assetId": "820722116",
-          "size": 68124652,
-          "sha256": "cbf3e921ee5b1cec4ddb5ed458192578934ded26b6842eebca3fca7c396a9264",
+          "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-06_1796575520/Gradia-1.13.0-anylinux-aarch64.AppImage",
+          "assetId": "841728350",
+          "size": 68399632,
+          "sha256": "8ac5f09a5d08d0135030bd693e0a4af3e28a03dffb0a66c294f02dfb6d128231",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-02_1796188341"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/tag/1.13.0%402026-12-06_1796575520"
           }
         }
       ]

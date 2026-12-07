@@ -2,18 +2,18 @@
   "appId": "com.github.flxzt.rnote",
   "releases": [
     {
-      "version": "0.14.2-2@2026-10-01_1790876568",
-      "publishedAt": "2026-10-01T17:42:49Z",
-      "page": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-10-01_1790876568",
-      "releaseId": "401206378",
+      "version": "0.14.2-2@2026-12-06_1796580767",
+      "publishedAt": "2026-12-06T18:12:49Z",
+      "page": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-12-06_1796580767",
+      "releaseId": "471420284",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Rnote-0.14.2-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-x86_64.AppImage",
-          "assetId": "603789815",
-          "size": 50019565,
-          "sha256": "19a46f4b5d20e583771fdf5f4d02a0db8de3412c9c3e67c932fdeddbd9247603",
+          "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-12-06_1796580767/Rnote-0.14.2-2-anylinux-x86_64.AppImage",
+          "assetId": "842015916",
+          "size": 44620877,
+          "sha256": "4c87a8aef73d752cb80c284f652ef1cfa43d72f518f9f3ac878ea2151c629ab5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 48512549
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8615,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-10-01_1790876568"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-12-06_1796580767"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Rnote-0.14.2-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-aarch64.AppImage",
-          "assetId": "603789819",
-          "size": 48401420,
-          "sha256": "2369424ae0fc6d87c2dbd0154b4ceb928c2c667f05e1a2662540efa200cf31d2",
+          "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-12-06_1796580767/Rnote-0.14.2-2-anylinux-aarch64.AppImage",
+          "assetId": "842015918",
+          "size": 43938509,
+          "sha256": "b907b449e0dd3afabbdee5ea24d20f380a6fffa7f7fafeaabf08c22c7131a109",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 47023372
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8614,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-10-01_1790876568"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/tag/0.14.2-2%402026-12-06_1796580767"
           }
         }
       ]

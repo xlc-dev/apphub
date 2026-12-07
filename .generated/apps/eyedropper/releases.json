@@ -2,18 +2,18 @@
   "appId": "com.github.finefindus.eyedropper",
   "releases": [
     {
-      "version": "2.2.2-1@2026-12-02_1796197202",
-      "publishedAt": "2026-12-02T07:40:04Z",
-      "page": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-02_1796197202",
-      "releaseId": "465960943",
+      "version": "2.2.2-1@2026-12-06_1796575526",
+      "publishedAt": "2026-12-06T16:45:29Z",
+      "page": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-06_1796575526",
+      "releaseId": "471356742",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Eyedropper-2.2.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-02_1796197202/Eyedropper-2.2.2-1-anylinux-x86_64.AppImage",
-          "assetId": "821164977",
-          "size": 31594527,
-          "sha256": "4a4fad56d39ee5aed73a0ba366f2f60f4516e702176ec85ae18137e44608f98a",
+          "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-06_1796575526/Eyedropper-2.2.2-1-anylinux-x86_64.AppImage",
+          "assetId": "841728864",
+          "size": 31939926,
+          "sha256": "171e40ac57981546a53305a53ca577a2fee94f3261885c089646ebf231cf7ce3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-02_1796197202"
+            "sourceUrl": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-06_1796575526"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Eyedropper-2.2.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-02_1796197202/Eyedropper-2.2.2-1-anylinux-aarch64.AppImage",
-          "assetId": "821164978",
-          "size": 31173719,
-          "sha256": "d6b504b765684197d0e9061991a7b718eddc1bb52a9e746ff1b0ee9cf4a4918a",
+          "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-06_1796575526/Eyedropper-2.2.2-1-anylinux-aarch64.AppImage",
+          "assetId": "841728862",
+          "size": 31523501,
+          "sha256": "ea744f270d9ffb00b3a14cd82136b24c497ad9e3656acf70a77d9bbc7752c5d4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-02_1796197202"
+            "sourceUrl": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/tag/2.2.2-1%402026-12-06_1796575526"
           }
         }
       ]

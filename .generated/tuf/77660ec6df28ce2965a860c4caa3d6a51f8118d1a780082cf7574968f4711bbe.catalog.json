@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "69d0370abc4742667cd52edf1eab04e19d76af1309dd5b1de6bdcab6ae088cca",
-  "generatedAt": "2026-12-07T07:26:22.877Z",
+  "revision": "742b33b337701823840b0bd55475f624c868cc293e71ec47b9f0d844b0adec1c",
+  "generatedAt": "2026-12-07T14:58:46.862Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -34,14 +34,14 @@
         }
       },
       "release": {
-        "version": "4.6.2-3@2026-12-02_1796197225",
-        "publishedAt": "2026-12-02T07:40:26Z",
+        "version": "4.6.2-3@2026-12-06_1796575622",
+        "publishedAt": "2026-12-06T16:47:03Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-02_1796197225/Authenticator-4.6.2-3-anylinux-x86_64.AppImage",
-            "size": 57216856,
-            "sha256": "bec111ef68f2824474efb405a95720371469da05ce28aa0458342e29264771b2",
+            "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-06_1796575622/Authenticator-4.6.2-3-anylinux-x86_64.AppImage",
+            "size": 57578217,
+            "sha256": "aab5069d0241b1f7675a05bcbef0832b9a72984d9d7a84fee5a57f981ca0cbda",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -59,9 +59,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-02_1796197225/Authenticator-4.6.2-3-anylinux-aarch64.AppImage",
-            "size": 56247653,
-            "sha256": "e514d81f899d2df4ce6263a4f2937e51f768ad6a82a1fbe563ae7f7152126136",
+            "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-06_1796575622/Authenticator-4.6.2-3-anylinux-aarch64.AppImage",
+            "size": 56635084,
+            "sha256": "7d2fbd6144ce78ca8f80994fb3f5e481d275881a33be437cbe23be6a064a6d45",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -294,14 +294,14 @@
         }
       },
       "release": {
-        "version": "51.1-1@2026-12-02_1796184246",
-        "publishedAt": "2026-12-02T04:04:08Z",
+        "version": "51.1-1@2026-12-06_1796575533",
+        "publishedAt": "2026-12-06T16:45:35Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-02_1796184246/Calculator-51.1-1-anylinux-x86_64.AppImage",
-            "size": 33867521,
-            "sha256": "790cd86532c3dc963deb1c3bf79ddaa7fa8a0f64c31357ffc89794dbd7519de8",
+            "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-06_1796575533/Calculator-51.1-1-anylinux-x86_64.AppImage",
+            "size": 34300868,
+            "sha256": "2534b27d22befcabc4bd2503503b88317b1951b4caf6aee9cb1617ceb55ee733",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -319,9 +319,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-02_1796184246/Calculator-51.1-1-anylinux-aarch64.AppImage",
-            "size": 33643194,
-            "sha256": "a210f7cf6f4476bbceabc6c259749ca13223374168dc09e737141b002b8e7e62",
+            "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-06_1796575533/Calculator-51.1-1-anylinux-aarch64.AppImage",
+            "size": 34029804,
+            "sha256": "4e1fb0c09469568c5a308144e45a95ca03a1edaa6db670590824409d780cf366",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -371,14 +371,14 @@
         }
       },
       "release": {
-        "version": "3.14.1-3@2026-12-02_1796197194",
-        "publishedAt": "2026-12-02T07:39:56Z",
+        "version": "3.14.1-3@2026-12-06_1796575157",
+        "publishedAt": "2026-12-06T16:39:19Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-02_1796197194/Collision-3.14.1-3-anylinux-x86_64.AppImage",
-            "size": 25740035,
-            "sha256": "03f35948df248fb43e6f268cb9c22bb52cb3c05022267f8192a49c79b83a3b58",
+            "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-06_1796575157/Collision-3.14.1-3-anylinux-x86_64.AppImage",
+            "size": 26091752,
+            "sha256": "1eed61508a31579a6fc3f9c5fbadb028900e2eba40f680dacb36159455733037",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -396,9 +396,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-02_1796197194/Collision-3.14.1-3-anylinux-aarch64.AppImage",
-            "size": 25641810,
-            "sha256": "e30e4ae6d062296f1b34bf941c5b6a067af516bcb0a7458ddeadda008ef4a824",
+            "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-06_1796575157/Collision-3.14.1-3-anylinux-aarch64.AppImage",
+            "size": 25108494,
+            "sha256": "3d89225a14da7b3972efab6cbb4d23386dc7680f3a48364034b79245d68b15c2",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -668,14 +668,14 @@
         }
       },
       "release": {
-        "version": "2.2.2-1@2026-12-02_1796197202",
-        "publishedAt": "2026-12-02T07:40:04Z",
+        "version": "2.2.2-1@2026-12-06_1796575526",
+        "publishedAt": "2026-12-06T16:45:29Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-02_1796197202/Eyedropper-2.2.2-1-anylinux-x86_64.AppImage",
-            "size": 31594527,
-            "sha256": "4a4fad56d39ee5aed73a0ba366f2f60f4516e702176ec85ae18137e44608f98a",
+            "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-06_1796575526/Eyedropper-2.2.2-1-anylinux-x86_64.AppImage",
+            "size": 31939926,
+            "sha256": "171e40ac57981546a53305a53ca577a2fee94f3261885c089646ebf231cf7ce3",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -693,9 +693,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-02_1796197202/Eyedropper-2.2.2-1-anylinux-aarch64.AppImage",
-            "size": 31173719,
-            "sha256": "d6b504b765684197d0e9061991a7b718eddc1bb52a9e746ff1b0ee9cf4a4918a",
+            "url": "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-06_1796575526/Eyedropper-2.2.2-1-anylinux-aarch64.AppImage",
+            "size": 31523501,
+            "sha256": "ea744f270d9ffb00b3a14cd82136b24c497ad9e3656acf70a77d9bbc7752c5d4",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -862,14 +862,14 @@
         }
       },
       "release": {
-        "version": "4.6.2-1@2026-12-02_1796197164",
-        "publishedAt": "2026-12-02T07:39:25Z",
+        "version": "4.6.2-1@2026-12-06_1796575548",
+        "publishedAt": "2026-12-06T16:45:50Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-02_1796197164/Gapless-4.6.2-1-anylinux-x86_64.AppImage",
-            "size": 66145570,
-            "sha256": "7b29fc892bd750f11ecc321058d7a7a3b21d9c37b80d5a424cf5319464b61063",
+            "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-06_1796575548/Gapless-4.6.2-1-anylinux-x86_64.AppImage",
+            "size": 66567701,
+            "sha256": "715a23b580b953a8f02b5ee6491de229331d131d686b7263c3c7ef654058e1a8",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -887,9 +887,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-02_1796197164/Gapless-4.6.2-1-anylinux-aarch64.AppImage",
-            "size": 61827763,
-            "sha256": "d23070dd331765bdcf29f8c78c1787d5891872e158553714faae6e8afb2c04c2",
+            "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-06_1796575548/Gapless-4.6.2-1-anylinux-aarch64.AppImage",
+            "size": 62175292,
+            "sha256": "6d07fb75a871e55de33726e223982f81282f0d9317b1f886fc825fad09023724",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -945,14 +945,14 @@
         }
       },
       "release": {
-        "version": "4.6.2-1@2026-12-02_1796197410",
-        "publishedAt": "2026-12-02T07:43:32Z",
+        "version": "4.6.2-1@2026-12-06_1796575618",
+        "publishedAt": "2026-12-06T16:47:00Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-02_1796197410/Gear_Lever-4.6.2-1-anylinux-x86_64.AppImage",
-            "size": 70287767,
-            "sha256": "632a4ce81da4360fff04974d9fc4c8e5bfe3536707fc49d359d1168e99b9e905",
+            "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-06_1796575618/Gear_Lever-4.6.2-1-anylinux-x86_64.AppImage",
+            "size": 71126669,
+            "sha256": "681ebac62ceb7c04f6750986fc2b8e26f95d5f4c8122df2114590d2c11338700",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -970,9 +970,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-02_1796197410/Gear_Lever-4.6.2-1-anylinux-aarch64.AppImage",
-            "size": 69697996,
-            "sha256": "389b5c716c7b9fccd6a9b0273d810bcba2c600d6ed2f3a53269873a8f8cef9fa",
+            "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-06_1796575618/Gear_Lever-4.6.2-1-anylinux-aarch64.AppImage",
+            "size": 70662170,
+            "sha256": "8fa587d2332a4e8134c1afcb5a83f07edef674844280d2ec9ad07ce7c220262f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1065,14 +1065,14 @@
         }
       },
       "release": {
-        "version": "1.13.0@2026-12-02_1796188341",
-        "publishedAt": "2026-12-02T05:12:22Z",
+        "version": "1.13.0@2026-12-06_1796575520",
+        "publishedAt": "2026-12-06T16:45:22Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-02_1796188341/Gradia-1.13.0-anylinux-x86_64.AppImage",
-            "size": 70844510,
-            "sha256": "62c9b73728b6c126cb0d17e3a1b8060f6bc2f3f9796c74d0aeff10b51f1bd8ad",
+            "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-06_1796575520/Gradia-1.13.0-anylinux-x86_64.AppImage",
+            "size": 71254043,
+            "sha256": "1806fef5dd75b0eb1366ceb3d99633ab8b2655effe953ee3d5d28156c49b6cfc",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1090,9 +1090,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-02_1796188341/Gradia-1.13.0-anylinux-aarch64.AppImage",
-            "size": 68124652,
-            "sha256": "cbf3e921ee5b1cec4ddb5ed458192578934ded26b6842eebca3fca7c396a9264",
+            "url": "https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-12-06_1796575520/Gradia-1.13.0-anylinux-aarch64.AppImage",
+            "size": 68399632,
+            "sha256": "8ac5f09a5d08d0135030bd693e0a4af3e28a03dffb0a66c294f02dfb6d128231",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1217,14 +1217,14 @@
         }
       },
       "release": {
-        "version": "26.03-3@2026-12-02_1796197116",
-        "publishedAt": "2026-12-02T07:38:38Z",
+        "version": "26.03-3@2026-12-06_1796575138",
+        "publishedAt": "2026-12-06T16:38:59Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-02_1796197116/Identity-26.03-3-anylinux-x86_64.AppImage",
-            "size": 99575418,
-            "sha256": "d19bde2ccd94b2fdf37ed79647a738a38d482b0b40ccd4b05e2650c052e10b70",
+            "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-06_1796575138/Identity-26.03-3-anylinux-x86_64.AppImage",
+            "size": 99958250,
+            "sha256": "25f93777be37e2202c89564601aa318c0dab48851a4525c2fb06ad9b47c0c9fe",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1242,9 +1242,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-02_1796197116/Identity-26.03-3-anylinux-aarch64.AppImage",
-            "size": 92792642,
-            "sha256": "0375abd105933f2f5ebe89f238a621f292ca4438740e1b34c507f78a3129394c",
+            "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-06_1796575138/Identity-26.03-3-anylinux-aarch64.AppImage",
+            "size": 93283133,
+            "sha256": "cdb8adb8309d5811c2909642bfbe45f122dc67353255bf49b68531bf38b3c119",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1309,14 +1309,14 @@
         }
       },
       "release": {
-        "version": "3.8.0-2@2026-12-02_1796197138",
-        "publishedAt": "2026-12-02T07:38:59Z",
+        "version": "3.8.0-2@2026-12-06_1796575459",
+        "publishedAt": "2026-12-06T16:44:20Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-02_1796197138/Impression-3.8.0-2-anylinux-x86_64.AppImage",
-            "size": 35976569,
-            "sha256": "867b0f46c4e42a418a9f31ae90b14cef751de07b6f700b396a7dcb5ebec7a927",
+            "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-06_1796575459/Impression-3.8.0-2-anylinux-x86_64.AppImage",
+            "size": 36329935,
+            "sha256": "1c821345599e0abc796510fe71ce70c0ce8d39d0d6b5b2bf684b0f9b02b3b1bc",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1334,9 +1334,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-02_1796197138/Impression-3.8.0-2-anylinux-aarch64.AppImage",
-            "size": 35761263,
-            "sha256": "879e6b30eab7e9f34813b40c4b115abc03b4c64751004cf3bdd2b6e0b3e41351",
+            "url": "https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-2%402026-12-06_1796575459/Impression-3.8.0-2-anylinux-aarch64.AppImage",
+            "size": 36109171,
+            "sha256": "de57ef815d6d81315ed9725e105c0034c94e84910ecc1601b81383d36cb264ef",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1541,14 +1541,14 @@
         }
       },
       "release": {
-        "version": "0.7.10-1@2026-12-02_1796197243",
-        "publishedAt": "2026-12-02T07:40:45Z",
+        "version": "0.7.10-1@2026-12-06_1796575635",
+        "publishedAt": "2026-12-06T16:47:17Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-02_1796197243/Mousai-0.7.10-1-anylinux-x86_64.AppImage",
-            "size": 54870962,
-            "sha256": "c7f531edb1e60641454bb2629ac378c0e70c588a87cb15edee752286022229bd",
+            "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-06_1796575635/Mousai-0.7.10-1-anylinux-x86_64.AppImage",
+            "size": 55314009,
+            "sha256": "2a7ea8255eedc16fe4ad8d3a0f86756fc9cbac3f95f8ed95cc3731d821454b8f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1566,9 +1566,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-02_1796197243/Mousai-0.7.10-1-anylinux-aarch64.AppImage",
-            "size": 53955585,
-            "sha256": "f59ee4320bfe9fd3c8bd0a698cadde544d99b673eb0eaf7669e8baa1be798a80",
+            "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-06_1796575635/Mousai-0.7.10-1-anylinux-aarch64.AppImage",
+            "size": 54259807,
+            "sha256": "c2e1228c9812ad8a35fddd4ab0d08374c7a3a8cdf6ed940d2ac3acea2e0e6002",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1618,14 +1618,14 @@
         }
       },
       "release": {
-        "version": "6.0.2-1@2026-12-02_1796184321",
-        "publishedAt": "2026-12-02T04:05:23Z",
+        "version": "6.1.0-1@2026-12-06_1796575350",
+        "publishedAt": "2026-12-06T16:42:32Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.0.2-1%402026-12-02_1796184321/Newsflash-6.1.0-1-anylinux-x86_64.AppImage",
-            "size": 122625212,
-            "sha256": "85d99e3312eb67cbeeb367e6e697ded59aa441e95d977b89a89c49a5477f8751",
+            "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402026-12-06_1796575350/Newsflash-6.1.0-1-anylinux-x86_64.AppImage",
+            "size": 122895224,
+            "sha256": "819c7b39e30fcfe8ab4d070f6575120ab4d53623e91299ebf05a768571086f5f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1643,9 +1643,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.0.2-1%402026-12-02_1796184321/Newsflash-6.0.2-1-anylinux-aarch64.AppImage",
-            "size": 115049701,
-            "sha256": "62af2822c05a84febfdac92508cfffeb9b4ef0d6df9874753899346a20a18ae4",
+            "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402026-12-06_1796575350/Newsflash-6.0.2-1-anylinux-aarch64.AppImage",
+            "size": 115315370,
+            "sha256": "309717e72b80cca6fbf331a6c658adfa6653cad407efea07be7588ac528b0101",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2100,41 +2100,45 @@
         }
       },
       "release": {
-        "version": "0.14.2-2@2026-10-01_1790876568",
-        "publishedAt": "2026-10-01T17:42:49Z",
+        "version": "0.14.2-2@2026-12-06_1796580767",
+        "publishedAt": "2026-12-06T18:12:49Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-x86_64.AppImage",
-            "size": 50019565,
-            "sha256": "19a46f4b5d20e583771fdf5f4d02a0db8de3412c9c3e67c932fdeddbd9247603",
+            "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-12-06_1796580767/Rnote-0.14.2-2-anylinux-x86_64.AppImage",
+            "size": 44620877,
+            "sha256": "4c87a8aef73d752cb80c284f652ef1cfa43d72f518f9f3ac878ea2151c629ab5",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 48512549
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8615,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-10-01_1790876568/Rnote-0.14.2-2-anylinux-aarch64.AppImage",
-            "size": 48401420,
-            "sha256": "2369424ae0fc6d87c2dbd0154b4ceb928c2c667f05e1a2662540efa200cf31d2",
+            "url": "https://github.com/pkgforge-dev/Rnote-AppImage/releases/download/0.14.2-2%402026-12-06_1796580767/Rnote-0.14.2-2-anylinux-aarch64.AppImage",
+            "size": 43938509,
+            "sha256": "b907b449e0dd3afabbdee5ea24d20f380a6fffa7f7fafeaabf08c22c7131a109",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 47023372
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8614,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -2323,14 +2327,14 @@
         }
       },
       "release": {
-        "version": "51.0-2@2026-12-02_1796197217",
-        "publishedAt": "2026-12-02T07:40:18Z",
+        "version": "51.0-2@2026-12-06_1796575175",
+        "publishedAt": "2026-12-06T16:39:37Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-02_1796197217/Text_Editor-51.0-2-anylinux-x86_64.AppImage",
-            "size": 33330064,
-            "sha256": "c1b8c51b86a9d9675f2ddd4a412bba113a914c75155e506ef9d361010da46c10",
+            "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-06_1796575175/Text_Editor-51.0-2-anylinux-x86_64.AppImage",
+            "size": 33686596,
+            "sha256": "8ebcb24faf5e8f17ddc97edd1c9c9255eb78e4b49cd8a2fb76e1b7e8da8b0e5d",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2348,9 +2352,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-02_1796197217/Text_Editor-51.0-2-anylinux-aarch64.AppImage",
-            "size": 32979767,
-            "sha256": "647de25080fa6376115cb5f08b69ffe3fe6c8803ee79d7bbc4f22d1fcf4df5b2",
+            "url": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage/releases/download/51.0-2%402026-12-06_1796575175/Text_Editor-51.0-2-anylinux-aarch64.AppImage",
+            "size": 33188175,
+            "sha256": "a0c7af8e97353434db6140db9a37ec57103fff0b184deb14f5f588102b8ec91e",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2400,14 +2404,14 @@
         }
       },
       "release": {
-        "version": "26.03.1-2@2026-12-02_1796197224",
-        "publishedAt": "2026-12-02T07:40:26Z",
+        "version": "26.03.1-2@2026-12-06_1796575245",
+        "publishedAt": "2026-12-06T16:40:47Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage",
-            "size": 109942373,
-            "sha256": "1afdfdeb0748e7bab36c0ed821f17620c3b91615b43e762febcea928596f3816",
+            "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-06_1796575245/Video_Trimmer-26.03.1-2-anylinux-x86_64.AppImage",
+            "size": 110352517,
+            "sha256": "12ec122c5a21cc31e385e50b05635cfd6bb605fd380f0ead8d6d06363ecf2c14",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2425,9 +2429,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-02_1796197224/Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage",
-            "size": 100666851,
-            "sha256": "747b86567aee7fc07cf958df22b973e51cbfe371856abd6d76a94f2ea3790848",
+            "url": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage/releases/download/26.03.1-2%402026-12-06_1796575245/Video_Trimmer-26.03.1-2-anylinux-aarch64.AppImage",
+            "size": 100976481,
+            "sha256": "2f42070a208dadddc94ac09486e028ade9955c514172494f88d4c4dd6c5c9397",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2477,14 +2481,14 @@
         }
       },
       "release": {
-        "version": "1.0.0-2@2026-12-02_1796184294",
-        "publishedAt": "2026-12-02T04:04:55Z",
+        "version": "1.0.0-2@2026-12-06_1796575368",
+        "publishedAt": "2026-12-06T16:42:50Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-02_1796184294/Warp-1.0.0-2-anylinux-x86_64.AppImage",
-            "size": 77275029,
-            "sha256": "9f6643c4c5afcf6daa0df1d6992f013efcc3eb659e49ae7fa3fbf9bb6afe5682",
+            "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-06_1796575368/Warp-1.0.0-2-anylinux-x86_64.AppImage",
+            "size": 77689897,
+            "sha256": "ae3ec78f1a78501add22c665264ca2d75518bdae22ab63ca1944478773e7cc2f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2502,9 +2506,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-02_1796184294/Warp-1.0.0-2-anylinux-aarch64.AppImage",
-            "size": 73082482,
-            "sha256": "cd853cdeb0ce490e733f8441cc794e758519e743ca96b1f8d7af4899b19ad307",
+            "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-06_1796575368/Warp-1.0.0-2-anylinux-aarch64.AppImage",
+            "size": 73481429,
+            "sha256": "67e99ab8ef9c09af894e0d154e2d178d3a63753baa542878ca280a8e646b1e96",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
