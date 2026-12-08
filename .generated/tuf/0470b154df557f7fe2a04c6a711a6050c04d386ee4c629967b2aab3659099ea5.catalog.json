@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "742b33b337701823840b0bd55475f624c868cc293e71ec47b9f0d844b0adec1c",
-  "generatedAt": "2026-12-07T14:58:46.862Z",
+  "revision": "6df3cab5a65773a55cfd6fabcdcc61d32ea68d2ad86cd39eb8917a561be55b35",
+  "generatedAt": "2026-12-08T15:21:43.446Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -1468,41 +1468,45 @@
         }
       },
       "release": {
-        "version": "v1.18.2@2026-11-07_1794060258",
-        "publishedAt": "2026-11-07T14:04:19Z",
+        "version": "v1.19.0@2026-12-07_1796676576",
+        "publishedAt": "2026-12-07T20:49:38Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.18.2%402026-11-07_1794060258/LocalSend-v1.18.2-anylinux-x86_64.AppImage",
-            "size": 46557359,
-            "sha256": "bd0830241f3b51c4fff394a626d5eb6f6973658644669e0d725aa1f7ec0e254b",
+            "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.19.0%402026-12-07_1796676576/LocalSend-v1.19.0-anylinux-x86_64.AppImage",
+            "size": 46987393,
+            "sha256": "9a9002ef153e72ad55f01889248138fa9126c3523eb2a5570a06c5abb9d4e469",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 45050343
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 5192,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.18.2%402026-11-07_1794060258/LocalSend-v1.18.2-anylinux-aarch64.AppImage",
-            "size": 45127897,
-            "sha256": "b315f505d4fd2038923b2b891f61848771ee94cfe00b7ef02829de5c41b2cb51",
+            "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.19.0%402026-12-07_1796676576/LocalSend-v1.19.0-anylinux-aarch64.AppImage",
+            "size": 45728389,
+            "sha256": "c9492bd48800e4559e8d2651978c5af26632ebd7928ae4a59901451c8d17838a",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 43749849
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 5193,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -2026,41 +2030,45 @@
         }
       },
       "release": {
-        "version": "v4.20.0@2026-11-07_1794059733",
-        "publishedAt": "2026-11-07T13:55:35Z",
+        "version": "v4.21.2@2026-12-07_1796676169",
+        "publishedAt": "2026-12-07T20:42:51Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.20.0%402026-11-07_1794059733/Planify-v4.20.0-anylinux-x86_64.AppImage",
-            "size": 39367259,
-            "sha256": "3e0cf65f4303aae71aedacb17efb70dbeddf54a74e6dc8a365f259118fc50817",
+            "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-x86_64.AppImage",
+            "size": 39922706,
+            "sha256": "6afd5959cdc4386516daa7b67139067ca801dd00ebc55dc2d9f0fdab60df4099",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 37860243
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2350,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.20.0%402026-11-07_1794059733/Planify-v4.20.0-anylinux-aarch64.AppImage",
-            "size": 38360954,
-            "sha256": "5f13ef23f1f4067575ebc478def469e1517e37fde092d397392c72b510a251b9",
+            "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-aarch64.AppImage",
+            "size": 39308085,
+            "sha256": "fd9f5a691ad19950812ba6f1078a1120b3770509d449a2155ee51f1c781d9afd",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 36982906
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2351,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true

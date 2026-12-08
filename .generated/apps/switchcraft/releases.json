@@ -5,6 +5,7 @@
       "version": "v3.0.2",
       "publishedAt": "2026-12-01T08:36:14Z",
       "page": "https://github.com/kem-a/switchcraft/releases/tag/v3.0.2",
+      "notes": "## What's changed\n\n* feat: add icons to preference rows (7806700)\n* feat: add manual location option for the sun schedule (5ecf06b)\n* fix: use XDG data dirs instead of hardcoded /usr/share paths. Fixes issue where theme switch didn't work (69a9cf3)\n* fix: take over the bus name when a different version is running (bcbe99c)\n* chore(i18n): update translations (ac10514)\n\n**Full Changelog**: https://github.com/kem-a/switchcraft/compare/v3.0.1...v3.0.2",
       "releaseId": "464478967",
       "artifacts": [
         {

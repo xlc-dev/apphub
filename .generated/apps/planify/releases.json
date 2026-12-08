@@ -2,18 +2,18 @@
   "appId": "io.github.alainm23.planify",
   "releases": [
     {
-      "version": "v4.20.0@2026-11-07_1794059733",
-      "publishedAt": "2026-11-07T13:55:35Z",
-      "page": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.20.0%402026-11-07_1794059733",
-      "releaseId": "437608648",
+      "version": "v4.21.2@2026-12-07_1796676169",
+      "publishedAt": "2026-12-07T20:42:51Z",
+      "page": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.21.2%402026-12-07_1796676169",
+      "releaseId": "472864694",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Planify-v4.20.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.20.0%402026-11-07_1794059733/Planify-v4.20.0-anylinux-x86_64.AppImage",
-          "assetId": "720852105",
-          "size": 39367259,
-          "sha256": "3e0cf65f4303aae71aedacb17efb70dbeddf54a74e6dc8a365f259118fc50817",
+          "name": "Planify-v4.21.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-x86_64.AppImage",
+          "assetId": "847296289",
+          "size": 39922706,
+          "sha256": "6afd5959cdc4386516daa7b67139067ca801dd00ebc55dc2d9f0fdab60df4099",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 37860243
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2350,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.20.0%402026-11-07_1794059733"
+            "sourceUrl": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.21.2%402026-12-07_1796676169"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Planify-v4.20.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.20.0%402026-11-07_1794059733/Planify-v4.20.0-anylinux-aarch64.AppImage",
-          "assetId": "720852104",
-          "size": 38360954,
-          "sha256": "5f13ef23f1f4067575ebc478def469e1517e37fde092d397392c72b510a251b9",
+          "name": "Planify-v4.21.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Planify-AppImage/releases/download/v4.21.2%402026-12-07_1796676169/Planify-v4.21.2-anylinux-aarch64.AppImage",
+          "assetId": "847296287",
+          "size": 39308085,
+          "sha256": "fd9f5a691ad19950812ba6f1078a1120b3770509d449a2155ee51f1c781d9afd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 36982906
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2351,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.20.0%402026-11-07_1794059733"
+            "sourceUrl": "https://github.com/pkgforge-dev/Planify-AppImage/releases/tag/v4.21.2%402026-12-07_1796676169"
           }
         }
       ]

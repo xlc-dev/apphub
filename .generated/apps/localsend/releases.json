@@ -2,18 +2,18 @@
   "appId": "org.localsend.localsend_app",
   "releases": [
     {
-      "version": "v1.18.2@2026-11-07_1794060258",
-      "publishedAt": "2026-11-07T14:04:19Z",
-      "page": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.18.2%402026-11-07_1794060258",
-      "releaseId": "437613512",
+      "version": "v1.19.0@2026-12-07_1796676576",
+      "publishedAt": "2026-12-07T20:49:38Z",
+      "page": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.19.0%402026-12-07_1796676576",
+      "releaseId": "472871686",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "LocalSend-v1.18.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.18.2%402026-11-07_1794060258/LocalSend-v1.18.2-anylinux-x86_64.AppImage",
-          "assetId": "720872181",
-          "size": 46557359,
-          "sha256": "bd0830241f3b51c4fff394a626d5eb6f6973658644669e0d725aa1f7ec0e254b",
+          "name": "LocalSend-v1.19.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.19.0%402026-12-07_1796676576/LocalSend-v1.19.0-anylinux-x86_64.AppImage",
+          "assetId": "847318776",
+          "size": 46987393,
+          "sha256": "9a9002ef153e72ad55f01889248138fa9126c3523eb2a5570a06c5abb9d4e469",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 45050343
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5192,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.18.2%402026-11-07_1794060258"
+            "sourceUrl": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.19.0%402026-12-07_1796676576"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "LocalSend-v1.18.2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.18.2%402026-11-07_1794060258/LocalSend-v1.18.2-anylinux-aarch64.AppImage",
-          "assetId": "720872180",
-          "size": 45127897,
-          "sha256": "b315f505d4fd2038923b2b891f61848771ee94cfe00b7ef02829de5c41b2cb51",
+          "name": "LocalSend-v1.19.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/download/v1.19.0%402026-12-07_1796676576/LocalSend-v1.19.0-anylinux-aarch64.AppImage",
+          "assetId": "847318778",
+          "size": 45728389,
+          "sha256": "c9492bd48800e4559e8d2651978c5af26632ebd7928ae4a59901451c8d17838a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 43749849
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 5193,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.18.2%402026-11-07_1794060258"
+            "sourceUrl": "https://github.com/pkgforge-dev/LocalSend-AppImage/releases/tag/v1.19.0%402026-12-07_1796676576"
           }
         }
       ]
