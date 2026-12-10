@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "59cf71be4d942ed98ecc6657b9d3e96a27b5eb715aa143d9739a4ce814348c62",
-  "generatedAt": "2026-12-09T17:47:48.444Z",
+  "revision": "85c66a334d8a3dd3ca0763dd2cb2f9a322818b14de63601337e57bb9c9a5a0ba",
+  "generatedAt": "2026-12-10T19:27:45.975Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -2589,14 +2589,14 @@
         }
       },
       "release": {
-        "version": "1.25.1b",
-        "publishedAt": "2026-12-05T10:53:24Z",
+        "version": "1.26b",
+        "publishedAt": "2026-12-10T13:19:53Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage",
-            "size": 149944448,
-            "sha256": "96c62138995ebc5f13fd7c97bec8a0871848bc78dd732dcc88898e4010405644",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage",
+            "size": 151701632,
+            "sha256": "b6788211701a4d93430e0c1654ad44100258beb67136b18047c50e4a4f23ef46",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2605,7 +2605,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1218688,
-                "bytesUsed": 148723204,
+                "bytesUsed": 150482862,
                 "inodes": 69,
                 "blockSize": 131072
               }
@@ -2614,9 +2614,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-aarch64.AppImage",
-            "size": 138568640,
-            "sha256": "8d3c74472e558e5bc5711d029a5275cdc0d77383680d3ec962d4e3d080c5cf29",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage",
+            "size": 139117504,
+            "sha256": "75dd72ec638a88ee05f10cdbc8bac4653f51621be0a009e0e33d9d7180521b60",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2625,7 +2625,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1164224,
-                "bytesUsed": 137402832,
+                "bytesUsed": 137951073,
                 "inodes": 69,
                 "blockSize": 131072
               }
