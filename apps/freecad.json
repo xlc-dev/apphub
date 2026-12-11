@@ -5,7 +5,11 @@
   },
   "addedAt": "2026-11-07",
   "origin": {
-    "type": "third-party"
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases"
+    }
   },
   "releaseSource": {
     "type": "github",

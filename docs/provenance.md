@@ -14,6 +14,10 @@ Every app has one reviewed AppImage origin:
 An upstream claim needs an evidence URL reviewed in the catalog pull request. It does not mean
 AppHub controls or audits the upstream project.
 
+The evidence method records which case applies: `upstream-repository` when the AppImage is published
+in the upstream project's own repository, and `upstream-link` when a project-controlled page links
+to a build hosted elsewhere.
+
 The pull request records who submitted the listing, and the reviewed manifest can store that person
 as `submittedBy`. That person is not necessarily the app developer or AppImage publisher.
 
