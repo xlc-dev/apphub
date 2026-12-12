@@ -1,31 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-10-01",
-      "apps": {
-        "app.drey.Warp": 862,
-        "com.belmoussaoui.Authenticator": 1971,
-        "com.brave.Browser.Origin": 1328,
-        "com.github.finefindus.eyedropper": 805,
-        "com.github.flxzt.rnote": 1346,
-        "com.github.neithern.g4music": 1101,
-        "com.github.PintaProject.Pinta": 4897,
-        "dev.geopjr.Collision": 905,
-        "io.github.htop_dev.htop": 1374,
-        "io.github.seadve.Mousai": 817,
-        "io.gitlab.adhami3310.Impression": 1386,
-        "io.gitlab.news_flash.NewsFlash": 1215,
-        "it.mijorus.gearlever": 2391,
-        "org.DolphinEmu.dolphin-emu": 29755,
-        "org.gnome.Calculator": 1520,
-        "org.gnome.gitlab.YaLTeR.Identity": 799,
-        "org.gnome.gitlab.YaLTeR.VideoTrimmer": 1046,
-        "org.gnome.TextEditor": 977,
-        "org.librecad.librecad": 604,
-        "org.localsend.localsend_app": 688
-      }
-    },
-    {
       "date": "2026-10-02",
       "apps": {
         "app.drey.Warp": 872,
@@ -1235,128 +1210,163 @@
         "org.localsend.localsend_app": 1236,
         "org.onlyoffice.desktopeditors": 37443
       }
+    },
+    {
+      "date": "2026-12-12",
+      "apps": {
+        "app.drey.Warp": 1355,
+        "app.zen_browser.zen": 319747,
+        "be.alexandervanhee.gradia": 1201,
+        "com.belmoussaoui.Authenticator": 2463,
+        "com.bitwarden.desktop": 686557,
+        "com.brave.Browser.Origin": 2864,
+        "com.github.finefindus.eyedropper": 1182,
+        "com.github.flxzt.rnote": 1908,
+        "com.github.neithern.g4music": 1639,
+        "com.github.PintaProject.Pinta": 6283,
+        "com.github.Switchcraft": 567,
+        "dev.geopjr.Collision": 1381,
+        "io.github.alainm23.planify": 776,
+        "io.github.htop_dev.htop": 1960,
+        "io.github.seadve.Mousai": 1285,
+        "io.github.stirling_tools.stirling_pdf": 2110,
+        "io.gitlab.adhami3310.Impression": 2106,
+        "io.gitlab.news_flash.NewsFlash": 1749,
+        "it.mijorus.gearlever": 3715,
+        "md.obsidian.Obsidian": 3513918,
+        "net.donnybeelo.Convey": 58,
+        "org.DolphinEmu.dolphin-emu": 38601,
+        "org.freecad.FreeCAD": 2463408,
+        "org.gnome.Calculator": 2119,
+        "org.gnome.gitlab.YaLTeR.Identity": 1254,
+        "org.gnome.gitlab.YaLTeR.VideoTrimmer": 1631,
+        "org.gnome.TextEditor": 1396,
+        "org.librecad.librecad": 1085,
+        "org.localsend.localsend_app": 1242,
+        "org.onlyoffice.desktopeditors": 37524
+      }
     }
   ],
   "refresh": {
     "app.drey.Warp": {
-      "lastAttemptAt": "2026-12-11T20:40:09.928Z",
-      "lastSuccessAt": "2026-12-11T20:40:09.928Z"
+      "lastAttemptAt": "2026-12-12T19:27:18.198Z",
+      "lastSuccessAt": "2026-12-12T19:27:18.198Z"
     },
     "app.zen_browser.zen": {
-      "lastAttemptAt": "2026-12-11T20:40:12.787Z",
-      "lastSuccessAt": "2026-12-11T20:40:12.787Z"
+      "lastAttemptAt": "2026-12-12T19:27:20.503Z",
+      "lastSuccessAt": "2026-12-12T19:27:20.503Z"
     },
     "be.alexandervanhee.gradia": {
-      "lastAttemptAt": "2026-12-11T20:40:04.836Z",
-      "lastSuccessAt": "2026-12-11T20:40:04.836Z"
+      "lastAttemptAt": "2026-12-12T19:27:13.637Z",
+      "lastSuccessAt": "2026-12-12T19:27:13.637Z"
     },
     "com.belmoussaoui.Authenticator": {
-      "lastAttemptAt": "2026-12-11T20:39:58.902Z",
-      "lastSuccessAt": "2026-12-11T20:39:58.902Z"
+      "lastAttemptAt": "2026-12-12T19:27:09.417Z",
+      "lastSuccessAt": "2026-12-12T19:27:09.417Z"
     },
     "com.bitwarden.desktop": {
-      "lastAttemptAt": "2026-12-11T20:40:06.843Z",
-      "lastSuccessAt": "2026-12-11T20:40:06.843Z"
+      "lastAttemptAt": "2026-12-12T19:27:15.942Z",
+      "lastSuccessAt": "2026-12-12T19:27:15.942Z"
     },
     "com.brave.Browser.Origin": {
-      "lastAttemptAt": "2026-12-11T20:39:59.873Z",
-      "lastSuccessAt": "2026-12-11T20:39:59.873Z"
+      "lastAttemptAt": "2026-12-12T19:27:10.178Z",
+      "lastSuccessAt": "2026-12-12T19:27:10.178Z"
     },
     "com.github.finefindus.eyedropper": {
-      "lastAttemptAt": "2026-12-11T20:40:01.597Z",
-      "lastSuccessAt": "2026-12-11T20:40:01.597Z"
+      "lastAttemptAt": "2026-12-12T19:27:11.550Z",
+      "lastSuccessAt": "2026-12-12T19:27:11.550Z"
     },
     "com.github.flxzt.rnote": {
-      "lastAttemptAt": "2026-12-11T20:40:08.868Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.868Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.189Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.189Z"
     },
     "com.github.neithern.g4music": {
-      "lastAttemptAt": "2026-12-11T20:40:03.461Z",
-      "lastSuccessAt": "2026-12-11T20:40:03.461Z"
+      "lastAttemptAt": "2026-12-12T19:27:12.818Z",
+      "lastSuccessAt": "2026-12-12T19:27:12.818Z"
     },
     "com.github.PintaProject.Pinta": {
-      "lastAttemptAt": "2026-12-11T20:40:08.022Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.022Z"
+      "lastAttemptAt": "2026-12-12T19:27:16.485Z",
+      "lastSuccessAt": "2026-12-12T19:27:16.485Z"
     },
     "com.github.Switchcraft": {
-      "lastAttemptAt": "2026-12-11T20:40:09.136Z",
-      "lastSuccessAt": "2026-12-11T20:40:09.136Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.393Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.393Z"
     },
     "dev.geopjr.Collision": {
-      "lastAttemptAt": "2026-12-11T20:40:00.243Z",
-      "lastSuccessAt": "2026-12-11T20:40:00.243Z"
+      "lastAttemptAt": "2026-12-12T19:27:10.274Z",
+      "lastSuccessAt": "2026-12-12T19:27:10.274Z"
     },
     "io.github.alainm23.planify": {
-      "lastAttemptAt": "2026-12-11T20:40:08.333Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.333Z"
+      "lastAttemptAt": "2026-12-12T19:27:16.751Z",
+      "lastSuccessAt": "2026-12-12T19:27:16.751Z"
     },
     "io.github.htop_dev.htop": {
-      "lastAttemptAt": "2026-12-11T20:40:05.137Z",
-      "lastSuccessAt": "2026-12-11T20:40:05.137Z"
+      "lastAttemptAt": "2026-12-12T19:27:14.004Z",
+      "lastSuccessAt": "2026-12-12T19:27:14.004Z"
     },
     "io.github.seadve.Mousai": {
-      "lastAttemptAt": "2026-12-11T20:40:06.811Z",
-      "lastSuccessAt": "2026-12-11T20:40:06.811Z"
+      "lastAttemptAt": "2026-12-12T19:27:15.534Z",
+      "lastSuccessAt": "2026-12-12T19:27:15.534Z"
     },
     "io.github.stirling_tools.stirling_pdf": {
-      "lastAttemptAt": "2026-12-11T20:40:08.990Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.990Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.376Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.376Z"
     },
     "io.gitlab.adhami3310.Impression": {
-      "lastAttemptAt": "2026-12-11T20:40:05.830Z",
-      "lastSuccessAt": "2026-12-11T20:40:05.830Z"
+      "lastAttemptAt": "2026-12-12T19:27:14.576Z",
+      "lastSuccessAt": "2026-12-12T19:27:14.576Z"
     },
     "io.gitlab.news_flash.NewsFlash": {
-      "lastAttemptAt": "2026-12-11T20:40:07.277Z",
-      "lastSuccessAt": "2026-12-11T20:40:07.277Z"
+      "lastAttemptAt": "2026-12-12T19:27:15.595Z",
+      "lastSuccessAt": "2026-12-12T19:27:15.595Z"
     },
     "it.mijorus.gearlever": {
-      "lastAttemptAt": "2026-12-11T20:40:03.661Z",
-      "lastSuccessAt": "2026-12-11T20:40:03.661Z"
+      "lastAttemptAt": "2026-12-12T19:27:13.285Z",
+      "lastSuccessAt": "2026-12-12T19:27:13.285Z"
     },
     "md.obsidian.Obsidian": {
-      "lastAttemptAt": "2026-12-11T20:40:08.646Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.646Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.101Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.101Z"
     },
     "net.donnybeelo.Convey": {
-      "lastAttemptAt": "2026-12-11T20:40:00.138Z",
-      "lastSuccessAt": "2026-12-11T20:40:00.138Z"
+      "lastAttemptAt": "2026-12-12T19:27:10.417Z",
+      "lastSuccessAt": "2026-12-12T19:27:10.417Z"
     },
     "org.DolphinEmu.dolphin-emu": {
-      "lastAttemptAt": "2026-12-11T20:40:01.880Z",
-      "lastSuccessAt": "2026-12-11T20:40:01.880Z"
+      "lastAttemptAt": "2026-12-12T19:27:11.888Z",
+      "lastSuccessAt": "2026-12-12T19:27:11.888Z"
     },
     "org.freecad.FreeCAD": {
-      "lastAttemptAt": "2026-12-11T20:40:04.379Z",
-      "lastSuccessAt": "2026-12-11T20:40:04.379Z"
+      "lastAttemptAt": "2026-12-12T19:27:13.305Z",
+      "lastSuccessAt": "2026-12-12T19:27:13.305Z"
     },
     "org.gnome.Calculator": {
-      "lastAttemptAt": "2026-12-11T20:39:59.464Z",
-      "lastSuccessAt": "2026-12-11T20:39:59.464Z"
+      "lastAttemptAt": "2026-12-12T19:27:09.905Z",
+      "lastSuccessAt": "2026-12-12T19:27:09.905Z"
     },
     "org.gnome.gitlab.YaLTeR.Identity": {
-      "lastAttemptAt": "2026-12-11T20:40:05.311Z",
-      "lastSuccessAt": "2026-12-11T20:40:05.311Z"
+      "lastAttemptAt": "2026-12-12T19:27:14.392Z",
+      "lastSuccessAt": "2026-12-12T19:27:14.392Z"
     },
     "org.gnome.gitlab.YaLTeR.VideoTrimmer": {
-      "lastAttemptAt": "2026-12-11T20:40:09.793Z",
-      "lastSuccessAt": "2026-12-11T20:40:09.793Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.818Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.818Z"
     },
     "org.gnome.TextEditor": {
-      "lastAttemptAt": "2026-12-11T20:40:09.514Z",
-      "lastSuccessAt": "2026-12-11T20:40:09.514Z"
+      "lastAttemptAt": "2026-12-12T19:27:17.835Z",
+      "lastSuccessAt": "2026-12-12T19:27:17.835Z"
     },
     "org.librecad.librecad": {
-      "lastAttemptAt": "2026-12-11T20:40:06.327Z",
-      "lastSuccessAt": "2026-12-11T20:40:06.327Z"
+      "lastAttemptAt": "2026-12-12T19:27:14.777Z",
+      "lastSuccessAt": "2026-12-12T19:27:14.777Z"
     },
     "org.localsend.localsend_app": {
-      "lastAttemptAt": "2026-12-11T20:40:06.456Z",
-      "lastSuccessAt": "2026-12-11T20:40:06.456Z"
+      "lastAttemptAt": "2026-12-12T19:27:15.130Z",
+      "lastSuccessAt": "2026-12-12T19:27:15.130Z"
     },
     "org.onlyoffice.desktopeditors": {
-      "lastAttemptAt": "2026-12-11T20:40:08.038Z",
-      "lastSuccessAt": "2026-12-11T20:40:08.038Z"
+      "lastAttemptAt": "2026-12-12T19:27:16.731Z",
+      "lastSuccessAt": "2026-12-12T19:27:16.731Z"
     }
   }
 }
