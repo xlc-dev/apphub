@@ -326,6 +326,44 @@ interface GenerateCatalogOptions {
   requestedSlugs?: string[];
 }
 
+interface SlugLookup {
+  has(slug: string): boolean;
+}
+
+async function readGeneratedApps(): Promise<Set<string>> {
+  try {
+    const entries = await readdir(".generated/apps", { withFileTypes: true });
+
+    return new Set(entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return new Set();
+    }
+
+    throw error;
+  }
+}
+
+export function validateRequestedSlugs(
+  manifests: SlugLookup,
+  generatedApps: SlugLookup,
+  requestedSlugs: string[],
+) {
+  if (new Set(requestedSlugs).size !== requestedSlugs.length) {
+    throw new Error("Application slugs must be unique");
+  }
+
+  for (const slug of requestedSlugs) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+      throw new Error(`Invalid application slug: ${slug}`);
+    }
+
+    if (!manifests.has(slug) && !generatedApps.has(slug)) {
+      throw new Error(`Unknown application: ${slug}`);
+    }
+  }
+}
+
 export async function generateCatalog({
   failSoft = false,
   forceRefresh = false,
@@ -335,19 +373,7 @@ export async function generateCatalog({
   const slugs = [...manifests.keys()];
   const requested = new Set(requestedSlugs);
 
-  if (requested.size !== requestedSlugs.length) {
-    throw new Error("Application slugs must be unique");
-  }
-
-  for (const slug of requested) {
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
-      throw new Error(`Invalid application slug: ${slug}`);
-    }
-
-    if (!manifests.has(slug)) {
-      throw new Error(`Unknown application: ${slug}`);
-    }
-  }
+  validateRequestedSlugs(manifests, await readGeneratedApps(), requestedSlugs);
 
   const selected = requested.size ? slugs.filter((slug) => requested.has(slug)) : slugs;
   const generatedPath = `.generated/catalog.tmp-${process.pid}`;
