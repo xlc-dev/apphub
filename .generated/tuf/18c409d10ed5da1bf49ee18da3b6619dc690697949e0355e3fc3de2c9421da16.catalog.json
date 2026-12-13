@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "79da6afa9ebdd4444a0b9ccba5f8a60102ad7f78126ad04cfd6d84c358255ca9",
-  "generatedAt": "2026-12-12T19:27:23.864Z",
+  "revision": "387e675860bc3f9c7e91a60de3b713ced3e0a0e16018967e79ab95efbecfb547",
+  "generatedAt": "2026-12-13T18:58:40.752Z",
   "apps": [
     {
       "id": "com.belmoussaoui.Authenticator",
@@ -217,14 +217,14 @@
         }
       },
       "release": {
-        "version": "1.100.59-1@2026-12-02_1796197104",
-        "publishedAt": "2026-12-02T07:38:25Z",
+        "version": "1.101.63-1@2026-12-12_1797116388",
+        "publishedAt": "2026-12-12T22:59:50Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.100.59-1%402026-12-02_1796197104/Brave_Origin-1.100.59-1-anylinux-x86_64.AppImage",
-            "size": 211502197,
-            "sha256": "39614ffd1f61243a7ffba011ec558943ad68f264b5a33b1281d4fa2699c4a80b",
+            "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.63-1%402026-12-12_1797116388/Brave_Origin-1.101.63-1-anylinux-x86_64.AppImage",
+            "size": 211714762,
+            "sha256": "980247917f873638e1331fe1f52880b9ec7662ac58fe9d691bef07e9b5553609",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -242,9 +242,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.100.59-1%402026-12-02_1796197104/Brave_Origin-1.100.59-1-anylinux-aarch64.AppImage",
-            "size": 203396568,
-            "sha256": "abb646bd3e77ab43f93ae3a7c38851eaa0beef1cb9ccdd207c52a2dd279c8ede",
+            "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.63-1%402026-12-12_1797116388/Brave_Origin-1.101.63-1-anylinux-aarch64.AppImage",
+            "size": 204181034,
+            "sha256": "2b8fc994406f2bebed9534bd727ac438358932bca5fad3838a2bbb69bf678096",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2258,14 +2258,14 @@
         }
       },
       "release": {
-        "version": "v3.0.2",
-        "publishedAt": "2026-12-01T08:36:14Z",
+        "version": "v3.1.0",
+        "publishedAt": "2026-12-13T16:27:42Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-x86_64.AppImage",
-            "size": 31582669,
-            "sha256": "cf6e8ca8c0bd83b74986a92af9718b7b9ddaade27ae7e8c019ada3a884ff13c4",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-x86_64.AppImage",
+            "size": 31991902,
+            "sha256": "fe9add7ddeed751b9aa882f097f6d01e6553ad1a220e58933a42a769c38358f6",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2274,7 +2274,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 8299,
+                "bytesUsed": 8298,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -2283,9 +2283,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.0.2/Switchcraft-3.0.2-anylinux-aarch64.AppImage",
-            "size": 31216584,
-            "sha256": "1458643ce3cb47ded9bbbadda4578fa92212bb290eea1102754ecb8cb9b3e8a1",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-aarch64.AppImage",
+            "size": 31661479,
+            "sha256": "6043b69ebeed87261e26a7b0753ffe8add53925d1a8befe49d7aacd69c3ff138",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2294,7 +2294,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 8296,
+                "bytesUsed": 8295,
                 "inodes": 4,
                 "blockSize": 131072
               }
