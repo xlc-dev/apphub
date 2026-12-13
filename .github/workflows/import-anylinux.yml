@@ -199,6 +199,7 @@ jobs:
           await writeFile("/tmp/apphub-anylinux-body.md", `${lines.join("\n")}\n`);
           NODE
 
+          gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch --create "$branch"

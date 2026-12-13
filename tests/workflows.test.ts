@@ -40,6 +40,12 @@ test("the AnyLinux importer proposes manifests without generated state", async (
   assert.match(workflow, /APPHUB_IMPORT_FAILURE_LOG/);
   assert.match(workflow, /generate-catalog\.ts "\$slug" > "\$log" 2>&1/);
   assert.match(workflow, /No import report was written/);
+
+  const authConfigured = workflow.indexOf("gh auth setup-git");
+  assert.ok(
+    authConfigured >= 0 && authConfigured < workflow.indexOf("git push"),
+    "the workflow configures git credentials before pushing",
+  );
 });
 
 test("CI reports required checks for merge queue groups", async () => {
