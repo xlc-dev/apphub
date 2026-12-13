@@ -169,10 +169,12 @@ jobs:
           const reasons = Object.entries(report.totals)
             .filter(([reason]) => reason.startsWith("skipped:"))
             .sort((left, right) => right[1] - left[1])
-            .map(([reason, count]) => `- ${reason.replace("skipped:", "")}: ${count}`);
+            .map(
+              ([reason, count]) =>
+                `- ${reason.replace("skipped:", "").replaceAll("-", " ")}: ${count}`,
+            );
           const lines = [
-            "Adds or updates application manifests from the reviewed",
-            "[AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog.",
+            "Automated sync of application manifests from the reviewed [AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog.",
             "",
             "## Added",
             "",
@@ -191,9 +193,6 @@ jobs:
             "## Skipped",
             "",
             ...reasons,
-            "",
-            "Every changed manifest was generated and validated locally before this pull request.",
-            "Generated catalog state is not included.",
           ];
 
           await writeFile("/tmp/apphub-anylinux-body.md", `${lines.join("\n")}\n`);
