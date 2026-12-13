@@ -33,12 +33,15 @@ unsigned API remain available to any read-only catalog consumer.
 
 - [Contributing](CONTRIBUTING.md)
 - [Catalog](docs/catalog.md)
+- [Artifact admission](docs/admission.md)
 - [API](docs/api.md)
 - [Client integration](docs/clients.md)
 - [Sandbox v1](docs/sandbox.md)
 - [Origin and provenance](docs/provenance.md)
 - [Refresh failures and freshness](docs/freshness.md)
+- [Catalog signing](docs/signing.md)
 - [Security](docs/security.md)
+- [Security policy](SECURITY.md)
 - [Workflows](docs/workflows.md)
 
 ## License
