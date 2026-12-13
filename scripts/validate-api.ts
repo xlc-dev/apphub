@@ -27,11 +27,52 @@ async function checkSize(path: string, limit: number) {
   }
 }
 
+async function optionalJsonNames(directory: string) {
+  try {
+    return (await readdir(directory)).filter((name) => name.endsWith(".json"));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return [];
+    }
+    throw error;
+  }
+}
+
+const tufFiles = [
+  ...(await optionalJsonNames(".generated/tuf")),
+  ...(await optionalJsonNames("trust")),
+];
+
+async function checkServedTufFiles() {
+  const expected = [...new Set(tufFiles)].sort();
+  let served: string[];
+
+  try {
+    served = (await readdir("dist/api/v1/tuf")).sort();
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      throw new Error("dist/api/v1/tuf: signed catalog metadata is missing from the build");
+    }
+    throw error;
+  }
+
+  if (expected.join("\n") !== served.join("\n")) {
+    throw new Error(
+      `dist/api/v1/tuf: served ${served.join(", ")} but expected ${expected.join(", ")}`,
+    );
+  }
+
+  for (const file of served) {
+    JSON.parse(await readFile(`dist/api/v1/tuf/${file}`, "utf8"));
+  }
+}
+
 const schemaPath = "dist/api/v1/schema.json";
 const paths = (await readdir("dist/api/v1", { recursive: true }))
   .filter((path) => path.endsWith(".json"))
   .map((path) => `dist/api/v1/${path}`)
-  .filter((path) => path !== schemaPath);
+  .filter((path) => path !== schemaPath)
+  .filter((path) => !path.startsWith("dist/api/v1/tuf/"));
 const snapshot = await readCatalogSnapshot();
 
 await checkSize(schemaPath, limits.schema);
@@ -98,4 +139,8 @@ await Promise.all(
     .map((path) => checkSize(path, limits.searchIndex)),
 );
 
-console.log(`Validated the API schema and ${paths.length} data resources.`);
+await checkServedTufFiles();
+
+console.log(
+  `Validated the API schema, ${paths.length} data resources, and ${tufFiles.length} signed TUF files.`,
+);

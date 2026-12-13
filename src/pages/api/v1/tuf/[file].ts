@@ -1,9 +1,11 @@
 import { readFile, readdir } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
 
 import type { APIRoute, GetStaticPaths } from "astro";
 
-const generated = new URL("../../../../../.generated/tuf/", import.meta.url);
-const trust = new URL("../../../../../trust/", import.meta.url);
+const projectDirectory = pathToFileURL(`${process.cwd()}/`);
+const generated = new URL(".generated/tuf/", projectDirectory);
+const trust = new URL("trust/", projectDirectory);
 
 async function optionalFiles(directory: URL) {
   try {
@@ -16,6 +18,8 @@ async function optionalFiles(directory: URL) {
   }
 }
 
+export const prerender = true;
+
 export const getStaticPaths = (async () => {
   const files = [...(await optionalFiles(generated)), ...(await optionalFiles(trust))];
 
@@ -24,7 +28,7 @@ export const getStaticPaths = (async () => {
 
 export const GET: APIRoute = async ({ params }) => {
   const file = params.file;
-  if (!file || !/^[a-f0-9.-]+\.json$/.test(file)) {
+  if (!file || !/^[A-Za-z0-9][A-Za-z0-9.-]*\.json$/.test(file)) {
     return new Response(null, { status: 404 });
   }
 
