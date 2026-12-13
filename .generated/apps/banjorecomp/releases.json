@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.banjorecomp.banjorecomp",
+  "releases": [
+    {
+      "version": "1.0.1@2026-12-02_1796197501",
+      "publishedAt": "2026-12-02T07:45:02Z",
+      "page": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501",
+      "releaseId": "465965302",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
+          "assetId": "821182230",
+          "size": 40155390,
+          "sha256": "b4cc429a81adea4b6166b0731f646ba92e454040cf5cbd5d02d222012c058c4f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 76385,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
+          "assetId": "821182231",
+          "size": 41424869,
+          "sha256": "6c163c60541ff3ffcbb3e57499520ee19853cd20b640951ed36f36e58cb1db36",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 76386,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,482 @@
 {
   "version": 1,
-  "revision": "387e675860bc3f9c7e91a60de3b713ced3e0a0e16018967e79ab95efbecfb547",
-  "generatedAt": "2026-12-13T18:58:40.752Z",
+  "revision": "d9230b38d8e0b6b8ac87c9717054c0c06e0dcbbdb96a16bd0817a993c1362785",
+  "generatedAt": "2026-12-13T19:29:59.357Z",
   "apps": [
+    {
+      "id": "io.github.uowuo.abaddon",
+      "slug": "abaddon",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1201098323\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Abaddon-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Abaddon-AppImage"
+      },
+      "sandbox": {
+        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.2.4@2026-10-22_1792693530",
+        "publishedAt": "2026-10-22T18:25:32Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Abaddon-AppImage/releases/download/0.2.4%402026-10-22_1792693530/abaddon-0.2.4-anylinux-x86_64.AppImage",
+            "size": 42443414,
+            "sha256": "a9ba342ad97e4905f3f062361995c803a2a23cdae6f95d1b136956662d44b3c7",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 40936398
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Abaddon-AppImage/releases/download/0.2.4%402026-10-22_1792693530/abaddon-0.2.4-anylinux-aarch64.AppImage",
+            "size": 41711226,
+            "sha256": "b4aef07c1d77739da580132a8b97572435e8e309655a2f3fd9688d6f4e54cdf9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 40333178
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Abaddon-AppImage/releases/download/0.2.4%402026-10-22_1792693530/abaddon-0.2.4-anylinux-riscv64.AppImage",
+            "size": 43813463,
+            "sha256": "13b0247a76b07fe9ae047bdb9afd5adef87e9bb6aa1a1fa02fffaa83653a13bc",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 42281951
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.shikakiben.am_gui",
+      "slug": "am-gui",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"108907095\",\"projectId\":\"1068030476\",\"configuredUrl\":\"https://github.com/Shikakiben/AM-GUI\"}",
+        "evidence": "https://github.com/Shikakiben/AM-GUI"
+      },
+      "sandbox": {
+        "sha256": "72f2f48ea220fa3663dcbff8342ab7d20131cde62232c411260c7a819ab1ae78",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "fuse"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.3@2026-12-13_1797155857",
+        "publishedAt": "2026-12-13T09:57:39Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-x86_64.AppImage",
+            "size": 127069933,
+            "sha256": "53b885a0e003231e1bd7c28576eda6c4b3d0c9b4ba694d87c386690be18a06c2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 80589,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-aarch64.AppImage",
+            "size": 126185790,
+            "sha256": "2226fc64d8415622b3667fa81a7e468951467ddc1bf0182deae02345e84ca1cb",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 80588,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.samueru_sama.android_tools_appimage",
+      "slug": "android-tools",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"785025676\",\"configuredUrl\":\"https://github.com/pkgforge-dev/android-tools-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/android-tools-AppImage"
+      },
+      "sandbox": {
+        "sha256": "a833d125b6514db44c157f52848c880ea6ed9699bfc369cda3698b971c7bdd72",
+        "policy": {
+          "network": "full",
+          "display": "none",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "usb"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "37.0.3@2026-12-02_1796190900",
+        "publishedAt": "2026-12-02T05:55:02Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/download/37.0.3%402026-12-02_1796190900/Android_Tools-37.0.3-anylinux-x86_64.AppImage",
+            "size": 10123967,
+            "sha256": "13c5b36ed56f03c479b1dcabe358ad208dfd2654d72fec2ea5aab0f270f0a81a",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 10451,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "google.antigravity.antigravity_ide",
+      "slug": "antigravity-ide",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1268156970\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Antigravity-IDE-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage"
+      },
+      "sandbox": {
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.10.0@2026-12-08_1796758078",
+        "publishedAt": "2026-12-08T19:28:00Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-08_1796758078/Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
+            "size": 184774350,
+            "sha256": "223ce8422abd9f53b66bd2a451ca89a78b6fb0fec7c647ef42b05fd7cccfe9df",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 67123,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-08_1796758078/Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
+            "size": 176095698,
+            "sha256": "140448146fc1e2dba0d153f9f612aaf197e4773c46aba661c748529fccde8058",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 67122,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "google.antigravity.antigravity",
+      "slug": "antigravity",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1268143163\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Antigravity-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Antigravity-AppImage"
+      },
+      "sandbox": {
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.39.0@2026-12-08_1796757867",
+        "publishedAt": "2026-12-08T19:24:28Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.39.0%402026-12-08_1796757867/Antigravity-2.39.0-anylinux-x86_64.AppImage",
+            "size": 219683283,
+            "sha256": "3c3c3d144473f254062fa6d28342b548b9035476919fd81157888c1d00b20fbb",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 48527,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.39.0%402026-12-08_1796757867/Antigravity-2.39.0-anylinux-aarch64.AppImage",
+            "size": 211481054,
+            "sha256": "f94d852a01b065cdf80af5a5419ac2c68ba91e0f42d1177a5e9b72dc9e060b9f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 48528,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.AppManager",
+      "slug": "appmanager",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"33252703\",\"projectId\":\"1100401786\",\"configuredUrl\":\"https://github.com/kem-a/AppManager\"}",
+        "evidence": "https://github.com/kem-a/AppManager"
+      },
+      "sandbox": {
+        "sha256": "72f2f48ea220fa3663dcbff8342ab7d20131cde62232c411260c7a819ab1ae78",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "fuse"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v3.8.0",
+        "publishedAt": "2026-09-02T08:50:42Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v3.8.0/AppManager-3.8.0-anylinux-x86_64.AppImage",
+            "size": 43457125,
+            "sha256": "599685be011e11971a3115c38f40b00ad84b123b0dd925a655d109e0ad93fac2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1454864,
+                "bytesUsed": 42002261
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v3.8.0/AppManager-3.8.0-anylinux-aarch64.AppImage",
+            "size": 43533769,
+            "sha256": "a2a990162b45fef8f28ef7f6975d796d87ea01990e9c618e9ac27048f421474f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1333032,
+                "bytesUsed": 42200737
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
     {
       "id": "com.belmoussaoui.Authenticator",
       "slug": "authenticator",
@@ -73,6 +547,273 @@
                 "bytesUsed": 11051,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.snosme.awakened_poe_trade",
+      "slug": "awakened-poe-trade",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1189844923\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "3.30.103@2026-12-06_1796575347",
+        "publishedAt": "2026-12-06T16:42:28Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced/releases/download/3.30.103%402026-12-06_1796575347/Awakened_PoE_Trade-3.30.103-anylinux-x86_64.AppImage",
+            "size": 131189456,
+            "sha256": "ae95badac12442b85293709c1209ed02a91a3adefce3fdd90d5b557ebf5c1333",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 30028,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.banjorecomp.banjorecomp",
+      "slug": "banjorecomp",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1174072010\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BanjoRecomp-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.1@2026-12-02_1796197501",
+        "publishedAt": "2026-12-02T07:45:02Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
+            "size": 40155390,
+            "sha256": "b4cc429a81adea4b6166b0731f646ba92e454040cf5cbd5d02d222012c058c4f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 76385,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
+            "size": 41424869,
+            "sha256": "6c163c60541ff3ffcbb3e57499520ee19853cd20b640951ed36f36e58cb1db36",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 76386,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.macemu.basiliskii",
+      "slug": "basiliskii",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1177549734\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BasiliskII-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/BasiliskII-AppImage"
+      },
+      "sandbox": {
+        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "639a8dfb4@2026-12-02_1796197520",
+        "publishedAt": "2026-12-02T07:45:22Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-x86_64.AppImage",
+            "size": 29339212,
+            "sha256": "4889f03694c195fa1c4bd35b1961cf0dd6cc227b02ac52b4d638a594b8f65b4b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 55033,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-aarch64.AppImage",
+            "size": 28801894,
+            "sha256": "e649f6702a66562d5de01e0d23aa8202098d0d0fb6e4a639e7e09283003290cd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 55031,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.dvershinin.bettermediainfo",
+      "slug": "bettermediainfo",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1252382770\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BetterMediaInfo-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/BetterMediaInfo-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.1.0@2026-10-01_1790876291",
+        "publishedAt": "2026-10-01T17:38:12Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/BetterMediaInfo-AppImage-Enhanced/releases/download/1.1.0%402026-10-01_1790876291/BetterMediaInfo-1.1.0-anylinux-x86_64.AppImage",
+            "size": 94072351,
+            "sha256": "c3803d3c156125c60fa37f9862b0377d102bde6fd5f3b043378d3cd57036ce12",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 92565335
               }
             },
             "installable": true

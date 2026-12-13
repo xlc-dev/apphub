@@ -1,0 +1,74 @@
+{
+  "appId": "io.github.shikakiben.am_gui",
+  "releases": [
+    {
+      "version": "1.0.3@2026-12-13_1797155857",
+      "publishedAt": "2026-12-13T09:57:39Z",
+      "page": "https://github.com/Shikakiben/AM-GUI/releases/tag/1.0.3%402026-12-13_1797155857",
+      "notes": "## What's Changed\n* Add Launch button for installed applications\n* Inconsistent search corrected https://github.com/Shikakiben/AM-GUI/issues/100\n* ...\n\n**Full Changelog**: https://github.com/Shikakiben/AM-GUI/compare/1.0.2@2026-10-10_1791651228...1.0.3@2026-12-13_1797155857",
+      "releaseId": "480278186",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "AM-GUI-1.0.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-x86_64.AppImage",
+          "assetId": "874027926",
+          "size": 127069933,
+          "sha256": "53b885a0e003231e1bd7c28576eda6c4b3d0c9b4ba694d87c386690be18a06c2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 80589,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/Shikakiben/AM-GUI/releases/tag/1.0.3%402026-12-13_1797155857"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "AM-GUI-1.0.3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/Shikakiben/AM-GUI/releases/download/1.0.3%402026-12-13_1797155857/AM-GUI-1.0.3-anylinux-aarch64.AppImage",
+          "assetId": "874027925",
+          "size": 126185790,
+          "sha256": "2226fc64d8415622b3667fa81a7e468951467ddc1bf0182deae02345e84ca1cb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 80588,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/Shikakiben/AM-GUI/releases/tag/1.0.3%402026-12-13_1797155857"
+          }
+        }
+      ]
+    }
+  ]
+}

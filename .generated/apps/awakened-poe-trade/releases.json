@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.snosme.awakened_poe_trade",
+  "releases": [
+    {
+      "version": "3.30.103@2026-12-06_1796575347",
+      "publishedAt": "2026-12-06T16:42:28Z",
+      "page": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced/releases/tag/3.30.103%402026-12-06_1796575347",
+      "releaseId": "471354554",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Awakened_PoE_Trade-3.30.103-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced/releases/download/3.30.103%402026-12-06_1796575347/Awakened_PoE_Trade-3.30.103-anylinux-x86_64.AppImage",
+          "assetId": "841716887",
+          "size": 131189456,
+          "sha256": "ae95badac12442b85293709c1209ed02a91a3adefce3fdd90d5b557ebf5c1333",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 30028,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced/releases/tag/3.30.103%402026-12-06_1796575347"
+          }
+        }
+      ]
+    }
+  ]
+}

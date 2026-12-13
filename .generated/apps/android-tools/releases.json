@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.samueru_sama.android_tools_appimage",
+  "releases": [
+    {
+      "version": "37.0.3@2026-12-02_1796190900",
+      "publishedAt": "2026-12-02T05:55:02Z",
+      "page": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402026-12-02_1796190900",
+      "releaseId": "465875415",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Android_Tools-37.0.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/download/37.0.3%402026-12-02_1796190900/Android_Tools-37.0.3-anylinux-x86_64.AppImage",
+          "assetId": "820842699",
+          "size": 10123967,
+          "sha256": "13c5b36ed56f03c479b1dcabe358ad208dfd2654d72fec2ea5aab0f270f0a81a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10451,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402026-12-02_1796190900"
+          }
+        }
+      ]
+    }
+  ]
+}

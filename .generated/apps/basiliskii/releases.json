@@ -1,0 +1,73 @@
+{
+  "appId": "org.macemu.basiliskii",
+  "releases": [
+    {
+      "version": "639a8dfb4@2026-12-02_1796197520",
+      "publishedAt": "2026-12-02T07:45:22Z",
+      "page": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520",
+      "releaseId": "465965569",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "BasiliskII-639a8dfb4-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-x86_64.AppImage",
+          "assetId": "821183176",
+          "size": 29339212,
+          "sha256": "4889f03694c195fa1c4bd35b1961cf0dd6cc227b02ac52b4d638a594b8f65b4b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 55033,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "BasiliskII-639a8dfb4-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-aarch64.AppImage",
+          "assetId": "821183177",
+          "size": 28801894,
+          "sha256": "e649f6702a66562d5de01e0d23aa8202098d0d0fb6e4a639e7e09283003290cd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 55031,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "com.github.AppManager",
+  "name": "AppManager",
+  "summary": "Install, manage, and update AppImage applications with desktop integration",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "AppManager is a desktop utility built with GTK 4 and Libadwaita designed to make installing, managing, and uninstalling AppImage packages seamless on Linux. It supports both SquashFS and DwarFS formats, providing a macOS-style drag-and-drop installation interface, automatic desktop integration, and bandwidth-efficient delta updates."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The application offers flexible installation workflows, allowing users to choose between self-contained portable execution and fully extracted installations without requiring FUSE."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Familiar macOS-style drag-and-drop installer window for newly opened packages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic desktop integration extracting icons and application desktop entries"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Isolated portable mode generating local configuration and home data folders"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Background update checks and delta updates powered by zsync"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Web link integration via custom URI schemes for verified one-click installations"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for side-by-side installations of multiple application versions"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "kem-a",
+    "url": "https://github.com/kem-a"
+  },
+  "homepage": "https://github.com/kem-a/AppManager",
+  "repository": "https://github.com/kem-a/AppManager",
+  "keywords": [
+    "package",
+    "installer",
+    "squashfs",
+    "dwarfs",
+    "zsync",
+    "updates",
+    "portable",
+    "libadwaita"
+  ],
+  "categories": [
+    "System",
+    "Utility",
+    "PackageManager"
+  ]
+}
