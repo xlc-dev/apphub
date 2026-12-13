@@ -275,3 +275,10 @@ AppHub 1.0, renamed or removed slugs do not leave redirects.
 See [Origin and provenance](provenance.md) for what AppHub records,
 [Artifact admission](admission.md) for automatic release checks, and
 [Refresh failures and freshness](freshness.md) for failure behavior.
+
+## Removing an application
+
+Delete `apps/<slug>.json`. The next catalog generation treats the slug as a removal: it deletes the
+app's generated directory, prunes media no remaining app references, and writes a new snapshot. Do
+not edit `.generated/` by hand. Removal does not revoke published artifacts, delete media from their
+immutable release assets, or redirect the old URL.

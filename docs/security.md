@@ -6,7 +6,9 @@ sessions.
 Its Content Security Policy allows scripts, styles, fonts, images, and API requests from the
 deployed site. GitHub controls the HTTP headers, so AppHub provides this policy through HTML
 metadata. This cannot enforce header-only rules such as `frame-ancestors`. Validation fails when any
-Astro page or component uses `set:html`, the one construct that bypasses Astro's escaping.
+Astro page or component uses `set:html`, the one construct that bypasses Astro's escaping, or when a
+built page contains an inline script whose SHA-256 is absent from
+`security.csp.scriptDirective.hashes`.
 
 ## Remote catalog data
 
