@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
+
 import { readCatalogSnapshot } from "#catalog/snapshot";
 import {
   apiAppDetailSchema,
@@ -74,14 +75,14 @@ for (const path of paths) {
 }
 
 const metadata = apiMetadataV1Schema.parse(
-  JSON.parse(await readFile("dist/api/v1/meta.json", "utf8"))
+  JSON.parse(await readFile("dist/api/v1/meta.json", "utf8")),
 );
 const appPage = apiSummaryPageSchema.parse(
-  JSON.parse(await readFile("dist/api/v1/apps.json", "utf8"))
+  JSON.parse(await readFile("dist/api/v1/apps.json", "utf8")),
 );
 const statusCount = Object.values(metadata.freshness.statuses).reduce(
   (total, count) => total + count,
-  0
+  0,
 );
 
 if (
@@ -94,7 +95,7 @@ if (
 await Promise.all(
   locales
     .map((locale) => `dist${localeDefinitions[locale].path}/search-index.json`)
-    .map((path) => checkSize(path, limits.searchIndex))
+    .map((path) => checkSize(path, limits.searchIndex)),
 );
 
 console.log(`Validated the API schema and ${paths.length} data resources.`);

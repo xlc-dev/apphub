@@ -1,11 +1,12 @@
 ---
-import type { CatalogAppResource } from "@/lib/catalog-model";
-import Link from "@/components/ui/Link.astro";
+import { Image } from "astro:assets";
+
+import Icon from "@/components/Icon.astro";
 import Button from "@/components/ui/Button.astro";
 import ButtonLink from "@/components/ui/ButtonLink.astro";
 import CarouselDots from "@/components/ui/CarouselDots.astro";
-import Icon from "@/components/Icon.astro";
-import { Image } from "astro:assets";
+import Link from "@/components/ui/Link.astro";
+import type { CatalogAppResource } from "@/lib/catalog-model";
 import { getLocale, translate } from "@/lib/i18n";
 import { sitePath } from "@/lib/paths";
 
@@ -25,17 +26,20 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
     aria-label={t("featured.label")}
     aria-roledescription={t("carousel.role")}
     data-carousel-root="featured"
-    data-featured-carousel>
+    data-featured-carousel
+  >
     <div
       class="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain scroll-smooth motion-reduce:scroll-auto"
       aria-live="off"
-      data-carousel-track>
+      data-carousel-track
+    >
       {apps.map((app, index) => (
         <article
           class="grid w-full shrink-0 snap-center md:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]"
           aria-label={t("carousel.position", { index: index + 1, count: apps.length })}
           aria-roledescription={t("carousel.slide")}
-          data-carousel-slide>
+          data-carousel-slide
+        >
           <div class="flex min-w-0 flex-col items-center justify-center px-14 pt-8 pb-16 text-center sm:px-16 md:items-start md:py-12 md:pr-8 md:pl-14 md:text-left">
             <Image
               class="size-14 shrink-0 rounded-xl"
@@ -59,7 +63,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
             unstyled
             class="focus-ring-deep-inset relative hidden aspect-[16/10] overflow-hidden bg-[var(--control-bg)] md:block"
             href={`/apps/${app.slug}/`}
-            aria-label={t("featured.view", { name: app.name })}>
+            aria-label={t("featured.view", { name: app.name })}
+          >
             <img
               class="absolute inset-0 size-full object-cover"
               src={sitePath(`/featured/${app.slug}.webp`)}
@@ -81,13 +86,14 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           hidden
           class="border-0 bg-transparent shadow-none"
           aria-label={t("featured.previous")}
-          data-featured-previous>
+          data-featured-previous
+        >
           <Icon name="chevron-left" class="size-4" />
         </Button>
         <CarouselDots
           groupLabel={t("featured.choose")}
           labels={apps.map((_, index) =>
-            t("featured.show", { index: index + 1, count: apps.length })
+            t("featured.show", { index: index + 1, count: apps.length }),
           )}
           name="featured-slide"
         />
@@ -96,7 +102,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           hidden
           class="border-0 bg-transparent shadow-none"
           aria-label={t("featured.next")}
-          data-featured-next>
+          data-featured-next
+        >
           <Icon name="chevron-right" class="size-4" />
         </Button>
       </div>
@@ -116,7 +123,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
       const track = carousel.querySelector<HTMLElement>("[data-carousel-track]");
       const slides = Array.from(carousel.querySelectorAll<HTMLElement>("[data-carousel-slide]"));
       const choices = Array.from(
-        carousel.querySelectorAll<HTMLInputElement>("[data-carousel-choice]")
+        carousel.querySelectorAll<HTMLInputElement>("[data-carousel-choice]"),
       );
       const previous = carousel.querySelector<HTMLButtonElement>("[data-featured-previous]");
       const next = carousel.querySelector<HTMLButtonElement>("[data-featured-next]");

@@ -1,21 +1,26 @@
-import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+
 import { refreshPlanSchema } from "#catalog/refresh-plan";
 import {
+  type Artifact,
   artifactInspectionSchema,
   catalogProvenanceSchema,
   generatedMediaSchema,
   releaseLockSchema,
-  type Artifact,
 } from "#catalog/schema";
-import { generateCatalog } from "#scripts/generate-catalog";
 import { readCatalogSnapshot } from "#catalog/snapshot";
+import { generateCatalog } from "#scripts/generate-catalog";
 
 const batchValue = process.env.APPHUB_REFRESH_BATCH;
 const resultPath = process.env.APPHUB_REFRESH_RESULT;
 
-if (!batchValue) throw new Error("APPHUB_REFRESH_BATCH is required");
-if (!resultPath) throw new Error("APPHUB_REFRESH_RESULT is required");
+if (!batchValue) {
+  throw new Error("APPHUB_REFRESH_BATCH is required");
+}
+if (!resultPath) {
+  throw new Error("APPHUB_REFRESH_RESULT is required");
+}
 
 const batch = refreshPlanSchema.shape.batches.element.parse(JSON.parse(batchValue));
 const before = await readCatalogSnapshot();
@@ -46,13 +51,15 @@ const inspections: Array<{
 for (const slug of batch.slugs) {
   await cp(`.generated/apps/${slug}`, `${resultPath}/apps/${slug}`, { recursive: true });
   const appMedia = generatedMediaSchema.parse(
-    JSON.parse(await readFile(`.generated/apps/${slug}/media.json`, "utf8"))
+    JSON.parse(await readFile(`.generated/apps/${slug}/media.json`, "utf8")),
   );
   media.add(appMedia.icon.file);
-  for (const screenshot of appMedia.screenshots) media.add(screenshot.file);
+  for (const screenshot of appMedia.screenshots) {
+    media.add(screenshot.file);
+  }
 
   const provenance = catalogProvenanceSchema.parse(
-    JSON.parse(await readFile(`.generated/apps/${slug}/provenance.json`, "utf8"))
+    JSON.parse(await readFile(`.generated/apps/${slug}/provenance.json`, "utf8")),
   );
   for (const unit of ["metadata", "releases"] as const) {
     const state = provenance.refresh[unit];
@@ -63,12 +70,16 @@ for (const slug of batch.slugs) {
   let releases;
   try {
     releases = releaseLockSchema.parse(
-      JSON.parse(await readFile(`.generated/apps/${slug}/releases.json`, "utf8"))
+      JSON.parse(await readFile(`.generated/apps/${slug}/releases.json`, "utf8")),
     );
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
   }
-  if (!releases) continue;
+  if (!releases) {
+    continue;
+  }
   for (const release of releases.releases) {
     for (const artifact of release.artifacts) {
       if (artifact.inspection) {
@@ -87,7 +98,9 @@ for (const file of media) {
   try {
     await cp(`.generated/media/${file}`, `${resultPath}/media/${file}`);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
     media.delete(file);
   }
 }
@@ -108,5 +121,5 @@ for (const file of files) {
 
 await writeFile(
   `${resultPath}/result.json`,
-  `${JSON.stringify({ id: batch.id, baseRevision: before.revision, slugs: batch.slugs, media: files, failures, inspections, digest: digest.digest("hex") }, null, 2)}\n`
+  `${JSON.stringify({ id: batch.id, baseRevision: before.revision, slugs: batch.slugs, media: files, failures, inspections, digest: digest.digest("hex") }, null, 2)}\n`,
 );

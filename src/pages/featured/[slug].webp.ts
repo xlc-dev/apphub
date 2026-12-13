@@ -1,5 +1,6 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 import sharp from "sharp";
+
 import { readApps } from "#catalog/storage";
 import { getCatalogApps, getCatalogSnapshotTime } from "#lib/catalog-loader";
 import { featuredApps } from "#lib/featured-apps";
@@ -26,7 +27,7 @@ async function prepareScreenshot(file: string): Promise<Screenshot> {
 export const getStaticPaths = (async () => {
   const [apps, entries] = await Promise.all([getCatalogApps(), readApps()]);
   const filesById = new Map(
-    entries.map(({ app }) => [app.id, app.screenshots.map(({ file }) => file)])
+    entries.map(({ app }) => [app.id, app.screenshots.map(({ file }) => file)]),
   );
 
   return featuredApps(apps, getCatalogSnapshotTime()).map((app) => ({
@@ -38,7 +39,7 @@ export const getStaticPaths = (async () => {
 export const GET: APIRoute = async ({ props }) => {
   const screenshots = await Promise.all((props.files as string[]).map(prepareScreenshot));
   const source = screenshots.sort(
-    (left, right) => left.ratioDifference - right.ratioDifference
+    (left, right) => left.ratioDifference - right.ratioDifference,
   )[0]!;
   const image = await sharp(source.data)
     .resize({ width: 1280, height: 800, fit: "cover", position: "centre" })

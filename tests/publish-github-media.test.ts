@@ -3,8 +3,9 @@ import { createHash } from "node:crypto";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { pathToFileURL } from "node:url";
 import { afterEach, test } from "node:test";
+import { pathToFileURL } from "node:url";
+
 import { createGitHubPublication } from "#catalog/github-publication";
 import { missingMediaAssets, publishGitHubMedia } from "#scripts/media/publish";
 
@@ -14,7 +15,7 @@ const temporaryDirectories: string[] = [];
 afterEach(async () => {
   globalThis.fetch = originalFetch;
   await Promise.all(
-    temporaryDirectories.splice(0).map((path) => rm(path, { recursive: true, force: true }))
+    temporaryDirectories.splice(0).map((path) => rm(path, { recursive: true, force: true })),
   );
 });
 
@@ -28,7 +29,7 @@ test("media publication uploads only missing assets", () => {
     missingMediaAssets(planned, [
       { name: planned[0]!.file, size: 10, digest: `sha256:${"a".repeat(64)}` },
     ]),
-    [planned[1]]
+    [planned[1]],
   );
 });
 
@@ -39,9 +40,9 @@ test("media publication rejects an existing content-address collision", () => {
     () =>
       missingMediaAssets(
         [{ file, sha256: "a".repeat(64), size: 10 }],
-        [{ name: file, size: 11, digest: `sha256:${"a".repeat(64)}` }]
+        [{ name: file, size: 11, digest: `sha256:${"a".repeat(64)}` }],
       ),
-    /different size/
+    /different size/,
   );
 });
 
@@ -51,15 +52,15 @@ test("media publication requires GitHub's matching content digest", () => {
 
   assert.throws(
     () => missingMediaAssets([{ file, sha256, size: 10 }], [{ name: file, size: 10 }]),
-    /no matching SHA-256 digest/
+    /no matching SHA-256 digest/,
   );
   assert.throws(
     () =>
       missingMediaAssets(
         [{ file, sha256, size: 10 }],
-        [{ name: file, size: 10, digest: `sha256:${"b".repeat(64)}` }]
+        [{ name: file, size: 10, digest: `sha256:${"b".repeat(64)}` }],
       ),
-    /no matching SHA-256 digest/
+    /no matching SHA-256 digest/,
   );
 });
 
@@ -72,27 +73,31 @@ test("a partial upload never publishes the media mapping", async () => {
   const publication = createGitHubPublication(
     "example/apphub",
     { revision: "f".repeat(64), generatedAt: "2026-09-12T00:00:00.000Z" },
-    [{ file, sha256, size: data.length }]
+    [{ file, sha256, size: data.length }],
   );
   const mapPath = pathToFileURL(`${directory}/media-map.json`);
   await writeFile(join(directory, file), data);
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/immutable-releases"))
+    if (url.endsWith("/immutable-releases")) {
       return Promise.resolve(Response.json({ enabled: true }));
-    if (url.includes("/releases/tags/"))
+    }
+    if (url.includes("/releases/tags/")) {
       return Promise.resolve(new Response(null, { status: 404 }));
+    }
     if (url.endsWith("/releases") && init?.method === "POST") {
       return Promise.resolve(
         Response.json({
           id: 1,
           upload_url: "https://uploads.example/assets{?name,label}",
           draft: true,
-        })
+        }),
       );
     }
-    if (url.includes("/releases/1/assets")) return Promise.resolve(Response.json([]));
+    if (url.includes("/releases/1/assets")) {
+      return Promise.resolve(Response.json([]));
+    }
     if (url.startsWith("https://uploads.example/")) {
       return Promise.resolve(new Response(null, { status: 500 }));
     }
@@ -108,9 +113,9 @@ test("a partial upload never publishes the media mapping", async () => {
         repository: "example/apphub",
         token: "test",
       },
-      mapPath
+      mapPath,
     ),
-    /GitHub upload/
+    /GitHub upload/,
   );
   await assert.rejects(readFile(mapPath), /ENOENT/);
 });
@@ -124,7 +129,7 @@ test("media mapping is written only after the complete draft is published", asyn
   const publication = createGitHubPublication(
     "example/apphub",
     { revision: "f".repeat(64), generatedAt: "2026-09-12T00:00:00.000Z" },
-    [{ file, sha256, size: data.length }]
+    [{ file, sha256, size: data.length }],
   );
   const mapPath = pathToFileURL(`${directory}/media-map.json`);
   await writeFile(join(directory, file), data);
@@ -133,24 +138,26 @@ test("media mapping is written only after the complete draft is published", asyn
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/immutable-releases"))
+    if (url.endsWith("/immutable-releases")) {
       return Promise.resolve(Response.json({ enabled: true }));
-    if (url.includes("/releases/tags/"))
+    }
+    if (url.includes("/releases/tags/")) {
       return Promise.resolve(new Response(null, { status: 404 }));
+    }
     if (url.endsWith("/releases") && init?.method === "POST") {
       return Promise.resolve(
         Response.json({
           id: 1,
           upload_url: "https://uploads.example/assets{?name,label}",
           draft: true,
-        })
+        }),
       );
     }
     if (url.includes("/releases/1/assets")) {
       return Promise.resolve(
         Response.json(
-          uploaded ? [{ name: file, size: data.length, digest: `sha256:${sha256}` }] : []
-        )
+          uploaded ? [{ name: file, size: data.length, digest: `sha256:${sha256}` }] : [],
+        ),
       );
     }
     if (url.startsWith("https://uploads.example/")) {
@@ -169,9 +176,9 @@ test("media mapping is written only after the complete draft is published", asyn
       publication,
       pathToFileURL(`${directory}/`),
       { apiUrl: "https://api.example", repository: "example/apphub", token: "test" },
-      mapPath
+      mapPath,
     ),
-    1
+    1,
   );
   assert.equal(published, true);
   assert.deepEqual(JSON.parse(await readFile(mapPath, "utf8")), publication.mapping);

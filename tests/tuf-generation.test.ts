@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { generateKeyPairSync } from "node:crypto";
 import { test } from "node:test";
+
 import { readCatalogSnapshot } from "#catalog/snapshot";
 import { readApps } from "#catalog/storage";
 import { createTrustedCatalog } from "#catalog/tuf/catalog";
@@ -64,7 +65,7 @@ test(
       signTuf(root, keys.root),
       { targets: keys.targets, snapshot: keys.snapshot, timestamp: keys.timestamp },
       {},
-      now
+      now,
     );
 
     verifyTufRole(root, "timestamp", metadata.timestamp, { now });
@@ -77,12 +78,12 @@ test(
     assert.ok(
       metadata.catalog.apps.every((app) =>
         app.release?.artifacts.every(
-          (item) => !item.installable || app.status === "current" || app.status === "stale"
-        )
-      )
+          (item) => !item.installable || app.status === "current" || app.status === "stale",
+        ),
+      ),
     );
     assert.deepEqual(hashTarget(catalogBytes), metadata.targets.signed.targets["catalog.json"]);
-  }
+  },
 );
 
 test(
@@ -95,15 +96,15 @@ test(
       signTuf(root, keys.root),
       { targets: keys.targets, snapshot: keys.snapshot, timestamp: keys.timestamp },
       {},
-      new Date()
+      new Date(),
     );
     const expected = createTrustedCatalog(
       await readApps(),
       await readCatalogSnapshot(),
       undefined,
-      await readRevokedHashes()
+      await readRevokedHashes(),
     );
 
     assert.deepEqual(metadata.catalog, expected);
-  }
+  },
 );

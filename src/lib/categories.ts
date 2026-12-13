@@ -49,7 +49,7 @@ export function categoryName(category: string, locale: Locale = "en") {
 
 export function localizeCategories<T extends { id: string; name: string }>(
   categories: T[],
-  locale: Locale
+  locale: Locale,
 ) {
   return categories.map((category) => ({ ...category, name: categoryName(category.id, locale) }));
 }

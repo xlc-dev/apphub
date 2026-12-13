@@ -1,6 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+
 import { z } from "zod";
+
 import { readResponse, safeFetch } from "#catalog/http";
 import { refreshStateSchema } from "#catalog/refresh";
 
@@ -50,7 +52,7 @@ function rateLimitError(response: Response) {
 export function repositoryStarRequest(
   repository: string,
   githubToken?: string,
-  etag?: string
+  etag?: string,
 ): StarRequest | null {
   const url = new URL(repository);
   const path = url.pathname.replace(/\.git$/, "").replace(/^\/+|\/+$/g, "");
@@ -101,7 +103,7 @@ export async function fetchRepositoryStars(
   repository: string,
   githubToken?: string,
   etag?: string,
-  fetcher: Fetcher = fetch
+  fetcher: Fetcher = fetch,
 ): Promise<RepositoryStarResult | undefined> {
   const request = repositoryStarRequest(repository, githubToken, etag);
 
@@ -112,7 +114,7 @@ export async function fetchRepositoryStars(
   const response = await safeFetch(
     request.url,
     request.headers ? { headers: request.headers } : {},
-    fetcher
+    fetcher,
   );
 
   const responseEtag = response.headers.get("etag") ?? etag;

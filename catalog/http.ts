@@ -1,8 +1,9 @@
-import { lookup } from "node:dns/promises";
 import type { LookupAddress } from "node:dns";
+import { lookup } from "node:dns/promises";
 import { request as httpsRequest } from "node:https";
-import { BlockList, isIP, type LookupFunction } from "node:net";
+import { BlockList, type LookupFunction, isIP } from "node:net";
 import { Readable } from "node:stream";
+
 import { recordResponseBytes, scheduleRequest } from "#catalog/network";
 import type { HttpValidator } from "#catalog/refresh";
 
@@ -61,12 +62,18 @@ export function responseValidator(response: Response): HttpValidator | undefined
   const etag = response.headers.get("etag") ?? undefined;
   const lastModified = response.headers.get("last-modified") ?? undefined;
 
-  if (!etag && !lastModified) return undefined;
+  if (!etag && !lastModified) {
+    return undefined;
+  }
 
   const validator: HttpValidator = {};
 
-  if (etag) validator.etag = etag;
-  if (lastModified) validator.lastModified = lastModified;
+  if (etag) {
+    validator.etag = etag;
+  }
+  if (lastModified) {
+    validator.lastModified = lastModified;
+  }
 
   return validator;
 }
@@ -75,7 +82,9 @@ function isPrivateAddress(address: string) {
   const normalized = address.toLowerCase().split("%")[0]!;
   const version = isIP(normalized);
 
-  if (version === 0) return true;
+  if (version === 0) {
+    return true;
+  }
 
   const family = version === 4 ? "ipv4" : "ipv6";
 
@@ -131,7 +140,9 @@ export function pinnedLookup(addresses: LookupAddress[]): LookupFunction {
 }
 
 function connectedToValidatedAddress(address: string | undefined, addresses: LookupAddress[]) {
-  if (!address) return false;
+  if (!address) {
+    return false;
+  }
 
   const allowed = new BlockList();
 
@@ -185,16 +196,18 @@ function pinnedFetch(url: URL, init: RequestInit, addresses: LookupAddress[]) {
 
         const empty = init.method === "HEAD" || [101, 204, 205, 304].includes(incoming.statusCode);
 
-        if (empty) incoming.resume();
+        if (empty) {
+          incoming.resume();
+        }
 
         resolve(
           new Response(empty ? null : (Readable.toWeb(incoming) as ReadableStream<Uint8Array>), {
             status: incoming.statusCode,
             ...(incoming.statusMessage ? { statusText: incoming.statusMessage } : {}),
             headers,
-          })
+          }),
         );
-      }
+      },
     );
 
     request.on("error", reject);
@@ -206,7 +219,7 @@ export async function safeFetch(
   input: string,
   init: RequestInit = {},
   fetcher: Fetcher = fetch,
-  resolver?: Resolver
+  resolver?: Resolver,
 ) {
   let url = new URL(input);
   let headers = new Headers(init.headers);
@@ -225,7 +238,7 @@ export async function safeFetch(
         pinConnections
           ? pinnedFetch(url, { ...init, headers, redirect: "manual" }, addresses)
           : fetcher(url.toString(), { ...init, headers, redirect: "manual" }),
-      pinConnections
+      pinConnections,
     );
 
     if (![301, 302, 303, 307, 308].includes(response.status)) {

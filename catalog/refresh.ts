@@ -74,7 +74,9 @@ export const refreshEveryHours = {
 const failedRefreshInterval = 6 * 60 * 60 * 1000;
 
 export function isRefreshDue(state: RefreshState | undefined, hours: number, now = new Date()) {
-  if (!state) return true;
+  if (!state) {
+    return true;
+  }
 
   const anchor = state.incident
     ? state.lastAttemptAt
@@ -91,17 +93,17 @@ export function refreshSucceeded(at: string): SuccessfulRefreshState {
 export function refreshFailed(
   previous: SuccessfulRefreshState,
   at: string,
-  category: RefreshIncidentCategory
+  category: RefreshIncidentCategory,
 ): SuccessfulRefreshState;
 export function refreshFailed(
   previous: RefreshState | undefined,
   at: string,
-  category: RefreshIncidentCategory
+  category: RefreshIncidentCategory,
 ): RefreshState;
 export function refreshFailed(
   previous: RefreshState | undefined,
   at: string,
-  category: RefreshIncidentCategory
+  category: RefreshIncidentCategory,
 ): RefreshState {
   return {
     ...previous,
@@ -115,7 +117,9 @@ export function refreshFailed(
 }
 
 export function isStale(state: RefreshState, days: number, now = new Date()) {
-  if (!state.lastSuccessAt) return true;
+  if (!state.lastSuccessAt) {
+    return true;
+  }
 
   return now.getTime() - Date.parse(state.lastSuccessAt) > days * 24 * 60 * 60 * 1000;
 }
@@ -123,7 +127,7 @@ export function isStale(state: RefreshState, days: number, now = new Date()) {
 export function catalogStatus(
   metadata: RefreshState,
   releases: RefreshState,
-  now = new Date()
+  now = new Date(),
 ): CatalogStatus {
   if (metadata.incident?.category === "integrity" || releases.incident?.category === "integrity") {
     return "quarantined";
@@ -144,8 +148,12 @@ export function catalogStatus(
 }
 
 function describeError(error: unknown, seen = new Set<unknown>()): string {
-  if (typeof error === "string") return error;
-  if (!(error instanceof Error) || seen.has(error)) return "";
+  if (typeof error === "string") {
+    return error;
+  }
+  if (!(error instanceof Error) || seen.has(error)) {
+    return "";
+  }
 
   seen.add(error);
 
@@ -157,21 +165,29 @@ function describeError(error: unknown, seen = new Set<unknown>()): string {
     parts.push(describeError(nested, seen));
   }
 
-  if (error.cause !== undefined) parts.push(describeError(error.cause, seen));
+  if (error.cause !== undefined) {
+    parts.push(describeError(error.cause, seen));
+  }
 
   return parts.filter(Boolean).join(" ");
 }
 
 export function classifyRefreshError(error: unknown): RefreshIncidentCategory {
-  if (error instanceof RefreshError) return error.category;
+  if (error instanceof RefreshError) {
+    return error.category;
+  }
 
   const message = describeError(error);
 
-  if (/\b(?:404|410)\b|not found|no current release/i.test(message)) return "not-found";
-  if (/\b429\b|rate.?limit|retry.after/i.test(message)) return "rate-limit";
+  if (/\b(?:404|410)\b|not found|no current release/i.test(message)) {
+    return "not-found";
+  }
+  if (/\b429\b|rate.?limit|retry.after/i.test(message)) {
+    return "rate-limit";
+  }
   if (
     /\b5\d\d\b|timeout|ETIMEDOUT|abort|fetch failed|ECONN|EHOSTUNREACH|ENETUNREACH|ENOTFOUND|EAI_AGAIN|EPIPE/i.test(
-      message
+      message,
     )
   ) {
     return "network";

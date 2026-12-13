@@ -1,12 +1,13 @@
 import { createHash } from "node:crypto";
+
 import {
+  type AppImageInspection,
   findDwarfsSectionHeaders,
   findSquashfsSuperblocks,
   inspectAppImage,
-  type AppImageInspection,
 } from "#catalog/appimage";
-import { recordResponseBytes } from "#catalog/network";
 import { safeFetch } from "#catalog/http";
+import { recordResponseBytes } from "#catalog/network";
 import { RefreshError } from "#catalog/refresh";
 import type { App, Architecture, ReleaseLock } from "#catalog/schema";
 
@@ -40,7 +41,7 @@ const otherArchitecture = /(?:^|[^a-z0-9])(?:ia32|arm32)(?:[^a-z0-9]|$)/i;
 
 export function needsArtifactInspection(lock: ReleaseLock) {
   return lock.releases.some((release) =>
-    release.artifacts.some((artifact) => !artifact.inspection)
+    release.artifacts.some((artifact) => !artifact.inspection),
   );
 }
 
@@ -77,7 +78,7 @@ export function selectAssets<T extends SelectableAsset>(app: App, assets: T[]) {
 
   for (const [architecture, pattern] of rules) {
     let matches = assets.filter((asset) =>
-      pattern ? globRegex(pattern).test(asset.name) : matchesArchitecture(asset.name, architecture)
+      pattern ? globRegex(pattern).test(asset.name) : matchesArchitecture(asset.name, architecture),
     );
 
     // Untagged AppImages are x86_64 by convention, e.g. Obsidian-1.15.1.AppImage.
@@ -95,7 +96,7 @@ export function selectAssets<T extends SelectableAsset>(app: App, assets: T[]) {
     if (!asset || matches.length !== 1) {
       throw new RefreshError(
         "integrity",
-        `${app.id}: expected one ${architecture} asset, found ${matches.length}`
+        `${app.id}: expected one ${architecture} asset, found ${matches.length}`,
       );
     }
 
@@ -123,7 +124,7 @@ export async function hashDownload(
     maximumSize?: number;
     fetcher?: (input: string, init?: RequestInit) => Promise<Response>;
     architecture?: Architecture;
-  } = {}
+  } = {},
 ) {
   const { maximumSize = 2 * 1024 * 1024 * 1024, fetcher = fetch, architecture } = options;
 
@@ -156,7 +157,7 @@ export async function hashDownload(
   ) {
     await response.body.cancel();
     throw new Error(
-      `${file.name}: response exceeds ${file.size === undefined ? "size limit" : "published size"}`
+      `${file.name}: response exceeds ${file.size === undefined ? "size limit" : "published size"}`,
     );
   }
   if (
@@ -186,7 +187,7 @@ export async function hashDownload(
     if (size > sizeLimit) {
       await reader.cancel();
       throw new Error(
-        `${file.name}: download exceeds ${file.size === undefined ? "size limit" : "published size"}`
+        `${file.name}: download exceeds ${file.size === undefined ? "size limit" : "published size"}`,
       );
     }
 
@@ -208,13 +209,14 @@ export async function hashDownload(
       const chunk = Buffer.from(value.buffer, value.byteOffset, value.byteLength);
       const archiveSearch = archiveTail.length ? Buffer.concat([archiveTail, chunk]) : chunk;
       squashfsSuperblocks.push(
-        ...findSquashfsSuperblocks(archiveSearch, chunkOffset - archiveTail.length)
+        ...findSquashfsSuperblocks(archiveSearch, chunkOffset - archiveTail.length),
       );
       dwarfsSectionHeaders.push(
-        ...findDwarfsSectionHeaders(archiveSearch, chunkOffset - archiveTail.length)
+        ...findDwarfsSectionHeaders(archiveSearch, chunkOffset - archiveTail.length),
       );
-      if (squashfsSuperblocks.length + dwarfsSectionHeaders.length > 256)
+      if (squashfsSuperblocks.length + dwarfsSectionHeaders.length > 256) {
         throw new Error("too many archive markers in AppImage");
+      }
       archiveTail = Buffer.from(archiveSearch.subarray(-95));
     }
   }
@@ -237,7 +239,7 @@ export async function hashDownload(
   } catch (error) {
     throw new RefreshError(
       "integrity",
-      `${file.name}: ${error instanceof Error ? error.message : String(error)}`
+      `${file.name}: ${error instanceof Error ? error.message : String(error)}`,
     );
   }
 

@@ -1,14 +1,15 @@
 import { z } from "zod";
-import { sumReleaseDownloads } from "#catalog/downloads";
+
 import { selectAssets } from "#catalog/artifacts";
-import { httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
+import { sumReleaseDownloads } from "#catalog/downloads";
+import { type App, type ReleaseLock, httpsUrlSchema } from "#catalog/schema";
 import { getJson, getPages, releaseListJsonSizeLimit } from "#scripts/releases/http";
 import {
+  type SourceRelease,
   normalizeDate,
   releaseNotes,
   selectCurrent,
   tagFilter,
-  type SourceRelease,
 } from "#scripts/releases/model";
 
 const assetSchema = z.object({
@@ -46,9 +47,9 @@ const downloadSchema = z.array(
       z.object({
         name: z.string(),
         download_count: z.number().int().nonnegative(),
-      })
+      }),
     ),
-  })
+  }),
 );
 
 type ForgeResponse = z.infer<typeof releaseSchema>;
@@ -80,7 +81,7 @@ function repository(app: App) {
 function stableReleases(releases: Array<z.infer<typeof releaseSchema>>) {
   return releases.filter(
     (release): release is ForgeRelease =>
-      !release.draft && !release.prerelease && release.published_at !== null
+      !release.draft && !release.prerelease && release.published_at !== null,
   );
 }
 
@@ -98,14 +99,14 @@ function getForgeReleases(type: ForgeType, repository: string) {
           z.array(releaseSchema),
           (page) => `https://api.github.com/repos/${repository}/releases?per_page=100&page=${page}`,
           100,
-          { headers: githubHeaders, sizeLimit: releaseListJsonSizeLimit }
+          { headers: githubHeaders, sizeLimit: releaseListJsonSizeLimit },
         )
       : getPages(
           z.array(releaseSchema),
           (page) =>
             `https://codeberg.org/api/v1/repos/${repository}/releases?limit=50&page=${page}`,
           50,
-          { sizeLimit: releaseListJsonSizeLimit }
+          { sizeLimit: releaseListJsonSizeLimit },
         );
 
   releaseRequests.set(key, request);
@@ -151,7 +152,7 @@ export function forgeSourceReleases(app: App, lock: ReleaseLock, releases: Forge
       artifacts: [],
     })),
     lock,
-    source
+    source,
   );
 
   const versions = new Set(current.map(({ version }) => version));

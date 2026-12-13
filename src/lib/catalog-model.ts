@@ -1,8 +1,9 @@
 import { z } from "zod";
+
 import { catalogStatusSchema, refreshStateSchema } from "#catalog/refresh";
 import {
-  applicationSlugSchema,
   appSchema,
+  applicationSlugSchema,
   artifactSchema,
   catalogProvenanceSchema,
   releaseSchema,
@@ -39,7 +40,7 @@ export const catalogAppSchema = appSchema
         .safeExtend({
           artifacts: z.array(artifactSchema.extend({ installable: z.boolean() }).strict()),
         })
-        .strict()
+        .strict(),
     ),
     status: catalogStatusSchema,
     provenance: publicProvenanceSchema,
@@ -138,7 +139,7 @@ export const catalogRankingSchema = z
       .array(
         z
           .object({ app: catalogAppSummarySchema, downloads: z.number().int().nonnegative() })
-          .strict()
+          .strict(),
       )
       .nullable(),
   })

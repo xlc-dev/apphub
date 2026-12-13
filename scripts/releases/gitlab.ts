@@ -1,13 +1,14 @@
 import { z } from "zod";
+
 import { selectAssets } from "#catalog/artifacts";
-import { httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
+import { type App, type ReleaseLock, httpsUrlSchema } from "#catalog/schema";
 import { getJson, getPages, releaseListJsonSizeLimit } from "#scripts/releases/http";
 import {
+  type SourceRelease,
   normalizeDate,
   releaseNotes,
   selectCurrent,
   tagFilter,
-  type SourceRelease,
 } from "#scripts/releases/model";
 
 const releaseSchema = z.object({
@@ -22,7 +23,7 @@ const releaseSchema = z.object({
         id: z.union([z.string(), z.number().int()]).optional(),
         name: z.string().min(1),
         direct_asset_url: httpsUrlSchema,
-      })
+      }),
     ),
   }),
 });
@@ -58,7 +59,7 @@ export function gitlabSourceReleases(app: App, lock: ReleaseLock, releases: GitL
       artifacts: [],
     })),
     lock,
-    source.repository
+    source.repository,
   );
 
   const versions = new Set(current.map(({ version }) => version));
@@ -94,7 +95,7 @@ export async function fetchGitLabReleases(app: App, lock: ReleaseLock) {
       z.array(releaseSchema),
       (page) => `https://gitlab.com/api/v4/projects/${project}/releases?per_page=100&page=${page}`,
       100,
-      { sizeLimit: releaseListJsonSizeLimit }
+      { sizeLimit: releaseListJsonSizeLimit },
     ),
   ]);
   const identity = projectSchema.parse(projectData);
@@ -110,7 +111,7 @@ export async function fetchGitLabReleases(app: App, lock: ReleaseLock) {
     releases: gitlabSourceReleases(
       app,
       lock,
-      releases.filter((release) => !release.upcoming_release)
+      releases.filter((release) => !release.upcoming_release),
     ),
   };
 }

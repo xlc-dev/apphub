@@ -1,12 +1,14 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdtemp, mkdir, rm, symlink, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, symlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, test } from "node:test";
 import { pathToFileURL } from "node:url";
-import { readApps, validateCatalogIdentities } from "#catalog/storage";
+
 import sharp from "sharp";
+
+import { readApps, validateCatalogIdentities } from "#catalog/storage";
 
 const temporaryDirectories: string[] = [];
 
@@ -125,7 +127,7 @@ async function writeApp(root: string, slug = "example-app", manifest = app) {
 async function expectReadError(
   root: string,
   message: string,
-  options: { requireMediaFiles?: boolean } = {}
+  options: { requireMediaFiles?: boolean } = {},
 ) {
   let error: unknown;
 
@@ -134,7 +136,7 @@ async function expectReadError(
       pathToFileURL(`${join(root, "apps")}/`),
       pathToFileURL(`${join(root, "generated")}/`),
       undefined,
-      options
+      options,
     );
   } catch (caught) {
     error = caught;
@@ -146,7 +148,7 @@ async function expectReadError(
 
 afterEach(async () => {
   await Promise.all(
-    temporaryDirectories.splice(0).map((path) => rm(path, { recursive: true, force: true }))
+    temporaryDirectories.splice(0).map((path) => rm(path, { recursive: true, force: true })),
   );
 });
 
@@ -154,7 +156,7 @@ describe("catalog files", () => {
   test("rejects duplicate application identities", () => {
     assert.throws(
       () => validateCatalogIdentities([{ id: "org.example.App" }, { id: "org.example.App" }]),
-      /Duplicate application id/
+      /Duplicate application id/,
     );
   });
 
@@ -164,9 +166,9 @@ describe("catalog files", () => {
     await assert.rejects(
       readApps(
         pathToFileURL(`${join(root, "missing")}/`),
-        pathToFileURL(`${join(root, "generated")}/`)
+        pathToFileURL(`${join(root, "generated")}/`),
       ),
-      /ENOENT/
+      /ENOENT/,
     );
   });
 
@@ -177,7 +179,7 @@ describe("catalog files", () => {
 
     const entries = await readApps(
       pathToFileURL(`${join(root, "apps")}/`),
-      pathToFileURL(`${join(root, "generated")}/`)
+      pathToFileURL(`${join(root, "generated")}/`),
     );
 
     assert.equal(entries.length, 1);
@@ -242,7 +244,7 @@ describe("catalog files", () => {
 
     const entries = await readApps(
       pathToFileURL(`${join(root, "apps")}/`),
-      pathToFileURL(`${join(root, "generated")}/`)
+      pathToFileURL(`${join(root, "generated")}/`),
     );
 
     assert.equal(entries[0]?.iconFile.length, 69);
@@ -254,7 +256,7 @@ describe("catalog files", () => {
 
     await writeFile(
       join(generated, "releases.json"),
-      JSON.stringify({ appId: "org.example.Other", releases: [] })
+      JSON.stringify({ appId: "org.example.Other", releases: [] }),
     );
 
     await expectReadError(root, "example-app: release lock has the wrong application id");
@@ -266,7 +268,7 @@ describe("catalog files", () => {
 
     await writeFile(
       join(generated, "appstream.json"),
-      JSON.stringify({ ...metadata, id: "org.example.Other" })
+      JSON.stringify({ ...metadata, id: "org.example.Other" }),
     );
 
     await expectReadError(root, "example-app: AppStream metadata has the wrong application id");

@@ -1,5 +1,6 @@
 import { access, readFile, readdir } from "node:fs/promises";
-import { defaultLocale, localeDefinitions, locales, type Locale } from "#lib/locales";
+
+import { type Locale, defaultLocale, localeDefinitions, locales } from "#lib/locales";
 
 const otherLocales = locales.filter((locale) => locale !== defaultLocale);
 
@@ -23,7 +24,7 @@ let pairs = 0;
 for (const locale of otherLocales) {
   const localizedDirectory = `dist${localeDefinitions[locale].path}`;
   const localizedPages = (await readdir(localizedDirectory, { recursive: true })).filter((path) =>
-    path.endsWith(".html")
+    path.endsWith(".html"),
   );
 
   for (const path of localizedPages) {
@@ -36,7 +37,7 @@ for (const locale of otherLocales) {
 }
 
 await Promise.all(
-  locales.map((locale) => access(`dist${localeDefinitions[locale].path}/search-index.json`))
+  locales.map((locale) => access(`dist${localeDefinitions[locale].path}/search-index.json`)),
 );
 
 console.log(`Validated ${pairs} localized route pairs.`);

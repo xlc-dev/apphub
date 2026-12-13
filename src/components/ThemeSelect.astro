@@ -1,6 +1,6 @@
 ---
-import { getLocale, translate } from "@/lib/i18n";
 import Icon from "@/components/Icon.astro";
+import { getLocale, translate } from "@/lib/i18n";
 import type { ThemeMode } from "@/lib/theme";
 
 const modes: ThemeMode[] = ["system", "light", "dark"];
@@ -20,7 +20,8 @@ const icons = {
       class="summary-reset focus-ring control-surface flex size-11 cursor-pointer items-center justify-center rounded-md shadow-sm"
       aria-label={t("theme.label")}
       title={t("theme.label")}
-      data-theme-summary>
+      data-theme-summary
+    >
       {modes.map((mode) => (
         <Icon
           name={icons[mode]}
@@ -33,13 +34,15 @@ const icons = {
       class="card-surface absolute right-0 z-50 mt-2 w-40 rounded-md p-1 shadow-lg"
       role="group"
       aria-label={t("theme.label")}
-      data-dropdown-panel>
+      data-dropdown-panel
+    >
       {modes.map((mode) => (
         <button
           class="focus-ring-inset flex min-h-11 w-full cursor-pointer items-center gap-2 rounded-sm px-2 text-left text-sm hover:bg-[var(--card-raised)] aria-[pressed=true]:bg-[var(--card-raised)]"
           type="button"
           aria-pressed="false"
-          data-theme-option={mode}>
+          data-theme-option={mode}
+        >
           <Icon name={icons[mode]} class="size-4" />
           <span class="grow">{labels[mode]}</span>
           <Icon name="check" class="invisible size-4" data-theme-check />
@@ -50,7 +53,7 @@ const icons = {
 </div>
 
 <script>
-  import { parseThemeMode, resolveTheme, type ThemeMode } from "@/lib/theme";
+  import { type ThemeMode, parseThemeMode, resolveTheme } from "@/lib/theme";
 
   function initializeThemeMenus() {
     const menus = Array.from(document.querySelectorAll<HTMLDetailsElement>("[data-theme-menu]"));

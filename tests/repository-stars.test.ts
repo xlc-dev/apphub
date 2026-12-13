@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import {
-  fetchRepositoryStars,
   RepositoryRateLimitError,
+  fetchRepositoryStars,
   repositoryStarEtagsSchema,
-  repositoryStarsSchema,
   repositoryStarRequest,
+  repositoryStarsSchema,
 } from "#lib/repository-stars";
 
 test("validates stored repository stars", () => {
@@ -62,12 +63,12 @@ test("reads a valid star count", async () => {
     Promise.resolve(
       new Response(JSON.stringify({ star_count: 42 }), {
         headers: { "content-type": "application/json" },
-      })
+      }),
     );
 
   assert.deepEqual(
     await fetchRepositoryStars("https://gitlab.com/example/app", undefined, undefined, fetcher),
-    { count: 42 }
+    { count: 42 },
   );
 });
 
@@ -86,7 +87,7 @@ test("reuses repository stars after a conditional response", async () => {
 
   assert.deepEqual(
     await fetchRepositoryStars("https://github.com/example/app", "token", '"stars"', fetcher),
-    { etag: '"stars"' }
+    { etag: '"stars"' },
   );
 });
 
@@ -98,21 +99,21 @@ test("rejects invalid and failed responses", async () => {
 
   assert.notEqual(
     await rejectionMessage(
-      fetchRepositoryStars("https://codeberg.org/example/app", undefined, undefined, invalid)
+      fetchRepositoryStars("https://codeberg.org/example/app", undefined, undefined, invalid),
     ),
-    ""
+    "",
   );
   assert.match(
     await rejectionMessage(
-      fetchRepositoryStars("https://github.com/example/app", undefined, undefined, failed)
+      fetchRepositoryStars("https://github.com/example/app", undefined, undefined, failed),
     ),
-    /503/
+    /503/,
   );
   assert.match(
     await rejectionMessage(
-      fetchRepositoryStars("https://codeberg.org/example/app", undefined, undefined, oversized)
+      fetchRepositoryStars("https://codeberg.org/example/app", undefined, undefined, oversized),
     ),
-    /too large/
+    /too large/,
   );
 });
 
@@ -122,11 +123,11 @@ test("identifies rate-limit responses", async () => {
       new Response(null, {
         status: 429,
         headers: { "retry-after": "60" },
-      })
+      }),
     );
 
   await assert.rejects(
     fetchRepositoryStars("https://github.com/example/app", undefined, undefined, fetcher),
-    RepositoryRateLimitError
+    RepositoryRateLimitError,
   );
 });

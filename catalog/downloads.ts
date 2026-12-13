@@ -1,4 +1,5 @@
 import { z } from "zod";
+
 import { refreshStateSchema } from "#catalog/refresh";
 
 const downloadSnapshotSchema = z
@@ -17,9 +18,9 @@ export const downloadHistorySchema = z
   .refine(
     ({ snapshots }) =>
       snapshots.every(
-        (snapshot, index) => index === 0 || snapshot.date > snapshots[index - 1]!.date
+        (snapshot, index) => index === 0 || snapshot.date > snapshots[index - 1]!.date,
       ),
-    "Download snapshots must be unique and ordered oldest first"
+    "Download snapshots must be unique and ordered oldest first",
   );
 
 type DownloadHistory = z.infer<typeof downloadHistorySchema>;
@@ -79,7 +80,9 @@ export function downloadCounts(history: DownloadHistory, days?: number) {
   for (const [id, count] of Object.entries(latest.apps)) {
     const previous = baseline.apps[id];
 
-    if (previous !== undefined) counts[id] = Math.max(0, count - previous);
+    if (previous !== undefined) {
+      counts[id] = Math.max(0, count - previous);
+    }
   }
 
   return counts;

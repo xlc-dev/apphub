@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
-import { pathToFileURL } from "node:url";
 import { test } from "node:test";
+import { pathToFileURL } from "node:url";
+
 import { calculateCatalogRevision } from "#catalog/snapshot";
 import { writeCatalogSnapshot } from "#scripts/write-snapshot";
 
@@ -16,7 +17,7 @@ async function fixture() {
   await writeFile(new URL("apps/example.json", root), '{"id":"example"}\n');
   await writeFile(
     new URL(".generated/apps/example/provenance.json", root),
-    '{"source":"example","validator":{"etag":"one"}}\n'
+    '{"source":"example","validator":{"etag":"one"}}\n',
   );
   await writeFile(new URL(".generated/media/example.webp", root), "image");
   await writeFile(new URL(".generated/downloads.json", root), '{"snapshots":[]}\n');
@@ -34,7 +35,7 @@ test("catalog revisions ignore formatting and refresh validators", async () => {
     await writeFile(new URL("apps/example.json", root), '{\n  "id": "example"\n}\n');
     await writeFile(
       new URL(".generated/apps/example/provenance.json", root),
-      '{"validator":{"etag":"two"},"source":"example"}\n'
+      '{"validator":{"etag":"two"},"source":"example"}\n',
     );
 
     assert.equal(await calculateCatalogRevision(root), revision);
@@ -59,7 +60,7 @@ test("catalog generation time changes only with catalog state", async () => {
 
     const changed = await writeCatalogSnapshot(new Date("2026-08-27T10:00:00.000Z"), root);
     const stored = JSON.parse(
-      await readFile(new URL(".generated/snapshot.json", root), "utf8")
+      await readFile(new URL(".generated/snapshot.json", root), "utf8"),
     ) as unknown;
 
     assert.notEqual(changed.revision, first.revision);

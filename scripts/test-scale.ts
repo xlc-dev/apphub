@@ -12,6 +12,7 @@ import {
 } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+
 import { writeCatalogSnapshot } from "#scripts/write-snapshot";
 
 const appCount = 4000;
@@ -51,7 +52,7 @@ async function run(command: string, arguments_: string[]) {
     });
     child.once("error", reject);
     child.once("exit", (code) =>
-      code === 0 ? resolve() : reject(new Error(`${command} exited with status ${code}`))
+      code === 0 ? resolve() : reject(new Error(`${command} exited with status ${code}`)),
     );
   });
 }
@@ -105,11 +106,13 @@ try {
     (await readdir(join(project, ".generated/apps"))).slice(0, 8).map(async (slug) => {
       const app = await json(join(project, ".generated/apps", slug, "appstream.json"));
       return app.categories as string[];
-    })
+    }),
   );
   const templateRelease = (releaseLock.releases as Array<Record<string, unknown>>)[0]!;
   const templateArtifacts = templateRelease.artifacts as Array<Record<string, unknown>>;
-  if (templateArtifacts.length < 2) throw new Error("scale fixture needs two artifact templates");
+  if (templateArtifacts.length < 2) {
+    throw new Error("scale fixture needs two artifact templates");
+  }
 
   for (let offset = 0; offset < appCount; offset += 100) {
     await Promise.all(
@@ -165,7 +168,7 @@ try {
             releases: [{ ...templateRelease, artifacts }],
           }),
         ]);
-      })
+      }),
     );
   }
 
@@ -179,12 +182,18 @@ try {
   const durationMs = Date.now() - started;
   const siteBytes = await directorySize(join(fixture, "dist"));
   const categoryShards = (await readdir(join(fixture, "dist/search-index"))).filter((name) =>
-    name.endsWith(".json")
+    name.endsWith(".json"),
   );
 
-  if (durationMs > maximumBuildMilliseconds) throw new Error("scale build exceeded 8 minutes");
-  if (siteBytes > maximumSiteBytes) throw new Error("scale build exceeded 500 MiB");
-  if (categoryShards.length < 2) throw new Error("scale build did not produce category shards");
+  if (durationMs > maximumBuildMilliseconds) {
+    throw new Error("scale build exceeded 8 minutes");
+  }
+  if (siteBytes > maximumSiteBytes) {
+    throw new Error("scale build exceeded 500 MiB");
+  }
+  if (categoryShards.length < 2) {
+    throw new Error("scale build did not produce category shards");
+  }
 
   console.log(
     JSON.stringify({
@@ -193,7 +202,7 @@ try {
       durationMs,
       siteBytes,
       categoryShards,
-    })
+    }),
   );
 } finally {
   await rm(fixture, { recursive: true, force: true });

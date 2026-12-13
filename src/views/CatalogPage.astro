@@ -3,21 +3,21 @@ import AppCard from "@/components/AppCard.astro";
 import CatalogFilters from "@/components/CatalogFilters.astro";
 import CategorySidebar from "@/components/CategorySidebar.astro";
 import Pagination from "@/components/Pagination.astro";
-import BaseLayout from "@/layouts/BaseLayout.astro";
 import EmptyState from "@/components/ui/EmptyState.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
-import { getArchitectures, getCategories, getLocalizedAppSummaries } from "@/lib/catalog-queries";
+import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getApps } from "@/lib/catalog-loader";
-import { paginationState } from "@/lib/pagination";
-import { getRepositoryStars } from "@/lib/repository-stars";
+import { getArchitectures, getCategories, getLocalizedAppSummaries } from "@/lib/catalog-queries";
 import { localizeCategories } from "@/lib/categories";
 import { getLocale, localePath, translate, translatedLabel } from "@/lib/i18n";
+import { paginationState } from "@/lib/pagination";
 import { sitePath } from "@/lib/paths";
+import { getRepositoryStars } from "@/lib/repository-stars";
 import {
-  appInterface,
   appImageCapabilities,
   appImageFilterValues,
+  appInterface,
   audioFilterValues,
   compatibilityFilterValues,
   directFilesystemAccess,
@@ -57,7 +57,7 @@ const optionLabel = (value: string) => translatedLabel(locale, value);
 function countedOptions<Value extends string>(
   values: readonly Value[],
   matches: (app: (typeof filterCatalog)[number], value: Value) => boolean,
-  label: (value: Value) => string = optionLabel
+  label: (value: Value) => string = optionLabel,
 ): Array<{ id: string; label: string; count: number }> {
   return values.flatMap((id) => {
     const count = filterCatalog.filter((app) => matches(app, id)).length;
@@ -69,38 +69,38 @@ function countedOptions<Value extends string>(
 const licenses = countedOptions(
   [...new Set(filterCatalog.map(({ projectLicense }) => projectLicense))].sort(collator.compare),
   ({ projectLicense }, value) => projectLicense === value,
-  (value) => value
+  (value) => value,
 );
 const origins = countedOptions(
   ["upstream", "third-party"],
   ({ origin }, value) => origin.type === value,
-  (value) => t(value === "upstream" ? "origin.upstream" : "origin.thirdParty")
+  (value) => t(value === "upstream" ? "origin.upstream" : "origin.thirdParty"),
 );
 const interfaces = countedOptions(
   interfaceFilterValues,
   ({ sandbox }, value) => appInterface(sandbox.display) === value,
-  (value) => t(`filters.interface.${value}`)
+  (value) => t(`filters.interface.${value}`),
 );
 const displayModes = new Set(
-  filterCatalog.map(({ sandbox }) => sandbox.display).filter((display) => display !== "none")
+  filterCatalog.map(({ sandbox }) => sandbox.display).filter((display) => display !== "none"),
 );
 const displays =
   displayModes.size > 1
     ? countedOptions(
         displayFilterValues,
         ({ sandbox }, value) => displayBackends(sandbox.display).includes(value),
-        (value) => t(`filters.display.${value}`)
+        (value) => t(`filters.display.${value}`),
       )
     : [];
 const compatibilities = countedOptions(
   compatibilityFilterValues,
   (app) => hasAnyLinuxBuild(app),
-  (value) => t(`filters.compatibility.${value}`)
+  (value) => t(`filters.compatibility.${value}`),
 );
 const appImageOptions = countedOptions(
   appImageFilterValues,
   (app, value) => appImageCapabilities(app).includes(value),
-  (value) => t(`filters.appimage.${value}`)
+  (value) => t(`filters.appimage.${value}`),
 );
 const networks = networkFilterValues.map((id) => ({
   id,
@@ -116,25 +116,25 @@ const filesystems = filesystemFilterValues.map((id) => ({
 const locations = countedOptions(
   [
     ...new Set(
-      filterCatalog.flatMap(({ sandbox }) => sandbox.filesystem.map(({ location }) => location))
+      filterCatalog.flatMap(({ sandbox }) => sandbox.filesystem.map(({ location }) => location)),
     ),
   ].sort(collator.compare),
-  ({ sandbox }, value) => sandbox.filesystem.some(({ location }) => location === value)
+  ({ sandbox }, value) => sandbox.filesystem.some(({ location }) => location === value),
 );
 const audios = countedOptions(
   audioFilterValues,
   ({ sandbox }, value) => sandbox.audio === value,
-  (value) => t(`filters.audio.${value}`)
+  (value) => t(`filters.audio.${value}`),
 );
 const processes = countedOptions(
   processFilterValues,
   ({ sandbox }, value) => sandbox.processes === value,
-  (value) => t(`filters.process.${value}`)
+  (value) => t(`filters.process.${value}`),
 );
 const hostAccesses = countedOptions(
   hostAccessFilterValues,
   ({ sandbox }, value) => hostAccess(sandbox).includes(value),
-  (value) => t(`filters.host.${value}`)
+  (value) => t(`filters.host.${value}`),
 );
 const devices = countedOptions(
   [
@@ -144,7 +144,7 @@ const devices = countedOptions(
   ({ sandbox }, value) =>
     value === "none"
       ? sandbox.devices.length === 0
-      : sandbox.devices.includes(value as (typeof sandbox.devices)[number])
+      : sandbox.devices.includes(value as (typeof sandbox.devices)[number]),
 );
 const interfaceGroups =
   displays.length > 0
@@ -223,7 +223,8 @@ const catalogPath = sitePath(localePath(basePath, locale));
 <BaseLayout
   title={category ? heading : t("nav.apps")}
   description={`${heading}.`}
-  index={page === 1}>
+  index={page === 1}
+>
   <Page>
     <PageHeader title={heading} id="catalog-heading" />
     <div class="grid gap-x-8 gap-y-4 lg:grid-cols-[13rem_minmax(0,1fr)]">

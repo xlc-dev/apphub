@@ -1,16 +1,18 @@
-import { cp, mkdir, readFile, readdir, rename, rm } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { cp, mkdir, readFile, readdir, rename, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+
 import { z } from "zod";
-import { readApps } from "#catalog/storage";
-import { readCatalogSnapshot } from "#catalog/snapshot";
+
 import { refreshPlanSchema, validateRefreshResults } from "#catalog/refresh-plan";
 import {
   architectureSchema,
   artifactInspectionSchema,
   generatedMediaSchema,
 } from "#catalog/schema";
+import { readCatalogSnapshot } from "#catalog/snapshot";
+import { readApps } from "#catalog/storage";
 
 const hash = z.string().regex(/^[a-f0-9]{64}$/);
 const resultSchema = z
@@ -27,7 +29,7 @@ const resultSchema = z
           category: z.enum(["network", "rate-limit", "not-found", "invalid-data", "integrity"]),
           consecutiveFailures: z.number().int().positive(),
         })
-        .strict()
+        .strict(),
     ),
     inspections: z.array(
       z
@@ -37,7 +39,7 @@ const resultSchema = z
           sha256: hash,
           inspection: artifactInspectionSchema,
         })
-        .strict()
+        .strict(),
     ),
     digest: hash,
   })
@@ -64,9 +66,9 @@ export async function readRefreshResults(resultsDirectory: string) {
     (await findResultDirectories(resultsDirectory)).map(async (directory) => ({
       directory,
       result: resultSchema.parse(
-        JSON.parse(await readFile(join(directory, "result.json"), "utf8"))
+        JSON.parse(await readFile(join(directory, "result.json"), "utf8")),
       ),
-    }))
+    })),
   );
 }
 
@@ -74,8 +76,12 @@ async function main() {
   const planPath = process.env.APPHUB_REFRESH_PLAN;
   const resultsDirectory = process.env.APPHUB_REFRESH_RESULTS;
 
-  if (!planPath) throw new Error("APPHUB_REFRESH_PLAN is required");
-  if (!resultsDirectory) throw new Error("APPHUB_REFRESH_RESULTS is required");
+  if (!planPath) {
+    throw new Error("APPHUB_REFRESH_PLAN is required");
+  }
+  if (!resultsDirectory) {
+    throw new Error("APPHUB_REFRESH_RESULTS is required");
+  }
 
   const plan = refreshPlanSchema.parse(JSON.parse(await readFile(planPath, "utf8")));
   const snapshot = await readCatalogSnapshot();
@@ -108,8 +114,9 @@ async function main() {
         digest.update(data);
         await cp(`${directory}/media/${file}`, `${staged}/media/${file}`);
       }
-      if (digest.digest("hex") !== result.digest)
+      if (digest.digest("hex") !== result.digest) {
         throw new Error(`${batch.id}: result digest mismatch`);
+      }
 
       for (const slug of batch.slugs) {
         await rm(`${staged}/apps/${slug}`, { recursive: true, force: true });
@@ -120,13 +127,17 @@ async function main() {
     const referenced = new Set<string>();
     for (const slug of await readdir(`${staged}/apps`)) {
       const media = generatedMediaSchema.parse(
-        JSON.parse(await readFile(`${staged}/apps/${slug}/media.json`, "utf8"))
+        JSON.parse(await readFile(`${staged}/apps/${slug}/media.json`, "utf8")),
       );
       referenced.add(media.icon.file);
-      for (const screenshot of media.screenshots) referenced.add(screenshot.file);
+      for (const screenshot of media.screenshots) {
+        referenced.add(screenshot.file);
+      }
     }
     for (const file of await readdir(`${staged}/media`)) {
-      if (!referenced.has(file)) await rm(`${staged}/media/${file}`);
+      if (!referenced.has(file)) {
+        await rm(`${staged}/media/${file}`);
+      }
     }
 
     await readApps(undefined, pathToFileURL(`${process.cwd()}/${staged}/apps/`));
@@ -145,4 +156,6 @@ async function main() {
   }
 }
 
-if (import.meta.main) await main();
+if (import.meta.main) {
+  await main();
+}

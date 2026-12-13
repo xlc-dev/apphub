@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { forEachConcurrent } from "#scripts/concurrency";
 
 describe("bounded concurrency", () => {
@@ -23,7 +24,7 @@ describe("bounded concurrency", () => {
         await new Promise((resolve) => setTimeout(resolve, value === 0 ? 10 : 1));
         throw new Error(`item ${value}`);
       }),
-      /item 0/
+      /item 0/,
     );
   });
 });

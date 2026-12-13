@@ -1,18 +1,19 @@
 import { readFile } from "node:fs/promises";
+
 import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
 import { readApps } from "#catalog/storage";
 import { createTrustedCatalog } from "#catalog/tuf/catalog";
 import {
   hashTarget,
-  signedEnvelopeSchema,
   signTuf,
+  signedEnvelopeSchema,
   tufRootSchema,
   tufSnapshotSchema,
   tufTargetsSchema,
   tufTimestampSchema,
   verifyTufRole,
 } from "#catalog/tuf/metadata";
+import { readRevokedHashes } from "#catalog/tuf/revocations";
 
 interface SigningKeys {
   targets: string;
@@ -38,7 +39,7 @@ export async function createTufMetadata(
   rootEnvelopeValue: unknown,
   keys: SigningKeys,
   previous: PreviousVersions = {},
-  now = new Date()
+  now = new Date(),
 ) {
   const rootEnvelope = signedEnvelopeSchema.parse(rootEnvelopeValue);
   const root = tufRootSchema.parse(rootEnvelope.signed);
@@ -55,7 +56,7 @@ export async function createTufMetadata(
     entries,
     snapshotState,
     undefined,
-    await readRevokedHashes(undefined, now)
+    await readRevokedHashes(undefined, now),
   );
   const catalogBytes = jsonBytes(catalog);
   const targets = signTuf(
@@ -66,7 +67,7 @@ export async function createTufMetadata(
       expires: expires(now, 30),
       targets: { "catalog.json": hashTarget(catalogBytes) },
     }),
-    keys.targets
+    keys.targets,
   );
   verifyTufRole(root, "targets", targets, { now });
 
@@ -81,7 +82,7 @@ export async function createTufMetadata(
         "targets.json": { version: targets.signed.version, ...hashTarget(targetsBytes) },
       },
     }),
-    keys.snapshot
+    keys.snapshot,
   );
   verifyTufRole(root, "snapshot", snapshot, { now });
 
@@ -96,7 +97,7 @@ export async function createTufMetadata(
         "snapshot.json": { version: snapshot.signed.version, ...hashTarget(snapshotBytes) },
       },
     }),
-    keys.timestamp
+    keys.timestamp,
   );
   verifyTufRole(root, "timestamp", timestamp, { now });
 
@@ -108,7 +109,9 @@ export async function readTufVersion(path: URL) {
     const envelope = signedEnvelopeSchema.parse(JSON.parse(await readFile(path, "utf8")));
     return Number(envelope.signed.version);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return undefined;
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return undefined;
+    }
     throw error;
   }
 }

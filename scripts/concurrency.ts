@@ -1,9 +1,11 @@
 export async function forEachConcurrent<T>(
   items: readonly T[],
   limit: number,
-  operation: (item: T, index: number) => Promise<void>
+  operation: (item: T, index: number) => Promise<void>,
 ) {
-  if (!Number.isInteger(limit) || limit < 1) throw new Error("Concurrency limit must be positive");
+  if (!Number.isInteger(limit) || limit < 1) {
+    throw new Error("Concurrency limit must be positive");
+  }
 
   let next = 0;
   let stopped = false;
@@ -13,7 +15,9 @@ export async function forEachConcurrent<T>(
     while (!stopped) {
       const index = next++;
 
-      if (index >= items.length) return;
+      if (index >= items.length) {
+        return;
+      }
 
       const item = items[index]!;
 

@@ -1,20 +1,22 @@
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+
 import { z } from "zod";
+
 import { downloadCounts, downloadHistorySchema, latestDownloadDate } from "#catalog/downloads";
-import { readApps } from "#catalog/storage";
 import { imageType } from "#catalog/media";
 import { catalogStatus } from "#catalog/refresh";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
 import { readCatalogSnapshot } from "#catalog/snapshot";
-import { getRepositoryStarData } from "#lib/repository-stars";
-import { mediaUrl } from "#media-loader";
+import { readApps } from "#catalog/storage";
+import { readRevokedHashes } from "#catalog/tuf/revocations";
 import {
-  catalogAppResourceSchema,
-  catalogAppSchema,
   type CatalogApp,
   type CatalogAppResource,
+  catalogAppResourceSchema,
+  catalogAppSchema,
 } from "#lib/catalog-model";
+import { getRepositoryStarData } from "#lib/repository-stars";
+import { mediaUrl } from "#media-loader";
 
 const downloadsUrl = pathToFileURL(`${process.cwd()}/.generated/downloads.json`);
 
@@ -44,10 +46,10 @@ async function loadApps() {
       const refreshStatus = catalogStatus(
         app.provenance.refresh.metadata,
         app.provenance.refresh.releases,
-        snapshotTime
+        snapshotTime,
       );
       const isRevoked = lock.releases.some((release) =>
-        release.artifacts.some(({ sha256 }) => revoked.has(sha256))
+        release.artifacts.some(({ sha256 }) => revoked.has(sha256)),
       );
       const status = isRevoked ? "revoked" : refreshStatus;
       const mayInstall = status === "current" || status === "stale";
@@ -83,7 +85,7 @@ async function loadApps() {
     })
     .sort(
       (left, right) =>
-        collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug)
+        collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug),
     );
 
   return z.array(catalogAppSchema).parse(apps);
@@ -134,7 +136,7 @@ async function loadCatalogApps() {
           stars: stars.refresh[app.slug],
         },
       },
-    }))
+    })),
   );
 }
 

@@ -1,5 +1,6 @@
-import { z } from "zod";
 import parseSpdxExpression from "spdx-expression-parse";
+import { z } from "zod";
+
 import { sandboxV1Schema } from "#catalog/sandbox-v1";
 
 const apiPathSchema = z.string().min(1);
@@ -224,7 +225,7 @@ const artifactSchema = z
             kind: z.string().min(1).max(50),
             url: httpsUrlSchema,
           })
-          .strict()
+          .strict(),
       )
       .max(10)
       .optional(),
@@ -251,7 +252,7 @@ const releaseSchema = z
   .strict()
   .refine(
     (release) => uniqueBy(release.artifacts, ({ architecture }) => architecture),
-    "Release architectures must be unique"
+    "Release architectures must be unique",
   );
 
 export const apiAppResourceSchema = z
@@ -280,7 +281,7 @@ export const apiAppResourceSchema = z
     links: z
       .partialRecord(
         z.enum(["bugtracker", "help", "contact", "donation", "translate", "contribute", "faq"]),
-        httpsUrlSchema
+        httpsUrlSchema,
       )
       .optional(),
     contentRating: contentRatingSchema.optional(),
@@ -290,7 +291,7 @@ export const apiAppResourceSchema = z
       .refine(
         (keywords) =>
           new Set(keywords.map((keyword) => keyword.toLowerCase())).size === keywords.length,
-        "Keywords must be unique"
+        "Keywords must be unique",
       )
       .optional(),
     categories: z
@@ -306,7 +307,7 @@ export const apiAppResourceSchema = z
       .refine(
         (mimeTypes) =>
           new Set(mimeTypes.map((mimeType) => mimeType.toLowerCase())).size === mimeTypes.length,
-        "MIME types must be unique"
+        "MIME types must be unique",
       )
       .optional(),
     translations: z.record(localeSchema, translationSchema).optional(),

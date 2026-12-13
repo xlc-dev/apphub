@@ -1,3 +1,4 @@
+import type { RankingPeriod } from "#lib/catalog-model";
 import {
   getAppSummaries,
   getCategories,
@@ -5,9 +6,8 @@ import {
   getRanking,
   getUpdatedApps,
 } from "#lib/catalog-queries";
-import type { RankingPeriod } from "#lib/catalog-model";
-import { catalogPageSize } from "#lib/pagination";
 import { defaultLocale, locales } from "#lib/locales";
+import { catalogPageSize } from "#lib/pagination";
 
 interface StaticPath {
   params: Record<string, string>;
@@ -15,13 +15,13 @@ interface StaticPath {
 }
 
 export function localePaths<T extends StaticPath = { params: Record<string, string> }>(
-  paths: T[] = [{ params: {} }] as T[]
+  paths: T[] = [{ params: {} }] as T[],
 ) {
   return locales.flatMap((locale) =>
     paths.map((path) => ({
       ...path,
       params: { locale: locale === defaultLocale ? undefined : locale, ...path.params },
-    }))
+    })),
   );
 }
 
@@ -55,7 +55,7 @@ export async function categoryPagePaths() {
       ({ params, props }) => ({
         params: { category: slug, ...params },
         props: { category: id, categoryName: name, ...props },
-      })
-    )
+      }),
+    ),
   );
 }

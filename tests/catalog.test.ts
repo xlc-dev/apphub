@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
+import sharp from "sharp";
+
 import {
   globRegex,
   hashDownload,
@@ -15,10 +18,9 @@ import {
   normalizeImage,
   validateImage,
 } from "#catalog/media";
-import { appSchema, generatedMediaSchema, releaseLockSchema, type App } from "#catalog/schema";
+import { type App, appSchema, generatedMediaSchema, releaseLockSchema } from "#catalog/schema";
 import { isAppIndexable } from "#lib/catalog-model";
 import { canReuseObservation } from "#scripts/update-releases";
-import sharp from "sharp";
 
 const origin = {
   type: "upstream" as const,
@@ -118,7 +120,7 @@ describe("catalog schema", () => {
       appSchema.parse({
         ...app,
         origin: { type: "upstream" },
-      })
+      }),
     );
   });
 
@@ -131,14 +133,14 @@ describe("catalog schema", () => {
       generatedMediaSchema.parse({
         icon: { file: "icon.png", source: "https://example.org/icon.png" },
         screenshots: app.screenshots,
-      })
+      }),
     );
   });
 
   test("requires HTTPS URLs", () => {
     assert.throws(
       () => appSchema.parse({ ...app, homepage: "http://example.org" }),
-      /Must use HTTPS/
+      /Must use HTTPS/,
     );
   });
 
@@ -158,35 +160,35 @@ describe("catalog schema", () => {
   test("uses registered category identifiers", () => {
     assert.deepEqual(
       appSchema.parse({ ...app, categories: ["Graphics", "2DGraphics"] }).categories,
-      ["Graphics", "2DGraphics"]
+      ["Graphics", "2DGraphics"],
     );
     assert.throws(() => appSchema.parse({ ...app, categories: ["Audio & Video"] }));
     assert.throws(() => appSchema.parse({ ...app, categories: ["MadeUpCategory"] }));
     assert.throws(
       () => appSchema.parse({ ...app, categories: ["Utility", "Utility"] }),
-      /Categories must be unique/
+      /Categories must be unique/,
     );
   });
 
   test("requires a main category", () => {
     assert.throws(
       () => appSchema.parse({ ...app, categories: ["TextEditor"] }),
-      /At least one main category is required/
+      /At least one main category is required/,
     );
     assert.deepEqual(
       appSchema.parse({ ...app, categories: ["Utility", "TextEditor"] }).categories,
-      ["Utility", "TextEditor"]
+      ["Utility", "TextEditor"],
     );
   });
 
   test("requires an SPDX project license expression", () => {
     assert.equal(
       appSchema.parse({ ...app, projectLicense: "MIT OR Apache-2.0" }).projectLicense,
-      "MIT OR Apache-2.0"
+      "MIT OR Apache-2.0",
     );
     assert.throws(
       () => appSchema.parse({ ...app, projectLicense: "MadeUpLicense" }),
-      /Must be a valid SPDX license expression/
+      /Must be a valid SPDX license expression/,
     );
   });
 
@@ -196,14 +198,14 @@ describe("catalog schema", () => {
         ...app,
         projectLicense: "LicenseRef-proprietary=https://obsidian.md/eula",
       }).projectLicense,
-      "LicenseRef-proprietary"
+      "LicenseRef-proprietary",
     );
     assert.equal(
       appSchema.parse({
         ...app,
         projectLicense: `LicenseRef-proprietary=https://example.com/${"a".repeat(120)}`,
       }).projectLicense,
-      "LicenseRef-proprietary"
+      "LicenseRef-proprietary",
     );
   });
 
@@ -213,7 +215,7 @@ describe("catalog schema", () => {
         ...app,
         mimeTypes: ["video/mp4", "x-scheme-handler/magnet"],
       }).mimeTypes,
-      ["video/mp4", "x-scheme-handler/magnet"]
+      ["video/mp4", "x-scheme-handler/magnet"],
     );
     assert.throws(() => appSchema.parse({ ...app, mimeTypes: ["not-a-mime-type"] }));
   });
@@ -221,7 +223,7 @@ describe("catalog schema", () => {
   test("rejects duplicate keywords", () => {
     assert.throws(
       () => appSchema.parse({ ...app, keywords: ["example", "Example"] }),
-      /Keywords must be unique/
+      /Keywords must be unique/,
     );
   });
 
@@ -231,7 +233,7 @@ describe("catalog schema", () => {
       appSchema.parse({
         ...app,
         screenshots: [{ ...app.screenshots[0], caption: "x".repeat(201) }],
-      })
+      }),
     );
   });
 
@@ -241,7 +243,7 @@ describe("catalog schema", () => {
 
   test("requires screenshot descriptions", () => {
     assert.throws(() =>
-      appSchema.parse({ ...app, screenshots: [{ ...app.screenshots[0], caption: undefined }] })
+      appSchema.parse({ ...app, screenshots: [{ ...app.screenshots[0], caption: undefined }] }),
     );
   });
 
@@ -250,7 +252,7 @@ describe("catalog schema", () => {
       appSchema.parse({
         ...app,
         screenshots: [{ ...app.screenshots[0], file: "../screenshot.png" }],
-      })
+      }),
     );
   });
 
@@ -261,7 +263,7 @@ describe("catalog schema", () => {
           ...app,
           screenshots: [app.screenshots[0], app.screenshots[0]],
         }),
-      /Screenshot files must be unique/
+      /Screenshot files must be unique/,
     );
   });
 
@@ -273,7 +275,7 @@ describe("catalog schema", () => {
           ...app.screenshots[0],
           file: `${index.toString(16).padStart(64, "0")}.webp`,
         })),
-      })
+      }),
     );
   });
 
@@ -283,14 +285,14 @@ describe("catalog schema", () => {
         ...app,
         releaseSource: { type: "gitlab", repository: "example/tools/app" },
       }).releaseSource,
-      { type: "gitlab", repository: "example/tools/app" }
+      { type: "gitlab", repository: "example/tools/app" },
     );
     assert.deepEqual(
       appSchema.parse({
         ...app,
         releaseSource: { type: "codeberg", repository: "example/app" },
       }).releaseSource,
-      { type: "codeberg", repository: "example/app" }
+      { type: "codeberg", repository: "example/app" },
     );
   });
 
@@ -304,13 +306,13 @@ describe("catalog schema", () => {
           tags: "desktop-v*",
         },
       }).releaseSource,
-      { type: "github", repository: "bitwarden/clients", tags: "desktop-v*" }
+      { type: "github", repository: "bitwarden/clients", tags: "desktop-v*" },
     );
     assert.throws(() =>
       appSchema.parse({
         ...app,
         releaseSource: { type: "github", repository: "example/app", tags: "" },
-      })
+      }),
     );
     assert.throws(() =>
       appSchema.parse({
@@ -320,7 +322,7 @@ describe("catalog schema", () => {
           url: "https://example.org/releases.json",
           tags: "desktop-v*",
         },
-      })
+      }),
     );
   });
 
@@ -330,14 +332,14 @@ describe("catalog schema", () => {
         ...app,
         releaseSource: { type: "feed", url: "https://example.org/releases.json" },
       }).releaseSource,
-      { type: "feed", url: "https://example.org/releases.json" }
+      { type: "feed", url: "https://example.org/releases.json" },
     );
   });
 
   test("requires a complete sandbox policy", () => {
     assert.throws(() => appSchema.parse({ ...app, sandbox: undefined }));
     assert.throws(() =>
-      appSchema.parse({ ...app, sandbox: { ...app.sandbox, network: undefined } })
+      appSchema.parse({ ...app, sandbox: { ...app.sandbox, network: undefined } }),
     );
   });
 
@@ -354,7 +356,7 @@ describe("catalog schema", () => {
             ],
           },
         }),
-      /Filesystem locations must be unique/
+      /Filesystem locations must be unique/,
     );
   });
 
@@ -369,7 +371,7 @@ describe("catalog schema", () => {
             rules: [{ name: "org.example.*", access: "talk" }],
           },
         },
-      })
+      }),
     );
   });
 
@@ -381,7 +383,7 @@ describe("catalog schema", () => {
           ...app.sandbox,
           sessionBus: { access: "filtered", rules: [] },
         },
-      })
+      }),
     );
     assert.throws(() =>
       appSchema.parse({
@@ -393,14 +395,14 @@ describe("catalog schema", () => {
             rules: [{ name: "org.example.Service", access: "talk" }],
           },
         },
-      })
+      }),
     );
   });
 
   test("rejects unsafe asset patterns", () => {
     assert.throws(
       () => appSchema.parse({ ...app, assets: { x86_64: "downloads/Example.AppImage" } }),
-      /filename pattern/
+      /filename pattern/,
     );
   });
 });
@@ -441,7 +443,7 @@ describe("release lock schema", () => {
 
     assert.throws(
       () => releaseLockSchema.parse({ appId: app.id, releases: [duplicate] }),
-      /Release architectures must be unique/
+      /Release architectures must be unique/,
     );
   });
 });
@@ -476,9 +478,9 @@ describe("asset matching", () => {
           ...app,
           assets: { riscv64: "Example-riscv64.AppImage", loongarch64: "*-la64.AppImage" },
         },
-        [{ name: "Example-riscv64.AppImage" }, { name: "Example-la64.AppImage" }]
+        [{ name: "Example-riscv64.AppImage" }, { name: "Example-la64.AppImage" }],
       ).map(({ architecture }) => architecture),
-      ["loongarch64", "riscv64"]
+      ["loongarch64", "riscv64"],
     );
   });
 
@@ -489,7 +491,7 @@ describe("asset matching", () => {
           { name: "Example-1-x86_64.AppImage" },
           { name: "Example-2-x86_64.AppImage" },
         ]),
-      /expected one x86_64 asset, found 2/
+      /expected one x86_64 asset, found 2/,
     );
   });
 
@@ -504,28 +506,28 @@ describe("asset matching", () => {
       [
         { architecture: "x86_64", asset: { name: "Obsidian-1.15.1.AppImage" } },
         { architecture: "aarch64", asset: { name: "Obsidian-1.15.1-arm64.AppImage" } },
-      ]
+      ],
     );
   });
 
   test("prefers an explicit x86_64 asset over an untagged one", () => {
     assert.deepEqual(
       selectAssets(app, [{ name: "Example.AppImage" }, { name: "Example-x86_64.AppImage" }]),
-      [{ architecture: "x86_64", asset: { name: "Example-x86_64.AppImage" } }]
+      [{ architecture: "x86_64", asset: { name: "Example-x86_64.AppImage" } }],
     );
   });
 
   test("ambiguous untagged assets fail closed", () => {
     assert.throws(
       () => selectAssets(app, [{ name: "Example.AppImage" }, { name: "Example-debug.AppImage" }]),
-      /expected one x86_64 asset, found 2/
+      /expected one x86_64 asset, found 2/,
     );
   });
 
   test("does not treat other architecture names as x86_64", () => {
     assert.deepEqual(
       selectAssets(app, [{ name: "Example-ia32.AppImage" }, { name: "Example-arm64.AppImage" }]),
-      [{ architecture: "aarch64", asset: { name: "Example-arm64.AppImage" } }]
+      [{ architecture: "aarch64", asset: { name: "Example-arm64.AppImage" } }],
     );
   });
 
@@ -534,9 +536,9 @@ describe("asset matching", () => {
       () =>
         selectAssets(
           { ...app, assets: { x86_64: "Example.AppImage", aarch64: "Example.AppImage" } },
-          [{ name: "Example.AppImage" }]
+          [{ name: "Example.AppImage" }],
         ),
-      /selected the same asset/
+      /selected the same asset/,
     );
   });
 });
@@ -571,24 +573,24 @@ describe("download hashing", () => {
       (
         await hashDownload(
           { name: "Example-anylinux-x86_64.AppImage", url },
-          { fetcher: () => Promise.resolve(new Response(bytes)) }
+          { fetcher: () => Promise.resolve(new Response(bytes)) },
         )
       ).capabilities,
-      { runtimeType: 2, fuse: true, zsync: true, anylinux: true }
+      { runtimeType: 2, fuse: true, zsync: true, anylinux: true },
     );
   });
 
   test("rejects downloads with a different published size", async () => {
     assert.match(
       await errorMessage(hashDownload({ name: "fixture", url, size: 7 }, { fetcher })),
-      /differs from published size/
+      /differs from published size/,
     );
   });
 
   test("stops downloads that exceed their published size", async () => {
     assert.match(
       await errorMessage(hashDownload({ name: "fixture", url, size: 5 }, { fetcher })),
-      /exceeds published size/
+      /exceeds published size/,
     );
   });
 
@@ -604,9 +606,9 @@ describe("download hashing", () => {
 
     assert.match(
       await errorMessage(
-        hashDownload({ name: "fixture", url }, { fetcher: oversized, maximumSize: 5 })
+        hashDownload({ name: "fixture", url }, { fetcher: oversized, maximumSize: 5 }),
       ),
-      /response exceeds size limit/
+      /response exceeds size limit/,
     );
   });
 });
@@ -655,7 +657,7 @@ describe("release observations", () => {
         ...inspected,
         releases: [{ ...inspected.releases[0]!, artifacts: [uninspected] }],
       }),
-      true
+      true,
     );
   });
 
@@ -675,7 +677,7 @@ describe("release observations", () => {
         ...artifact,
         publishedSha256: { value: sha256, sourceUrl: "https://example.org/releases" },
       }),
-      true
+      true,
     );
   });
 });
@@ -713,7 +715,7 @@ describe("image validation", () => {
 
     assert.match(
       await errorMessage(validateImage(data, "icon.png", app.id, { icon: true })),
-      /icon must be square/
+      /icon must be square/,
     );
   });
 
@@ -722,26 +724,26 @@ describe("image validation", () => {
 
     assert.match(
       await errorMessage(validateImage(Buffer.from("not an image"), "icon.png", app.id)),
-      new RegExp(app.id)
+      new RegExp(app.id),
     );
     assert.match(
       await errorMessage(validateImage(valid.subarray(0, 24), "icon.png", app.id)),
-      new RegExp(app.id)
+      new RegExp(app.id),
     );
   });
 
   test("rejects icons outside the supported dimensions", async () => {
     assert.match(
       await errorMessage(
-        validateImage(await image(64).png().toBuffer(), "icon.png", app.id, { icon: true })
+        validateImage(await image(64).png().toBuffer(), "icon.png", app.id, { icon: true }),
       ),
-      /between 128 and 1024 pixels/
+      /between 128 and 1024 pixels/,
     );
     assert.match(
       await errorMessage(
-        validateImage(await image(2048).png().toBuffer(), "icon.png", app.id, { icon: true })
+        validateImage(await image(2048).png().toBuffer(), "icon.png", app.id, { icon: true }),
       ),
-      /between 128 and 1024 pixels/
+      /between 128 and 1024 pixels/,
     );
   });
 
@@ -750,7 +752,7 @@ describe("image validation", () => {
 
     assert.match(
       await errorMessage(validateImage(data, "screenshot-1.png", app.id)),
-      /must not exceed 8192 pixels/
+      /must not exceed 8192 pixels/,
     );
   });
 
@@ -759,7 +761,7 @@ describe("image validation", () => {
 
     assert.match(
       await errorMessage(validateImage(data, "screenshot-1.jpg", app.id)),
-      /does not match its image format/
+      /does not match its image format/,
     );
   });
 
@@ -768,7 +770,7 @@ describe("image validation", () => {
 
     assert.match(
       await errorMessage(validateImage(data, "screenshot-1.gif", app.id)),
-      /unsupported image format/
+      /unsupported image format/,
     );
   });
 });

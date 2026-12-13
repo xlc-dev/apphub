@@ -1,7 +1,7 @@
 ---
 import type { App } from "#catalog/schema";
 import Section from "@/components/ui/Section.astro";
-import { getLocale, translate, translatedLabel, translateValue } from "@/lib/i18n";
+import { getLocale, translate, translateValue, translatedLabel } from "@/lib/i18n";
 
 interface Props {
   sandbox: App["sandbox"];
@@ -19,7 +19,7 @@ const filesystem = sandbox.filesystem.length
   ? sandbox.filesystem
       .map(
         ({ location, access }) =>
-          `${translatedLabel(locale, location)} (${translateValue(locale, access)})`
+          `${translatedLabel(locale, location)} (${translateValue(locale, access)})`,
       )
       .join(", ")
   : t("sandbox.privateStorage");
@@ -27,8 +27,12 @@ const filesystem = sandbox.filesystem.length
 const devices = sandbox.devices.length ? labels(sandbox.devices) : t("sandbox.none");
 
 const busAccess = (bus: App["sandbox"]["sessionBus"]) => {
-  if (bus.access === "none") return t("sandbox.none");
-  if (bus.access === "full") return t("sandbox.fullAccess");
+  if (bus.access === "none") {
+    return t("sandbox.none");
+  }
+  if (bus.access === "full") {
+    return t("sandbox.fullAccess");
+  }
 
   return bus.rules
     .map(({ name, access }) => `${name} (${translateValue(locale, access)})`)
@@ -89,7 +93,8 @@ const capabilities = [
   title={t("sandbox.title")}
   description={t("sandbox.description")}
   headingId="capabilities-heading"
-  aria-labelledby="capabilities-heading">
+  aria-labelledby="capabilities-heading"
+>
   <dl class="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--border)] shadow-sm sm:grid-cols-3">
     {capabilities.map(({ name, value, granted }) => (
       <div class="min-w-0 bg-[var(--card)] p-4">
@@ -98,7 +103,8 @@ const capabilities = [
           class:list={[
             "m-0 mt-2 flex min-w-0 items-center gap-2 text-sm break-words",
             granted ? "text-[var(--text)]" : "text-[var(--muted)]",
-          ]}>
+          ]}
+        >
           <span
             class:list={[
               "size-1.5 shrink-0 rounded-full",

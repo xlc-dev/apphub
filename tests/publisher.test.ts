@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { releasePublisher } from "#lib/publisher";
+
 import type { CatalogApp } from "#lib/catalog-model";
+import { releasePublisher } from "#lib/publisher";
 
 type ReleaseSource = CatalogApp["provenance"]["releaseSource"];
 

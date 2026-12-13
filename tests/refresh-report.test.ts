@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import {
-  createRefreshReport,
   type CapturedApp,
   type CapturedRefreshState,
+  createRefreshReport,
 } from "#scripts/refresh/report";
 
 const start = "2026-08-26T10:00:00.000Z";
@@ -110,7 +111,7 @@ test("refresh reports alert once per app on important transitions", () => {
       { slug: "unavailable", kind: "unavailable" },
       { slug: "quarantined", kind: "quarantined" },
       { slug: "persistent", kind: "persistent-failure" },
-    ]
+    ],
   );
   assert.deepEqual(report.rateLimitedProviders, [
     { host: "api.example.org", blockedUntil: "2026-08-26T11:00:00.000Z" },
@@ -122,7 +123,7 @@ test("refresh reports alert once per app on important transitions", () => {
       { slug: "quarantined", kind: "quarantined" },
       { slug: "unavailable", kind: "persistent-failure" },
       { slug: "persistent", kind: "persistent-failure" },
-    ]
+    ],
   );
 });
 

@@ -1,7 +1,7 @@
 import { globRegex } from "#catalog/artifacts";
 import type { HttpValidator } from "#catalog/refresh";
 import { RefreshError } from "#catalog/refresh";
-import { maximumReleaseNotesLength, type Architecture, type ReleaseLock } from "#catalog/schema";
+import { type Architecture, type ReleaseLock, maximumReleaseNotesLength } from "#catalog/schema";
 
 interface SourceArtifact {
   architecture: Architecture;
@@ -49,15 +49,21 @@ export function normalizeDate(value: string) {
 export function releaseNotes(value: string | null | undefined) {
   const text = value?.replace(/\r\n/g, "\n").trim();
 
-  if (!text) return undefined;
+  if (!text) {
+    return undefined;
+  }
 
-  if (text.length <= maximumReleaseNotesLength) return text;
+  if (text.length <= maximumReleaseNotesLength) {
+    return text;
+  }
 
   return `${text.slice(0, maximumReleaseNotesLength - 3).trimEnd()}...`;
 }
 
 export function tagFilter(tags: string | undefined) {
-  if (tags === undefined) return () => true;
+  if (tags === undefined) {
+    return () => true;
+  }
 
   const expression = globRegex(tags);
 
@@ -67,7 +73,7 @@ export function tagFilter(tags: string | undefined) {
 export function selectCurrent<T extends ReleaseBoundary>(
   releases: T[],
   lock: ReleaseLock,
-  source: string
+  source: string,
 ) {
   const latest = releases[0];
 
@@ -80,7 +86,7 @@ export function selectCurrent<T extends ReleaseBoundary>(
   }
 
   const datesAreOrdered = releases.every(
-    (release, index) => index === 0 || release.publishedAt <= releases[index - 1]!.publishedAt
+    (release, index) => index === 0 || release.publishedAt <= releases[index - 1]!.publishedAt,
   );
 
   if (!datesAreOrdered) {
@@ -89,7 +95,7 @@ export function selectCurrent<T extends ReleaseBoundary>(
 
   const architecturesAreUnique = releases.every(
     ({ artifacts }) =>
-      new Set(artifacts.map(({ architecture }) => architecture)).size === artifacts.length
+      new Set(artifacts.map(({ architecture }) => architecture)).size === artifacts.length,
   );
 
   if (!architecturesAreUnique) {
@@ -105,7 +111,7 @@ export function selectCurrent<T extends ReleaseBoundary>(
   ) {
     throw new RefreshError(
       "integrity",
-      `${source}: recorded current release is no longer available`
+      `${source}: recorded current release is no longer available`,
     );
   }
 

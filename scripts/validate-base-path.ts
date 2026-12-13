@@ -12,7 +12,9 @@ function checkUrl(value: string, source: string) {
   } else if (value.startsWith("https://")) {
     const url = new URL(value);
 
-    if (url.origin !== site) return;
+    if (url.origin !== site) {
+      return;
+    }
 
     path = url.pathname;
   } else {
@@ -28,7 +30,9 @@ function checkUrl(value: string, source: string) {
 
 function checkJson(value: unknown, source: string) {
   if (typeof value === "string") {
-    if (value.startsWith("/")) checkUrl(value, source);
+    if (value.startsWith("/")) {
+      checkUrl(value, source);
+    }
   } else if (Array.isArray(value)) {
     value.forEach((child) => checkJson(child, source));
   } else if (value && typeof value === "object") {
@@ -44,7 +48,9 @@ for (const path of await readdir("dist", { recursive: true })) {
     continue;
   }
 
-  if (!path.endsWith(".html") && !path.endsWith(".css")) continue;
+  if (!path.endsWith(".html") && !path.endsWith(".css")) {
+    continue;
+  }
 
   const content = await readFile(source, "utf8");
   const patterns = path.endsWith(".html")
@@ -52,7 +58,9 @@ for (const path of await readdir("dist", { recursive: true })) {
     : [/url\(["']?([^"')]+)["']?\)/g];
 
   for (const pattern of patterns) {
-    for (const match of content.matchAll(pattern)) checkUrl(match[1] ?? match[0], source);
+    for (const match of content.matchAll(pattern)) {
+      checkUrl(match[1] ?? match[0], source);
+    }
   }
 }
 

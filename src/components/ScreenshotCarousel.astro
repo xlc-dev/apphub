@@ -1,9 +1,10 @@
 ---
-import Section from "@/components/ui/Section.astro";
+import { Image } from "astro:assets";
+
+import Icon from "@/components/Icon.astro";
 import Button from "@/components/ui/Button.astro";
 import CarouselDots from "@/components/ui/CarouselDots.astro";
-import Icon from "@/components/Icon.astro";
-import { Image } from "astro:assets";
+import Section from "@/components/ui/Section.astro";
 import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
@@ -28,7 +29,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
   aria-labelledby={`${id}-heading`}
   aria-roledescription={t("carousel.role")}
   data-carousel-root="screenshots"
-  data-carousel>
+  data-carousel
+>
   <Button
     icon
     slot="actions"
@@ -38,17 +40,20 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
     data-expand-label={t("screenshots.enlarge")}
     data-close-label={t("screenshots.close")}
     aria-expanded="false"
-    data-carousel-fullscreen>
+    data-carousel-fullscreen
+  >
     <Icon name="zoom" class="size-5" data-carousel-expand-icon />
     <Icon name="close" class="hidden size-5" data-carousel-close-icon />
   </Button>
   <div
     class="relative grid grid-cols-[minmax(0,1fr)] items-center sm:grid-cols-[2.75rem_minmax(0,1fr)_2.75rem] sm:gap-3"
-    data-carousel-frame>
+    data-carousel-frame
+  >
     <div
       class="col-start-1 row-start-1 flex aspect-video snap-x snap-mandatory items-center overflow-x-auto overscroll-x-contain scroll-smooth rounded-xl motion-reduce:scroll-auto sm:col-start-2"
       aria-live="polite"
-      data-carousel-track>
+      data-carousel-track
+    >
       {screenshots.map((screenshot, index) => (
         <figure
           class="m-0 flex h-full w-full shrink-0 snap-center flex-col items-center justify-center"
@@ -58,7 +63,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
             index: index + 1,
             count: screenshots.length,
           })}
-          data-carousel-slide>
+          data-carousel-slide
+        >
           <Image
             class="block max-h-full min-h-0 max-w-full rounded-xl object-contain"
             src={screenshot.url}
@@ -80,7 +86,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           hidden
           class="absolute top-1/2 left-2 z-10 size-11 -translate-y-1/2 rounded-full sm:static sm:col-start-1 sm:row-start-1 sm:translate-y-0"
           aria-label={t("screenshots.previous")}
-          data-carousel-previous>
+          data-carousel-previous
+        >
           <Icon name="chevron-left" class="size-5" />
         </Button>
         <Button
@@ -88,7 +95,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           hidden
           class="absolute top-1/2 right-2 z-10 size-11 -translate-y-1/2 rounded-full sm:static sm:col-start-3 sm:row-start-1 sm:translate-y-0"
           aria-label={t("screenshots.next")}
-          data-carousel-next>
+          data-carousel-next
+        >
           <Icon name="chevron-right" class="size-5" />
         </Button>
       </>
@@ -100,7 +108,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
       <CarouselDots
         groupLabel={t("screenshots.choose")}
         labels={screenshots.map((_, index) =>
-          t("screenshots.show", { index: index + 1, count: screenshots.length })
+          t("screenshots.show", { index: index + 1, count: screenshots.length }),
         )}
         name={`${id}-slide`}
       />
@@ -120,7 +128,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
       const track = carousel.querySelector<HTMLElement>("[data-carousel-track]");
       const slides = Array.from(carousel.querySelectorAll<HTMLElement>("[data-carousel-slide]"));
       const choices = Array.from(
-        carousel.querySelectorAll<HTMLInputElement>("[data-carousel-choice]")
+        carousel.querySelectorAll<HTMLInputElement>("[data-carousel-choice]"),
       );
       const previous = carousel.querySelector<HTMLButtonElement>("[data-carousel-previous]");
       const next = carousel.querySelector<HTMLButtonElement>("[data-carousel-next]");
@@ -177,7 +185,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
         fullscreen.setAttribute("aria-expanded", String(expanded));
         fullscreen.setAttribute(
           "aria-label",
-          expanded ? fullscreen.dataset.closeLabel! : fullscreen.dataset.expandLabel!
+          expanded ? fullscreen.dataset.closeLabel! : fullscreen.dataset.expandLabel!,
         );
       };
 
@@ -192,7 +200,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
 
         if (event.key === "Tab") {
           const controls = Array.from(
-            carousel.querySelectorAll<HTMLElement>('button, input[type="radio"]')
+            carousel.querySelectorAll<HTMLElement>('button, input[type="radio"]'),
           ).filter((control) => !control.hidden);
           const first = controls[0];
           const last = controls.at(-1);

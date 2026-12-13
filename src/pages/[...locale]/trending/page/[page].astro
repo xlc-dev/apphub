@@ -1,7 +1,8 @@
 ---
 import type { GetStaticPaths } from "astro";
-import RankingPage from "@/views/RankingPage.astro";
+
 import { localePaths, rankingPagePaths } from "@/lib/static-pages";
+import RankingPage from "@/views/RankingPage.astro";
 
 export const getStaticPaths = (async () =>
   localePaths(await rankingPagePaths("week"))) satisfies GetStaticPaths;

@@ -1,17 +1,18 @@
-import { lstat, readFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { lstat, readFile, readdir } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+
 import { maximumAppMediaBytes, validateImage } from "#catalog/media";
 import {
+  type App,
+  type AppManifest,
+  type ReleaseLock,
   appManifestSchema,
   appSchema,
   appstreamMetadataSchema,
   catalogProvenanceSchema,
   generatedMediaSchema,
   releaseLockSchema,
-  type App,
-  type AppManifest,
-  type ReleaseLock,
 } from "#catalog/schema";
 
 interface AppEntry {
@@ -79,7 +80,9 @@ export function validateCatalogIdentities(apps: CatalogIdentity[]) {
   const ids = new Set<string>();
 
   for (const app of apps) {
-    if (ids.has(app.id)) throw new Error(`Duplicate application id: ${app.id}`);
+    if (ids.has(app.id)) {
+      throw new Error(`Duplicate application id: ${app.id}`);
+    }
 
     ids.add(app.id);
   }
@@ -87,7 +90,7 @@ export function validateCatalogIdentities(apps: CatalogIdentity[]) {
 
 export async function readAppManifests(directory = appsDirectory) {
   const contents = (await readdir(directory, { withFileTypes: true })).sort((left, right) =>
-    left.name.localeCompare(right.name)
+    left.name.localeCompare(right.name),
   );
   const manifests = new Map<string, AppManifest>();
 
@@ -100,7 +103,7 @@ export async function readAppManifests(directory = appsDirectory) {
 
     const slug = match[1]!;
     const manifest = appManifestSchema.parse(
-      await readJson(new URL(entry.name, directory), manifestSizeLimit)
+      await readJson(new URL(entry.name, directory), manifestSizeLimit),
     );
 
     manifests.set(slug, manifest);
@@ -112,7 +115,7 @@ export async function readAppManifests(directory = appsDirectory) {
         manifest.appstream.type === "manual"
           ? manifest.appstream.metadata.id
           : manifest.appstream.id,
-    }))
+    })),
   );
 
   return manifests;
@@ -122,7 +125,7 @@ export async function readApps(
   directory = appsDirectory,
   generatedDirectory = generatedAppsDirectory,
   selectedSlugs?: ReadonlySet<string>,
-  options: { requireMediaFiles?: boolean } = {}
+  options: { requireMediaFiles?: boolean } = {},
 ) {
   const requireMediaFiles = options.requireMediaFiles ?? false;
   const manifests = await readAppManifests(directory);
@@ -133,7 +136,9 @@ export async function readApps(
   try {
     mediaEntries = await readdir(generatedMediaDirectory);
   } catch (error) {
-    if (requireMediaFiles || (error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if (requireMediaFiles || (error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
     mediaEntries = [];
   }
   const mediaNames = new Set(mediaEntries);
@@ -143,12 +148,16 @@ export async function readApps(
   const validatedScreenshots = new Set<string>();
 
   for (const name of mediaNames) {
-    if (!mediaFile.test(name)) throw new Error(`Unexpected generated media file: ${name}`);
+    if (!mediaFile.test(name)) {
+      throw new Error(`Unexpected generated media file: ${name}`);
+    }
   }
 
   async function readMedia(name: string) {
     if (!mediaNames.has(name)) {
-      if (!requireMediaFiles) return;
+      if (!requireMediaFiles) {
+        return;
+      }
       throw new Error(`Missing generated media file: ${name}`);
     }
 
@@ -161,7 +170,9 @@ export async function readApps(
       const expected = name.slice(0, -".webp".length);
       const actual = createHash("sha256").update(data).digest("hex");
 
-      if (actual !== expected) throw new Error(`${name}: content hash does not match filename`);
+      if (actual !== expected) {
+        throw new Error(`${name}: content hash does not match filename`);
+      }
 
       mediaContents.set(name, data);
     }
@@ -181,13 +192,13 @@ export async function readApps(
 
     const manifest = manifests.get(slug)!;
     const metadata = appstreamMetadataSchema.parse(
-      await readJson(new URL("appstream.json", generatedAppDirectory), manifestSizeLimit)
+      await readJson(new URL("appstream.json", generatedAppDirectory), manifestSizeLimit),
     );
     const media = generatedMediaSchema.parse(
-      await readJson(new URL("media.json", generatedAppDirectory), manifestSizeLimit)
+      await readJson(new URL("media.json", generatedAppDirectory), manifestSizeLimit),
     );
     const provenance = catalogProvenanceSchema.parse(
-      await readJson(new URL("provenance.json", generatedAppDirectory), manifestSizeLimit)
+      await readJson(new URL("provenance.json", generatedAppDirectory), manifestSizeLimit),
     );
 
     const expectedId =
@@ -199,7 +210,7 @@ export async function readApps(
 
     const { appstream: _appstream, ...maintained } = manifest;
     const screenshots = media.screenshots.map(
-      ({ validator: _validator, ...screenshot }) => screenshot
+      ({ validator: _validator, ...screenshot }) => screenshot,
     );
     const app = appSchema.parse({
       ...metadata,
@@ -212,7 +223,9 @@ export async function readApps(
     const appMedia = new Set([appIconFile, ...app.screenshots.map(({ file }) => file)]);
     let appMediaBytes = 0;
 
-    for (const file of appMedia) appMediaBytes += (await readMedia(file))?.length ?? 0;
+    for (const file of appMedia) {
+      appMediaBytes += (await readMedia(file))?.length ?? 0;
+    }
 
     if (appMediaBytes > maximumAppMediaBytes) {
       throw new Error(`${slug}: published media exceeds 1 MiB`);
@@ -220,21 +233,25 @@ export async function readApps(
 
     if (!validatedIcons.has(appIconFile)) {
       const data = await readMedia(appIconFile);
-      if (data) await validateImage(data, appIconFile, app.id, { icon: true });
+      if (data) {
+        await validateImage(data, appIconFile, app.id, { icon: true });
+      }
       validatedIcons.add(appIconFile);
     }
 
     for (const screenshot of app.screenshots) {
       if (!validatedScreenshots.has(screenshot.file)) {
         const data = await readMedia(screenshot.file);
-        if (data) await validateImage(data, screenshot.file, app.id);
+        if (data) {
+          await validateImage(data, screenshot.file, app.id);
+        }
         validatedScreenshots.add(screenshot.file);
       }
     }
 
     const { lock, exists } = await readOptionalLock(
       new URL("releases.json", generatedAppDirectory),
-      app.id
+      app.id,
     );
 
     if (lock.appId !== app.id) {
@@ -253,7 +270,9 @@ export async function readApps(
 
   if (!selectedSlugs) {
     for (const name of mediaNames) {
-      if (!referencedMedia.has(name)) throw new Error(`Unreferenced generated media file: ${name}`);
+      if (!referencedMedia.has(name)) {
+        throw new Error(`Unreferenced generated media file: ${name}`);
+      }
     }
   }
 

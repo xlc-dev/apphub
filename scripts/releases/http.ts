@@ -1,4 +1,5 @@
 import type { z } from "zod";
+
 import { conditionalHeaders, readResponse, responseValidator, safeFetch } from "#catalog/http";
 import type { HttpValidator } from "#catalog/refresh";
 
@@ -36,11 +37,13 @@ function responseError(url: string, response: Response) {
 export async function getJson(
   url: string,
   headers?: Record<string, string>,
-  options: JsonOptions = {}
+  options: JsonOptions = {},
 ) {
   const result = await getJsonConditional(url, headers, undefined, options);
 
-  if (result.notModified) throw new Error(`${url}: unexpected 304 response`);
+  if (result.notModified) {
+    throw new Error(`${url}: unexpected 304 response`);
+  }
 
   return result.value;
 }
@@ -49,7 +52,7 @@ export async function getJsonConditional(
   url: string,
   headers?: Record<string, string>,
   validator?: HttpValidator,
-  options: JsonOptions = {}
+  options: JsonOptions = {},
 ) {
   const { fetcher = fetch, sizeLimit = defaultJsonSizeLimit } = options;
 
@@ -59,11 +62,13 @@ export async function getJsonConditional(
       headers: { ...headers, ...conditionalHeaders(validator) },
       signal: AbortSignal.timeout(30_000),
     },
-    fetcher
+    fetcher,
   );
 
   if (response.status === 304) {
-    if (!validator) throw new Error(`${url}: returned 304 without a cached validator`);
+    if (!validator) {
+      throw new Error(`${url}: returned 304 without a cached validator`);
+    }
 
     return { notModified: true as const, validator };
   }
@@ -73,7 +78,7 @@ export async function getJsonConditional(
   }
 
   const value: unknown = JSON.parse(
-    (await readResponse(response, sizeLimit, url)).toString("utf8")
+    (await readResponse(response, sizeLimit, url)).toString("utf8"),
   );
 
   return {
@@ -86,7 +91,7 @@ export async function getJsonConditional(
 export async function collectPages<T>(
   fetchPage: (page: number) => Promise<T[]>,
   pageSize: number,
-  maxItems = 1_000
+  maxItems = 1_000,
 ) {
   const items: T[] = [];
 
@@ -109,13 +114,13 @@ export function getPages<T>(
   schema: z.ZodType<T[]>,
   pageUrl: (page: number) => string,
   pageSize: number,
-  options: PageOptions = {}
+  options: PageOptions = {},
 ) {
   const { headers, sizeLimit } = options;
   const jsonOptions: JsonOptions = sizeLimit === undefined ? {} : { sizeLimit };
 
   return collectPages(
     async (page) => schema.parse(await getJson(pageUrl(page), headers, jsonOptions)),
-    pageSize
+    pageSize,
   );
 }

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import {
   findDwarfsSectionHeaders,
   findSquashfsSuperblocks,
@@ -34,7 +35,7 @@ test("inspects a bounded type 2 AppImage without executing it", () => {
       elfClass: 64,
       elfMachine: 62,
       archive: { format: "squashfs", offset: 128, bytesUsed: 96, inodes: 1, blockSize: 4096 },
-    }
+    },
   );
 });
 
@@ -43,14 +44,14 @@ test("rejects malformed, wrong-architecture, and unbounded AppImages", () => {
   assert.throws(() => inspectAppImage(Buffer.alloc(64), [], [], 64, "x86_64"), /ELF header/);
   assert.throws(
     () => inspectAppImage(valid, findSquashfsSuperblocks(valid, 0), [], valid.length, "aarch64"),
-    /does not match/
+    /does not match/,
   );
 
   const bomb = appImage();
   bomb.writeUInt32LE(1_000_001, 132);
   assert.throws(
     () => inspectAppImage(bomb, findSquashfsSuperblocks(bomb, 0), [], bomb.length, "x86_64"),
-    /unbounded/
+    /unbounded/,
   );
 
   const falseMarker = appImage();
@@ -62,9 +63,9 @@ test("rejects malformed, wrong-architecture, and unbounded AppImages", () => {
         findSquashfsSuperblocks(falseMarker, 0),
         [],
         falseMarker.length,
-        "x86_64"
+        "x86_64",
       ),
-    /unbounded/
+    /unbounded/,
   );
 });
 
@@ -91,6 +92,6 @@ test("inspects every bounded DwarFS section", () => {
   data.writeUInt32LE(3, 304);
   assert.throws(
     () => inspectAppImage(data, [], findDwarfsSectionHeaders(data, 0), 512, "x86_64"),
-    /unbounded/
+    /unbounded/,
   );
 });

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { generateKeyPairSync } from "node:crypto";
 import { test } from "node:test";
+
 import {
   hashTarget,
   signTuf,
@@ -52,7 +53,7 @@ test("TUF role verification rejects expiration and freeze", () => {
   const { root, signed } = fixture("2026-01-01T00:00:00.000Z");
   assert.throws(
     () => verifyTufRole(root, "targets", signed, { now: new Date("2026-01-02") }),
-    /expired/
+    /expired/,
   );
 });
 
@@ -61,7 +62,7 @@ test("TUF role verification rejects an expired root", () => {
   root.expires = "2026-01-01T00:00:00.000Z";
   assert.throws(
     () => verifyTufRole(root, "targets", signed, { now: new Date("2026-01-02") }),
-    /root metadata is expired/
+    /root metadata is expired/,
   );
 });
 
@@ -113,15 +114,15 @@ test("root rotation requires the old and new root keys", () => {
 
   assert.equal(
     verifyRootUpdate(oldRoot, signTufWithKeys(newRoot, [oldPrivate, newPrivate])).version,
-    2
+    2,
   );
   assert.throws(() => verifyRootUpdate(oldRoot, signTuf(newRoot, newPrivate)), /threshold not met/);
   assert.throws(
     () =>
       verifyRootUpdate(
         oldRoot,
-        signTufWithKeys({ ...newRoot, version: 3 }, [oldPrivate, newPrivate])
+        signTufWithKeys({ ...newRoot, version: 3 }, [oldPrivate, newPrivate]),
       ),
-    /exactly one/
+    /exactly one/,
   );
 });

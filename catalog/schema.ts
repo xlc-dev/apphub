@@ -1,5 +1,6 @@
-import { z } from "zod";
 import parseSpdxExpression from "spdx-expression-parse";
+import { z } from "zod";
+
 import { mainCategories, registeredCategories } from "#catalog/category-registry";
 import { httpValidatorSchema, successfulRefreshStateSchema } from "#catalog/refresh";
 import { sandboxV1Schema } from "#catalog/sandbox-v1";
@@ -20,7 +21,7 @@ const assetPattern = z
   .min(1)
   .refine(
     (pattern) => !pattern.includes("/") && pattern.endsWith(".AppImage"),
-    "Must be a filename pattern ending in .AppImage"
+    "Must be a filename pattern ending in .AppImage",
   );
 
 const releaseTagPattern = z.string().min(1).max(200);
@@ -134,7 +135,7 @@ const screenshotSchema = z
     captionTranslations: z
       .record(
         z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/),
-        z.string().min(1).max(200)
+        z.string().min(1).max(200),
       )
       .optional(),
     source: httpsUrlSchema,
@@ -143,7 +144,7 @@ const screenshotSchema = z
 
 const captionTranslationsSchema = z.record(
   z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/),
-  z.string().min(1).max(200)
+  z.string().min(1).max(200),
 );
 
 const iconSchema = z
@@ -250,7 +251,7 @@ const generatedAppstreamFields = {
     .refine(
       (keywords) =>
         new Set(keywords.map((keyword) => keyword.toLowerCase())).size === keywords.length,
-      "Keywords must be unique"
+      "Keywords must be unique",
     )
     .optional(),
   categories: z
@@ -262,7 +263,7 @@ const generatedAppstreamFields = {
     })
     .refine(
       (categories) => categories.some((category) => mainCategories.has(category)),
-      "At least one main category is required"
+      "At least one main category is required",
     ),
   mimeTypes: z
     .array(mimeTypeSchema)
@@ -270,7 +271,7 @@ const generatedAppstreamFields = {
     .refine(
       (mimeTypes) =>
         new Set(mimeTypes.map((mimeType) => mimeType.toLowerCase())).size === mimeTypes.length,
-      "MIME types must be unique"
+      "MIME types must be unique",
     )
     .optional(),
   translations: z.record(localeTagSchema, appstreamTranslationSchema).optional(),
@@ -289,7 +290,7 @@ const upstreamMediaSchema = z
             captionTranslations: captionTranslationsSchema.optional(),
             source: httpsUrlSchema,
           })
-          .strict()
+          .strict(),
       )
       .min(1)
       .max(5),
@@ -374,7 +375,7 @@ export const appSchema = z
       .max(5)
       .refine(
         (screenshots) => new Set(screenshots.map(({ file }) => file)).size === screenshots.length,
-        "Screenshot files must be unique"
+        "Screenshot files must be unique",
       ),
     sandbox: sandboxV1Schema,
     assets: z
@@ -457,7 +458,7 @@ export const releaseSchema = z
     (release) =>
       new Set(release.artifacts.map((artifact) => artifact.architecture)).size ===
       release.artifacts.length,
-    "Release architectures must be unique"
+    "Release architectures must be unique",
   );
 
 export const releaseLockSchema = z
@@ -470,14 +471,14 @@ export const releaseLockSchema = z
     (lock) =>
       lock.releases.every(
         (release, index) =>
-          index === 0 || release.publishedAt <= lock.releases[index - 1]!.publishedAt
+          index === 0 || release.publishedAt <= lock.releases[index - 1]!.publishedAt,
       ),
-    "Releases must be ordered newest first"
+    "Releases must be ordered newest first",
   )
   .refine(
     (lock) =>
       new Set(lock.releases.map((release) => release.version)).size === lock.releases.length,
-    "Release versions must be unique"
+    "Release versions must be unique",
   );
 
 export type App = z.infer<typeof appSchema>;

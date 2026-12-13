@@ -1,7 +1,8 @@
 ---
 import type { GetStaticPaths } from "astro";
-import UpdatedPage from "@/views/UpdatedPage.astro";
+
 import { localePaths, updatedAppPagePaths } from "@/lib/static-pages";
+import UpdatedPage from "@/views/UpdatedPage.astro";
 
 export const getStaticPaths = (async () =>
   localePaths(await updatedAppPagePaths())) satisfies GetStaticPaths;

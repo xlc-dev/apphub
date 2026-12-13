@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { featuredApps } from "#lib/featured-apps";
 
 const week = new Date("2026-08-24T12:00:00Z");
@@ -19,7 +20,7 @@ describe("featured apps", () => {
 
     assert.deepEqual(
       featuredApps(apps, week),
-      featuredApps(apps, new Date("2026-08-30T23:59:59Z"))
+      featuredApps(apps, new Date("2026-08-30T23:59:59Z")),
     );
   });
 
