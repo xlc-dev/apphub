@@ -92,6 +92,26 @@ test("accepts public IPv4 addresses behind NAT64", async () => {
   );
 });
 
+test("ignores non-public answers when a host also resolves publicly", async () => {
+  const addresses = await assertPublicUrl(new URL("https://example.org/data"), async () => [
+    { address: "10.1.2.3" },
+    { address: "8.8.8.8" },
+    { address: "::1" },
+  ]);
+
+  assert.deepEqual(addresses, [{ address: "8.8.8.8", family: 4 }]);
+});
+
+test("lists the resolved addresses that are not public", async () => {
+  await assert.rejects(
+    assertPublicUrl(new URL("https://example.org/data"), async () => [
+      { address: "10.1.2.3" },
+      { address: "::1" },
+    ]),
+    /public addresses \(resolved 10\.1\.2\.3, ::1\)/,
+  );
+});
+
 test("pins connections to the validated DNS result", async () => {
   let rebound = false;
   const addresses = await assertPublicUrl(new URL("https://example.org/data"), async () => [
