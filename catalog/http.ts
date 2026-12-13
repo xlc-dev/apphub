@@ -11,6 +11,14 @@ type Fetcher = (input: string, init?: RequestInit) => Promise<Response>;
 type Resolver = (hostname: string) => Promise<Array<{ address: string }>>;
 
 const maxRedirects = 5;
+const platformHosts = new Set([
+  "api.github.com",
+  "codeload.github.com",
+  "github.com",
+  "objects.githubusercontent.com",
+  "raw.githubusercontent.com",
+  "release-assets.githubusercontent.com",
+]);
 const blockedAddresses = {
   ipv4: new BlockList(),
   ipv6: new BlockList(),
@@ -99,10 +107,13 @@ async function resolve(hostname: string) {
   return lookup(hostname, { all: true });
 }
 
-function publicAddresses(resolved: Array<{ address: string }>) {
+function publicAddresses(hostname: string, resolved: Array<{ address: string }>) {
   return resolved
     .map(({ address }) => ({ address, family: isIP(address) }))
-    .filter(({ address, family }) => family !== 0 && !isPrivateAddress(address));
+    .filter(
+      ({ address, family }) =>
+        family !== 0 && (platformHosts.has(hostname) || !isPrivateAddress(address)),
+    );
 }
 
 export async function assertPublicUrl(url: URL, resolver: Resolver = resolve) {
@@ -112,7 +123,7 @@ export async function assertPublicUrl(url: URL, resolver: Resolver = resolve) {
 
   const hostname = url.hostname.replace(/^\[|\]$/g, "");
   const resolved = isIP(hostname) ? [{ address: hostname }] : await resolver(hostname);
-  const addresses = publicAddresses(resolved) as LookupAddress[];
+  const addresses = publicAddresses(hostname, resolved) as LookupAddress[];
 
   if (!addresses.length) {
     const listed = resolved.map(({ address }) => address).join(", ") || "nothing";
