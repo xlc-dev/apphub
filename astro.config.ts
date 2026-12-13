@@ -28,6 +28,12 @@ export default defineConfig({
         "img-src 'self' https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com",
         "object-src 'none'",
       ],
+      scriptDirective: {
+        hashes: [
+          "sha256-UiQ2QbAWVhGrITPPz3nr37pLONmU9b8FUheXIA6iSAk=",
+          "sha256-OH7waKCcMGj0YWw3IeEPxchl4dpBtQMqmQ7LogemPEQ=",
+        ],
+      },
     },
   },
   vite: {

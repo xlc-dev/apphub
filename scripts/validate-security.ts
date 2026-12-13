@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 
 const pages = (await readdir("dist", { recursive: true })).filter((path) => path.endsWith(".html"));
@@ -37,6 +38,28 @@ for (const path of pages) {
 
   if (policy.includes("'unsafe-inline'") || policy.includes("'unsafe-eval'")) {
     throw new Error(`${path}: CSP permits unsafe script or style execution`);
+  }
+
+  for (const [, attributes = "", body = ""] of html.matchAll(
+    /<script([^>]*)>([\s\S]*?)<\/script>/g,
+  )) {
+    if (/(?:^|\s)src=/.test(attributes)) {
+      continue;
+    }
+
+    const type = /\stype="([^"]+)"/.exec(attributes)?.[1];
+
+    if (type === "application/json" || type === "application/ld+json") {
+      continue;
+    }
+
+    const hash = `sha256-${createHash("sha256").update(body).digest("base64")}`;
+
+    if (!policy.includes(hash)) {
+      throw new Error(
+        `${path}: inline script is not allowed by CSP: ${hash}; add it to security.csp.scriptDirective.hashes`,
+      );
+    }
   }
 
   if (/<[A-Za-z][^>]*\sstyle=/.test(html)) {
