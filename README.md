@@ -19,7 +19,7 @@ download information together without rehosting the apps.
 
 ## Features
 
-- Browse and filter AppImages by category, architecture, license, interface, and host access.
+- Browse and filter AppImages by category, architecture, license, interface, and display server.
 - Discover new apps, recent releases, and download trends.
 - Check the publisher, required permissions, file size, and SHA-256 before installing.
 - Download the right architecture directly from its release source.

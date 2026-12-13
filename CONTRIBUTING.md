@@ -36,7 +36,7 @@ pnpm install
 The repository is split by purpose:
 
 - `apps/` contains the reviewed application manifests. Each app has one `apps/<slug>.json` file.
-- `src/pages/` defines website routes and API endpoints.
+- `src/pages/` defines website routes and the router that generates API endpoints.
 - `src/components/` contains reusable interface components.
 - `src/views/` contains pages shared by multiple routes or languages.
 - `src/lib/` contains shared website logic, translations, and catalog queries.

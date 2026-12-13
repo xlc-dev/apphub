@@ -57,8 +57,8 @@ API and hosted-media URLs are paths on the AppHub origin. Resolve them against t
 response. Upstream source and download URLs are absolute. `webUrl` points to the AppHub page, but a
 client can build its own routes from `id` or `slug`.
 
-`/api/v1/schema.json` uses JSON Schema Draft 2020-12. It describes every API v1 response except the
-schema file itself.
+`/api/v1/schema.json` uses JSON Schema Draft 2020-12. It describes every data response except the
+schema file and the TUF metadata files, which follow their own signed formats.
 
 ## Snapshots and freshness
 
