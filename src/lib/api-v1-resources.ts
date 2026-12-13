@@ -1,27 +1,26 @@
-import { latestDownloadDate } from "#catalog/downloads";
 import { developerUrl } from "#catalog/developer";
-import { isStale, staleAfterDays, type RefreshState } from "#catalog/refresh";
+import { latestDownloadDate } from "#catalog/downloads";
+import { type RefreshState, isStale, staleAfterDays } from "#catalog/refresh";
+import {
+  type ApiAppSummary,
+  type ApiArchitecture,
+  type ApiArchitectureDetails,
+  type ApiCategory,
+  type ApiCategoryDetails,
+  apiAppResourceSchema,
+} from "#lib/api-v1-schema";
 import { getCatalogApps, getCatalogSnapshotTime, getDownloadHistory } from "#lib/catalog-loader";
+import type { CatalogAppResource, CatalogAppSummary } from "#lib/catalog-model";
 import {
   getArchitecture,
   getArchitectures,
   getCategories,
   getCategory,
 } from "#lib/catalog-queries";
-import type { CatalogAppResource, CatalogAppSummary } from "#lib/catalog-model";
 import { facetResourcePath } from "#lib/facets";
 import { sitePath } from "#lib/paths";
-import {
-  apiAppResourceSchema,
-  type ApiArchitecture,
-  type ApiArchitectureDetails,
-  type ApiAppResource,
-  type ApiAppSummary,
-  type ApiCategory,
-  type ApiCategoryDetails,
-} from "#lib/api-v1-schema";
 
-let resourcesPromise: Promise<ApiAppResource[]> | undefined;
+const apiBasePath = "/api/v1";
 
 function apiAppResource(app: CatalogAppResource) {
   return apiAppResourceSchema.parse({
@@ -65,17 +64,15 @@ function apiAppResource(app: CatalogAppResource) {
           })),
         }
       : null,
-    url: sitePath(`/api/v1/apps/${app.id}.json`),
+    url: sitePath(`${apiBasePath}/apps/${app.id}.json`),
     webUrl: sitePath(`/apps/${app.slug}/`),
   });
 }
 
-async function loadApiApps() {
-  return (await getCatalogApps()).map(apiAppResource);
-}
+export async function getApiApp(id: string) {
+  const app = (await getCatalogApps()).find((entry) => entry.id === id);
 
-export function getApiApps() {
-  return (resourcesPromise ??= loadApiApps());
+  return app ? apiAppResource(app) : undefined;
 }
 
 export function apiAppSummary(app: CatalogAppSummary) {
@@ -92,7 +89,7 @@ export function apiAppSummary(app: CatalogAppSummary) {
     origin: app.origin,
     statistics: app.statistics,
     latestRelease: app.latestRelease,
-    url: sitePath(`/api/v1/apps/${app.id}.json`),
+    url: sitePath(`${apiBasePath}/apps/${app.id}.json`),
     webUrl: sitePath(`/apps/${app.slug}/`),
   } satisfies ApiAppSummary;
 }
@@ -105,23 +102,25 @@ export async function getApiCategories() {
         name: category.name,
         slug: category.slug,
         count: category.count,
-        url: sitePath(facetResourcePath("category", category.id)),
+        url: sitePath(facetResourcePath("category", category.id, apiBasePath)),
         webUrl: sitePath(`/categories/${category.slug}/`),
-      }) satisfies ApiCategory
+      }) satisfies ApiCategory,
   );
 }
 
 export async function getApiCategory(id: string) {
   const category = await getCategory(id);
 
-  if (!category) return undefined;
+  if (!category) {
+    return undefined;
+  }
 
   return {
     id: category.id,
     name: category.name,
     slug: category.slug,
     count: category.count,
-    url: sitePath(facetResourcePath("category", category.id)),
+    url: sitePath(facetResourcePath("category", category.id, apiBasePath)),
     webUrl: sitePath(`/categories/${category.slug}/`),
     apps: category.apps.map(apiAppSummary),
   } satisfies ApiCategoryDetails;
@@ -133,20 +132,22 @@ export async function getApiArchitectures() {
       ({
         id: architecture.id,
         count: architecture.count,
-        url: sitePath(facetResourcePath("architecture", architecture.id)),
-      }) satisfies ApiArchitecture
+        url: sitePath(facetResourcePath("architecture", architecture.id, apiBasePath)),
+      }) satisfies ApiArchitecture,
   );
 }
 
 export async function getApiArchitecture(id: string) {
   const architecture = await getArchitecture(id);
 
-  if (!architecture) return undefined;
+  if (!architecture) {
+    return undefined;
+  }
 
   return {
     id: architecture.id,
     count: architecture.count,
-    url: sitePath(facetResourcePath("architecture", architecture.id)),
+    url: sitePath(facetResourcePath("architecture", architecture.id, apiBasePath)),
     apps: architecture.apps.map(apiAppSummary),
   } satisfies ApiArchitectureDetails;
 }
@@ -170,17 +171,31 @@ export async function getApiMetadata() {
   let staleResources = 0;
 
   const addRefresh = (state: RefreshState | undefined, days: number) => {
-    if (!state) return;
+    if (!state) {
+      return;
+    }
 
-    if (isStale(state, days, getCatalogSnapshotTime())) staleResources++;
+    if (isStale(state, days, getCatalogSnapshotTime())) {
+      staleResources++;
+    }
 
     const category = state.incident?.category;
 
-    if (category === "network") incidents.network++;
-    if (category === "rate-limit") incidents.rateLimit++;
-    if (category === "not-found") incidents.notFound++;
-    if (category === "invalid-data") incidents.invalidData++;
-    if (category === "integrity") incidents.integrity++;
+    if (category === "network") {
+      incidents.network++;
+    }
+    if (category === "rate-limit") {
+      incidents.rateLimit++;
+    }
+    if (category === "not-found") {
+      incidents.notFound++;
+    }
+    if (category === "invalid-data") {
+      incidents.invalidData++;
+    }
+    if (category === "integrity") {
+      incidents.integrity++;
+    }
   };
 
   for (const app of apps) {

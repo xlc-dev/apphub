@@ -1,13 +1,14 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
-import { sandboxV1Schema } from "#catalog/sandbox-v1";
+
+import { namedFilesystemLocations, sandboxV1Schema } from "#catalog/sandbox-v1";
 import {
   apiAppDetailSchema,
   apiAppSummarySchema,
-  apiV1JsonSchema,
   apiMetadataV1Schema,
   apiPaginationSchema,
   apiSummaryPageSchema,
+  apiV1JsonSchema,
 } from "#lib/api-v1-schema";
 
 describe("API v1 contract", () => {
@@ -144,7 +145,7 @@ describe("API v1 contract", () => {
 
     assert.equal(apiAppDetailSchema.shape.app.shape.sandbox, sandboxV1Schema);
     assert.deepEqual(sandbox.display.options, ["none", "wayland", "x11", "wayland-or-x11"]);
-    assert.deepEqual(filesystem.location.options, [
+    assert.deepEqual(namedFilesystemLocations, [
       "home",
       "desktop",
       "documents",
@@ -169,7 +170,7 @@ describe("API v1 contract", () => {
     ]);
     assert.deepEqual(
       busOptions.map((option) => option.shape.access.value),
-      ["none", "filtered", "full"]
+      ["none", "filtered", "full"],
     );
     assert.deepEqual(busOptions[1].shape.rules.element.shape.access.options, [
       "see",
