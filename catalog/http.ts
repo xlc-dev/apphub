@@ -99,6 +99,12 @@ async function resolve(hostname: string) {
   return lookup(hostname, { all: true });
 }
 
+function publicAddresses(resolved: Array<{ address: string }>) {
+  return resolved
+    .map(({ address }) => ({ address, family: isIP(address) }))
+    .filter(({ address, family }) => family !== 0 && !isPrivateAddress(address));
+}
+
 export async function assertPublicUrl(url: URL, resolver: Resolver = resolve) {
   if (url.protocol !== "https:" || url.username || url.password || url.port) {
     throw new Error(`${url}: remote URLs must use HTTPS without credentials or a custom port`);
@@ -106,16 +112,15 @@ export async function assertPublicUrl(url: URL, resolver: Resolver = resolve) {
 
   const hostname = url.hostname.replace(/^\[|\]$/g, "");
   const resolved = isIP(hostname) ? [{ address: hostname }] : await resolver(hostname);
-  const addresses = resolved.map(({ address }) => ({ address, family: isIP(address) }));
+  const addresses = publicAddresses(resolved) as LookupAddress[];
 
-  if (
-    !addresses.length ||
-    addresses.some(({ address, family }) => family === 0 || isPrivateAddress(address))
-  ) {
-    throw new Error(`${url}: remote URL does not resolve exclusively to public addresses`);
+  if (!addresses.length) {
+    const listed = resolved.map(({ address }) => address).join(", ") || "nothing";
+
+    throw new Error(`${url}: remote URL does not resolve to public addresses (resolved ${listed})`);
   }
 
-  return addresses as LookupAddress[];
+  return addresses;
 }
 
 export function pinnedLookup(addresses: LookupAddress[]): LookupFunction {

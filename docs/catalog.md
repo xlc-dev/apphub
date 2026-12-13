@@ -248,7 +248,8 @@ A release feed exposes a `releases` array:
 calculates its own SHA-256 when it first observes an artifact, and a published SHA-256 must match.
 Signatures are retained as upstream evidence but are not verified by AppHub.
 
-Remote sources must use HTTPS and public addresses. Redirects and downloads are checked and limited.
+Remote sources must use HTTPS. Each download is pinned to the public addresses its host resolves
+to, and a non-public address is never contacted. Redirects and downloads are checked and limited.
 A release can have at most ten files. Each file is limited to 2 GiB and a release to 4 GiB.
 
 ## Sandbox policy
