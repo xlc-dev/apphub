@@ -1,0 +1,66 @@
+{
+  "appstream": {
+    "type": "url",
+    "id": "com.github.KiwiWeather",
+    "url": "https://raw.githubusercontent.com/kem-a/kiwi-weather/refs/heads/main/data/com.github.KiwiWeather.metainfo.xml"
+  },
+  "addedAt": "2026-12-13",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/kem-a/kiwi-weather"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "kem-a/kiwi-weather"
+  },
+  "sandbox": {
+    "network": "full",
+    "audio": "none",
+    "display": "wayland-or-x11",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.github.KiwiWeather",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.KiwiWeather",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.github.KiwiWeather",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.GeoClue2",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
