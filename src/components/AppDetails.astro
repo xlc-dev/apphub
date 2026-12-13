@@ -1,10 +1,10 @@
 ---
-import type { CatalogApp } from "@/lib/catalog-model";
 import CategoryLinks from "@/components/CategoryLinks.astro";
-import Link from "@/components/ui/Link.astro";
 import Icon from "@/components/Icon.astro";
 import Definition from "@/components/ui/Definition.astro";
 import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
+import Link from "@/components/ui/Link.astro";
+import type { CatalogApp } from "@/lib/catalog-model";
 import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
@@ -49,8 +49,12 @@ const appImages = app.releases[0]?.artifacts ?? [];
 const architectures = appImages.map(({ architecture }) => architecture);
 
 function supportedBy(label: string, supported: string[]) {
-  if (supported.length === 0) return undefined;
-  if (supported.length === architectures.length) return label;
+  if (supported.length === 0) {
+    return undefined;
+  }
+  if (supported.length === architectures.length) {
+    return label;
+  }
 
   return `${label} — ${supported.join(", ")}`;
 }
@@ -65,25 +69,28 @@ const formats = [1, 2].flatMap((type) => {
 });
 const fuse = supportedBy(
   "FUSE",
-  appImages.filter(({ capabilities }) => capabilities?.fuse).map(({ architecture }) => architecture)
+  appImages
+    .filter(({ capabilities }) => capabilities?.fuse)
+    .map(({ architecture }) => architecture),
 );
 const zsync = supportedBy(
   "zsync",
   appImages
     .filter(({ capabilities }) => capabilities?.zsync)
-    .map(({ architecture }) => architecture)
+    .map(({ architecture }) => architecture),
 );
 const anylinux = supportedBy(
   "AnyLinux",
   appImages
     .filter(({ capabilities }) => capabilities?.anylinux)
-    .map(({ architecture }) => architecture)
+    .map(({ architecture }) => architecture),
 );
 ---
 
 <aside
   class="card-surface min-w-0 self-start overflow-hidden rounded-xl shadow-sm"
-  aria-labelledby="details-heading">
+  aria-labelledby="details-heading"
+>
   <div class="border-b border-[var(--border)] bg-[var(--card-raised)] px-5 py-4">
     <h2 class="m-0 text-xl font-bold" id="details-heading">
       {t("app.details")}
@@ -103,7 +110,8 @@ const anylinux = supportedBy(
         {stars !== undefined && (
           <span
             class="mt-2 flex items-center gap-1.5 text-sm text-[var(--muted)]"
-            aria-label={t("stars.repository", { count: stars.toLocaleString(locale) })}>
+            aria-label={t("stars.repository", { count: stars.toLocaleString(locale) })}
+          >
             <Icon name="star" class="size-4" />
             {stars.toLocaleString(locale)}
           </span>
@@ -120,7 +128,8 @@ const anylinux = supportedBy(
     <DisclosureSummary
       inset
       class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
-      iconClass="text-[var(--muted)]">
+      iconClass="text-[var(--muted)]"
+    >
       {t("app.appImage")}
     </DisclosureSummary>
     <dl class="m-0 divide-y divide-[var(--border)] border-t border-[var(--border)]">
@@ -134,7 +143,8 @@ const anylinux = supportedBy(
     <DisclosureSummary
       inset
       class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
-      iconClass="text-[var(--muted)]">
+      iconClass="text-[var(--muted)]"
+    >
       {t("app.sourceInformation")}
     </DisclosureSummary>
     <dl class="m-0 divide-y divide-[var(--border)] border-t border-[var(--border)]">
@@ -167,7 +177,8 @@ const anylinux = supportedBy(
       <DisclosureSummary
         inset
         class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
-        iconClass="text-[var(--muted)]">
+        iconClass="text-[var(--muted)]"
+      >
         {t("app.resources")}
       </DisclosureSummary>
       <ul class="m-0 list-none divide-y divide-[var(--border)] border-t border-[var(--border)] p-0">
@@ -176,7 +187,8 @@ const anylinux = supportedBy(
             <Link
               unstyled
               class="focus-ring-inset flex min-h-11 items-center justify-between gap-3 px-5 text-sm hover:bg-[var(--card-raised)]"
-              href={url}>
+              href={url}
+            >
               {linkLabels[type as keyof typeof linkLabels]}
               <Icon name="external" class="size-4 text-[var(--muted)]" />
             </Link>

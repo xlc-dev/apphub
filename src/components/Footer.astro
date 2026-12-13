@@ -1,8 +1,9 @@
 ---
+import { Image } from "astro:assets";
+
 import Link from "@/components/ui/Link.astro";
 import { getLocale, translate } from "@/lib/i18n";
 import { sitePath } from "@/lib/paths";
-import { Image } from "astro:assets";
 
 const logo = sitePath("/logo.svg");
 const locale = getLocale(Astro.currentLocale);

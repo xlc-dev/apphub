@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { describe, test } from "node:test";
+
 import {
-  catalogSearchValue,
+  type SearchIndexEntry,
   appInterface,
+  catalogSearchValue,
   directFilesystemAccess,
   displayBackends,
   hostAccess,
@@ -12,7 +14,6 @@ import {
   matchesSearch,
   searchCardSelectors,
   searchPage,
-  type SearchIndexEntry,
 } from "#lib/search";
 
 test("category search loads its category shard", async () => {
@@ -122,7 +123,7 @@ describe("catalog search", () => {
     assert.equal(directFilesystemAccess([{ access: "read-only" }]), "read-only");
     assert.equal(
       directFilesystemAccess([{ access: "read-only" }, { access: "read-write" }]),
-      "read-write"
+      "read-write",
     );
   });
 
@@ -141,7 +142,7 @@ describe("catalog search", () => {
         sessionBus: { access: "none", rules: [] },
         systemBus: { access: "none", rules: [] },
       }),
-      ["none"]
+      ["none"],
     );
     assert.deepEqual(
       hostAccess({
@@ -152,7 +153,7 @@ describe("catalog search", () => {
         },
         systemBus: { access: "full", rules: [] },
       }),
-      ["ipc", "session-bus", "system-bus"]
+      ["ipc", "session-bus", "system-bus"],
     );
   });
 
@@ -183,13 +184,13 @@ describe("catalog search", () => {
         host: ["ipc"],
         device: ["usb", "gpu"],
       }),
-      true
+      true,
     );
     assert.equal(matchesCatalogFilters(candidate, { ...filters, network: ["full"] }), false);
     assert.equal(matchesCatalogFilters(candidate, { ...filters, host: ["system-bus"] }), false);
     assert.equal(
       matchesCatalogFilters({ ...candidate, devices: ["none"] }, { ...filters, device: ["none"] }),
-      true
+      true,
     );
   });
 

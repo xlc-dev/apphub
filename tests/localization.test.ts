@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { localizeApp, normalizeLocale } from "#catalog/localization";
 import { localePath, stripLocale, translate, translatedLabel } from "#lib/i18n";
 import { localeDefinitions, locales } from "#lib/locales";

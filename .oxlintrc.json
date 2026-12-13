@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "env": {
+    "node": true,
+    "es2024": true
+  },
+  "ignorePatterns": [".astro/**", ".generated/**", "dist/**"],
+  "options": {
+    "typeAware": true
+  },
+  "categories": {
+    "correctness": "error"
+  },
+  "rules": {
+    "array-callback-return": "error",
+    "curly": ["error", "all"],
+    "eqeqeq": ["error", "always", { "null": "ignore" }],
+    "no-confusing-void-expression": ["error", { "ignoreArrowShorthand": true }],
+    "no-else-return": ["error", { "allowElseIf": false }],
+    "no-implicit-coercion": "error",
+    "no-import-type-side-effects": "error",
+    "no-lone-blocks": "error",
+    "no-param-reassign": "error",
+    "no-unneeded-ternary": "error",
+    "no-useless-concat": "error",
+    "no-useless-return": "error",
+    "object-shorthand": ["error", "always"],
+    "prefer-arrow-callback": "error",
+    "prefer-const": ["error", { "destructuring": "all" }],
+    "prefer-object-spread": "error",
+    "prefer-template": "error",
+    "sort-imports": ["error", { "ignoreDeclarationSort": true }],
+    "typescript/array-type": ["error", { "default": "array-simple" }],
+    "typescript/consistent-type-exports": "error",
+    "typescript/consistent-type-imports": ["error", { "fixStyle": "inline-type-imports" }],
+    "typescript/no-explicit-any": "error",
+    "yoda": "error"
+  },
+  "overrides": [
+    {
+      "files": ["tests/**"],
+      "rules": {
+        "typescript/no-floating-promises": "off"
+      }
+    }
+  ]
+}

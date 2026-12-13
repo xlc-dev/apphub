@@ -1,13 +1,16 @@
 ---
 import type { GetStaticPaths } from "astro";
-import BaseLayout from "@/layouts/BaseLayout.astro";
+
+import { localizeApp } from "#catalog/localization";
 import AppCard from "@/components/AppCard.astro";
 import FeaturedCarousel from "@/components/FeaturedCarousel.astro";
+import ButtonLink from "@/components/ui/ButtonLink.astro";
 import EmptyState from "@/components/ui/EmptyState.astro";
 import Link from "@/components/ui/Link.astro";
-import ButtonLink from "@/components/ui/ButtonLink.astro";
 import Page from "@/components/ui/Page.astro";
 import Section from "@/components/ui/Section.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { getCatalogApps, getCatalogSnapshotTime } from "@/lib/catalog-loader";
 import {
   getArchitectures,
   getCategories,
@@ -15,12 +18,10 @@ import {
   getUpdatedApps,
   localizeAppSummaries,
 } from "@/lib/catalog-queries";
-import { getCatalogApps, getCatalogSnapshotTime } from "@/lib/catalog-loader";
-import { formatVersion } from "@/lib/format";
-import { featuredApps } from "@/lib/featured-apps";
 import { localizeCategories } from "@/lib/categories";
+import { featuredApps } from "@/lib/featured-apps";
+import { formatVersion } from "@/lib/format";
 import { getLocale, translate } from "@/lib/i18n";
-import { localizeApp } from "#catalog/localization";
 import { localePaths } from "@/lib/static-pages";
 
 export const getStaticPaths = (() => localePaths()) satisfies GetStaticPaths;
@@ -29,13 +30,13 @@ const locale = getLocale(Astro.currentLocale);
 const catalog = (await getCatalogApps()).map((app) => localizeApp(app, locale));
 const recentlyUpdated = (await localizeAppSummaries((await getUpdatedApps()).apps, locale)).slice(
   0,
-  3
+  3,
 );
 const ranking = await getRanking("week");
 const localizedTrending = ranking.entries
   ? await localizeAppSummaries(
       ranking.entries.map(({ app }) => app),
-      locale
+      locale,
     )
   : [];
 const trending =
@@ -117,7 +118,8 @@ const releaseDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium" });
         apps: catalog.length,
         categories: categories.length,
         architectures: architectures.length,
-      })}>
+      })}
+    >
       <Link slot="actions" href="/apps/" aria-label={t("home.moreCategories")}>
         {t("home.more")}
       </Link>
@@ -128,7 +130,8 @@ const releaseDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium" });
               <Link
                 chip
                 class="inline-flex min-h-11 items-center gap-2 px-4 py-2 text-sm"
-                href={`/categories/${slug}/`}>
+                href={`/categories/${slug}/`}
+              >
                 <span>{name}</span>
                 <span class="font-normal opacity-70">{count}</span>
               </Link>

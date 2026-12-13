@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import { readApps } from "#catalog/storage";
 import { createTrustedCatalog } from "#catalog/tuf/catalog";
 
@@ -66,7 +67,7 @@ test(
     delete uninspected.lock.releases[0]!.artifacts[0]!.inspection;
     assert.equal(result(uninspected).status, "current");
     assert.equal(result(uninspected).release?.artifacts[0]?.installable, false);
-  }
+  },
 );
 
 test(
@@ -89,5 +90,5 @@ test(
     trusted = result(entry, new Set([revoked]));
     assert.equal(trusted.status, "revoked");
     assert.ok(trusted.release?.artifacts.every(({ installable }) => !installable));
-  }
+  },
 );

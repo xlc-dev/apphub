@@ -1,6 +1,7 @@
 import { generateKeyPairSync } from "node:crypto";
 import { mkdir, writeFile } from "node:fs/promises";
 import { isAbsolute, relative, resolve } from "node:path";
+
 import {
   signTuf,
   tufKeyFromPrivate,
@@ -34,7 +35,7 @@ const publicKeys = Object.fromEntries(
   names.map((name) => {
     const key = tufKeyFromPrivate(keys[name]);
     return [key.keyid, key.value];
-  })
+  }),
 );
 const role = (name: (typeof names)[number]) => {
   const key = tufKeyFromPrivate(keys[name]);
@@ -70,9 +71,5 @@ await mkdir(new URL("../../trust/", import.meta.url), { recursive: true });
 await writeJsonAtomic(new URL("../../trust/root.json", import.meta.url), signTuf(root, keys.root));
 await writeJsonAtomic(
   new URL("../../trust/revocations.json", import.meta.url),
-  signTuf(revocations, keys.revocations)
+  signTuf(revocations, keys.revocations),
 );
-await writeJsonAtomic(new URL("../../revocations.json", import.meta.url), {
-  version: 1,
-  revoked: [],
-});

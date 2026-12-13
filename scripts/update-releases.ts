@@ -1,19 +1,19 @@
 import { hashDownload, needsArtifactInspection } from "#catalog/artifacts";
-import { readApps } from "#catalog/storage";
+import { printRefreshNetworkSummary } from "#catalog/network";
 import { mergeReleaseSource, reconcileRelease } from "#catalog/provenance";
 import {
+  RefreshError,
   classifyRefreshError,
   isRefreshDue,
   refreshEveryHours,
   refreshFailed,
   refreshSucceeded,
   retryRefresh,
-  RefreshError,
 } from "#catalog/refresh";
-import { printRefreshNetworkSummary } from "#catalog/network";
 import type { Artifact, ReleaseLock } from "#catalog/schema";
-import { writeJsonAtomic } from "#scripts/files";
+import { readApps } from "#catalog/storage";
 import { forEachConcurrent } from "#scripts/concurrency";
+import { writeJsonAtomic } from "#scripts/files";
 import { fetchSourceReleases } from "#scripts/releases/index";
 import type { SourceRelease, SourceResult } from "#scripts/releases/model";
 import { writeCatalogSnapshot } from "#scripts/write-snapshot";
@@ -23,7 +23,7 @@ const maximumReleaseSize = 4 * 1024 * 1024 * 1024;
 
 export function canReuseObservation(
   recorded: Artifact | undefined,
-  observed: SourceRelease["artifacts"][number]
+  observed: SourceRelease["artifacts"][number],
 ): recorded is Artifact & {
   capabilities: NonNullable<Artifact["capabilities"]>;
   inspection: NonNullable<Artifact["inspection"]>;
@@ -38,20 +38,20 @@ export function canReuseObservation(
     recorded?.capabilities &&
     recorded.inspection &&
     (observed.size === undefined || recorded.size === observed.size) &&
-    (sameAsset || sameChecksum)
+    (sameAsset || sameChecksum),
   );
 }
 
 async function recordRelease(
   release: SourceRelease,
-  recorded?: ReleaseLock["releases"][number]
+  recorded?: ReleaseLock["releases"][number],
 ): Promise<ReleaseLock["releases"][number]> {
   const artifacts: Artifact[] = [];
   let releaseSize = 0;
 
   for (const artifact of release.artifacts) {
     const existing = recorded?.artifacts.find(
-      ({ architecture }) => architecture === artifact.architecture
+      ({ architecture }) => architecture === artifact.architecture,
     );
     const remaining = maximumReleaseSize - releaseSize;
     const limit = Math.min(maximumArtifactSize, remaining);
@@ -72,7 +72,7 @@ async function recordRelease(
     if (artifact.publishedSha256 && artifact.publishedSha256.value !== observed.sha256) {
       throw new RefreshError(
         "integrity",
-        `${artifact.name}: upstream checksum does not match downloaded bytes`
+        `${artifact.name}: upstream checksum does not match downloaded bytes`,
       );
     }
 
@@ -149,7 +149,7 @@ async function updateEntry(entry: Awaited<ReturnType<typeof readApps>>[number]) 
 export async function generateReleases(
   generatedDirectory?: URL,
   requestedSlugs = process.argv.slice(2),
-  { failSoft = false, forceRefresh = false }: { failSoft?: boolean; forceRefresh?: boolean } = {}
+  { failSoft = false, forceRefresh = false }: { failSoft?: boolean; forceRefresh?: boolean } = {},
 ) {
   const slugs = new Set(requestedSlugs);
   const entries = await readApps(undefined, generatedDirectory, slugs.size ? slugs : undefined);
@@ -176,7 +176,9 @@ export async function generateReleases(
     try {
       await updateEntry(entry);
     } catch (error) {
-      if (!failSoft) throw error;
+      if (!failSoft) {
+        throw error;
+      }
 
       const provenance = {
         ...entry.app.provenance,
@@ -185,7 +187,7 @@ export async function generateReleases(
           releases: refreshFailed(
             entry.app.provenance.refresh.releases,
             new Date().toISOString(),
-            classifyRefreshError(error)
+            classifyRefreshError(error),
           ),
         },
       };

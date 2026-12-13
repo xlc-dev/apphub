@@ -1,6 +1,7 @@
 ---
-import Link from "@/components/ui/Link.astro";
 import type { HTMLAttributes } from "astro/types";
+
+import Link from "@/components/ui/Link.astro";
 
 type Props = HTMLAttributes<"a">;
 const { class: className, ...attributes } = Astro.props;
@@ -12,6 +13,7 @@ const { class: className, ...attributes } = Astro.props;
   class:list={[
     "focus-ring card-surface rounded-xl shadow-sm transition-[background-color,box-shadow] hover:bg-[var(--card-raised)] hover:shadow-md motion-reduce:transition-none",
     className,
-  ]}>
+  ]}
+>
   <slot />
 </Link>

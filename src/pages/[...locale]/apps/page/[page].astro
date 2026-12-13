@@ -1,9 +1,10 @@
 ---
 import type { GetStaticPaths } from "astro";
-import CatalogPage from "@/views/CatalogPage.astro";
+
 import { getAppSummaries } from "@/lib/catalog-queries";
 import { catalogPageSize } from "@/lib/pagination";
 import { localePaths } from "@/lib/static-pages";
+import CatalogPage from "@/views/CatalogPage.astro";
 
 export const getStaticPaths = (async () => {
   const pages = Math.ceil((await getAppSummaries()).length / catalogPageSize);

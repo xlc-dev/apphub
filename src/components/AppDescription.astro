@@ -26,7 +26,8 @@ const { blocks } = Astro.props;
         class:list={[
           "ml-6 list-outside space-y-1 marker:text-[var(--muted)]",
           block.type === "ordered-list" ? "list-decimal" : "list-disc",
-        ]}>
+        ]}
+      >
         {block.items.map((item) => (
           <li>
             <AppDescriptionText parts={item} />

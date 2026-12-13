@@ -1,6 +1,9 @@
 ---
 import type { GetStaticPaths } from "astro";
 import { Image } from "astro:assets";
+
+import { developerUrl } from "#catalog/developer";
+import { localizeApp } from "#catalog/localization";
 import AppDescription from "@/components/AppDescription.astro";
 import AppDetails from "@/components/AppDetails.astro";
 import AppDownloads from "@/components/AppDownloads.astro";
@@ -17,20 +20,18 @@ import Section from "@/components/ui/Section.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getAppDownloads, getApps } from "@/lib/catalog-loader";
 import { isAppIndexable } from "@/lib/catalog-model";
+import { formatVersion } from "@/lib/format";
 import { getLocale, translate } from "@/lib/i18n";
 import { releasePublisher } from "@/lib/publisher";
 import { getRepositoryStars } from "@/lib/repository-stars";
-import { formatVersion } from "@/lib/format";
 import { localePaths } from "@/lib/static-pages";
-import { developerUrl } from "#catalog/developer";
-import { localizeApp } from "#catalog/localization";
 
 export const getStaticPaths = (async () =>
   localePaths(
     (await getApps()).map((app) => ({
       params: { slug: app.slug },
       props: { app },
-    }))
+    })),
   )) satisfies GetStaticPaths;
 
 const app = localizeApp(Astro.props.app, getLocale(Astro.currentLocale));
@@ -80,7 +81,8 @@ const publisher = releasePublisher(app.provenance.releaseSource);
   imageAlt={app.screenshots[0]!.caption ?? `${app.name} screenshot`}
   imageType={app.screenshots[0]!.type}
   pageType="product"
-  index={isAppIndexable(app)}>
+  index={isAppIndexable(app)}
+>
   <Page>
     <div class="flex flex-col items-start gap-5 py-2 sm:flex-row sm:items-center sm:gap-6">
       <Image
@@ -120,7 +122,8 @@ const publisher = releasePublisher(app.provenance.releaseSource);
             <span
               class={badgeClass}
               title={app.contentRating?.label}
-              aria-label={ageLabelWithDescription}>
+              aria-label={ageLabelWithDescription}
+            >
               <Icon name="age-rating" class="size-3.5 text-[var(--muted)]" />
               {ageLabel}
             </span>
@@ -151,7 +154,8 @@ const publisher = releasePublisher(app.provenance.releaseSource);
               <ButtonLink
                 class="col-start-2 row-start-1 gap-2 justify-self-start"
                 href={donation}
-                variant="outline">
+                variant="outline"
+              >
                 <Icon name="donate" class="size-4" />
                 {t("app.donate")}
               </ButtonLink>
@@ -176,7 +180,8 @@ const publisher = releasePublisher(app.provenance.releaseSource);
     {statusMessage && (
       <aside
         class="mt-6 rounded-xl border border-[var(--border)] bg-[var(--card-raised)] p-4"
-        aria-live="polite">
+        aria-live="polite"
+      >
         <p class="m-0">{statusMessage}</p>
       </aside>
     )}
@@ -190,7 +195,8 @@ const publisher = releasePublisher(app.provenance.releaseSource);
             spaced={false}
             title={t("app.about")}
             headingId="about-heading"
-            aria-labelledby="about-heading">
+            aria-labelledby="about-heading"
+          >
             <AppDescription blocks={app.description} />
           </Section>
         </div>

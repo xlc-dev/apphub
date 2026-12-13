@@ -40,13 +40,15 @@ function candidates(locale: string) {
 function translated<T>(
   app: LocalizableApp,
   locale: string,
-  value: (translation: NonNullable<LocalizableApp["translations"]>[string]) => T | undefined
+  value: (translation: NonNullable<LocalizableApp["translations"]>[string]) => T | undefined,
 ) {
   for (const candidate of candidates(locale)) {
     const translation = app.translations?.[candidate];
     const result = translation && value(translation);
 
-    if (result !== undefined) return result;
+    if (result !== undefined) {
+      return result;
+    }
   }
 
   return undefined;

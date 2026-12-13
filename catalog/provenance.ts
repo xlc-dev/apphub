@@ -1,10 +1,10 @@
+import { RefreshError } from "#catalog/refresh";
 import {
-  catalogProvenanceSchema,
   type Artifact,
   type CatalogProvenance,
   type ReleaseLock,
+  catalogProvenanceSchema,
 } from "#catalog/schema";
-import { RefreshError } from "#catalog/refresh";
 
 type Release = ReleaseLock["releases"][number];
 
@@ -22,7 +22,7 @@ function sameIdentity(recorded: string | undefined, observed: string | undefined
 
 export function mergeReleaseSource(
   recorded: CatalogProvenance["releaseSource"],
-  observed: ObservedReleaseSource
+  observed: ObservedReleaseSource,
 ) {
   if (recorded.provider !== observed.provider) {
     throw new RefreshError("integrity", "Release provider changed without a manifest update");
@@ -41,7 +41,7 @@ export function mergeReleaseSource(
   if (!hasDurableIdentity && recorded.sourceUrl !== observed.sourceUrl) {
     throw new RefreshError(
       "integrity",
-      "Release source URL changed without durable provider identity"
+      "Release source URL changed without durable provider identity",
     );
   }
 
@@ -97,7 +97,9 @@ function verifyArtifact(release: string, recorded: Artifact, observed: Artifact)
 }
 
 export function reconcileRelease(recorded: Release | undefined, observed: Release) {
-  if (recorded?.version !== observed.version) return observed;
+  if (recorded?.version !== observed.version) {
+    return observed;
+  }
 
   verifyRelease(recorded, observed);
 
@@ -105,7 +107,7 @@ export function reconcileRelease(recorded: Release | undefined, observed: Releas
     ...observed,
     artifacts: observed.artifacts.map((artifact) => {
       const existing = recorded.artifacts.find(
-        ({ architecture }) => architecture === artifact.architecture
+        ({ architecture }) => architecture === artifact.architecture,
       );
 
       return existing ? verifyArtifact(observed.version, existing, artifact) : artifact;

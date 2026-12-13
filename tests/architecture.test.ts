@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import { isMobileDevice, normalizeArchitecture } from "#lib/architecture";
 
 test("normalizes browser architecture names", () => {

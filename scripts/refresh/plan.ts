@@ -1,8 +1,9 @@
 import { appendFile, writeFile } from "node:fs/promises";
-import { readApps } from "#catalog/storage";
+
 import { needsArtifactInspection } from "#catalog/artifacts";
-import { createRefreshPlan } from "#catalog/refresh-plan";
 import { isRefreshDue, refreshEveryHours } from "#catalog/refresh";
+import { createRefreshPlan } from "#catalog/refresh-plan";
+import { readApps } from "#catalog/storage";
 
 const force = process.env.FORCE_REFRESH === "1";
 const now = new Date();
@@ -23,7 +24,9 @@ const plan = createRefreshPlan(due);
 const output = process.env.GITHUB_OUTPUT;
 const planPath = process.env.APPHUB_REFRESH_PLAN;
 
-if (planPath) await writeFile(planPath, `${JSON.stringify(plan, null, 2)}\n`, { flag: "wx" });
+if (planPath) {
+  await writeFile(planPath, `${JSON.stringify(plan, null, 2)}\n`, { flag: "wx" });
+}
 
 if (output) {
   await appendFile(output, `matrix=${JSON.stringify({ include: plan.batches })}\n`);

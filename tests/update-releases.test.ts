@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
+import type { App, ReleaseLock } from "#catalog/schema";
 import { forgeSourceReleases } from "#scripts/releases/forge";
 import { gitlabSourceReleases } from "#scripts/releases/gitlab";
-import type { App, ReleaseLock } from "#catalog/schema";
 
 const app = {
   id: "org.example.App",
@@ -70,11 +71,11 @@ describe("GitHub release updates", () => {
 
     assert.deepEqual(
       releases.map(({ version }) => version),
-      ["3.0"]
+      ["3.0"],
     );
     assert.deepEqual(
       source.map(({ tag_name }) => tag_name),
-      ["1.0", "2.0", "3.0"]
+      ["1.0", "2.0", "3.0"],
     );
   });
 });

@@ -21,9 +21,15 @@ const expectedShell = [
   "",
 ].join("\n");
 
-if (!locations.length) throw new Error("Sitemap contains no URLs");
-if (sitemapShell !== expectedShell) throw new Error("Sitemap XML has an invalid structure");
-if (locationSet.size !== locations.length) throw new Error("Sitemap contains duplicate URLs");
+if (!locations.length) {
+  throw new Error("Sitemap contains no URLs");
+}
+if (sitemapShell !== expectedShell) {
+  throw new Error("Sitemap XML has an invalid structure");
+}
+if (locationSet.size !== locations.length) {
+  throw new Error("Sitemap contains duplicate URLs");
+}
 if (locations.length > maximumSitemapUrls) {
   throw new Error(`Sitemap contains ${locations.length} URLs; limit is ${maximumSitemapUrls}`);
 }
@@ -41,7 +47,7 @@ for (const location of locations) {
 }
 
 for (const path of (await readdir("dist", { recursive: true })).filter((path) =>
-  path.endsWith(".html")
+  path.endsWith(".html"),
 )) {
   const page = await readFile(`dist/${path}`, "utf8");
 
@@ -55,7 +61,9 @@ for (const path of (await readdir("dist", { recursive: true })).filter((path) =>
 
   const canonical = /<link rel="canonical" href="([^"]+)"/.exec(page)?.[1];
 
-  if (!canonical) throw new Error(`dist/${path}: indexable page has no canonical URL`);
+  if (!canonical) {
+    throw new Error(`dist/${path}: indexable page has no canonical URL`);
+  }
   if (!locationSet.has(canonical)) {
     throw new Error(`dist/${path}: indexable canonical is missing from sitemap: ${canonical}`);
   }

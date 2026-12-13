@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+
 import { calculateCatalogRevision, catalogSnapshotSchema } from "#catalog/snapshot";
 import { writeJsonAtomic } from "#scripts/files";
 
@@ -12,10 +13,14 @@ export async function writeCatalogSnapshot(now = new Date(), directory = project
   try {
     previous = catalogSnapshotSchema.parse(JSON.parse(await readFile(snapshotUrl, "utf8")));
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
   }
 
-  if (previous?.revision === revision) return previous;
+  if (previous?.revision === revision) {
+    return previous;
+  }
 
   const snapshot = catalogSnapshotSchema.parse({ revision, generatedAt: now.toISOString() });
 
@@ -24,4 +29,6 @@ export async function writeCatalogSnapshot(now = new Date(), directory = project
   return snapshot;
 }
 
-if (import.meta.main) await writeCatalogSnapshot();
+if (import.meta.main) {
+  await writeCatalogSnapshot();
+}

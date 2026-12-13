@@ -10,7 +10,7 @@ export const refreshPlanSchema = z
           id: z.string().regex(/^batch-[0-9]{4}$/),
           slugs: z.array(z.string()).min(1).max(maximumRefreshBatchSize),
         })
-        .strict()
+        .strict(),
     ),
   })
   .strict();
@@ -42,7 +42,7 @@ export function createRefreshPlan(slugs: string[], batchSize = maximumRefreshBat
 export function validateRefreshResults(
   plan: z.infer<typeof refreshPlanSchema>,
   revision: string,
-  results: RefreshResultSummary[]
+  results: RefreshResultSummary[],
 ) {
   const byId = new Map(results.map((result) => [result.id, result]));
 
@@ -53,7 +53,9 @@ export function validateRefreshResults(
   for (const batch of plan.batches) {
     const result = byId.get(batch.id);
 
-    if (!result) throw new Error(`${batch.id}: worker result is missing`);
+    if (!result) {
+      throw new Error(`${batch.id}: worker result is missing`);
+    }
     if (result.baseRevision !== revision) {
       throw new Error(`${batch.id}: worker used a different base catalog revision`);
     }

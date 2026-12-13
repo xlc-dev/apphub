@@ -22,7 +22,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
 <BaseLayout
   title={t("new.title")}
   description={t("new.description", { days: windowDays })}
-  index={page === 1}>
+  index={page === 1}
+>
   <Page>
     <PageHeader
       title={t("new.title")}

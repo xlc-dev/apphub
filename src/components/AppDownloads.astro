@@ -1,11 +1,11 @@
 ---
-import type { CatalogApp } from "@/lib/catalog-model";
-import { formatBytes, formatVersion } from "@/lib/format";
-import ButtonLink from "@/components/ui/ButtonLink.astro";
 import Button from "@/components/ui/Button.astro";
+import ButtonLink from "@/components/ui/ButtonLink.astro";
+import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
 import EmptyState from "@/components/ui/EmptyState.astro";
 import Link from "@/components/ui/Link.astro";
-import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
+import type { CatalogApp } from "@/lib/catalog-model";
+import { formatBytes, formatVersion } from "@/lib/format";
 import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
@@ -26,7 +26,8 @@ const releaseDate = latest
 <section
   class="card-surface scroll-mt-6 rounded-xl p-5 shadow-sm"
   id="downloads"
-  aria-labelledby="downloads-heading">
+  aria-labelledby="downloads-heading"
+>
   <h2 class="text-xl font-bold" id="downloads-heading">
     {t("downloads.direct")}
   </h2>
@@ -52,7 +53,7 @@ const releaseDate = latest
           <DisclosureSummary class="justify-between gap-2 rounded-sm text-[var(--muted)]">
             {t("downloads.whatsNew", { version: formatVersion(latest.version) })}
           </DisclosureSummary>
-          <p class="mt-2 whitespace-pre-line break-words">{latest.notes}</p>
+          <p class="mt-2 break-words whitespace-pre-line">{latest.notes}</p>
           <p class="mt-2">
             <Link accent href={latest.page}>
               {t("downloads.fullNotes")}
@@ -79,7 +80,8 @@ const releaseDate = latest
                   aria-label={t("downloads.forArchitecture", {
                     version: formatVersion(latest.version),
                     architecture: artifact.architecture,
-                  })}>
+                  })}
+                >
                   {t("download.label")}
                 </ButtonLink>
               )}
@@ -87,7 +89,8 @@ const releaseDate = latest
             <details class="group mt-3 text-sm">
               <DisclosureSummary
                 class="justify-between gap-2 rounded-sm text-[var(--muted)]"
-                aria-label={t("downloads.checksum", { architecture: artifact.architecture })}>
+                aria-label={t("downloads.checksum", { architecture: artifact.architecture })}
+              >
                 {t("downloads.checksum", { architecture: artifact.architecture })}
               </DisclosureSummary>
               <dl class="mt-2 grid gap-3">

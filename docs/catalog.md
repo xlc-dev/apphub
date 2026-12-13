@@ -33,8 +33,7 @@ Do not add optional fields unless they apply:
 - `assets` overrides automatic AppImage architecture detection when filenames are ambiguous.
 - `releaseSource.tags` limits a GitHub, GitLab, or Codeberg source to one release channel.
 - `submittedBy` records the person who submitted the listing, as `{ "name": "...", "url": "..." }`.
-  The name is required and the URL is optional. Use the contributor's own profile or homepage, and
-  keep the field consistent with the pull request author. It is attribution, not a trust statement.
+  The name is required and the URL is optional. It is attribution, not a trust statement.
 
 The generator gets names, descriptions, links, media, releases, and checksums from the configured
 sources. Do not add generated data to the pull request.
@@ -89,9 +88,9 @@ putting generated media in Git or the Pages artifact. Local builds use the same 
 therefore require network access and the committed `.generated/media-map.json`. AppHub keeps icons
 at no more than 256 by 256 pixels and up to five screenshots fitted within 1280 by 800 pixels.
 
-Catalog content is not covered by AppHub's source-code license, including when delivered through the
-API. Individual materials remain subject to the rights and licenses of their respective sources.
-Mirroring media for an application listing does not grant any additional rights to that media.
+Catalog content keeps the rights of its sources and is not covered by AppHub's source-code license,
+including when delivered through the API. Mirroring media for an application listing grants no
+additional rights to that media. See the [license](../README.md#license).
 
 To request a correction or removal, open an issue naming the app, the image, the reason, and an
 authoritative replacement when one exists.
@@ -104,11 +103,15 @@ release, so earlier notes are not retained.
 
 Run the same generation step without building the site with:
 
+```sh
 pnpm run generate-catalog
+```
 
 Pass one or more application slugs to refresh only those entries:
 
+```sh
 pnpm run generate-catalog -- example-app
+```
 
 ## AppStream sources
 
@@ -252,7 +255,8 @@ A release can have at most ten files. Each file is limited to 2 GiB and a releas
 
 The sandbox policy lists the host access an app needs. AppHub publishes it, while installers and
 runtimes enforce it. Start with the denied defaults in the template and grant only required access.
-See [Sandbox v1](sandbox.md) for every field and the runtime rules.
+Filesystem rules name one of the XDG locations or a `~/` home-relative or absolute folder path. See
+[Sandbox v1](sandbox.md) for every field and the runtime rules.
 
 ## Origin and listing state
 
@@ -267,5 +271,4 @@ AppHub 1.0, renamed or removed slugs do not leave redirects.
 
 See [Origin and provenance](provenance.md) for what AppHub records,
 [Artifact admission](admission.md) for automatic release checks, and
-[Refresh failures and freshness](freshness.md) for failure behavior. See
-[Catalog signing](signing.md) for key setup, signed publication, and revocation.
+[Refresh failures and freshness](freshness.md) for failure behavior.

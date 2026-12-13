@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+
 import { z } from "zod";
 
 const projectDirectory = pathToFileURL(`${process.cwd()}/`);
@@ -13,21 +14,27 @@ export const catalogSnapshotSchema = z
   .strict();
 
 function compareText(left: string, right: string) {
-  if (left < right) return -1;
-  if (left > right) return 1;
+  if (left < right) {
+    return -1;
+  }
+  if (left > right) {
+    return 1;
+  }
 
   return 0;
 }
 
 function stableJson(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(stableJson);
+  if (Array.isArray(value)) {
+    return value.map(stableJson);
+  }
 
   if (value && typeof value === "object") {
     return Object.fromEntries(
       Object.entries(value)
         .filter(([key]) => key !== "validator")
         .sort(([left], [right]) => compareText(left, right))
-        .map(([key, child]) => [key, stableJson(child)])
+        .map(([key, child]) => [key, stableJson(child)]),
     );
   }
 
@@ -55,10 +62,10 @@ async function addFile(hash: ReturnType<typeof createHash>, path: string, url: U
 async function addDirectory(
   hash: ReturnType<typeof createHash>,
   path: string,
-  url: URL
+  url: URL,
 ): Promise<void> {
   const entries = (await readdir(url, { withFileTypes: true })).sort((left, right) =>
-    compareText(left.name, right.name)
+    compareText(left.name, right.name),
   );
 
   for (const entry of entries) {
@@ -79,7 +86,9 @@ async function addOptionalFile(hash: ReturnType<typeof createHash>, path: string
   try {
     await addFile(hash, path, url);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
   }
 }
 
@@ -91,7 +100,7 @@ export async function calculateCatalogRevision(directory = projectDirectory) {
   await addOptionalFile(
     hash,
     ".generated/media-map.json",
-    new URL(".generated/media-map.json", directory)
+    new URL(".generated/media-map.json", directory),
   );
   await addFile(hash, ".generated/downloads.json", new URL(".generated/downloads.json", directory));
   await addFile(hash, ".generated/stars.json", new URL(".generated/stars.json", directory));
@@ -101,6 +110,6 @@ export async function calculateCatalogRevision(directory = projectDirectory) {
 
 export async function readCatalogSnapshot(directory = projectDirectory) {
   return catalogSnapshotSchema.parse(
-    JSON.parse(await readFile(new URL(".generated/snapshot.json", directory), "utf8"))
+    JSON.parse(await readFile(new URL(".generated/snapshot.json", directory), "utf8")),
   );
 }

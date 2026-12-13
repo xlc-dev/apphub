@@ -100,7 +100,7 @@ export const searchCardSelectors = {
 
 export function catalogSearchValue(app: SearchableApp) {
   const description = app.description.flatMap((block) =>
-    block.type === "paragraph" ? block.content : block.items.flat()
+    block.type === "paragraph" ? block.content : block.items.flat(),
   );
 
   return [
@@ -124,9 +124,11 @@ export function matchesSearch(value: string, query: string) {
 }
 
 export function directFilesystemAccess(
-  rules: Array<{ access: "read-only" | "read-write" }>
+  rules: Array<{ access: "read-only" | "read-write" }>,
 ): DirectFilesystemAccess {
-  if (rules.some(({ access }) => access === "read-write")) return "read-write";
+  if (rules.some(({ access }) => access === "read-write")) {
+    return "read-write";
+  }
 
   return rules.length > 0 ? "read-only" : "none";
 }
@@ -136,20 +138,30 @@ export function appInterface(display: string): AppInterface {
 }
 
 export function displayBackends(display: string): DisplayBackend[] {
-  if (display === "wayland-or-x11") return ["wayland", "x11"];
-  if (display === "wayland" || display === "x11") return [display];
+  if (display === "wayland-or-x11") {
+    return ["wayland", "x11"];
+  }
+  if (display === "wayland" || display === "x11") {
+    return [display];
+  }
 
   return [];
 }
 
 export function hostAccess(
-  sandbox: Pick<CatalogApp["sandbox"], "ipc" | "sessionBus" | "systemBus">
+  sandbox: Pick<CatalogApp["sandbox"], "ipc" | "sessionBus" | "systemBus">,
 ): HostAccess[] {
   const access: HostAccess[] = [];
 
-  if (sandbox.ipc) access.push("ipc");
-  if (sandbox.sessionBus.access !== "none") access.push("session-bus");
-  if (sandbox.systemBus.access !== "none") access.push("system-bus");
+  if (sandbox.ipc) {
+    access.push("ipc");
+  }
+  if (sandbox.sessionBus.access !== "none") {
+    access.push("session-bus");
+  }
+  if (sandbox.systemBus.access !== "none") {
+    access.push("system-bus");
+  }
 
   return access.length > 0 ? access : ["none"];
 }
@@ -166,9 +178,15 @@ export function appImageCapabilities(app: Pick<CatalogApp, "releases">) {
   const values = new Set<string>();
 
   for (const { capabilities } of app.releases[0]?.artifacts ?? []) {
-    if (capabilities?.runtimeType) values.add(`type-${capabilities.runtimeType}`);
-    if (capabilities?.fuse) values.add("fuse");
-    if (capabilities?.zsync) values.add("zsync");
+    if (capabilities?.runtimeType) {
+      values.add(`type-${capabilities.runtimeType}`);
+    }
+    if (capabilities?.fuse) {
+      values.add("fuse");
+    }
+    if (capabilities?.zsync) {
+      values.add("zsync");
+    }
   }
 
   return [...values];
@@ -203,10 +221,10 @@ export function searchPage(
   query: string,
   filters: CatalogFilters,
   requestedPage: number,
-  pageSize = catalogPageSize
+  pageSize = catalogPageSize,
 ) {
   const matches = index.filter(
-    (app) => matchesSearch(app.value, query) && matchesCatalogFilters(app, filters)
+    (app) => matchesSearch(app.value, query) && matchesCatalogFilters(app, filters),
   );
   const state = paginationState(matches.length, requestedPage, pageSize);
 

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import { assertPublicUrl, pinnedLookup, readResponse, safeFetch } from "#catalog/http";
 import {
   collectPages,
@@ -13,14 +14,14 @@ test("collects every page", async () => {
 
   assert.deepEqual(
     await collectPages((page) => Promise.resolve(pages[page - 1] ?? []), 2),
-    [1, 2, 3]
+    [1, 2, 3],
   );
 });
 
 test("limits pagination", async () => {
   await assert.rejects(
     collectPages(() => Promise.resolve([1, 2]), 2, 3),
-    /more than 3 items/
+    /more than 3 items/,
   );
 });
 
@@ -34,12 +35,12 @@ test("reports rate-limit reset times", async () => {
           "x-ratelimit-remaining": "0",
           "x-ratelimit-reset": String(reset),
         },
-      })
+      }),
     );
 
   await assert.rejects(
     getJson("https://api.github.com/example", undefined, { fetcher }),
-    new RegExp(new Date(reset * 1000).toISOString())
+    new RegExp(new Date(reset * 1000).toISOString()),
   );
 });
 
@@ -49,7 +50,7 @@ test("enforces the default JSON size limit", async () => {
 
   await assert.rejects(
     getJson("https://api.github.com/example", undefined, { fetcher }),
-    /too large/
+    /too large/,
   );
 });
 
@@ -68,17 +69,17 @@ test("allows release lists to exceed the default JSON size limit", async () => {
 test("rejects private remote addresses", async () => {
   await assert.rejects(
     assertPublicUrl(new URL("https://example.org/data"), async () => [{ address: "127.0.0.1" }]),
-    /public addresses/
+    /public addresses/,
   );
   await assert.rejects(
     assertPublicUrl(new URL("https://[::ffff:7f00:1]/data")),
-    /public addresses/
+    /public addresses/,
   );
   await assert.rejects(
     assertPublicUrl(new URL("https://example.org/data"), async () => [
       { address: "64:ff9b::7f00:1" },
     ]),
-    /public addresses/
+    /public addresses/,
   );
 });
 
@@ -87,7 +88,7 @@ test("accepts public IPv4 addresses behind NAT64", async () => {
     await assertPublicUrl(new URL("https://example.org/data"), async () => [
       { address: "64:ff9b::808:808" },
     ]),
-    [{ address: "64:ff9b::808:808", family: 6 }]
+    [{ address: "64:ff9b::808:808", family: 6 }],
   );
 });
 
@@ -101,7 +102,7 @@ test("pins connections to the validated DNS result", async () => {
 
   const resolved = await new Promise<unknown>((resolve, reject) => {
     pinnedLookup(addresses)("example.org", { all: true }, (error, result) =>
-      error ? reject(error) : resolve(result)
+      error ? reject(error) : resolve(result),
     );
   });
 
@@ -121,7 +122,7 @@ test("validates redirect destinations and clears cross-origin headers", async ()
             status: 302,
             headers: { location: "https://cdn.example.net/data" },
           })
-        : new Response("ok")
+        : new Response("ok"),
     );
   };
 
@@ -129,7 +130,7 @@ test("validates redirect destinations and clears cross-origin headers", async ()
     "https://example.org/data",
     { headers: { Accept: "application/json", Authorization: "Bearer secret", "X-Api-Key": "key" } },
     fetcher,
-    async () => [{ address: "8.8.8.8" }]
+    async () => [{ address: "8.8.8.8" }],
   );
 
   assert.equal(await response.text(), "ok");
@@ -150,11 +151,11 @@ test("rejects hostile redirects", async () => {
   const missingLocation = () => Promise.resolve(new Response(null, { status: 302 }));
   const privateRedirect = () =>
     Promise.resolve(
-      new Response(null, { status: 302, headers: { location: "https://internal.example/data" } })
+      new Response(null, { status: 302, headers: { location: "https://internal.example/data" } }),
     );
   const loop = () =>
     Promise.resolve(
-      new Response(null, { status: 302, headers: { location: "https://example.org/data" } })
+      new Response(null, { status: 302, headers: { location: "https://example.org/data" } }),
     );
   const resolver = async (hostname: string) => [
     { address: hostname === "internal.example" ? "127.0.0.1" : "8.8.8.8" },
@@ -163,7 +164,7 @@ test("rejects hostile redirects", async () => {
   await assert.rejects(safeFetch("https://example.org/data", {}, missingLocation), /location/);
   await assert.rejects(
     safeFetch("https://example.org/data", {}, privateRedirect, resolver),
-    /public addresses/
+    /public addresses/,
   );
   await assert.rejects(safeFetch("https://example.org/data", {}, loop), /too many redirects/);
 });

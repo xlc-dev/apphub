@@ -1,7 +1,10 @@
 import { createHash } from "node:crypto";
+
 import { z } from "zod";
+
 import { catalogStatus, catalogStatusSchema } from "#catalog/refresh";
 import { sandboxV1Schema } from "#catalog/sandbox-v1";
+import type { SandboxV1 } from "#catalog/sandbox-v1";
 import {
   applicationSlugSchema,
   architectureSchema,
@@ -9,17 +12,18 @@ import {
   httpsUrlSchema,
 } from "#catalog/schema";
 import type { App, CatalogProvenance, ReleaseLock } from "#catalog/schema";
-import type { SandboxV1 } from "#catalog/sandbox-v1";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
 
 function canonical(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(canonical);
+  if (Array.isArray(value)) {
+    return value.map(canonical);
+  }
   if (value && typeof value === "object") {
     return Object.fromEntries(
       Object.entries(value)
         .sort(([left], [right]) => (left < right ? -1 : left > right ? 1 : 0))
-        .map(([key, child]) => [key, canonical(child)])
+        .map(([key, child]) => [key, canonical(child)]),
     );
   }
   return value;
@@ -79,7 +83,7 @@ export const trustedCatalogSchema = z
             .strict()
             .nullable(),
         })
-        .strict()
+        .strict(),
     ),
   })
   .strict();
@@ -94,14 +98,14 @@ export function createTrustedCatalog(
   entries: TrustedCatalogEntry[],
   snapshot: { revision: string; generatedAt: string },
   now = new Date(snapshot.generatedAt),
-  revoked = new Set<string>()
+  revoked = new Set<string>(),
 ) {
   const apps = entries.map(({ slug, app, lock }) => {
     const release = lock.releases[0];
     const refreshStatus = catalogStatus(
       app.provenance.refresh.metadata,
       app.provenance.refresh.releases,
-      now
+      now,
     );
     const isRevoked = Boolean(release?.artifacts.some(({ sha256 }) => revoked.has(sha256)));
     const status = isRevoked ? "revoked" : refreshStatus;

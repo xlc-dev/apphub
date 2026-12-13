@@ -1,8 +1,8 @@
-import type { AppManifest, AppstreamMetadata } from "#catalog/schema";
 import { readAppstreamXml } from "#catalog/appstream";
 import { readFlathubSource } from "#catalog/flathub";
 import { conditionalHeaders, readResponse, responseValidator, safeFetch } from "#catalog/http";
 import type { HttpValidator } from "#catalog/refresh";
+import type { AppManifest, AppstreamMetadata } from "#catalog/schema";
 import { defaultLocale, locales } from "#lib/locales";
 
 interface CachedSource {
@@ -21,7 +21,7 @@ interface CachedSource {
 export async function readAppstreamSource(
   source: AppManifest["appstream"],
   label: string,
-  cached?: CachedSource
+  cached?: CachedSource,
 ) {
   if (source.type === "manual") {
     return {
@@ -64,7 +64,7 @@ export async function readAppstreamSource(
             caption,
             ...(captionTranslations ? { captionTranslations } : {}),
             source: screenshotSource,
-          })
+          }),
         ),
       },
       provenance: {

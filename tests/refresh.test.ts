@@ -1,12 +1,13 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import {
+  RefreshError,
   catalogStatus,
   classifyRefreshError,
   isRefreshDue,
   isStale,
   refreshFailed,
-  RefreshError,
   refreshSucceeded,
 } from "#catalog/refresh";
 
@@ -20,7 +21,7 @@ describe("refresh state", () => {
     assert.equal(failed.incident?.consecutiveFailures, 1);
     assert.equal(
       refreshFailed(failed, "2026-08-03T00:00:00Z", "network").incident?.consecutiveFailures,
-      2
+      2,
     );
   });
 
@@ -80,13 +81,13 @@ describe("refresh state", () => {
           code: "ENETUNREACH",
         }),
       ],
-      ""
+      "",
     );
 
     assert.equal(classifyRefreshError(aggregate), "network");
     assert.equal(
       classifyRefreshError(Object.assign(new Error("socket hang up"), { code: "ECONNRESET" })),
-      "network"
+      "network",
     );
     assert.equal(
       classifyRefreshError(
@@ -94,9 +95,9 @@ describe("refresh state", () => {
           cause: Object.assign(new Error("getaddrinfo EAI_AGAIN flathub.org"), {
             code: "EAI_AGAIN",
           }),
-        })
+        }),
       ),
-      "network"
+      "network",
     );
   });
 });

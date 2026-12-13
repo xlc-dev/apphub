@@ -64,7 +64,9 @@ function retryAt(response: Response) {
     const seconds = Number(retryAfter);
     const time = Number.isFinite(seconds) ? Date.now() + seconds * 1000 : Date.parse(retryAfter);
 
-    if (Number.isFinite(time)) return new Date(time).toISOString();
+    if (Number.isFinite(time)) {
+      return new Date(time).toISOString();
+    }
   }
 
   const resetHeader = response.headers.get("x-ratelimit-reset");
@@ -80,7 +82,7 @@ export class ProviderRateLimitError extends Error {}
 export async function scheduleRequest<T>(
   url: URL,
   operation: () => Promise<T>,
-  enforceRateLimits = true
+  enforceRateLimits = true,
 ) {
   const host = url.hostname;
   let limiter = limiters.get(host);
@@ -116,14 +118,16 @@ export async function scheduleRequest<T>(
       }
 
       return response;
-    })
+    }),
   );
 }
 
 export function recordResponseBytes(response: Response, bytes: number) {
   const host = responseHosts.get(response);
 
-  if (host) hostMetrics(host).bytes += bytes;
+  if (host) {
+    hostMetrics(host).bytes += bytes;
+  }
 }
 
 function refreshNetworkSummary() {
@@ -139,19 +143,19 @@ export async function printRefreshNetworkSummary() {
   const summary = refreshNetworkSummary();
 
   console.log(
-    `Refresh network: ${summary.requests} requests, ${summary.bytes} bytes, ${(summary.durationMs / 1000).toFixed(1)} seconds`
+    `Refresh network: ${summary.requests} requests, ${summary.bytes} bytes, ${(summary.durationMs / 1000).toFixed(1)} seconds`,
   );
 
   for (const [host, value] of Object.entries(summary.hosts)) {
     console.log(
-      `${host}: ${value.requests} requests, ${value.bytes} bytes${value.blockedUntil ? `, blocked until ${value.blockedUntil}` : ""}`
+      `${host}: ${value.requests} requests, ${value.bytes} bytes${value.blockedUntil ? `, blocked until ${value.blockedUntil}` : ""}`,
     );
   }
 
   if (process.env.APPHUB_REFRESH_NETWORK_REPORT) {
     await writeFile(
       process.env.APPHUB_REFRESH_NETWORK_REPORT,
-      `${JSON.stringify(summary, null, 2)}\n`
+      `${JSON.stringify(summary, null, 2)}\n`,
     );
   }
 }

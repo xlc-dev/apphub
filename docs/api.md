@@ -3,9 +3,9 @@
 AppHub provides a read-only JSON API under `/api/v1`. It is made of static files and needs no
 authentication.
 
-API v1 is frozen. Existing fields, types, values, and meanings will not change. Changes to an
-existing response need a new API version. New endpoints may be added when they do not change an
-existing response.
+API v1 is the published contract. Existing fields, types, values, and meanings are stable. A change
+to an existing response requires a new API version. New endpoints may be added when they do not
+change an existing response.
 
 ## Endpoints
 
@@ -32,8 +32,13 @@ existing response.
 | `/api/v1/tuf/timestamp.json`                            | TUF timestamp metadata                |
 | `/api/v1/tuf/snapshot.json`                             | TUF snapshot metadata                 |
 | `/api/v1/tuf/targets.json`                              | Signed install targets                |
-| `/api/v1/tuf/catalog.json`                              | Trusted catalog target                |
+| `/api/v1/tuf/{sha256}.catalog.json`                     | Signed catalog target                 |
 | `/api/v1/tuf/revocations.json`                          | Independently signed revocations      |
+
+TUF metadata is content-addressed. `catalog.json` is the target name recorded in the signed targets
+metadata, and the served file is `{sha256}.catalog.json`. The immutable copies
+`{version}.targets.json` and `{version}.snapshot.json` are served alongside the `targets.json` and
+`snapshot.json` files that the snapshot and timestamp reference. See [Catalog signing](signing.md).
 
 Application endpoints use AppStream IDs. Ranking periods are `week`, `month`, and `all-time`.
 
@@ -52,8 +57,8 @@ API and hosted-media URLs are paths on the AppHub origin. Resolve them against t
 response. Upstream source and download URLs are absolute. `webUrl` points to the AppHub page, but a
 client can build its own routes from `id` or `slug`.
 
-`/api/v1/schema.json` uses JSON Schema Draft 2020-12. It describes every API v1 response except the
-schema file itself.
+`/api/v1/schema.json` uses JSON Schema Draft 2020-12. It describes every data response except the
+schema file and the TUF metadata files, which follow their own signed formats.
 
 ## Snapshots and freshness
 
@@ -113,6 +118,11 @@ to authorize an installation: it must verify the signed TUF catalog and require 
 API v1 contains only the latest release. It does not provide release history. The AppStream ID is
 the app's stable identity. A website slug can change without a redirect.
 
+A status of `revoked` means one of the latest release's artifacts appears in the signed revocation
+document. AppHub then marks every artifact of that release non-installable, not only the revoked
+hash, and the app never reports `current` or `stale` again until its manifest or release changes
+under review.
+
 Optional fields are left out when absent. A `null` statistic means AppHub has no measurement, not
 that the value is zero. See [Catalog](catalog.md) for catalog fields and [Sandbox v1](sandbox.md)
 for sandbox permissions.
@@ -134,8 +144,8 @@ Every generated response is checked against the API schema. Size limits are:
 - Search index: 512 KiB
 
 The public API schema is separate from the internal catalog schema. Catalog changes cannot change
-API v1 by accident. Sandbox v1 is also shared and frozen. A different sandbox contract needs a new
-sandbox schema and API version.
+API v1 by accident. Sandbox v1 is shared with the catalog and accepts folder paths as filesystem
+locations. A different sandbox contract needs a new sandbox schema and API version.
 
 ## Reuse
 

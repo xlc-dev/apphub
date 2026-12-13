@@ -1,9 +1,10 @@
 import { z } from "zod";
+
 import { parseDescription, projectLinks } from "#catalog/appstream";
+import { developerUrl } from "#catalog/developer";
 import { readResponse, safeFetch } from "#catalog/http";
 import { normalizeLocale } from "#catalog/localization";
 import { appstreamMetadataSchema } from "#catalog/schema";
-import { developerUrl } from "#catalog/developer";
 
 const flathubSchema = z.object({
   id: z.string(),
@@ -33,9 +34,9 @@ const flathubSchema = z.object({
         minimumAgeText: z.string(),
         minimumAge: z.number().int().nonnegative(),
         categories: z.array(
-          z.object({ level: z.string(), description: z.string().nullable(), id: z.string() })
+          z.object({ level: z.string(), description: z.string().nullable(), id: z.string() }),
         ),
-      })
+      }),
     )
     .nullish(),
   icon: z.string(),
@@ -48,9 +49,9 @@ const flathubSchema = z.object({
           src: z.string(),
           width: z.string(),
           height: z.string(),
-        })
+        }),
       ),
-    })
+    }),
   ),
 });
 
@@ -68,15 +69,17 @@ export function readFlathubAppstream(value: unknown) {
   const ratings = app.content_rating_details ?? {};
   const rating = ratings.en_US ?? Object.values(ratings)[0];
   const warnings = rating?.categories.flatMap(({ level, description }) =>
-    level !== "none" && description ? [description] : []
+    level !== "none" && description ? [description] : [],
   );
   const links = projectLinks(app.urls);
   const ratingTranslations = Object.fromEntries(
     Object.entries(ratings).flatMap(([language, translatedRating]) => {
-      if (translatedRating === rating) return [];
+      if (translatedRating === rating) {
+        return [];
+      }
 
       const translatedWarnings = translatedRating.categories.flatMap(({ level, description }) =>
-        level !== "none" && description ? [description] : []
+        level !== "none" && description ? [description] : [],
       );
 
       return [
@@ -90,7 +93,7 @@ export function readFlathubAppstream(value: unknown) {
           },
         ],
       ];
-    })
+    }),
   );
 
   return appstreamMetadataSchema.parse({
@@ -136,7 +139,7 @@ export function readFlathubAssets(value: unknown): FlathubMedia {
           screenshot.sizes.find(({ src }) => src.includes("_orig."))?.src ??
           screenshot.sizes.toSorted(
             (left, right) =>
-              Number(right.width) * Number(right.height) - Number(left.width) * Number(left.height)
+              Number(right.width) * Number(right.height) - Number(left.width) * Number(left.height),
           )[0]?.src,
       })),
   };
@@ -146,13 +149,13 @@ export function mergeFlathubTranslation(
   metadata: z.infer<typeof appstreamMetadataSchema>,
   media: FlathubMedia,
   value: unknown,
-  locale: string
+  locale: string,
 ) {
   const localized = readFlathubAppstream(value);
 
   if (localized.id !== metadata.id) {
     throw new Error(
-      `Translated AppStream response has id ${localized.id}, expected ${metadata.id}`
+      `Translated AppStream response has id ${localized.id}, expected ${metadata.id}`,
     );
   }
 
@@ -198,7 +201,7 @@ export function mergeFlathubTranslation(
     ...(Object.keys(translation).length ? { [normalizedLocale]: translation } : {}),
   };
   const localizedScreenshots = new Map(
-    readFlathubAssets(value).screenshots.map((screenshot) => [screenshot.source, screenshot])
+    readFlathubAssets(value).screenshots.map((screenshot) => [screenshot.source, screenshot]),
   );
 
   return {
@@ -238,7 +241,7 @@ async function fetchFlathubAppstream(id: string, locale: string, label: string) 
   }
 
   return JSON.parse(
-    (await readResponse(response, 2 * 1024 * 1024, id)).toString("utf8")
+    (await readResponse(response, 2 * 1024 * 1024, id)).toString("utf8"),
   ) as unknown;
 }
 
@@ -246,27 +249,29 @@ export async function readFlathubSource(
   id: string,
   label: string,
   locales: readonly string[],
-  defaultLocale: string
+  defaultLocale: string,
 ) {
   const localizedSources = new Map(
     await Promise.all(
       locales.map(
-        async (locale) => [locale, await fetchFlathubAppstream(id, locale, label)] as const
-      )
-    )
+        async (locale) => [locale, await fetchFlathubAppstream(id, locale, label)] as const,
+      ),
+    ),
   );
   const defaultSource = localizedSources.get(defaultLocale);
   let metadata = readFlathubAppstream(defaultSource);
   let media = readFlathubAssets(defaultSource);
 
   for (const locale of locales) {
-    if (locale === defaultLocale) continue;
+    if (locale === defaultLocale) {
+      continue;
+    }
 
     ({ metadata, media } = mergeFlathubTranslation(
       metadata,
       media,
       localizedSources.get(locale),
-      locale
+      locale,
     ));
   }
 

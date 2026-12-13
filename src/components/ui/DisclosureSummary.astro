@@ -1,5 +1,6 @@
 ---
 import type { HTMLAttributes } from "astro/types";
+
 import Icon from "@/components/Icon.astro";
 
 interface Props extends HTMLAttributes<"summary"> {
@@ -16,7 +17,8 @@ const { iconClass, inset = false, class: className, ...attributes } = Astro.prop
     "summary-reset flex min-h-11 cursor-pointer items-center",
     inset ? "focus-ring-inset" : "focus-ring",
     className,
-  ]}>
+  ]}
+>
   <slot />
   <Icon
     name="chevron-down"

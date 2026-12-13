@@ -1,11 +1,12 @@
 import {
+  type KeyObject,
   createHash,
   createPrivateKey,
   createPublicKey,
   sign,
   verify,
-  type KeyObject,
 } from "node:crypto";
+
 import { z } from "zod";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
@@ -117,14 +118,16 @@ export const tufRevocationsSchema = z
             revokedAt: z.iso.datetime(),
             reason: z.string().min(1).max(500),
           })
-          .strict()
+          .strict(),
       )
       .refine(
         (items) => new Set(items.map(({ sha256 }) => sha256)).size === items.length,
-        "revoked hashes must be unique"
+        "revoked hashes must be unique",
       ),
   })
   .strict();
+
+export type TufRevocations = z.infer<typeof tufRevocationsSchema>;
 
 export type TargetDescription = z.infer<typeof targetDescriptionSchema>;
 
@@ -132,8 +135,12 @@ export function canonicalJson(value: unknown): string {
   if (value === null || typeof value === "boolean" || typeof value === "number") {
     return JSON.stringify(value);
   }
-  if (typeof value === "string") return JSON.stringify(value);
-  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(",")}]`;
+  if (typeof value === "string") {
+    return JSON.stringify(value);
+  }
+  if (Array.isArray(value)) {
+    return `[${value.map(canonicalJson).join(",")}]`;
+  }
   if (value && typeof value === "object") {
     return `{${Object.entries(value)
       .sort(([left], [right]) => (left < right ? -1 : left > right ? 1 : 0))
@@ -174,7 +181,9 @@ export function signTuf<T extends Record<string, unknown>>(signed: T, privatePem
 }
 
 export function signTufWithKeys(signed: Record<string, unknown>, privatePems: string[]) {
-  if (!privatePems.length) throw new Error("at least one signing key is required");
+  if (!privatePems.length) {
+    throw new Error("at least one signing key is required");
+  }
 
   const signatures = privatePems.map((privatePem) => signTuf(signed, privatePem).signatures[0]!);
 
@@ -185,7 +194,7 @@ export function verifyTufRole(
   rootValue: unknown,
   role: TufRole,
   envelopeValue: unknown,
-  options: { now?: Date; minimumVersion?: number } = {}
+  options: { now?: Date; minimumVersion?: number; allowExpired?: boolean } = {},
 ) {
   const root = tufRootSchema.parse(rootValue);
   const envelope = signedEnvelopeSchema.parse(envelopeValue);
@@ -198,10 +207,15 @@ export function verifyTufRole(
     .parse(envelope.signed);
   const now = options.now ?? new Date();
 
-  if (Date.parse(root.expires) <= now.getTime()) throw new Error("root metadata is expired");
-  if (Date.parse(metadata.expires) <= now.getTime()) throw new Error(`${role} metadata is expired`);
-  if (metadata.version < (options.minimumVersion ?? 0))
+  if (Date.parse(root.expires) <= now.getTime()) {
+    throw new Error("root metadata is expired");
+  }
+  if (Date.parse(metadata.expires) <= now.getTime()) {
+    throw new Error(`${role} metadata is expired`);
+  }
+  if (metadata.version < (options.minimumVersion ?? 0)) {
     throw new Error(`${role} metadata rollback`);
+  }
 
   const trusted = root.roles[role];
   const valid = new Set<string>();
@@ -218,7 +232,9 @@ export function verifyTufRole(
     }
   }
 
-  if (valid.size < trusted.threshold) throw new Error(`${role} signature threshold not met`);
+  if (valid.size < trusted.threshold) {
+    throw new Error(`${role} signature threshold not met`);
+  }
 
   return metadata;
 }
@@ -226,7 +242,7 @@ export function verifyTufRole(
 export function verifyRootUpdate(
   trustedRootValue: unknown,
   nextEnvelopeValue: unknown,
-  now = new Date()
+  now = new Date(),
 ) {
   const trustedRoot = tufRootSchema.parse(trustedRootValue);
   const nextEnvelope = signedEnvelopeSchema.parse(nextEnvelopeValue);

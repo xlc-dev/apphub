@@ -5,7 +5,8 @@ sessions.
 
 Its Content Security Policy allows scripts, styles, fonts, images, and API requests from the
 deployed site. GitHub controls the HTTP headers, so AppHub provides this policy through HTML
-metadata. This cannot enforce header-only rules such as `frame-ancestors`.
+metadata. This cannot enforce header-only rules such as `frame-ancestors`. Validation fails when any
+Astro page or component uses `set:html`, the one construct that bypasses Astro's escaping.
 
 ## Remote catalog data
 
@@ -23,10 +24,10 @@ Every remote request must:
 
 New AppImages are hashed while streaming and are never executed. The refresh worker validates the
 ELF class and machine against the catalog architecture, requires the AppImage runtime marker, and
-performs bounded structural validation of the embedded ISO9660 or SquashFS archive. Invalid archive
-bounds, excessive inode counts, malformed headers, unexpected architectures, and oversized files
-fail the release refresh. An artifact without recorded inspection evidence cannot become
-installable.
+performs bounded structural validation of the embedded ISO9660, SquashFS, or DwarFS archive.
+Invalid archive bounds, excessive inode counts, malformed headers, unexpected architectures, and
+oversized files fail the release refresh. An artifact without recorded inspection evidence cannot
+become installable.
 
 This inspection is defense in depth. It does not prove that the files inside an AppImage are benign,
 and it never substitutes for reviewing the application manifest and authenticating its configured

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import { createGitHubPublication, maximumAssetsPerMediaRelease } from "#catalog/github-publication";
 
 const snapshot = {
@@ -23,11 +24,11 @@ test("GitHub publication creates content-addressed immutable release batches", (
   assert.equal(publication.media[0]!.tag, "media-0001");
   assert.deepEqual(
     publication.media[0]!.assets.map(({ file }) => file),
-    [`${first}.webp`, `${second}.webp`]
+    [`${first}.webp`, `${second}.webp`],
   );
   assert.equal(
     publication.media[0]!.assets[0]!.url,
-    `https://github.com/example/assets/releases/download/${publication.media[0]!.tag}/${first}.webp`
+    `https://github.com/example/assets/releases/download/${publication.media[0]!.tag}/${first}.webp`,
   );
   assert.equal(publication.mapping.assets[`${first}.webp`]?.tag, publication.media[0]!.tag);
 });
@@ -43,7 +44,7 @@ test("GitHub publication gives new release batches readable sequential tags", ()
       assets: {
         [`${oldHash}.webp`]: { tag: `media-${"c".repeat(64)}`, sha256: oldHash, size: 100 },
       },
-    }
+    },
   );
 
   assert.equal(publication.media[0]!.tag, "media-0002");
@@ -68,17 +69,17 @@ test("GitHub publication rejects media identity conflicts and duplicates", () =>
       createGitHubPublication("example/assets", snapshot, [
         { file: `${hash}.webp`, sha256: "b".repeat(64), size: 100 },
       ]),
-    /filename does not match/
+    /filename does not match/,
   );
   assert.throws(
     () => createGitHubPublication("example/assets", snapshot, [asset(hash), asset(hash)]),
-    /duplicate media asset/
+    /duplicate media asset/,
   );
 });
 
 test("GitHub publication keeps every immutable release below GitHub's asset limit", () => {
   const assets = Array.from({ length: maximumAssetsPerMediaRelease + 1 }, (_, index) =>
-    asset(index.toString(16).padStart(64, "0"))
+    asset(index.toString(16).padStart(64, "0")),
   );
   const publication = createGitHubPublication("example/assets", snapshot, assets);
 

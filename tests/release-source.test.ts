@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
-import { forgeSourceReleases } from "#scripts/releases/forge";
-import { normalizeDate, selectCurrent, type SourceRelease } from "#scripts/releases/model";
+
 import type { App, ReleaseLock } from "#catalog/schema";
+import { forgeSourceReleases } from "#scripts/releases/forge";
+import { type SourceRelease, normalizeDate, selectCurrent } from "#scripts/releases/model";
 
 const releases: SourceRelease[] = [
   {
@@ -58,15 +59,15 @@ describe("current releases", () => {
   test("rejects invalid release histories", () => {
     assert.throws(
       () => selectCurrent([releases[0]!, releases[0]!], lock(), "fixture"),
-      /versions are not unique/
+      /versions are not unique/,
     );
     assert.throws(
       () => selectCurrent([...releases].reverse(), lock(), "fixture"),
-      /not ordered newest first/
+      /not ordered newest first/,
     );
     assert.throws(
       () => selectCurrent(releases, lock("missing", "2026-03-01T00:00:00Z"), "fixture"),
-      /recorded current release is no longer available/
+      /recorded current release is no longer available/,
     );
   });
 });
@@ -84,7 +85,7 @@ const appImage = {
 function forgeRelease(
   version: string,
   publishedAt: string,
-  assets: ForgeRelease["assets"] = []
+  assets: ForgeRelease["assets"] = [],
 ): ForgeRelease {
   return {
     id: version,
@@ -120,11 +121,11 @@ describe("release tag filters", () => {
 
     assert.deepEqual(
       releases.map(({ version }) => version),
-      ["desktop-v2026.10.0"]
+      ["desktop-v2026.10.0"],
     );
     assert.deepEqual(
       releases[0]?.artifacts.map(({ architecture, name }) => [architecture, name]),
-      [["x86_64", appImage.name]]
+      [["x86_64", appImage.name]],
     );
   });
 
@@ -134,9 +135,9 @@ describe("release tag filters", () => {
         forgeSourceReleases(
           bitwarden,
           emptyLock,
-          channelReleases.filter(({ tag_name }) => !tag_name.startsWith("desktop-"))
+          channelReleases.filter(({ tag_name }) => !tag_name.startsWith("desktop-")),
         ),
-      /no stable release found/
+      /no stable release found/,
     );
   });
 
@@ -151,7 +152,7 @@ describe("release tag filters", () => {
 
     assert.throws(
       () => forgeSourceReleases(untagged, emptyLock, channelReleases),
-      /no AppImage assets found/
+      /no AppImage assets found/,
     );
   });
 });

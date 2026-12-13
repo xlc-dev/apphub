@@ -15,6 +15,7 @@ const { narrow = false, padding = "normal", class: className, ...attributes } = 
     padding === "large" ? "py-16" : "py-8 sm:py-12",
     narrow && "mx-auto max-w-2xl",
     className,
-  ]}>
+  ]}
+>
   <slot />
 </div>

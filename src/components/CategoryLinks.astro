@@ -1,7 +1,7 @@
 ---
-import { categoryName, categoryPath } from "@/lib/categories";
-import Link from "@/components/ui/Link.astro";
 import Icon from "@/components/Icon.astro";
+import Link from "@/components/ui/Link.astro";
+import { categoryName, categoryPath } from "@/lib/categories";
 import { getLocale } from "@/lib/i18n";
 
 interface Props {
@@ -23,7 +23,8 @@ const locale = getLocale(Astro.currentLocale);
           prominent &&
             "inline-flex items-center gap-1.5 border border-transparent bg-[var(--card-raised)] px-2.5 py-1 text-[var(--text)] hover:border-[var(--border)]",
         ]}
-        href={categoryPath(category)}>
+        href={categoryPath(category)}
+      >
         {prominent && <Icon name="category" class="size-3.5 text-[var(--muted)]" />}
         {categoryName(category, locale)}
       </Link>

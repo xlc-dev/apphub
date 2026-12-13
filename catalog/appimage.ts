@@ -41,13 +41,13 @@ function type2ArchiveOffset(
   prefix: Buffer,
   elfClass: 32 | 64,
   littleEndian: boolean,
-  size: number
+  size: number,
 ) {
   const sectionOffset = integer(
     prefix,
     elfClass === 64 ? 40 : 32,
     elfClass === 64 ? 8 : 4,
-    littleEndian
+    littleEndian,
   );
   const headerSize = integer(prefix, elfClass === 64 ? 52 : 40, 2, littleEndian);
   const sectionEntrySize = integer(prefix, elfClass === 64 ? 58 : 46, 2, littleEndian);
@@ -71,12 +71,17 @@ function type2ArchiveOffset(
 }
 
 function integer(buffer: Buffer, offset: number, size: 2 | 4 | 8, littleEndian: boolean) {
-  if (size === 2) return littleEndian ? buffer.readUInt16LE(offset) : buffer.readUInt16BE(offset);
-  if (size === 4) return littleEndian ? buffer.readUInt32LE(offset) : buffer.readUInt32BE(offset);
+  if (size === 2) {
+    return littleEndian ? buffer.readUInt16LE(offset) : buffer.readUInt16BE(offset);
+  }
+  if (size === 4) {
+    return littleEndian ? buffer.readUInt32LE(offset) : buffer.readUInt32BE(offset);
+  }
 
   const value = littleEndian ? buffer.readBigUInt64LE(offset) : buffer.readBigUInt64BE(offset);
-  if (value > BigInt(Number.MAX_SAFE_INTEGER))
+  if (value > BigInt(Number.MAX_SAFE_INTEGER)) {
     throw new Error("AppImage archive size is too large");
+  }
   return Number(value);
 }
 
@@ -85,7 +90,7 @@ export function inspectAppImage(
   squashfsSuperblocks: Array<{ offset: number; data: Buffer }>,
   dwarfsSectionHeaders: Array<{ offset: number; data: Buffer }>,
   size: number,
-  architecture: Architecture
+  architecture: Architecture,
 ): AppImageInspection {
   if (prefix.length < 64 || !prefix.subarray(0, 4).equals(Buffer.from([0x7f, 0x45, 0x4c, 0x46]))) {
     throw new Error("malformed AppImage ELF header");
@@ -101,7 +106,9 @@ export function inspectAppImage(
     prefix[8] === 0x41 && prefix[9] === 0x49 && (prefix[10] === 1 || prefix[10] === 2)
       ? prefix[10]
       : undefined;
-  if (!runtimeType) throw new Error("missing AppImage runtime marker");
+  if (!runtimeType) {
+    throw new Error("missing AppImage runtime marker");
+  }
 
   const executableType = integer(prefix, 16, 2, littleEndian);
   if (executableType !== 2 && executableType !== 3) {
@@ -139,8 +146,12 @@ export function inspectAppImage(
 
   const archiveOffset = type2ArchiveOffset(prefix, elfClass, littleEndian, size);
   for (const { offset, data } of squashfsSuperblocks) {
-    if (offset !== archiveOffset) continue;
-    if (data.length < 96 || !data.subarray(0, 4).equals(squashfsMagic)) continue;
+    if (offset !== archiveOffset) {
+      continue;
+    }
+    if (data.length < 96 || !data.subarray(0, 4).equals(squashfsMagic)) {
+      continue;
+    }
     const inodes = data.readUInt32LE(4);
     const blockSize = data.readUInt32LE(12);
     const major = data.readUInt16LE(28);
@@ -174,7 +185,9 @@ export function inspectAppImage(
 
   while (dwarfsOffset < size) {
     const data = dwarfsHeaders.get(dwarfsOffset);
-    if (!data || data.length < 64 || !data.subarray(0, 6).equals(dwarfsMagic)) break;
+    if (!data || data.length < 64 || !data.subarray(0, 6).equals(dwarfsMagic)) {
+      break;
+    }
 
     const version = data.subarray(6, 8).toString("hex");
     const length = integer(data, 56, 8, true);

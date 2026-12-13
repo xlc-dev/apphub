@@ -1,4 +1,5 @@
 import type { APIRoute, GetStaticPaths } from "astro";
+
 import { mediaBytes, unpublishedMediaFiles } from "#media-loader";
 
 export const prerender = true;

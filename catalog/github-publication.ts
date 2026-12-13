@@ -1,6 +1,8 @@
 import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
+
 import { z } from "zod";
+
 import { catalogSnapshotSchema } from "#catalog/snapshot";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
@@ -54,7 +56,7 @@ export const githubPublicationSchema = z
           tag: mediaTagSchema,
           assets: z.array(publicationAssetSchema).min(1).max(maximumAssetsPerMediaRelease),
         })
-        .strict()
+        .strict(),
     ),
     mapping: githubMediaMapSchema,
   })
@@ -76,7 +78,9 @@ function nextMediaRelease(mapping: z.infer<typeof githubMediaMapSchema>) {
 
   for (const tag of tags) {
     const sequence = /^media-([0-9]{4,})$/.exec(tag)?.[1];
-    if (sequence) next = Math.max(next, Number(sequence) + 1);
+    if (sequence) {
+      next = Math.max(next, Number(sequence) + 1);
+    }
   }
 
   return next;
@@ -86,7 +90,7 @@ export function createGitHubPublication(
   repository: string,
   snapshot: z.infer<typeof catalogSnapshotSchema>,
   assets: MediaAsset[],
-  previousMap: unknown = { version: 1, assets: {} }
+  previousMap: unknown = { version: 1, assets: {} },
 ) {
   const mapping = githubMediaMapSchema.parse(previousMap);
   const nextAssets = { ...mapping.assets };
@@ -100,7 +104,9 @@ export function createGitHubPublication(
     if (asset.file !== `${asset.sha256}.webp`) {
       throw new Error(`${asset.file}: filename does not match its SHA-256`);
     }
-    if (seen.has(asset.file)) throw new Error(`${asset.file}: duplicate media asset`);
+    if (seen.has(asset.file)) {
+      throw new Error(`${asset.file}: duplicate media asset`);
+    }
     seen.add(asset.file);
     const previous = nextAssets[asset.file];
     if (previous) {
@@ -142,24 +148,28 @@ async function optionalJson(path: URL, fallback: unknown) {
   try {
     return JSON.parse(await readFile(path, "utf8")) as unknown;
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return fallback;
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return fallback;
+    }
     throw error;
   }
 }
 
 export async function readGitHubPublication(
   repository: string,
-  directory = new URL("../.generated/", import.meta.url)
+  directory = new URL("../.generated/", import.meta.url),
 ) {
   const snapshot = catalogSnapshotSchema.parse(
-    JSON.parse(await readFile(new URL("snapshot.json", directory), "utf8"))
+    JSON.parse(await readFile(new URL("snapshot.json", directory), "utf8")),
   );
   const mediaDirectory = new URL("media/", directory);
   let mediaFiles: string[];
   try {
     mediaFiles = await readdir(mediaDirectory);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
     mediaFiles = [];
   }
   const assets = await Promise.all(
@@ -171,7 +181,7 @@ export async function readGitHubPublication(
         sha256: createHash("sha256").update(data).digest("hex"),
         size: data.byteLength,
       };
-    })
+    }),
   );
   const mapping = await optionalJson(new URL("media-map.json", directory), {
     version: 1,

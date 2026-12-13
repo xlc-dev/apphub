@@ -1,18 +1,20 @@
 import { appendFile, readFile, writeFile } from "node:fs/promises";
+
 import { z } from "zod";
-import { readAppManifests } from "#catalog/storage";
+
 import { downloadHistorySchema } from "#catalog/downloads";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
 import {
+  type RefreshState,
   catalogStatus,
   catalogStatusSchema,
   isStale,
   refreshStateSchema,
   staleAfterDays,
-  type RefreshState,
 } from "#catalog/refresh";
 import { catalogProvenanceSchema, releaseLockSchema } from "#catalog/schema";
 import { catalogSnapshotSchema, readCatalogSnapshot } from "#catalog/snapshot";
+import { readAppManifests } from "#catalog/storage";
+import { readRevokedHashes } from "#catalog/tuf/revocations";
 import { repositoryStarsSchema } from "#lib/repository-stars";
 
 const statePath = process.env.APPHUB_REFRESH_STATE ?? "/tmp/apphub-refresh-state.json";
@@ -59,7 +61,7 @@ const networkReportSchema = z
           bytes: z.number().int().nonnegative(),
           blockedUntil: z.iso.datetime().optional(),
         })
-        .strict()
+        .strict(),
     ),
   })
   .strict();
@@ -78,10 +80,10 @@ async function captureRefreshState(now = new Date()): Promise<CapturedRefreshSta
     readAppManifests(),
     readRevokedHashes(),
     readJson(new URL("downloads.json", generatedDirectory).pathname).then((value) =>
-      downloadHistorySchema.parse(value)
+      downloadHistorySchema.parse(value),
     ),
     readJson(new URL("stars.json", generatedDirectory).pathname).then((value) =>
-      repositoryStarsSchema.parse(value)
+      repositoryStarsSchema.parse(value),
     ),
     readCatalogSnapshot(),
   ]);
@@ -89,13 +91,13 @@ async function captureRefreshState(now = new Date()): Promise<CapturedRefreshSta
 
   for (const [slug, manifest] of manifests) {
     const provenance = catalogProvenanceSchema.parse(
-      await readJson(new URL(`apps/${slug}/provenance.json`, generatedDirectory).pathname)
+      await readJson(new URL(`apps/${slug}/provenance.json`, generatedDirectory).pathname),
     );
     const appId =
       manifest.appstream.type === "manual" ? manifest.appstream.metadata.id : manifest.appstream.id;
     const lock = await readOptionalReleaseLock(
       new URL(`apps/${slug}/releases.json`, generatedDirectory).pathname,
-      appId
+      appId,
     );
     const unitStates: Partial<Record<RefreshUnit, RefreshState>> = {
       metadata: provenance.refresh.metadata,
@@ -106,7 +108,9 @@ async function captureRefreshState(now = new Date()): Promise<CapturedRefreshSta
     const staleUnits = units.filter((unit) => {
       const state = unitStates[unit];
 
-      if (!state) return false;
+      if (!state) {
+        return false;
+      }
 
       const days =
         unit === "metadata"
@@ -121,10 +125,10 @@ async function captureRefreshState(now = new Date()): Promise<CapturedRefreshSta
     const refreshStatus = catalogStatus(
       provenance.refresh.metadata,
       provenance.refresh.releases,
-      now
+      now,
     );
     const isRevoked = lock.releases.some((release) =>
-      release.artifacts.some(({ sha256 }) => revoked.has(sha256))
+      release.artifacts.some(({ sha256 }) => revoked.has(sha256)),
     );
 
     apps[appId] = {
@@ -145,7 +149,7 @@ async function captureRefreshState(now = new Date()): Promise<CapturedRefreshSta
 export function createRefreshReport(
   before: CapturedRefreshState,
   after: CapturedRefreshState,
-  network: NetworkReport
+  network: NetworkReport,
 ) {
   const status = emptyCounts([
     "current",
@@ -181,19 +185,27 @@ export function createRefreshReport(
   for (const [appId, app] of Object.entries(after.apps)) {
     status[app.status]++;
 
-    for (const unit of app.staleUnits) staleResources.push({ appId, slug: app.slug, unit });
+    for (const unit of app.staleUnits) {
+      staleResources.push({ appId, slug: app.slug, unit });
+    }
 
     for (const unit of units) {
       const state = app.units[unit];
 
-      if (!state) continue;
+      if (!state) {
+        continue;
+      }
 
-      if (Date.parse(state.lastAttemptAt) >= startedAt) attempted.add(appId);
+      if (Date.parse(state.lastAttemptAt) >= startedAt) {
+        attempted.add(appId);
+      }
 
       if (state.incident) {
         incidents[state.incident.category]++;
 
-        if (Date.parse(state.lastAttemptAt) >= startedAt) failed.add(appId);
+        if (Date.parse(state.lastAttemptAt) >= startedAt) {
+          failed.add(appId);
+        }
 
         if (state.incident.consecutiveFailures >= 3) {
           persistentFailures.push({
@@ -252,7 +264,7 @@ export function createRefreshReport(
       ...Object.entries(after.apps).flatMap(([appId, app]) =>
         ["quarantined", "unavailable", "revoked"].includes(app.status)
           ? [{ appId, slug: app.slug, kind: app.status }]
-          : []
+          : [],
       ),
       ...persistentFailures.map(({ appId, slug, unit, category, consecutiveFailures }) => ({
         appId,
@@ -264,7 +276,7 @@ export function createRefreshReport(
       })),
     ],
     rateLimitedProviders: Object.entries(network.hosts).flatMap(([host, value]) =>
-      value.blockedUntil ? [{ host, blockedUntil: value.blockedUntil }] : []
+      value.blockedUntil ? [{ host, blockedUntil: value.blockedUntil }] : [],
     ),
     network,
     alerts,
@@ -291,18 +303,26 @@ async function readOptionalReleaseLock(path: string, appId: string) {
   try {
     return releaseLockSchema.parse(await readJson(path));
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return { appId, releases: [] };
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return { appId, releases: [] };
+    }
     throw error;
   }
 }
 
 function addSummaryList(lines: string[], title: string, items: string[]) {
-  if (!items.length) return;
+  if (!items.length) {
+    return;
+  }
 
   lines.push("", `${title}:`);
-  for (const item of items.slice(0, 20)) lines.push(`- ${item}`);
+  for (const item of items.slice(0, 20)) {
+    lines.push(`- ${item}`);
+  }
 
-  if (items.length > 20) lines.push(`- ${items.length - 20} more in the JSON report`);
+  if (items.length > 20) {
+    lines.push(`- ${items.length - 20} more in the JSON report`);
+  }
 }
 
 function summary(report: ReturnType<typeof createRefreshReport>) {
@@ -330,12 +350,14 @@ function summary(report: ReturnType<typeof createRefreshReport>) {
     .map(([category, count]) => `${category} ${count}`)
     .join(", ");
 
-  if (incidentSummary) lines.push("", `Incidents: ${incidentSummary}.`);
+  if (incidentSummary) {
+    lines.push("", `Incidents: ${incidentSummary}.`);
+  }
 
   if (report.rateLimitedProviders.length) {
     lines.push(
       "",
-      `Rate limited: ${report.rateLimitedProviders.map(({ host }) => host).join(", ")}.`
+      `Rate limited: ${report.rateLimitedProviders.map(({ host }) => host).join(", ")}.`,
     );
   }
 
@@ -344,18 +366,18 @@ function summary(report: ReturnType<typeof createRefreshReport>) {
     "Persistent failures",
     report.persistentFailures.map(
       (failure) =>
-        `${failure.slug}: ${failure.unit} ${failure.category} (${failure.consecutiveFailures} consecutive)`
-    )
+        `${failure.slug}: ${failure.unit} ${failure.category} (${failure.consecutiveFailures} consecutive)`,
+    ),
   );
   addSummaryList(
     lines,
     "Stale resources",
-    report.staleResources.map((resource) => `${resource.slug}: ${resource.unit}`)
+    report.staleResources.map((resource) => `${resource.slug}: ${resource.unit}`),
   );
   addSummaryList(
     lines,
     "Alerts",
-    report.alerts.map((alert) => `${alert.slug}: ${alert.kind}`)
+    report.alerts.map((alert) => `${alert.slug}: ${alert.kind}`),
   );
 
   return `${lines.join("\n")}\n`;
@@ -382,7 +404,7 @@ async function main() {
     }
 
     console.log(
-      `Refresh report: ${report.apps.attempted} attempted, ${report.apps.failed} failed, ${report.alerts.length} alerts.`
+      `Refresh report: ${report.apps.attempted} attempted, ${report.apps.failed} failed, ${report.alerts.length} alerts.`,
     );
 
     return;
@@ -391,4 +413,6 @@ async function main() {
   throw new Error("Usage: refresh-report.ts capture|report");
 }
 
-if (import.meta.main) await main();
+if (import.meta.main) {
+  await main();
+}

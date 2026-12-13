@@ -30,7 +30,8 @@ const { name, class: className, ...attributes } = Astro.props;
 <span
   {...attributes}
   class:list={["icon shrink-0 bg-current", `icon-${name}`, className]}
-  aria-hidden="true"></span>
+  aria-hidden="true"
+></span>
 
 <style>
   .icon {

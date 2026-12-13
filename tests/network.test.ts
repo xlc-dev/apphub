@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { safeFetch } from "#catalog/http";
 import { ProviderRateLimitError, scheduleRequest } from "#catalog/network";
 import { getJsonConditional } from "#scripts/releases/http";
@@ -19,7 +20,7 @@ describe("refresh HTTP", () => {
 
           return new Response(null, { status: 304 });
         },
-      }
+      },
     );
 
     assert.equal(headers.get("if-none-match"), validator.etag);
@@ -40,8 +41,8 @@ describe("refresh HTTP", () => {
           active--;
 
           return new Response("ok");
-        })
-      )
+        }),
+      ),
     );
 
     assert.equal(maximum, 3);
@@ -53,7 +54,7 @@ describe("refresh HTTP", () => {
 
     await scheduleRequest(
       limited,
-      async () => new Response(null, { status: 429, headers: { "Retry-After": "60" } })
+      async () => new Response(null, { status: 429, headers: { "Retry-After": "60" } }),
     );
 
     await assert.rejects(
@@ -62,12 +63,12 @@ describe("refresh HTTP", () => {
 
         return new Response("unexpected");
       }),
-      ProviderRateLimitError
+      ProviderRateLimitError,
     );
 
     const unrelated = await scheduleRequest(
       new URL("https://available.example/data"),
-      async () => new Response("ok")
+      async () => new Response("ok"),
     );
 
     assert.equal(repeated, false);

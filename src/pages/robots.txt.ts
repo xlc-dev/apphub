@@ -1,4 +1,5 @@
 import type { APIRoute } from "astro";
+
 import { sitePath } from "#lib/paths";
 
 const searchCrawlers = [
@@ -11,7 +12,9 @@ const searchCrawlers = [
 ];
 
 export const GET: APIRoute = ({ site }) => {
-  if (!site) throw new Error("robots.txt generation requires an Astro site URL");
+  if (!site) {
+    throw new Error("robots.txt generation requires an Astro site URL");
+  }
 
   const root = sitePath("/");
   const api = sitePath("/api/");

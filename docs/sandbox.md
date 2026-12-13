@@ -54,14 +54,26 @@ extract-and-run support.
 
 ### Files
 
-Filesystem locations are `home`, `desktop`, `documents`, `downloads`, `music`, `pictures`,
-`public-share`, `templates`, `videos`, and `removable-media`. A runtime resolves the host user's XDG
-directories before entering the sandbox. `home` means the host home directory, not the private app
-home.
+A filesystem rule names either an XDG location or an explicit folder path.
 
-Access is `read-only` or `read-write`. When `home` and a more specific location overlap, the more
-specific rule applies to that location. With no filesystem rules, the app sees only its private
-storage and the read-only runtime files.
+XDG locations are `home`, `desktop`, `documents`, `downloads`, `music`, `pictures`, `public-share`,
+`templates`, `videos`, and `removable-media`. A runtime resolves the host user's XDG directories
+before entering the sandbox. `home` means the host home directory, not the private app home.
+
+Folder paths start with `~/` to mean the host home directory or with `/` to mean an absolute host
+path. Paths are normalized: no `.` or `..` segments, no repeated or trailing separators, and no
+control characters. A path is at most 4096 characters. `~user`, a bare `~`, and relative paths
+without `~/` are invalid. A policy may contain at most 50 filesystem rules, and locations must be
+unique.
+
+Paths are literal and are resolved as the launching user before entering the sandbox. Runtimes must
+not expand globs or environment variables and must not follow a symlink outside the resolved
+location. A path that does not exist or that the user cannot access must make the runtime refuse to
+launch. It must not omit the rule or substitute a named location.
+
+Access is `read-only` or `read-write`. When rules overlap, the more specific rule applies: an exact
+path before a parent path, and a path before a named location that contains it. With no filesystem
+rules, the app sees only its private storage and the read-only runtime files.
 
 ### Devices
 
@@ -98,7 +110,9 @@ Both bus fields use the same object:
 - `full` requires an empty `rules` array and exposes the complete bus available to the launching
   user.
 
-Rule names are exact D-Bus well-known names. Wildcards are not part of sandbox v1. Rule access is:
+Rule names are exact D-Bus well-known names, such as `org.example.Service`. Wildcards are not part
+of sandbox v1. A filtered bus accepts at most 50 rules, names must be unique, and each name is 3 to
+255 characters of dot-separated elements. Rule access is:
 
 - `see`: the app can discover the name and follow its owner.
 - `talk`: `see`, plus sending messages to the name and receiving its broadcasts.
@@ -116,9 +130,9 @@ control each portal request.
 
 ## Versioning
 
-Sandbox v1 is part of API v1 and is frozen. Existing fields, values, and meanings will not change. A
-breaking sandbox change requires a new sandbox schema and a new API version. Internal catalog
-changes must not alter `/api/v1/schema.json` or existing API v1 application resources.
+Sandbox v1 is part of API v1. Existing fields, values, and meanings are stable. A breaking sandbox
+change requires a new sandbox schema and a new API version. Internal catalog changes must not alter
+`/api/v1/schema.json` or existing API v1 application resources.
 
 An individual app's declared values can change when its actual requirements change. That is a data
 update, not a change to the v1 contract.

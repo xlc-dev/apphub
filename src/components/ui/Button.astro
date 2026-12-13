@@ -1,6 +1,7 @@
 ---
 import type { HTMLAttributes } from "astro/types";
-import { buttonClasses, type ButtonSize, type ButtonVariant } from "@/components/ui/buttonStyles";
+
+import { type ButtonSize, type ButtonVariant, buttonClasses } from "@/components/ui/buttonStyles";
 
 interface Props extends HTMLAttributes<"button"> {
   icon?: boolean;
@@ -30,6 +31,7 @@ if (icon) {
 <button
   {...attributes}
   type={type}
-  class:list={[buttonClasses(buttonVariant, buttonSize), className]}>
+  class:list={[buttonClasses(buttonVariant, buttonSize), className]}
+>
   <slot />
 </button>

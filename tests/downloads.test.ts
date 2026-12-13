@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { downloadCounts, downloadHistorySchema, sumReleaseDownloads } from "#catalog/downloads";
 
 const history = downloadHistorySchema.parse({
@@ -41,9 +42,9 @@ describe("download history", () => {
           ],
           refresh: {},
         },
-        7
+        7,
       ),
-      { "org.example.App": 15 }
+      { "org.example.App": 15 },
     );
   });
 
@@ -54,7 +55,7 @@ describe("download history", () => {
           snapshots: [history.snapshots[1], history.snapshots[0]],
           refresh: {},
         }),
-      /unique and ordered/
+      /unique and ordered/,
     );
   });
 
@@ -68,9 +69,9 @@ describe("download history", () => {
           ],
           refresh: {},
         },
-        7
+        7,
       ),
-      { "org.example.App": 0 }
+      { "org.example.App": 0 },
     );
   });
 });
@@ -98,7 +99,7 @@ describe("forge download totals", () => {
           assets: [{ name: "Example.AppImage", download_count: 40 }],
         },
       ]),
-      10
+      10,
     );
   });
 });

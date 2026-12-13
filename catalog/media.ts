@@ -54,7 +54,7 @@ export async function validateImage(
   data: Buffer,
   file: string,
   appId: string,
-  options: { icon?: boolean } = {}
+  options: { icon?: boolean } = {},
 ) {
   try {
     const expectedType = imageType(file);
@@ -80,7 +80,7 @@ export async function validateImage(
 
       if (!options.icon && (width > maximumScreenshotWidth || height > maximumScreenshotHeight)) {
         throw new Error(
-          `screenshot must fit within ${maximumScreenshotWidth} by ${maximumScreenshotHeight} pixels`
+          `screenshot must fit within ${maximumScreenshotWidth} by ${maximumScreenshotHeight} pixels`,
         );
       }
     }

@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
-import { readApps } from "#catalog/storage";
+
+import { printRefreshNetworkSummary } from "#catalog/network";
 import {
   classifyRefreshError,
   isRefreshDue,
@@ -8,15 +9,15 @@ import {
   refreshSucceeded,
   retryRefresh,
 } from "#catalog/refresh";
-import { printRefreshNetworkSummary } from "#catalog/network";
+import { readApps } from "#catalog/storage";
 import {
   fetchRepositoryStars,
   repositoryStarEtagsSchema,
-  repositoryStarsSchema,
   repositoryStarRequest,
+  repositoryStarsSchema,
 } from "#lib/repository-stars";
-import { sortRecord, writeJsonAtomic } from "#scripts/files";
 import { forEachConcurrent } from "#scripts/concurrency";
+import { sortRecord, writeJsonAtomic } from "#scripts/files";
 import { writeCatalogSnapshot } from "#scripts/write-snapshot";
 
 const starsUrl = new URL("../.generated/stars.json", import.meta.url);
@@ -52,14 +53,16 @@ await forEachConcurrent(entries, 4, async ({ slug, app }) => {
   if (!forceRefresh && !isRefreshDue(previousState, refreshEveryHours.statistics, refreshTime)) {
     refresh[slug] = previousState!;
 
-    if (previousEtags[slug]) etags[slug] = previousEtags[slug];
+    if (previousEtags[slug]) {
+      etags[slug] = previousEtags[slug];
+    }
 
     return;
   }
 
   try {
     const result = await retryRefresh(() =>
-      fetchRepositoryStars(repository, process.env.GITHUB_TOKEN, previousEtags[slug])
+      fetchRepositoryStars(repository, process.env.GITHUB_TOKEN, previousEtags[slug]),
     );
 
     if (!result) {

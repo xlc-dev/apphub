@@ -1,7 +1,7 @@
 ---
-import type { CatalogApp } from "@/lib/catalog-model";
 import Button from "@/components/ui/Button.astro";
 import Link from "@/components/ui/Link.astro";
+import type { CatalogApp } from "@/lib/catalog-model";
 import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
@@ -32,18 +32,21 @@ const messages = {
   data-install
   data-blocked={blocked || undefined}
   data-artifacts={JSON.stringify(artifacts)}
-  data-messages={JSON.stringify(messages)}>
+  data-messages={JSON.stringify(messages)}
+>
   <Button
     class="col-start-1 row-start-1 justify-self-start"
     large
     variant="primary"
-    data-install-button>
+    data-install-button
+  >
     {blocked ? messages.download : messages.install}
   </Button>
   <p
     class="col-span-2 col-start-1 row-start-3 m-0 max-w-full text-sm text-[var(--muted)] sm:whitespace-nowrap"
     hidden={!blocked}
-    data-install-message>
+    data-install-message
+  >
     {blocked ? (
       messages.blocked
     ) : (
@@ -99,7 +102,7 @@ const messages = {
     }
 
     const userAgentArchitecture = navigator.userAgent.match(
-      /(?:x86[_-]?64|amd64|i[3-6]86|aarch64|arm64|armv7l?|armhf|riscv64|ppc64le|s390x)/i
+      /(?:x86[_-]?64|amd64|i[3-6]86|aarch64|arm64|armv7l?|armhf|riscv64|ppc64le|s390x)/i,
     )?.[0];
     return normalizeArchitecture(userAgentArchitecture ?? "");
   }

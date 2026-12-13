@@ -1,6 +1,7 @@
 import { z } from "zod";
-import { architectureSchema, httpsUrlSchema, type App, type ReleaseLock } from "#catalog/schema";
+
 import type { HttpValidator } from "#catalog/refresh";
+import { type App, type ReleaseLock, architectureSchema, httpsUrlSchema } from "#catalog/schema";
 import { getJsonConditional } from "#scripts/releases/http";
 import { normalizeDate, releaseNotes, selectCurrent } from "#scripts/releases/model";
 
@@ -28,17 +29,17 @@ const feedSchema = z
                       .optional(),
                     signatures: z
                       .array(
-                        z.object({ kind: z.string().min(1).max(50), url: httpsUrlSchema }).strict()
+                        z.object({ kind: z.string().min(1).max(50), url: httpsUrlSchema }).strict(),
                       )
                       .max(10)
                       .optional(),
                   })
-                  .strict()
+                  .strict(),
               )
               .min(1)
               .max(10),
           })
-          .strict()
+          .strict(),
       )
       .max(1_000),
   })

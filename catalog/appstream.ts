@@ -1,8 +1,9 @@
 import { XMLParser } from "fast-xml-parser";
 import parseSpdxExpression from "spdx-expression-parse";
-import { appstreamMetadataSchema, type DescriptionBlock } from "#catalog/schema";
-import { normalizeLocale } from "#catalog/localization";
+
 import { developerUrl } from "#catalog/developer";
+import { normalizeLocale } from "#catalog/localization";
+import { type DescriptionBlock, appstreamMetadataSchema } from "#catalog/schema";
 
 type XmlNode = Record<string, XmlNode[] | string>;
 
@@ -66,7 +67,7 @@ function validateMetadataLicense(value: unknown) {
   }
 
   const unsuitable = new Error(
-    `AppStream metadata license ${value} is not suitable for redistribution`
+    `AppStream metadata license ${value} is not suitable for redistribution`,
   );
 
   try {
@@ -89,7 +90,7 @@ function rejectDeclarations(value: string, source: string) {
 function validateXml(value: string, source: string) {
   const elements: string[] = [];
   const tokens = value.matchAll(
-    /<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<!\[CDATA\[[\s\S]*?\]\]>|<\/?\s*([A-Za-z_][\w:.-]*)\b[^<>]*>/g
+    /<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<!\[CDATA\[[\s\S]*?\]\]>|<\/?\s*([A-Za-z_][\w:.-]*)\b[^<>]*>/g,
   );
   let end = 0;
   let roots = 0;
@@ -104,22 +105,32 @@ function validateXml(value: string, source: string) {
 
     const name = match[1];
 
-    if (!name) continue;
-
-    tags++;
-
-    if (tags > 10_000) throw new Error(`${source} contains too many elements`);
-
-    if (/^<\s*\//.test(match[0])) {
-      if (elements.pop() !== name) throw new Error(`${source} is malformed XML`);
+    if (!name) {
       continue;
     }
 
-    if (elements.length === 0) roots++;
+    tags++;
+
+    if (tags > 10_000) {
+      throw new Error(`${source} contains too many elements`);
+    }
+
+    if (/^<\s*\//.test(match[0])) {
+      if (elements.pop() !== name) {
+        throw new Error(`${source} is malformed XML`);
+      }
+      continue;
+    }
+
+    if (elements.length === 0) {
+      roots++;
+    }
 
     if (!/\/\s*>$/.test(match[0])) {
       elements.push(name);
-      if (elements.length > 64) throw new Error(`${source} is nested too deeply`);
+      if (elements.length > 64) {
+        throw new Error(`${source} is nested too deeply`);
+      }
     }
   }
 
@@ -194,7 +205,7 @@ export function parseDescription(value: string) {
 
     if (name === "ul" || name === "ol") {
       const items = (node[name] as XmlNode[]).flatMap((item) =>
-        Array.isArray(item.li) ? [text(item.li, new Set(["em", "code"]))] : []
+        Array.isArray(item.li) ? [text(item.li, new Set(["em", "code"]))] : [],
       );
 
       blocks.push({ type: name === "ul" ? "unordered-list" : "ordered-list", items });
@@ -216,7 +227,7 @@ function optionalArray(value: unknown) {
 function optionalObjects(value: unknown) {
   return Array.isArray(value)
     ? value.filter((item): item is Record<string, unknown> =>
-        Boolean(item && typeof item === "object")
+        Boolean(item && typeof item === "object"),
       )
     : [];
 }
@@ -260,7 +271,9 @@ function localizedText(value: unknown): LocalizedText {
       continue;
     }
 
-    if (!item || typeof item !== "object") continue;
+    if (!item || typeof item !== "object") {
+      continue;
+    }
 
     const entry = item as Record<string, unknown>;
     if (entry.lang !== undefined) {
@@ -270,7 +283,9 @@ function localizedText(value: unknown): LocalizedText {
     const text = entry["#text"];
     const language = entry["xml:lang"];
 
-    if (typeof text !== "string") continue;
+    if (typeof text !== "string") {
+      continue;
+    }
 
     if (typeof language !== "string") {
       result.default ??= text;
@@ -292,7 +307,7 @@ function localizedText(value: unknown): LocalizedText {
 function addTranslations(
   translations: Record<string, Record<string, unknown>>,
   field: string,
-  values: Record<string, unknown>
+  values: Record<string, unknown>,
 ) {
   for (const [locale, value] of Object.entries(values)) {
     const translation = (translations[locale] ??= {});
@@ -320,7 +335,9 @@ export function projectLinks(urls: Record<string, unknown>) {
   for (const type of types) {
     const url = urls[type];
 
-    if (typeof url === "string" && url) links[type] = url;
+    if (typeof url === "string" && url) {
+      links[type] = url;
+    }
   }
 
   return Object.keys(links).length ? links : undefined;
@@ -331,7 +348,9 @@ function readWarnings(value: unknown) {
   const translations: Record<string, string[]> = {};
 
   for (const attribute of optionalObjects(value)) {
-    if (typeof attribute.id !== "string") continue;
+    if (typeof attribute.id !== "string") {
+      continue;
+    }
 
     const values = localizedText(attribute);
     const label = attribute.id
@@ -363,11 +382,13 @@ function readRemoteScreenshots(value: unknown, appName: string) {
 
   for (const screenshot of optionalObjects(value)) {
     const image = optionalObjects(screenshot.image).find(
-      (item) => item.type === "source" && isHttpsUrl(item["#text"])
+      (item) => item.type === "source" && isHttpsUrl(item["#text"]),
     );
     const source = image?.["#text"];
 
-    if (!isHttpsUrl(source)) continue;
+    if (!isHttpsUrl(source)) {
+      continue;
+    }
 
     const captions = localizedText(screenshot.caption);
     const result: RemoteScreenshot = {
@@ -381,7 +402,9 @@ function readRemoteScreenshots(value: unknown, appName: string) {
 
     screenshots.push(result);
 
-    if (screenshots.length === 10) break;
+    if (screenshots.length === 10) {
+      break;
+    }
   }
 
   return screenshots;
@@ -445,7 +468,7 @@ export function readAppstreamXml(xml: string, expectedId: string) {
 
   const descriptions = [...xml.matchAll(/<description([^>]*)>([\s\S]*?)<\/description>/g)];
   const description = descriptions.find(
-    ([, attributes]) => !attributes?.includes("xml:lang=")
+    ([, attributes]) => !attributes?.includes("xml:lang="),
   )?.[2];
   const urls = (Array.isArray(component.url) ? component.url : []) as Array<
     Record<string, unknown>
@@ -476,12 +499,12 @@ export function readAppstreamXml(xml: string, expectedId: string) {
   });
   const mimeTypes = optionalArray(provides?.mediatype);
   const { warnings, translations: warningTranslations } = readWarnings(
-    contentRating?.content_attribute
+    contentRating?.content_attribute,
   );
   const links = projectLinks(readUrlValues(urls));
 
   const remoteIcon = optionalObjects(component.icon).find(
-    (icon) => icon.type === "remote" && isHttpsUrl(icon["#text"])
+    (icon) => icon.type === "remote" && isHttpsUrl(icon["#text"]),
   )?.["#text"] as string | undefined;
   const remoteScreenshots = readRemoteScreenshots(screenshots?.screenshot, names.default ?? id);
 
@@ -524,7 +547,7 @@ export function readAppstreamXml(xml: string, expectedId: string) {
       name: developerNames.default,
       url: developerUrl(
         typeof repository === "string" ? repository : undefined,
-        typeof homepage === "string" ? homepage : ""
+        typeof homepage === "string" ? homepage : "",
       ),
     },
     homepage,

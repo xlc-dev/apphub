@@ -33,7 +33,7 @@ const socialImageAlt = imageAlt ?? "AppHub";
 const socialImageType = imageType ?? (image ? undefined : "image/png");
 const locale = getLocale(Astro.currentLocale);
 const route = stripLocale(
-  Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ""), "")
+  Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ""), ""),
 );
 const canonicalPath = sitePath(localePath(route, locale));
 const canonicalUrl = new URL(canonicalPath, Astro.site);
@@ -121,13 +121,14 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
           .querySelector("[data-theme-color]")
           ?.setAttribute(
             "content",
-            document.documentElement.dataset.theme === "dark" ? "#1e1e1e" : "#fafafa"
+            document.documentElement.dataset.theme === "dark" ? "#1e1e1e" : "#fafafa",
           );
       } catch {}
     </script>
     <a
       class="fixed top-2 left-2 z-[100] -translate-y-20 rounded-lg bg-[var(--text)] px-4 py-2 text-[var(--page)] focus:translate-y-0"
-      href="#main-content">
+      href="#main-content"
+    >
       {t("nav.skip")}
     </a>
     <Header />

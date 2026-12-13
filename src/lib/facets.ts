@@ -69,8 +69,8 @@ export function matchesFacet(app: FacetApp, type: FacetType, value: string) {
   return facetDefinitions[type].values(app).includes(value);
 }
 
-export function facetResourcePath(type: FacetType, value: string) {
-  return `/api/v1/${facetDefinitions[type].collection}/${value}.json`;
+export function facetResourcePath(type: FacetType, value: string, basePath: string) {
+  return `${basePath}/${facetDefinitions[type].collection}/${value}.json`;
 }
 
 export function facetItems(apps: FacetApp[], type: FacetType) {

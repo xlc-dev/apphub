@@ -1,11 +1,13 @@
 import assert from "node:assert/strict";
 import { afterEach, test } from "node:test";
+
 import { z } from "zod";
+
 import {
+  type Report,
   issueBody,
   maintainCatalogIssue,
   stateFingerprint,
-  type Report,
 } from "#scripts/refresh/issue";
 
 const originalFetch = globalThis.fetch;
@@ -74,6 +76,11 @@ test("maintenance body is deterministic and explains the safety boundary", () =>
   assert.match(body, /`missing`: releases not-found \(3 consecutive failures\)/);
   assert.match(body, /last-known-good data/);
   assert.equal(stateFingerprint(problems), stateFingerprint([...problems].reverse()));
+
+  const escalated: Report["maintenance"] = problems.map((problem) =>
+    problem.kind === "persistent-failure" ? { ...problem, consecutiveFailures: 9 } : problem,
+  );
+  assert.equal(stateFingerprint(problems), stateFingerprint(escalated));
 });
 
 test("maintenance body stays below GitHub's practical size limit at 4,000 apps", () => {
@@ -98,7 +105,7 @@ test("creates an assigned, labeled issue and ignores title collisions", async ()
           body: "",
           html_url: "https://example.test/8",
         })
-      : response([{ number: 7, state: "open", title: "Catalog maintenance", body: "unrelated" }])
+      : response([{ number: 7, state: "open", title: "Catalog maintenance", body: "unrelated" }]),
   );
   await maintainCatalogIssue(report([{ slug: "unsafe", kind: "quarantined" }]), config);
   const create = calls.find((call) => call.init.method === "POST");
@@ -119,7 +126,7 @@ test("updates silently when actionable state is unchanged", async () => {
             title: "Catalog maintenance",
             body: issueBody(current, "old"),
           },
-        ])
+        ]),
   );
   await maintainCatalogIssue(current, config);
   assert.equal(calls.filter((call) => call.init.method === "POST").length, 0);
@@ -139,15 +146,19 @@ test("comments only on changed state and reopens the tracked issue", async () =>
     },
   ]);
   const calls = mockFetch((path, init) => {
-    if (path.includes("/comments?") && !init.method) return response([]);
-    if (init.method) return response({});
+    if (path.includes("/comments?") && !init.method) {
+      return response([]);
+    }
+    if (init.method) {
+      return response({});
+    }
     return response([
       { number: 3, state: "closed", title: "Catalog maintenance", body: issueBody(old, "old") },
     ]);
   });
   await maintainCatalogIssue(next, config);
   const comment = calls.find(
-    (call) => call.path.endsWith("/comments") && call.init.method === "POST"
+    (call) => call.path.endsWith("/comments") && call.init.method === "POST",
   );
   const update = calls.find((call) => call.init.method === "PATCH");
   assert.match(String(comment?.body?.body), /New:/);
@@ -164,12 +175,12 @@ test("closes an issue and reports recovery", async () => {
       ? response({})
       : response([
           { number: 3, state: "open", title: "Catalog maintenance", body: issueBody(old, "old") },
-        ])
+        ]),
   );
   await maintainCatalogIssue(report(), config);
   assert.match(
     String(calls.find((call) => call.path.endsWith("/comments"))?.body?.body),
-    /Recovered:/
+    /Recovered:/,
   );
   assert.equal(calls.find((call) => call.init.method === "PATCH")?.body?.state, "closed");
 });
@@ -185,8 +196,10 @@ test("paginates issue lookup and rotates after 100 change comments", async () =>
   const comments = Array.from({ length: 100 }, () => ({ body: "<!-- apphub-catalog-change -->" }));
   const calls = mockFetch((path, init) => {
     const page = new URL(path, "https://api.example.test").searchParams.get("page");
-    if (path.includes("issues?state=all") && page === "1") return response(filler);
-    if (path.includes("issues?state=all"))
+    if (path.includes("issues?state=all") && page === "1") {
+      return response(filler);
+    }
+    if (path.includes("issues?state=all")) {
       return response([
         {
           number: 101,
@@ -196,9 +209,14 @@ test("paginates issue lookup and rotates after 100 change comments", async () =>
           html_url: "https://example.test/101",
         },
       ]);
-    if (path.includes("/comments?") && page === "1") return response(comments);
-    if (path.includes("/comments?")) return response([]);
-    if (path.endsWith("/issues") && init.method === "POST")
+    }
+    if (path.includes("/comments?") && page === "1") {
+      return response(comments);
+    }
+    if (path.includes("/comments?")) {
+      return response([]);
+    }
+    if (path.endsWith("/issues") && init.method === "POST") {
       return response({
         number: 102,
         state: "open",
@@ -206,6 +224,7 @@ test("paginates issue lookup and rotates after 100 change comments", async () =>
         body: "",
         html_url: "https://example.test/102",
       });
+    }
     return response({});
   });
   await maintainCatalogIssue(report([{ slug: "new", kind: "revoked" }]), config);
@@ -213,13 +232,13 @@ test("paginates issue lookup and rotates after 100 change comments", async () =>
   assert.equal(calls.filter((call) => call.path.includes("/comments?")).length, 2);
   assert.equal(
     calls.find((call) => call.path.endsWith("/issues") && call.init.method === "POST")?.body?.title,
-    "Catalog maintenance"
+    "Catalog maintenance",
   );
   assert.match(
     String(
       calls.find((call) => call.path.endsWith("/comments") && call.init.method === "POST")?.body
-        ?.body
+        ?.body,
     ),
-    /102/
+    /102/,
   );
 });

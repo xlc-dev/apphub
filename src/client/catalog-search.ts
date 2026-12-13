@@ -2,15 +2,16 @@ import { categoryName } from "#lib/categories";
 import { getLocale, localePath, translate } from "#lib/i18n";
 import type { Locale } from "#lib/locales";
 import { sitePath } from "#lib/paths";
-import { buttonClasses } from "../components/ui/buttonStyles.ts";
-import { optimizeImageLoading } from "./image-loading.ts";
 import {
+  type CatalogFilters,
+  type SearchIndexEntry,
   catalogFilterParameters,
   searchCardSelectors,
   searchPage,
-  type CatalogFilters,
-  type SearchIndexEntry,
 } from "#lib/search";
+
+import { buttonClasses } from "../components/ui/buttonStyles.ts";
+import { optimizeImageLoading } from "./image-loading.ts";
 
 const paginationControlClass = buttonClasses("outline", "default");
 
@@ -70,7 +71,7 @@ function appCard(app: SearchIndexEntry, template: HTMLTemplateElement, locale: L
   }
   originLabel.textContent = translate(
     locale,
-    app.origin === "upstream" ? "origin.official" : "origin.community"
+    app.origin === "upstream" ? "origin.official" : "origin.community",
   );
   categories.textContent = app.categories
     .slice(0, 2)
@@ -82,7 +83,7 @@ function appCard(app: SearchIndexEntry, template: HTMLTemplateElement, locale: L
   if (app.stars !== undefined) {
     stars.setAttribute(
       "aria-label",
-      translate(locale, "stars.repository", { count: app.stars.toLocaleString(locale) })
+      translate(locale, "stars.repository", { count: app.stars.toLocaleString(locale) }),
     );
     starCount.textContent = app.stars.toLocaleString(locale);
   }
@@ -128,16 +129,16 @@ export function initializeCatalogSearch() {
   const pagination = document.querySelector<HTMLElement>("[data-search-pagination]");
   const cardTemplate = document.querySelector<HTMLTemplateElement>("[data-search-card-template]");
   const filterInputs = Array.from(
-    document.querySelectorAll<HTMLInputElement>("[data-catalog-filter]")
+    document.querySelectorAll<HTMLInputElement>("[data-catalog-filter]"),
   );
   const clearButtons = Array.from(
-    document.querySelectorAll<HTMLButtonElement>("[data-clear-filters]")
+    document.querySelectorAll<HTMLButtonElement>("[data-clear-filters]"),
   );
   const filterControls = Array.from(
-    document.querySelectorAll<HTMLElement>("[data-catalog-filter-controls]")
+    document.querySelectorAll<HTMLElement>("[data-catalog-filter-controls]"),
   );
   const filterMenus = Array.from(
-    document.querySelectorAll<HTMLDetailsElement>("[data-filter-menu]")
+    document.querySelectorAll<HTMLDetailsElement>("[data-filter-menu]"),
   );
   const visibleStatus = document.querySelector<HTMLElement>("[data-visible-filter-status]");
 
@@ -151,14 +152,14 @@ export function initializeCatalogSearch() {
   let index: SearchIndexEntry[] | undefined;
   const currentCategory = results.dataset.currentCategory;
   const catalogPath = results.dataset.catalogPath ?? location.pathname;
-  history.replaceState({ ...(history.state ?? {}), apphubCatalog: true }, "");
+  history.replaceState({ ...history.state, apphubCatalog: true }, "");
   const allowedFilters = new Set(filterInputs.map(({ name, value }) => `${name}\0${value}`));
 
   const filterValues = (url: URL, parameter: string) => [
     ...new Set(
       url.searchParams
         .getAll(parameter)
-        .filter((value) => allowedFilters.has(`${parameter}\0${value}`))
+        .filter((value) => allowedFilters.has(`${parameter}\0${value}`)),
     ),
   ];
 
@@ -186,7 +187,7 @@ export function initializeCatalogSearch() {
     }
 
     const hasFilters = catalogFilterParameters.some(
-      (parameter) => filterValues(url, parameter).length > 0
+      (parameter) => filterValues(url, parameter).length > 0,
     );
 
     for (const button of clearButtons) {
@@ -197,8 +198,8 @@ export function initializeCatalogSearch() {
       const count = menu.querySelector<HTMLElement>("[data-filter-count]");
       const selected = new Set(
         Array.from(menu.querySelectorAll<HTMLInputElement>("[data-catalog-filter]:checked")).map(
-          ({ name, value }) => `${name}\0${value}`
-        )
+          ({ name, value }) => `${name}\0${value}`,
+        ),
       ).size;
 
       if (count) {
@@ -270,7 +271,7 @@ export function initializeCatalogSearch() {
       pageStatus,
       page.page < page.pages
         ? pageLink(page.page + 1, t("pagination.next"))
-        : disabledPageControl(t("pagination.next"))
+        : disabledPageControl(t("pagination.next")),
     );
     pagination.hidden = page.pages <= 1;
 
@@ -309,7 +310,7 @@ export function initializeCatalogSearch() {
     }
 
     event.preventDefault();
-    history.pushState({ ...(history.state ?? {}), apphubCatalog: true }, "", link.href);
+    history.pushState({ ...history.state, apphubCatalog: true }, "", link.href);
     runFilter();
   });
 
@@ -325,7 +326,7 @@ export function initializeCatalogSearch() {
       url.searchParams.delete("q");
     }
     url.searchParams.delete("page");
-    history.pushState({ ...(history.state ?? {}), apphubCatalog: true }, "", url);
+    history.pushState({ ...history.state, apphubCatalog: true }, "", url);
     syncControls(url);
     runFilter();
   });
@@ -350,7 +351,7 @@ export function initializeCatalogSearch() {
       }
 
       url.searchParams.delete("page");
-      history.pushState({ ...(history.state ?? {}), apphubCatalog: true }, "", url);
+      history.pushState({ ...history.state, apphubCatalog: true }, "", url);
       syncControls(url);
       runFilter();
     });
@@ -365,7 +366,7 @@ export function initializeCatalogSearch() {
         url.searchParams.delete(parameter);
       }
       url.searchParams.delete("page");
-      history.pushState({ ...(history.state ?? {}), apphubCatalog: true }, "", url);
+      history.pushState({ ...history.state, apphubCatalog: true }, "", url);
       syncControls(url);
       runFilter();
     });
@@ -409,7 +410,7 @@ export function initializeCatalogSearch() {
       syncControls(url);
       runFilter();
     },
-    { capture: true }
+    { capture: true },
   );
 
   const url = new URL(location.href);

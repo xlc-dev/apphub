@@ -1,5 +1,5 @@
-import type { App, ReleaseLock } from "#catalog/schema";
 import { needsArtifactInspection } from "#catalog/artifacts";
+import type { App, ReleaseLock } from "#catalog/schema";
 import { fetchFeedReleases } from "#scripts/releases/feed";
 import { fetchForgeDownloadTotal, fetchForgeReleases } from "#scripts/releases/forge";
 import { fetchGitLabReleases } from "#scripts/releases/gitlab";
@@ -15,7 +15,7 @@ export function fetchSourceReleases(app: App, lock: ReleaseLock) {
       return fetchFeedReleases(
         app,
         lock,
-        needsArtifactInspection(lock) ? undefined : app.provenance.releaseSource.validator
+        needsArtifactInspection(lock) ? undefined : app.provenance.releaseSource.validator,
       );
   }
 }

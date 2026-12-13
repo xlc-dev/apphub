@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-const filesystemLocationSchema = z.enum([
+export const namedFilesystemLocations = [
   "home",
   "desktop",
   "documents",
@@ -11,11 +11,60 @@ const filesystemLocationSchema = z.enum([
   "templates",
   "videos",
   "removable-media",
-]);
+] as const;
+
+export const maximumFilesystemRules = 50;
+
+const maximumLocationLength = 4096;
+
+const filesystemLocationSchema = z.enum(namedFilesystemLocations);
+
+function hasNormalizedSegments(path: string) {
+  return path.split("/").every((segment) => segment !== "" && segment !== "." && segment !== "..");
+}
+
+function hasControlCharacters(value: string) {
+  for (let index = 0; index < value.length; index++) {
+    const code = value.charCodeAt(index);
+
+    if (code < 0x20 || code === 0x7f) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+function isFolderPath(value: string) {
+  if (value.length > maximumLocationLength) {
+    return false;
+  }
+  if (hasControlCharacters(value)) {
+    return false;
+  }
+
+  if (value.startsWith("~/")) {
+    return hasNormalizedSegments(value.slice(2));
+  }
+  if (value.startsWith("/") && !value.startsWith("//")) {
+    return hasNormalizedSegments(value.slice(1));
+  }
+
+  return false;
+}
+
+const filesystemPathPattern =
+  /^(?:~\/|\/)(?!\/)(?!.*\/\/)(?!.*\/(?:\.{1,2})(?:\/|$))(?!.*\/$)[^/]+(?:\/[^/]+)*$/;
+
+const filesystemPathSchema = z
+  .string()
+  .max(maximumLocationLength)
+  .regex(filesystemPathPattern, "Must be a normalized ~/ home path or absolute folder path")
+  .refine(isFolderPath, "Must be a normalized ~/ home path or absolute folder path");
 
 const filesystemRuleSchema = z
   .object({
-    location: filesystemLocationSchema,
+    location: z.union([filesystemLocationSchema, filesystemPathSchema]),
     access: z.enum(["read-only", "read-write"]),
   })
   .strict();
@@ -55,10 +104,10 @@ export const sandboxV1Schema = z
     ipc: z.boolean(),
     filesystem: z
       .array(filesystemRuleSchema)
-      .max(filesystemLocationSchema.options.length)
+      .max(maximumFilesystemRules)
       .refine(
         (rules) => uniqueBy(rules, ({ location }) => location),
-        "Filesystem locations must be unique"
+        "Filesystem locations must be unique",
       ),
     devices: z
       .array(z.enum(["gpu", "input", "camera", "usb", "serial", "optical", "fuse", "kvm"]))
@@ -69,7 +118,7 @@ export const sandboxV1Schema = z
   })
   .strict()
   .describe(
-    "Host access the app needs. Every app gets private storage and all unlisted access is denied."
+    "Host access the app needs. Every app gets private storage and all unlisted access is denied.",
   )
   .meta({ title: "AppHub sandbox v1" });
 

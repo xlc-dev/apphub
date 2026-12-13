@@ -1,4 +1,4 @@
-import { defaultLocale, isLocale, localeDefinitions, locales, type Locale } from "#lib/locales";
+import { type Locale, defaultLocale, isLocale, localeDefinitions, locales } from "#lib/locales";
 import type { MessageKey } from "#lib/translations/en";
 import { localizedValues, messages } from "#lib/translations/index";
 
@@ -9,7 +9,9 @@ export function getLocale(value: string | undefined): Locale {
 }
 
 export function localePath(path: string, locale: Locale) {
-  if (!path.startsWith("/")) return path;
+  if (!path.startsWith("/")) {
+    return path;
+  }
 
   return `${localeDefinitions[locale].path}${path}`;
 }
@@ -27,7 +29,7 @@ export function translate(locale: Locale, key: MessageKey, values: Record<string
 
   return Object.entries(values).reduce(
     (result, [name, value]) => result.replaceAll(`{${name}}`, String(value)),
-    message
+    message,
   );
 }
 
@@ -36,7 +38,9 @@ export function translateValue(locale: Locale, value: string) {
 }
 
 export function translatedLabel(locale: Locale, value: string) {
-  if (technicalAcronyms.has(value)) return value.toLocaleUpperCase(locale);
+  if (technicalAcronyms.has(value)) {
+    return value.toLocaleUpperCase(locale);
+  }
 
   const translated = translateValue(locale, value);
 

@@ -3,19 +3,26 @@
 AppHub uses a small TUF repository under `/api/v1/tuf/`. The root role is offline. Targets,
 snapshot, timestamp, and revocation roles use separate Ed25519 keys.
 
+Two documents are long-lived and independently signed, so they are kept in version control:
+`trust/root.json` and `trust/revocations.json`. The generated chain (`timestamp.json`,
+`snapshot.json`, `targets.json`, and the catalog target) is written to `.generated/tuf/` and
+replaced on every publication.
+
 ## Initial setup
 
 Run `create-tuf-root` on a trusted offline machine and give it an absolute directory outside the
 repository. The command refuses to place private keys inside the checkout. It creates:
 
 - `trust/root.json`, containing the self-signed public root;
-- `trust/revocations.json` and `revocations.json`, containing the initial empty revocation state;
+- `trust/revocations.json`, containing the initial empty revocation state;
 - one private PEM for each role in the external directory.
 
 Store the targets, snapshot, and timestamp PEMs as repository Actions secrets named
 `APPHUB_TUF_TARGETS_KEY`, `APPHUB_TUF_SNAPSHOT_KEY`, and `APPHUB_TUF_TIMESTAMP_KEY`. Store the
 revocation PEM as the `APPHUB_TUF_REVOCATIONS_KEY` secret in the `catalog-revocation` environment.
-Keep the root PEM offline.
+Keep the root PEM offline. `create-tuf-root` gives the root a five-year expiry, and an expired root
+fails verification for every build and client. Replace the root well before that date as a planned
+rotation.
 
 Keep the revocation key in the `catalog-revocation` environment so only that workflow receives it.
 For this single-maintainer repository, do not configure an approval count the maintainer cannot
@@ -36,16 +43,36 @@ and a short-lived timestamp. All files are committed under `.generated/tuf/` and
 static Pages build. Validation follows the complete timestamp to snapshot to targets to catalog hash
 chain and compares the signed catalog with the reviewed source state before publication.
 
+Targets expire after 30 days, snapshot after 7, and timestamp after 2. Every publication renews all
+three, so a repository that stops refreshing stops offering installs to clients that enforce expiry.
+
 The signed catalog includes only the current release record. Each artifact entry includes its URL,
 architecture, size, SHA-256, inspection evidence, and `installable` decision. The surrounding app
 entry binds that decision to the publisher identity, complete sandbox policy, and lifecycle status.
 
 ## Revocation
 
-The revocation workflow only appends a SHA-256 and public reason. It cannot approve or replace an
-artifact. Its result is available immediately from the raw GitHub URL for `trust/revocations.json`;
-Pages also includes the latest copy. A scheduled monthly run renews the 45-day document before
-expiry, including across 31-day months.
+`trust/revocations.json` holds the list and is the only copy clients may trust. There is no second
+working copy: the update command reads the current signed document, verifies its signature against
+the root, and appends to it before signing a new version.
+
+The `update-revocations` command only appends a SHA-256 and public reason. It refuses a duplicate
+hash, requires the hash and reason together, increments the document version, and signs with the
+revocations key. It can renew an expired document, which is how a missed month recovers. It cannot
+approve, replace, or reinstate an artifact, and there is no un-revoke path.
+
+A revocation applies to the app, not only to the hash. When any artifact of the latest release is
+revoked, the app's status becomes `revoked` and every artifact of that release becomes
+non-installable, including architectures that were not revoked themselves.
+
+The document expires 45 days after signing. A renewal extends the expiry and bumps the version even
+when no hash is added, because a resigned document is a new document. AppHub's own builds and
+publication fail closed when the document is expired or cannot be verified, so the monthly
+`Revoke AppImage` schedule is a production dependency rather than housekeeping.
+
+The signed document is independent of the catalog chain and is not bound into snapshot metadata.
+Clients therefore have to compare its `version` against their cached copy and reject a lower
+version. Signature and expiry checks alone would accept a replayed older document.
 
 ## Rotation
 

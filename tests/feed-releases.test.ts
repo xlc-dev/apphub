@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { feedSourceReleases } from "#scripts/releases/feed";
+
 import type { App, ReleaseLock } from "#catalog/schema";
+import { feedSourceReleases } from "#scripts/releases/feed";
 
 const app = {
   id: "org.example.App",
@@ -116,7 +117,7 @@ test("rejects hostile feed structures", () => {
   assert.throws(() =>
     feedSourceReleases(app, lock, {
       releases: [{ ...release, artifacts: Array(11).fill(artifact) }],
-    })
+    }),
   );
   assert.throws(() => feedSourceReleases(app, lock, { releases: Array(1_001).fill(release) }));
 });

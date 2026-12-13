@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
+
 import { downloadHistorySchema } from "#catalog/downloads";
-import { readApps } from "#catalog/storage";
+import { printRefreshNetworkSummary } from "#catalog/network";
 import {
   classifyRefreshError,
   isRefreshDue,
@@ -9,7 +10,7 @@ import {
   refreshSucceeded,
   retryRefresh,
 } from "#catalog/refresh";
-import { printRefreshNetworkSummary } from "#catalog/network";
+import { readApps } from "#catalog/storage";
 import { forEachConcurrent } from "#scripts/concurrency";
 import { sortRecord, writeJsonAtomic } from "#scripts/files";
 import { fetchDownloadTotal } from "#scripts/releases/index";

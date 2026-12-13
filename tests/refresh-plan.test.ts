@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import {
   createRefreshPlan,
   maximumRefreshBatchSize,
@@ -37,7 +38,7 @@ test("missing worker output prevents finalization", () => {
       validateRefreshResults(plan, "a".repeat(64), [
         { id: "batch-0000", baseRevision: "a".repeat(64), slugs: ["first"] },
       ]),
-    /incomplete/
+    /incomplete/,
   );
 });
 
@@ -49,6 +50,6 @@ test("results from another catalog revision prevent finalization", () => {
       validateRefreshResults(plan, "a".repeat(64), [
         { id: "batch-0000", baseRevision: "b".repeat(64), slugs: ["first"] },
       ]),
-    /different base catalog revision/
+    /different base catalog revision/,
   );
 });

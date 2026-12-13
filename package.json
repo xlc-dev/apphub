@@ -1,12 +1,8 @@
 {
   "name": "apphub",
-  "type": "module",
   "version": "0.0.0",
   "license": "AGPL-3.0-or-later",
-  "engines": {
-    "node": ">=22.23.4"
-  },
-  "packageManager": "pnpm@11.28.9",
+  "type": "module",
   "imports": {
     "#catalog/*": "./catalog/*.ts",
     "#lib/*": "./src/lib/*.ts",
@@ -16,10 +12,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "lint": "oxlint --deny-warnings .",
+    "lint:fix": "oxlint --fix .",
     "check": "astro check",
     "test": "node --test tests/*.test.ts",
     "test:scale": "node scripts/test-scale.ts",
@@ -36,10 +32,11 @@
     "validate-revocations": "node scripts/tuf/validate-revocations.ts",
     "update-downloads": "node scripts/update-downloads.ts",
     "update-stars": "node scripts/update-stars.ts",
+    "import-anylinux": "node scripts/import-anylinux.ts",
     "validate:catalog": "node scripts/validate.ts",
     "validate:dist": "node scripts/validate-api.ts && node scripts/validate-locales.ts && node scripts/validate-security.ts && node scripts/validate-site-size.ts && node scripts/validate-base-path.ts && node scripts/validate-discovery.ts && node scripts/validate-release-media.ts",
     "validate:project": "astro check && node scripts/validate.ts && BASE_PATH=/apphub astro build && pnpm run validate:dist",
-    "validate": "prettier --check . && eslint . && pnpm run test && pnpm run validate:project"
+    "validate": "oxfmt --check . && oxlint --deny-warnings . && pnpm run test && pnpm run validate:project"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",
@@ -53,16 +50,15 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@eslint/js": "^10.0.1",
+    "@astrojs/compiler-rs": "^0.5.3",
     "@types/node": "^26.6.11",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-astro": "~3.2.3",
-    "eslint-plugin-jsx-a11y-x": "^0.2.1",
-    "prettier": "^3.10.2",
-    "prettier-plugin-astro": "^1.1.2",
-    "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
-  }
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "packageManager": "pnpm@11.28.9"
 }

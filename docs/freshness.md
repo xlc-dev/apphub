@@ -29,9 +29,10 @@ New apps and source changes must be downloaded and validated before they enter t
 Scheduled refreshes for existing apps keep the last-known-good data when a source fails.
 
 Ordinary outages and invalid responses do not remove an app. An integrity or provider-identity
-change quarantines the affected app and pauses its downloads. Three consecutive `not-found` release
-failures mark downloads unavailable. Neither state deletes the listing automatically. A source
-change or removal requires a reviewed pull request.
+change quarantines the affected app and pauses its downloads. A changed provider identity is
+reported as an integrity incident, which is why it quarantines. Three consecutive `not-found`
+release failures mark downloads unavailable. Neither state deletes the listing automatically. A
+source change or removal requires a reviewed pull request.
 
 The API exposes app status, refresh records, and summary counts.
 
@@ -44,8 +45,9 @@ Temporary network, rate-limit, and invalid-data failures need no immediate actio
 the refresh report while AppHub keeps the previous value.
 
 A maintainer reviews quarantined, unavailable, and repeatedly failing apps through the catalog
-maintenance issue. The workflow updates that issue after every successful scheduled deployment and
-closes it only when no actionable condition remains.
+maintenance issue. The workflow updates that issue on every refresh run and closes it only when no
+actionable condition remains. It comments when the actionable set changes, such as a new problem, a
+recovery, or a new incident category, and stays silent while only a failure count grows.
 
 Integrity, identity, ownership, source, and removal decisions always need a reviewed catalog change.
 The maintenance workflow never makes those changes itself.

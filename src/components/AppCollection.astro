@@ -1,9 +1,10 @@
 ---
 import type { HTMLAttributes } from "astro/types";
-import type { CatalogAppSummary } from "@/lib/catalog-model";
+
 import AppCard from "@/components/AppCard.astro";
 import Pagination from "@/components/Pagination.astro";
 import EmptyState from "@/components/ui/EmptyState.astro";
+import type { CatalogAppSummary } from "@/lib/catalog-model";
 import { paginationState } from "@/lib/pagination";
 
 interface Props extends HTMLAttributes<"section"> {

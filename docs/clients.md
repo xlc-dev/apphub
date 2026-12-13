@@ -13,7 +13,9 @@ attacks. Root keys rotate only through a root signed by the currently trusted ro
 
 Before installing, a client must:
 
-1. Refresh the independently signed revocation document and cache the last valid copy.
+1. Refresh the independently signed revocation document and cache the last valid copy. Reject a
+   document whose `version` is lower than the cached copy, even when its signature and expiry are
+   valid.
 2. Refuse a known-revoked SHA-256 even if older catalog metadata still permits it.
 3. Refuse installation when required metadata is expired or cannot be verified. A network failure
    may use unexpired cached metadata, but it must not bypass expiry or revocation checks.
@@ -23,11 +25,17 @@ Before installing, a client must:
    exact match for URL, byte size, SHA-256, publisher identity, and sandbox-policy hash.
 6. Download to a temporary file, enforce the signed byte limit while streaming, calculate SHA-256,
    and make the file available atomically only after it matches.
-7. Apply the exact signed sandbox policy with default-deny semantics. Never fall back to an
-   unsandboxed launch when policy setup fails.
+7. Apply the exact signed sandbox policy with default-deny semantics. Resolve `~/` filesystem paths
+   against the launching user's home, treat paths literally, and refuse to launch when a requested
+   path is unavailable. Never fall back to an unsandboxed launch when policy setup fails.
 
 Read-only clients that never install or launch an artifact may use the unsigned discovery API. They
 should still use its snapshot revision to avoid combining records from different catalog versions.
+
+Revocation is app-wide in the signed catalog. When any artifact of the latest release is revoked,
+the app's status is `revoked` and every artifact of that release carries `installable: false`,
+including architectures that were not revoked themselves. The status requirement above already
+excludes those apps.
 
 ## Web handoff
 

@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import {
   copyFile,
   cp,
@@ -9,19 +10,14 @@ import {
   rm,
   writeFile,
 } from "node:fs/promises";
-import { createHash } from "node:crypto";
-import { developerUrl } from "#catalog/developer";
 import { pathToFileURL } from "node:url";
+
 import type { z } from "zod";
-import { readAppManifests } from "#catalog/storage";
-import {
-  appstreamMetadataSchema,
-  catalogProvenanceSchema,
-  generatedMediaSchema,
-  releaseLockSchema,
-  type AppManifest,
-} from "#catalog/schema";
+
+import { developerUrl } from "#catalog/developer";
 import { conditionalHeaders, readResponse, responseValidator, safeFetch } from "#catalog/http";
+import { maximumAppMediaBytes, maximumScreenshots, normalizeImage } from "#catalog/media";
+import { printRefreshNetworkSummary } from "#catalog/network";
 import {
   classifyRefreshError,
   isRefreshDue,
@@ -31,8 +27,14 @@ import {
   retryRefresh,
 } from "#catalog/refresh";
 import type { HttpValidator } from "#catalog/refresh";
-import { printRefreshNetworkSummary } from "#catalog/network";
-import { maximumAppMediaBytes, maximumScreenshots, normalizeImage } from "#catalog/media";
+import {
+  type AppManifest,
+  appstreamMetadataSchema,
+  catalogProvenanceSchema,
+  generatedMediaSchema,
+  releaseLockSchema,
+} from "#catalog/schema";
+import { readAppManifests } from "#catalog/storage";
 import { readAppstreamSource } from "#scripts/appstream-source";
 import { forEachConcurrent } from "#scripts/concurrency";
 import { generateReleases } from "#scripts/update-releases";
@@ -54,7 +56,7 @@ async function downloadImage(
   url: string,
   outputDirectory: string,
   icon: boolean,
-  cached?: CachedImage
+  cached?: CachedImage,
 ) {
   const response = await safeFetch(url, {
     headers: conditionalHeaders(cached?.source === url ? cached.validator : undefined),
@@ -117,7 +119,7 @@ async function stageCachedApp(
   path: string,
   metadata: CachedMetadata,
   media: CachedMedia,
-  outputDirectory: string
+  outputDirectory: string,
 ) {
   await cp(`.generated/apps/${slug}`, path, { recursive: true });
   await writeFile(`${path}/appstream.json`, `${JSON.stringify(metadata, null, 2)}\n`);
@@ -130,7 +132,9 @@ async function stageCachedApp(
   for (const screenshot of media.screenshots.slice(0, maximumScreenshots)) {
     const image = await stageCachedImage(screenshot, outputDirectory);
 
-    if (screenshotFiles.has(image.file)) continue;
+    if (screenshotFiles.has(image.file)) {
+      continue;
+    }
 
     screenshotFiles.add(image.file);
     files.set(image.file, image.size);
@@ -143,7 +147,7 @@ async function stageCachedApp(
 
   await writeFile(
     `${path}/media.json`,
-    `${JSON.stringify({ icon: storedIcon, screenshots }, null, 2)}\n`
+    `${JSON.stringify({ icon: storedIcon, screenshots }, null, 2)}\n`,
   );
 }
 
@@ -168,18 +172,24 @@ async function pruneGeneratedMedia(appsPath: string, mediaPath: string) {
   const referenced = new Set<string>();
 
   for (const entry of await readdir(appsPath, { withFileTypes: true })) {
-    if (!entry.isDirectory()) continue;
+    if (!entry.isDirectory()) {
+      continue;
+    }
 
     const media = generatedMediaSchema.parse(
-      JSON.parse(await readFile(`${appsPath}/${entry.name}/media.json`, "utf8"))
+      JSON.parse(await readFile(`${appsPath}/${entry.name}/media.json`, "utf8")),
     );
 
     referenced.add(media.icon.file);
-    for (const screenshot of media.screenshots) referenced.add(screenshot.file);
+    for (const screenshot of media.screenshots) {
+      referenced.add(screenshot.file);
+    }
   }
 
   for (const file of await readdir(mediaPath)) {
-    if (!referenced.has(file)) await rm(`${mediaPath}/${file}`);
+    if (!referenced.has(file)) {
+      await rm(`${mediaPath}/${file}`);
+    }
   }
 }
 
@@ -190,7 +200,9 @@ async function preserveReleaseLock(slug: string, appId: string, path: string) {
   try {
     value = JSON.parse(await readFile(source, "utf8"));
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return;
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return;
+    }
 
     throw error;
   }
@@ -212,7 +224,9 @@ async function readCachedApp(slug: string, manifest: AppManifest) {
       throw new Error(`${directory}: must be a directory`);
     }
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return undefined;
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return undefined;
+    }
 
     throw error;
   }
@@ -230,10 +244,10 @@ async function readCachedApp(slug: string, manifest: AppManifest) {
       return appstreamMetadataSchema.parse(cached);
     }),
     readFile(`${directory}/media.json`, "utf8").then((value) =>
-      generatedMediaSchema.parse(JSON.parse(value))
+      generatedMediaSchema.parse(JSON.parse(value)),
     ),
     readFile(`${directory}/provenance.json`, "utf8").then((value) =>
-      catalogProvenanceSchema.parse(JSON.parse(value))
+      catalogProvenanceSchema.parse(JSON.parse(value)),
     ),
   ]);
   const appId =
@@ -247,7 +261,9 @@ async function readCachedApp(slug: string, manifest: AppManifest) {
 }
 
 function releaseSourceUrl(source: AppManifest["releaseSource"]) {
-  if (source.type === "feed") return source.url;
+  if (source.type === "feed") {
+    return source.url;
+  }
 
   const host =
     source.type === "github"
@@ -277,9 +293,11 @@ function configuredMetadataSource(source: AppManifest["appstream"]) {
 
 function sourceConfigurationMatches(
   manifest: AppManifest,
-  provenance: CachedProvenance | undefined
+  provenance: CachedProvenance | undefined,
 ) {
-  if (!provenance) return false;
+  if (!provenance) {
+    return false;
+  }
 
   return (
     metadataSourceMatches(manifest, provenance) &&
@@ -289,7 +307,9 @@ function sourceConfigurationMatches(
 }
 
 function metadataSourceMatches(manifest: AppManifest, provenance: CachedProvenance | undefined) {
-  if (!provenance) return false;
+  if (!provenance) {
+    return false;
+  }
 
   const metadata = configuredMetadataSource(manifest.appstream);
 
@@ -338,7 +358,7 @@ export async function generateCatalog({
   await mkdir(".generated", { recursive: true });
   await createFileIfMissing(
     ".generated/downloads.json",
-    '{\n  "snapshots": [],\n  "refresh": {}\n}\n'
+    '{\n  "snapshots": [],\n  "refresh": {}\n}\n',
   );
   await createFileIfMissing(".generated/star-etags.json", "{}\n");
   await createFileIfMissing(".generated/stars.json", '{\n  "values": {},\n  "refresh": {}\n}\n');
@@ -385,7 +405,7 @@ export async function generateCatalog({
                     ? { validator: cachedProvenance.metadata.validator }
                     : {}),
                 }
-              : undefined
+              : undefined,
           );
 
           if (!media.icon) {
@@ -401,7 +421,7 @@ export async function generateCatalog({
             media.icon,
             generatedMediaPath,
             true,
-            cachedApp?.media.icon
+            cachedApp?.media.icon,
           );
           const screenshots = [];
           const mediaFiles = new Map([[icon.file, icon.size]]);
@@ -409,16 +429,18 @@ export async function generateCatalog({
 
           for (const screenshot of media.screenshots.slice(0, maximumScreenshots)) {
             const cachedScreenshot = cachedApp?.media.screenshots.find(
-              ({ source }) => source === screenshot.source
+              ({ source }) => source === screenshot.source,
             );
             const image = await downloadImage(
               screenshot.source!,
               generatedMediaPath,
               false,
-              cachedScreenshot
+              cachedScreenshot,
             );
 
-            if (screenshotFiles.has(image.file)) continue;
+            if (screenshotFiles.has(image.file)) {
+              continue;
+            }
 
             screenshotFiles.add(image.file);
             mediaFiles.set(image.file, image.size);
@@ -440,7 +462,7 @@ export async function generateCatalog({
 
           await writeFile(
             `${path}/media.json`,
-            `${JSON.stringify({ icon: { ...storedIcon, source: media.icon }, screenshots }, null, 2)}\n`
+            `${JSON.stringify({ icon: { ...storedIcon, source: media.icon }, screenshots }, null, 2)}\n`,
           );
 
           const succeededAt = new Date().toISOString();
@@ -478,13 +500,13 @@ export async function generateCatalog({
         await stageCachedApp(slug, path, cachedApp.metadata, cachedApp.media, generatedMediaPath);
 
         const provenance = catalogProvenanceSchema.parse(
-          JSON.parse(await readFile(`${path}/provenance.json`, "utf8"))
+          JSON.parse(await readFile(`${path}/provenance.json`, "utf8")),
         );
 
         provenance.refresh.metadata = refreshFailed(
           provenance.refresh.metadata,
           attemptAt,
-          classifyRefreshError(error)
+          classifyRefreshError(error),
         );
 
         await writeFile(`${path}/provenance.json`, `${JSON.stringify(provenance, null, 2)}\n`);

@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
+
 import { githubMediaMapSchema } from "#catalog/github-publication";
 import { sitePath } from "#lib/paths";
 
@@ -12,7 +13,7 @@ if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository)) {
 }
 
 const mapping = githubMediaMapSchema.parse(
-  JSON.parse(await readFile(resolve(".generated/media-map.json"), "utf8"))
+  JSON.parse(await readFile(resolve(".generated/media-map.json"), "utf8")),
 );
 
 const allowUnpublished = process.env.APPHUB_ALLOW_UNPUBLISHED_MEDIA === "1";
@@ -25,7 +26,9 @@ function sha256Of(file: string) {
 
 function readLocalMedia(file: string) {
   const cached = localMedia.get(file);
-  if (cached) return cached;
+  if (cached) {
+    return cached;
+  }
 
   const data = readFileSync(resolve(".generated/media", file));
   if (createHash("sha256").update(data).digest("hex") !== sha256Of(file)) {
@@ -37,12 +40,16 @@ function readLocalMedia(file: string) {
 }
 
 function unpublishedMedia(file: string) {
-  if (!allowUnpublished) return undefined;
+  if (!allowUnpublished) {
+    return undefined;
+  }
 
   try {
     return readLocalMedia(file);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return undefined;
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return undefined;
+    }
     throw error;
   }
 }
@@ -62,25 +69,33 @@ export function mediaUrl(file: string) {
     return `https://github.com/${repository}/releases/download/${asset.tag}/${file}`;
   }
 
-  if (unpublishedMedia(file)) return sitePath(`/media/${file}`);
+  if (unpublishedMedia(file)) {
+    return sitePath(`/media/${file}`);
+  }
 
   throw new Error(`${file}: immutable GitHub media mapping is missing`);
 }
 
 export function unpublishedMediaFiles() {
-  if (!allowUnpublished) return [];
+  if (!allowUnpublished) {
+    return [];
+  }
 
   let files: string[];
 
   try {
     files = readdirSync(resolve(".generated/media"));
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return [];
+    }
     throw error;
   }
 
   return files.filter((file) => {
-    if (mapping.assets[file]?.sha256 === sha256Of(file)) return false;
+    if (mapping.assets[file]?.sha256 === sha256Of(file)) {
+      return false;
+    }
 
     return Boolean(unpublishedMedia(file));
   });
@@ -88,11 +103,15 @@ export function unpublishedMediaFiles() {
 
 export async function mediaBytes(file: string) {
   const data = unpublishedMedia(file);
-  if (data) return data;
+  if (data) {
+    return data;
+  }
 
   const asset = mediaAsset(file);
   const response = await fetch(mediaUrl(file));
-  if (!response.ok) throw new Error(`${file}: GitHub media returned HTTP ${response.status}`);
+  if (!response.ok) {
+    throw new Error(`${file}: GitHub media returned HTTP ${response.status}`);
+  }
 
   const body = Buffer.from(await response.arrayBuffer());
   const hash = createHash("sha256").update(body).digest("hex");

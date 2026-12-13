@@ -3,7 +3,7 @@ const collator = new Intl.Collator("en");
 
 export function newApps<T extends { addedAt: string; id?: string; name: string }>(
   apps: T[],
-  now: Date
+  now: Date,
 ) {
   const windowStart = new Date(now);
 
@@ -25,7 +25,7 @@ export function newApps<T extends { addedAt: string; id?: string; name: string }
       (left, right) =>
         right.addedAt - left.addedAt ||
         collator.compare(left.app.name, right.app.name) ||
-        collator.compare(left.app.id ?? "", right.app.id ?? "")
+        collator.compare(left.app.id ?? "", right.app.id ?? ""),
     )
     .map(({ app }) => app);
 }

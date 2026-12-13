@@ -1,7 +1,8 @@
 ---
 import type { GetStaticPaths } from "astro";
-import CatalogPage from "@/views/CatalogPage.astro";
+
 import { categoryPagePaths, localePaths } from "@/lib/static-pages";
+import CatalogPage from "@/views/CatalogPage.astro";
 
 export const getStaticPaths = (async () =>
   localePaths(await categoryPagePaths())) satisfies GetStaticPaths;

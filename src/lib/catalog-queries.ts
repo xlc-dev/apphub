@@ -1,8 +1,12 @@
 import { z } from "zod";
+
 import { downloadCounts } from "#catalog/downloads";
 import { localizeApp } from "#catalog/localization";
 import { getCatalogApps, getCatalogSnapshotTime, getDownloadHistory } from "#lib/catalog-loader";
 import {
+  type CatalogAppResource,
+  type CatalogAppSummary,
+  type RankingPeriod,
   catalogAppSummarySchema,
   catalogArchitectureDetailsSchema,
   catalogArchitectureSchema,
@@ -11,12 +15,9 @@ import {
   catalogNewAppsSchema,
   catalogRankingSchema,
   catalogUpdatedAppsSchema,
-  type CatalogAppResource,
-  type CatalogAppSummary,
-  type RankingPeriod,
 } from "#lib/catalog-model";
 import { facetItems, matchesFacet } from "#lib/facets";
-import { newApps, newAppWindowDays } from "#lib/new-apps";
+import { newAppWindowDays, newApps } from "#lib/new-apps";
 
 const collator = new Intl.Collator("en");
 const rankingDays: Record<RankingPeriod, number | undefined> = {
@@ -64,19 +65,21 @@ export async function getLocalizedAppSummaries(locale: string) {
     .map((app) => appSummary(localizeApp(app, locale)))
     .sort(
       (left, right) =>
-        collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug)
+        collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug),
     );
 }
 
 export async function localizeAppSummaries(apps: CatalogAppSummary[], locale: string) {
   const catalog = new Map(
-    (await getCatalogApps()).map((app) => [app.id, appSummary(localizeApp(app, locale))])
+    (await getCatalogApps()).map((app) => [app.id, appSummary(localizeApp(app, locale))]),
   );
 
   return apps.map((app) => {
     const localized = catalog.get(app.id);
 
-    if (!localized) throw new Error(`Unknown application id: ${app.id}`);
+    if (!localized) {
+      throw new Error(`Unknown application id: ${app.id}`);
+    }
 
     return localized;
   });
@@ -89,7 +92,9 @@ export async function getCategories() {
 export async function getCategory(id: string) {
   const category = (await getCategories()).find((item) => item.id === id);
 
-  if (!category) return undefined;
+  if (!category) {
+    return undefined;
+  }
 
   return catalogCategoryDetailsSchema.parse({
     ...category,
@@ -113,7 +118,7 @@ export async function getUpdatedApps() {
       (left, right) =>
         Date.parse(right.releases[0]!.publishedAt) - Date.parse(left.releases[0]!.publishedAt) ||
         collator.compare(left.name, right.name) ||
-        collator.compare(left.slug, right.slug)
+        collator.compare(left.slug, right.slug),
     );
 
   return catalogUpdatedAppsSchema.parse({ apps: apps.map(appSummary) });
@@ -122,7 +127,9 @@ export async function getUpdatedApps() {
 export async function getRanking(period: RankingPeriod) {
   const counts = downloadCounts(await getDownloadHistory(), rankingDays[period]);
 
-  if (!counts) return catalogRankingSchema.parse({ period, entries: null });
+  if (!counts) {
+    return catalogRankingSchema.parse({ period, entries: null });
+  }
 
   const apps = await getCatalogApps();
   const entries: Array<{ app: CatalogAppSummary; downloads: number }> = [];
@@ -130,14 +137,16 @@ export async function getRanking(period: RankingPeriod) {
   for (const app of apps) {
     const downloads = counts[app.id];
 
-    if (downloads !== undefined) entries.push({ app: appSummary(app), downloads });
+    if (downloads !== undefined) {
+      entries.push({ app: appSummary(app), downloads });
+    }
   }
 
   entries.sort(
     (left, right) =>
       right.downloads - left.downloads ||
       collator.compare(left.app.name, right.app.name) ||
-      collator.compare(left.app.slug, right.app.slug)
+      collator.compare(left.app.slug, right.app.slug),
   );
 
   return catalogRankingSchema.parse({ period, entries });
@@ -152,7 +161,9 @@ export async function getArchitectures() {
 export async function getArchitecture(id: string) {
   const architecture = (await getArchitectures()).find((item) => item.id === id);
 
-  if (!architecture) return undefined;
+  if (!architecture) {
+    return undefined;
+  }
 
   return catalogArchitectureDetailsSchema.parse({
     ...architecture,

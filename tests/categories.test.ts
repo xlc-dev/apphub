@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { categoryName, categoryPath, categorySlug } from "#lib/categories";
 
 describe("category URLs", () => {

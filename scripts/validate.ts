@@ -1,7 +1,8 @@
 import { readFile } from "node:fs/promises";
+
 import { downloadHistorySchema } from "#catalog/downloads";
-import { readApps } from "#catalog/storage";
 import { calculateCatalogRevision, readCatalogSnapshot } from "#catalog/snapshot";
+import { readApps } from "#catalog/storage";
 import { repositoryStarEtagsSchema, repositoryStarsSchema } from "#lib/repository-stars";
 
 const generatedDirectory = new URL("../.generated/", import.meta.url);
@@ -15,15 +16,15 @@ for (const { app, hasLock } of entries) {
 }
 
 downloadHistorySchema.parse(
-  JSON.parse(await readFile(new URL("downloads.json", generatedDirectory), "utf8"))
+  JSON.parse(await readFile(new URL("downloads.json", generatedDirectory), "utf8")),
 );
 
 repositoryStarsSchema.parse(
-  JSON.parse(await readFile(new URL("stars.json", generatedDirectory), "utf8"))
+  JSON.parse(await readFile(new URL("stars.json", generatedDirectory), "utf8")),
 );
 
 repositoryStarEtagsSchema.parse(
-  JSON.parse(await readFile(new URL("star-etags.json", generatedDirectory), "utf8"))
+  JSON.parse(await readFile(new URL("star-etags.json", generatedDirectory), "utf8")),
 );
 
 const [snapshot, revision] = await Promise.all([readCatalogSnapshot(), calculateCatalogRevision()]);

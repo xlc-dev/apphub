@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { deflateRawSync, inflateRawSync } from "node:zlib";
+
 import { z } from "zod";
 
 const reportPath = process.env.APPHUB_REFRESH_REPORT ?? "/tmp/apphub-refresh-report.json";
@@ -61,13 +62,15 @@ interface Config {
 
 function requiredEnvironment(name: string) {
   const value = process.env[name];
-  if (!value) throw new Error(`${name} is required`);
+  if (!value) {
+    throw new Error(`${name} is required`);
+  }
   return value;
 }
 
 function problemKey(problem: Problem) {
   return problem.kind === "persistent-failure"
-    ? `${problem.slug}:${problem.kind}:${problem.unit}`
+    ? `${problem.slug}:${problem.kind}:${problem.unit}:${problem.category}`
     : `${problem.slug}:${problem.kind}`;
 }
 
@@ -77,7 +80,7 @@ function sortedProblems(problems: Problem[]) {
 
 export function stateFingerprint(problems: Problem[]) {
   return createHash("sha256")
-    .update(JSON.stringify(sortedProblems(problems)))
+    .update(JSON.stringify(sortedProblems(problems).map(problemKey)))
     .digest("hex");
 }
 
@@ -91,7 +94,9 @@ function encodedState(report: Report) {
 
 function savedState(body: string | null) {
   const encoded = body?.match(new RegExp(`<!-- ${stateMarker}([A-Za-z0-9_-]+) -->`))?.[1];
-  if (!encoded) return;
+  if (!encoded) {
+    return;
+  }
   try {
     const bytes = Buffer.from(encoded, "base64url");
     try {
@@ -147,9 +152,15 @@ function changeBody(previous: Problem[], current: Problem[], runUrl: string) {
       ? [`- \`${value.slug}\`: escalated to ${problemLine(value).slice(2)}`]
       : [];
   });
-  if (added.length) lines.push("", "New:", ...added);
-  if (recovered.length) lines.push("", "Recovered:", ...recovered);
-  if (escalated.length) lines.push("", "Escalated:", ...escalated);
+  if (added.length) {
+    lines.push("", "New:", ...added);
+  }
+  if (recovered.length) {
+    lines.push("", "Recovered:", ...recovered);
+  }
+  if (escalated.length) {
+    lines.push("", "Escalated:", ...escalated);
+  }
   lines.push("", `Workflow run: ${runUrl}`);
   return lines.join("\n");
 }
@@ -164,9 +175,12 @@ async function request(config: Config, path: string, init: RequestInit = {}) {
       "X-GitHub-Api-Version": "2022-11-28",
     },
   });
-  if (!response.ok)
+  if (!response.ok) {
     throw new Error(`GitHub API ${init.method ?? "GET"} ${path}: ${response.status}`);
-  if (response.status === 204) return;
+  }
+  if (response.status === 204) {
+    return;
+  }
 
   const value: unknown = await response.json();
   return value;
@@ -180,7 +194,9 @@ async function pages<T>(config: Config, path: string, schema: z.ZodType<T>) {
       .array(schema)
       .parse(await request(config, `${path}${separator}per_page=${pageSize}&page=${page}`));
     values.push(...batch);
-    if (batch.length < pageSize) return values;
+    if (batch.length < pageSize) {
+      return values;
+    }
   }
 }
 
@@ -194,7 +210,7 @@ async function createIssue(config: Config, report: Report, predecessor?: Issue) 
         title: issueTitle,
         body: issueBody(report, config.runUrl, predecessor?.html_url),
       }),
-    })
+    }),
   );
 }
 
@@ -216,16 +232,18 @@ export async function maintainCatalogIssue(reportValue: unknown, config: Config)
   const issues = await pages(
     config,
     `/repos/${config.repository}/issues?state=all&labels=${issueLabel}`,
-    issueSchema
+    issueSchema,
   );
   const issue = issues.find(
     (candidate) =>
       !candidate.pull_request &&
       candidate.title === issueTitle &&
-      candidate.body?.includes(issueMarker)
+      candidate.body?.includes(issueMarker),
   );
   if (!issue) {
-    if (report.maintenance.length) await createIssue(config, report);
+    if (report.maintenance.length) {
+      await createIssue(config, report);
+    }
     return;
   }
 
@@ -233,11 +251,12 @@ export async function maintainCatalogIssue(reportValue: unknown, config: Config)
   const changed = previous?.fingerprint !== stateFingerprint(report.maintenance);
   if (!report.maintenance.length) {
     if (issue.state === "open") {
-      if (changed && previous)
+      if (changed && previous) {
         await request(config, `/repos/${config.repository}/issues/${issue.number}/comments`, {
           method: "POST",
           body: JSON.stringify({ body: changeBody(previous.maintenance, [], config.runUrl) }),
         });
+      }
       await request(config, `/repos/${config.repository}/issues/${issue.number}`, {
         method: "PATCH",
         body: JSON.stringify({ state: "closed", state_reason: "completed" }),
@@ -250,7 +269,7 @@ export async function maintainCatalogIssue(reportValue: unknown, config: Config)
     const comments = await pages(
       config,
       `/repos/${config.repository}/issues/${issue.number}/comments`,
-      commentSchema
+      commentSchema,
     );
     if (comments.filter((comment) => comment.body?.includes(changeMarker)).length >= 100) {
       const successor = await createIssue(config, report, issue);
@@ -299,4 +318,6 @@ async function main() {
   });
 }
 
-if (import.meta.main) await main();
+if (import.meta.main) {
+  await main();
+}

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+
 import { paginationState } from "#lib/pagination";
 
 test("paginates eighteen items at a time", () => {

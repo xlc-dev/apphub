@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { parseDescription, readAppstreamXml } from "#catalog/appstream";
 import { mergeFlathubTranslation, readFlathubAppstream, readFlathubAssets } from "#catalog/flathub";
 import { localizeApp, normalizeLocale } from "#catalog/localization";
@@ -23,14 +24,14 @@ describe("AppStream metadata", () => {
           type: "unordered-list",
           items: [[{ type: "text", value: "First" }]],
         },
-      ]
+      ],
     );
   });
 
   test("rejects document declarations and custom entities", () => {
     assert.throws(
       () => parseDescription('<!DOCTYPE p [<!ENTITY x "value">]><p>&x;</p>'),
-      /must not contain/
+      /must not contain/,
     );
   });
 
@@ -38,15 +39,15 @@ describe("AppStream metadata", () => {
     assert.throws(() => readAppstreamXml("<component", "org.example.App"), /malformed XML/);
     assert.throws(
       () => parseDescription(`<p>${"<em>".repeat(65)}text${"</em>".repeat(65)}</p>`),
-      /nested too deeply/
+      /nested too deeply/,
     );
     assert.throws(
       () =>
         readAppstreamXml(
           `<component type="desktop-application">${"<url/>".repeat(10_001)}</component>`,
-          "org.example.App"
+          "org.example.App",
         ),
-      /too many elements/
+      /too many elements/,
     );
   });
 
@@ -86,7 +87,7 @@ describe("AppStream metadata", () => {
             </screenshots>
           </component>
         `,
-      "org.example.App"
+      "org.example.App",
     );
 
     const { metadata } = document;
@@ -112,7 +113,7 @@ describe("AppStream metadata", () => {
           scheme: "oars-1.1",
           warnings: ["Violence cartoon: mild"],
         },
-      }
+      },
     );
     assert.deepEqual(document.media, {
       icon: "https://example.org/icon.png",
@@ -144,7 +145,7 @@ describe("AppStream metadata", () => {
             </screenshot>
           </screenshots>
         </component>`,
-      "org.example.App"
+      "org.example.App",
     );
 
     assert.deepEqual(metadata.translations?.nl, {
@@ -161,7 +162,7 @@ describe("AppStream metadata", () => {
         ...metadata,
         screenshots: media.screenshots,
       },
-      "nl-NL"
+      "nl-NL",
     );
 
     assert.equal(localized.name, "Voorbeeld");
@@ -184,9 +185,9 @@ describe("AppStream metadata", () => {
               <id>org.example.Addon</id>
             </component>
           `,
-          "org.example.Addon"
+          "org.example.Addon",
         ),
-      /expected desktop-application/
+      /expected desktop-application/,
     );
   });
 
@@ -195,17 +196,17 @@ describe("AppStream metadata", () => {
       () =>
         readAppstreamXml(
           '<component type="desktop-application"><developer_name>Example</developer_name></component>',
-          "org.example.App"
+          "org.example.App",
         ),
-      /developer_name is not supported/
+      /developer_name is not supported/,
     );
     assert.throws(
       () =>
         readAppstreamXml(
           '<component type="desktop-application"><mimetypes><mimetype>text/plain</mimetype></mimetypes></component>',
-          "org.example.App"
+          "org.example.App",
         ),
-      /mimetypes is not supported/
+      /mimetypes is not supported/,
     );
   });
 
@@ -214,9 +215,9 @@ describe("AppStream metadata", () => {
       () =>
         readAppstreamXml(
           `<components><component type="desktop-application" /></components>`,
-          "org.example.App"
+          "org.example.App",
         ),
-      /provide one MetaInfo file/
+      /provide one MetaInfo file/,
     );
   });
 
@@ -230,9 +231,9 @@ describe("AppStream metadata", () => {
               <metadata_license>GPL-3.0-only</metadata_license>
             </component>
           `,
-          "org.example.App"
+          "org.example.App",
         ),
-      /not suitable for redistribution/
+      /not suitable for redistribution/,
     );
   });
 
@@ -317,7 +318,7 @@ describe("AppStream metadata", () => {
       readFlathubAppstream(source),
       readFlathubAssets(source),
       localized,
-      "nl"
+      "nl",
     );
 
     assert.deepEqual(result.metadata.translations, {

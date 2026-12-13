@@ -19,7 +19,7 @@ The workflow:
 
 1. Rejects contributor changes under `.generated/`.
 2. Generates changed apps, or the full catalog when shared generation code changes.
-3. Checks formatting and runs the test suite with Node.js.
+3. Checks formatting and linting, and runs the test suite with Node.js.
 4. Runs Astro and TypeScript diagnostics.
 5. Builds the static site at its production `/apphub` path from the generated catalog.
 6. Validates the catalog and built website.
@@ -104,20 +104,66 @@ latter is used only to fail closed unless GitHub confirms that immutable release
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.
 
-## Signed catalog and emergency revocation
+## AnyLinux metadata sync
 
-Every production publication signs a catalog target with separate online targets, snapshot, and
-timestamp keys. The signed target binds each artifact hash and architecture to its publisher
-identity, exact sandbox policy, lifecycle state, and installation decision. Root trust is generated
-offline with `create-tuf-root`; private keys must never be stored in the repository. There is no
-production switch for unsigned metadata: missing keys or failed validation stop publication.
+The `Sync AnyLinux applications` workflow runs weekly and on manual dispatch. It copies manifests
+from the reviewed [AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog for
+applications listed in [AnyLinux AppImages](https://github.com/pkgforge-dev/Anylinux-AppImages).
 
-The `Revoke AppImage` workflow can only append a hash and public reason to the revocation list. It
-uses the restricted `catalog-revocation` environment and publishes the signed document directly in
-`trust/revocations.json`. Clients can fetch that file through the raw GitHub content URL without
-waiting for a Pages deployment. It also requires the updated website to deploy successfully so
-AppHub removes its own download controls for the revoked release. A monthly run renews the
-document's expiry.
+New applications are added, and manifests that already exist are replaced when the reviewed copy
+differs, so sandbox rules, release sources, media, and optional fields follow upstream instead of
+drifting. A manifest identical to its reviewed copy is skipped as up to date, and an application
+absent from reviewed metadata is reported and left untouched.
 
-Canonical, language, sitemap, and robots URLs use `SITE_URL` and `BASE_PATH`. Later listing pages
-and quarantined apps are not indexed.
+The workflow opens a pull request containing only `apps/*.json`. It generates every changed
+application before opening the pull request. A generation failure removes a new manifest and restores
+the committed version of an updated one, so a dead screenshot, a missing release, or a missing
+architecture never reaches review. Generated state stays out of the commit.
+
+Reviewed manifests are parsed with AppHub's manifest schema, including `addedAt`, origin, release
+source, sandbox rules, and optional fields. The importer checks that each icon and screenshot is live
+and rejects the AnyLinux placeholder banner; an application with unusable media is skipped instead
+of being edited.
+
+Each generation failure is captured in `/tmp/apphub-anylinux-failure.log`, printed in the job log,
+and uploaded with the import report. The report records every skipped application and its reason, so
+a failed or empty sync is diagnosable from the artifact.
+
+The importer also runs locally:
+
+```sh
+pnpm run import-anylinux
+pnpm run import-anylinux --write --limit 5
+```
+
+Without `--write` it only reports additions, updates, and why other applications are skipped. The
+report distinguishes applications that are already up to date, applications absent from reviewed
+metadata, applications without a reviewed sandbox policy, applications whose screenshots are dead or
+placeholders, and applications whose release repository has no stable release.
+
+The importer never invents metadata. Applications on Flathub but absent from AnyLinux Metadata are
+reported, not guessed, because AppHub requires a reviewed sandbox policy that neither source
+publishes for them. Applications whose only screenshot is the AnyLinux placeholder banner are also
+reported until a real screenshot exists.
+
+Opening the pull request uses the publication GitHub App so the pull request receives checks. The
+app needs `Contents: write` and `Pull requests: write`; `Administration: read` remains required for
+publication.
+
+## Signed catalog and revocation
+
+Every production publication signs the catalog target described in [Catalog signing](signing.md)
+with separate online targets, snapshot, and timestamp keys, while the root stays offline. Missing
+keys or failed validation stop publication and there is no unsigned mode.
+
+The `Revoke AppImage` workflow only appends a hash and public reason, signs the document with the
+restricted `catalog-revocation` key, commits it to `trust/revocations.json`, and then calls the
+Pages workflow so the site drops its own download controls for the revoked release. Clients can read
+the signed document from the raw GitHub content URL without waiting for that deployment. A monthly
+schedule renews the document's expiry.
+
+## Deployment inputs and indexing
+
+The deployment sets `SITE_URL` and `BASE_PATH`, and canonical, language, sitemap, and robots URLs
+are built from them. The sitemap lists indexable apps and categories only, so later listing pages
+and quarantined apps are not indexed. `robots.txt` keeps search crawlers out of the API.

@@ -1,6 +1,8 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
+
 import { z } from "zod";
+
 import { githubPublicationSchema } from "#catalog/github-publication";
 import { writeJsonAtomic } from "#scripts/files";
 
@@ -35,23 +37,29 @@ async function github(
   options: GitHubClientOptions,
   path: string,
   init: RequestInit = {},
-  missing = false
+  missing = false,
 ) {
   const requestHeaders = headers(options.token);
 
-  for (const [name, value] of new Headers(init.headers)) requestHeaders.set(name, value);
+  for (const [name, value] of new Headers(init.headers)) {
+    requestHeaders.set(name, value);
+  }
 
   const response = await fetch(`${options.apiUrl}${path}`, {
     ...init,
     headers: requestHeaders,
   });
 
-  if (missing && response.status === 404) return;
+  if (missing && response.status === 404) {
+    return;
+  }
   if (!response.ok) {
     throw new Error(`GitHub API ${init.method ?? "GET"} ${path}: ${response.status}`);
   }
 
-  if (response.status === 204) return;
+  if (response.status === 204) {
+    return;
+  }
 
   return (await response.json()) as unknown;
 }
@@ -62,10 +70,12 @@ async function release(options: GitHubClientOptions, tag: string) {
     options,
     `/repos/${options.repository}/releases/tags/${encodedTag}`,
     {},
-    true
+    true,
   );
 
-  if (existing) return releaseSchema.parse(existing);
+  if (existing) {
+    return releaseSchema.parse(existing);
+  }
 
   return releaseSchema.parse(
     await github(options, `/repos/${options.repository}/releases`, {
@@ -76,7 +86,7 @@ async function release(options: GitHubClientOptions, tag: string) {
         draft: true,
         prerelease: true,
       }),
-    })
+    }),
   );
 }
 
@@ -89,25 +99,29 @@ async function releaseAssets(options: GitHubClientOptions, releaseId: number) {
       .parse(
         await github(
           options,
-          `/repos/${options.repository}/releases/${releaseId}/assets?per_page=100&page=${page}`
-        )
+          `/repos/${options.repository}/releases/${releaseId}/assets?per_page=100&page=${page}`,
+        ),
       );
     assets.push(...batch);
 
-    if (batch.length < 100) return assets;
+    if (batch.length < 100) {
+      return assets;
+    }
   }
 }
 
 export function missingMediaAssets<T extends { file: string; size: number; sha256: string }>(
   planned: T[],
-  existing: Array<{ name: string; size: number; digest?: string | null | undefined }>
+  existing: Array<{ name: string; size: number; digest?: string | null | undefined }>,
 ) {
   const byName = new Map(existing.map((asset) => [asset.name, asset]));
 
   return planned.filter((asset) => {
     const current = byName.get(asset.file);
 
-    if (!current) return true;
+    if (!current) {
+      return true;
+    }
     if (current.size !== asset.size) {
       throw new Error(`${asset.file}: existing release asset has a different size`);
     }
@@ -123,7 +137,7 @@ export async function publishGitHubMedia(
   publicationValue: unknown,
   mediaDirectory: URL,
   options: GitHubClientOptions,
-  mapPath = new URL("../../.generated/media-map.json", import.meta.url)
+  mapPath = new URL("../../.generated/media-map.json", import.meta.url),
 ) {
   const publication = githubPublicationSchema.parse(publicationValue);
 
@@ -134,9 +148,11 @@ export async function publishGitHubMedia(
     options,
     `/repos/${options.repository}/immutable-releases`,
     {},
-    true
+    true,
   );
-  if (!immutable) throw new Error("GitHub immutable releases must be enabled before publication");
+  if (!immutable) {
+    throw new Error("GitHub immutable releases must be enabled before publication");
+  }
   immutableReleasesSchema.parse(immutable);
 
   let uploaded = 0;
@@ -146,7 +162,9 @@ export async function publishGitHubMedia(
     const existing = await releaseAssets(options, target.id);
     const plannedNames = new Set(bucket.assets.map(({ file }) => file));
     const unexpected = existing.find(({ name }) => !plannedNames.has(name));
-    if (unexpected) throw new Error(`${bucket.tag}: unexpected release asset ${unexpected.name}`);
+    if (unexpected) {
+      throw new Error(`${bucket.tag}: unexpected release asset ${unexpected.name}`);
+    }
     const missing = missingMediaAssets(bucket.assets, existing);
     const uploadUrl = target.upload_url.replace("{?name,label}", "");
 
@@ -197,8 +215,12 @@ async function main() {
   const planPath = process.env.APPHUB_PUBLICATION_PLAN;
   const token = process.env.GITHUB_TOKEN;
 
-  if (!planPath) throw new Error("APPHUB_PUBLICATION_PLAN is required");
-  if (!token) throw new Error("GITHUB_TOKEN is required");
+  if (!planPath) {
+    throw new Error("APPHUB_PUBLICATION_PLAN is required");
+  }
+  if (!token) {
+    throw new Error("GITHUB_TOKEN is required");
+  }
 
   const publication = githubPublicationSchema.parse(JSON.parse(await readFile(planPath, "utf8")));
   const uploaded = await publishGitHubMedia(
@@ -208,10 +230,12 @@ async function main() {
       apiUrl: process.env.GITHUB_API_URL ?? "https://api.github.com",
       repository: publication.repository,
       token,
-    }
+    },
   );
 
   console.log(`Uploaded ${uploaded} new media assets.`);
 }
 
-if (import.meta.main) await main();
+if (import.meta.main) {
+  await main();
+}

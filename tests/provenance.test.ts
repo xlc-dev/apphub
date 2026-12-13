@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
+
 import { mergeReleaseSource, reconcileRelease } from "#catalog/provenance";
-import { originSchema, type CatalogProvenance, type ReleaseLock } from "#catalog/schema";
+import { type CatalogProvenance, type ReleaseLock, originSchema } from "#catalog/schema";
 
 const releaseSource = {
   provider: "github",
@@ -38,7 +39,7 @@ describe("origin review", () => {
       originSchema.safeParse({
         type: "upstream",
       }).success,
-      false
+      false,
     );
   });
 
@@ -68,7 +69,7 @@ describe("release source identity", () => {
           ownerId: "10",
           sourceUrl: releaseSource.sourceUrl,
         }),
-      /project identity changed/
+      /project identity changed/,
     );
   });
 
@@ -81,7 +82,7 @@ describe("release source identity", () => {
           ownerId: "20",
           sourceUrl: "https://github.com/new-owner/app",
         }),
-      /ownership changed/
+      /ownership changed/,
     );
   });
 
@@ -101,7 +102,7 @@ describe("release source identity", () => {
           provider: "feed",
           sourceUrl: "https://other.example/releases.json",
         }),
-      /URL changed without durable provider identity/
+      /URL changed without durable provider identity/,
     );
   });
 
@@ -153,7 +154,7 @@ describe("recorded releases", () => {
 
     assert.deepEqual(
       reconcileRelease(release, changed).artifacts[0]?.checksumEvidence,
-      release.artifacts[0]?.checksumEvidence
+      release.artifacts[0]?.checksumEvidence,
     );
   });
 
@@ -171,7 +172,7 @@ describe("recorded releases", () => {
 
     assert.deepEqual(
       reconcileRelease(release, added).artifacts.map(({ architecture }) => architecture),
-      ["x86_64", "aarch64"]
+      ["x86_64", "aarch64"],
     );
   });
 
