@@ -68,7 +68,7 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           gh auth setup-git
-          git add revocations.json trust/revocations.json
+          git add trust/revocations.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "security: publish artifact revocations"
