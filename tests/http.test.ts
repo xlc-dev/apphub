@@ -92,6 +92,22 @@ test("accepts public IPv4 addresses behind NAT64", async () => {
   );
 });
 
+test("accepts the runner egress proxy address for GitHub hosts", async () => {
+  assert.deepEqual(
+    await assertPublicUrl(new URL("https://api.github.com/repos/acme/tool/releases"), async () => [
+      { address: "127.0.0.2" },
+    ]),
+    [{ address: "127.0.0.2", family: 4 }],
+  );
+});
+
+test("rejects loopback answers for hosts that are not GitHub owned", async () => {
+  await assert.rejects(
+    assertPublicUrl(new URL("https://example.org/data"), async () => [{ address: "127.0.0.2" }]),
+    /public addresses/,
+  );
+});
+
 test("ignores non-public answers when a host also resolves publicly", async () => {
   const addresses = await assertPublicUrl(new URL("https://example.org/data"), async () => [
     { address: "10.1.2.3" },
