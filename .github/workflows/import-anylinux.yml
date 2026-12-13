@@ -1,0 +1,219 @@
+name: Sync AnyLinux applications
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum number of applications to import
+        required: false
+        type: string
+        default: "10"
+
+permissions: {}
+
+concurrency:
+  group: import-anylinux
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    env:
+      IMPORT_LIMIT: ${{ inputs.limit || '10' }}
+      APPHUB_IMPORT_REPORT: /tmp/apphub-anylinux-import.json
+      APPHUB_IMPORT_FAILURES: /tmp/apphub-anylinux-failures.txt
+      APPHUB_IMPORT_REVERTED: /tmp/apphub-anylinux-reverted.txt
+      APPHUB_IMPORT_FAILURE_LOG: /tmp/apphub-anylinux-failure.log
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22.23.4
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Sync candidate manifests
+        run: >-
+          pnpm run import-anylinux --write --limit "$IMPORT_LIMIT" --report
+          "$APPHUB_IMPORT_REPORT"
+
+      - name: Verify changed applications
+        env:
+          APPHUB_ASSET_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
+        run: |
+          set -eu
+
+          : > "$APPHUB_IMPORT_FAILURES"
+          : > "$APPHUB_IMPORT_REVERTED"
+          : > "$APPHUB_IMPORT_FAILURE_LOG"
+
+          for path in $(git status --porcelain apps | cut -c4-); do
+            slug=$(basename "$path" .json)
+            log="/tmp/apphub-generate-$slug.log"
+
+            if node scripts/generate-catalog.ts "$slug" > "$log" 2>&1; then
+              continue
+            fi
+
+            {
+              echo "### $slug"
+              echo '```'
+              cat "$log"
+              echo '```'
+              echo
+            } >> "$APPHUB_IMPORT_FAILURE_LOG"
+
+            if git ls-files --error-unmatch "$path" > /dev/null 2>&1; then
+              git checkout -- "$path"
+              echo "$slug" >> "$APPHUB_IMPORT_REVERTED"
+            else
+              rm "$path"
+              echo "$slug" >> "$APPHUB_IMPORT_FAILURES"
+            fi
+          done
+
+          if test -s "$APPHUB_IMPORT_REVERTED"; then
+            echo "Reverted updates that failed generation:"
+            cat "$APPHUB_IMPORT_REVERTED"
+          fi
+
+          if test -s "$APPHUB_IMPORT_FAILURES"; then
+            echo "Removed applications that failed generation:"
+            cat "$APPHUB_IMPORT_FAILURES"
+          fi
+
+          if test -s "$APPHUB_IMPORT_FAILURE_LOG"; then
+            cat "$APPHUB_IMPORT_FAILURE_LOG"
+          fi
+
+      - name: Format manifests
+        run: pnpm exec oxfmt "apps/*.json"
+
+      - name: Print import report
+        if: always()
+        run: |
+          if test -s "$APPHUB_IMPORT_REPORT"; then
+            cat "$APPHUB_IMPORT_REPORT"
+          else
+            echo "No import report was written."
+          fi
+
+      - name: Upload import report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: anylinux-import-${{ github.run_id }}
+          path: |
+            /tmp/apphub-anylinux-import.json
+            /tmp/apphub-anylinux-failures.txt
+            /tmp/apphub-anylinux-reverted.txt
+            /tmp/apphub-anylinux-failure.log
+          retention-days: 30
+
+      - name: Create App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -eu
+
+          if test -z "$(git status --porcelain apps)"; then
+            echo "No applications to sync."
+            exit 0
+          fi
+
+          branch="sync/anylinux-$(date -u +%Y%m%d)"
+
+          node --input-type=module <<'NODE'
+          import { readFile, writeFile } from "node:fs/promises";
+
+          const report = JSON.parse(await readFile(process.env.APPHUB_IMPORT_REPORT, "utf8"));
+          const failed = (await readFile(process.env.APPHUB_IMPORT_FAILURES, "utf8"))
+            .split("\n")
+            .filter(Boolean);
+          const reverted = (await readFile(process.env.APPHUB_IMPORT_REVERTED, "utf8"))
+            .split("\n")
+            .filter(Boolean);
+          const rejected = new Set([...failed, ...reverted]);
+          const written = report.written.filter(({ slug }) => !rejected.has(slug));
+          const added = written
+            .filter(({ action }) => action === "add")
+            .map(({ slug, name }) => `- \`${slug}\` (${name})`);
+          const updated = written
+            .filter(({ action }) => action === "update")
+            .map(({ slug, name }) => `- \`${slug}\` (${name})`);
+          const reasons = Object.entries(report.totals)
+            .filter(([reason]) => reason.startsWith("skipped:"))
+            .sort((left, right) => right[1] - left[1])
+            .map(([reason, count]) => `- ${reason.replace("skipped:", "")}: ${count}`);
+          const lines = [
+            "Adds or updates application manifests from the reviewed",
+            "[AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog.",
+            "",
+            "## Added",
+            "",
+            ...(added.length ? added : ["- none"]),
+            "",
+            "## Updated",
+            "",
+            ...(updated.length ? updated : ["- none"]),
+            "",
+            ...(reverted.length
+              ? ["## Reverted after generation failed", "", ...reverted.map((slug) => `- \`${slug}\``), ""]
+              : []),
+            ...(failed.length
+              ? ["## Removed after generation failed", "", ...failed.map((slug) => `- \`${slug}\``), ""]
+              : []),
+            "## Skipped",
+            "",
+            ...reasons,
+            "",
+            "Every changed manifest was generated and validated locally before this pull request.",
+            "Generated catalog state is not included.",
+          ];
+
+          await writeFile("/tmp/apphub-anylinux-body.md", `${lines.join("\n")}\n`);
+          NODE
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --create "$branch"
+          git add apps
+          git commit -m "chore(catalog): sync AnyLinux applications"
+          git push --force origin "$branch"
+
+          existing=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+
+          if test -n "$existing"; then
+            gh pr edit "$existing" --body-file /tmp/apphub-anylinux-body.md
+          else
+            gh pr create \
+              --base main \
+              --head "$branch" \
+              --title "Sync AnyLinux applications" \
+              --body-file /tmp/apphub-anylinux-body.md
+          fi

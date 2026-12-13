@@ -29,13 +29,26 @@ test("automation commits generated state but never application manifests", async
   }
 });
 
+test("the AnyLinux importer proposes manifests without generated state", async () => {
+  const workflow = await readFile(".github/workflows/import-anylinux.yml", "utf8");
+  const stagedPaths = [...workflow.matchAll(/^\s*git add (.+)$/gm)].map((match) => match[1]!);
+
+  assert.deepEqual(stagedPaths, ["apps"]);
+  assert.doesNotMatch(workflow, /git add[^\n]*\.generated/);
+  assert.match(workflow, /git push --force origin "\$branch"/);
+  assert.doesNotMatch(workflow, /git push[^\n]*\bmain\b/);
+  assert.match(workflow, /APPHUB_IMPORT_FAILURE_LOG/);
+  assert.match(workflow, /generate-catalog\.ts "\$slug" > "\$log" 2>&1/);
+  assert.match(workflow, /No import report was written/);
+});
+
 test("CI reports required checks for merge queue groups", async () => {
   const workflow = await readFile(".github/workflows/ci.yml", "utf8");
 
   assert.match(workflow, /^on:\n {2}pull_request:\n {2}merge_group:\n/m);
   assert.match(
     workflow,
-    /BASE_SHA: \$\{\{ github\.event\.merge_group\.base_sha \|\| github\.event\.pull_request\.base\.sha \}\}/
+    /BASE_SHA: \$\{\{ github\.event\.merge_group\.base_sha \|\| github\.event\.pull_request\.base\.sha \}\}/,
   );
   assert.match(workflow, /cancel-in-progress: \$\{\{ github\.event_name == 'pull_request' \}\}/);
 });
@@ -46,7 +59,7 @@ test("refresh batch artifacts extract into the directory expected by the finaliz
   assert.match(workflow, /path: \/tmp\/\$\{\{ matrix\.id \}\}\n/);
   assert.match(
     workflow,
-    /pattern: batch-\*\n\s+path: \/tmp\/refresh-results\n\s+merge-multiple: true/
+    /pattern: batch-\*\n\s+path: \/tmp\/refresh-results\n\s+merge-multiple: true/,
   );
 });
 
@@ -58,7 +71,7 @@ test("repository statistics use the public GitHub token", async () => {
   assert.ok(token > statistics);
   assert.match(
     workflow.slice(statistics),
-    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: pnpm run update-downloads/
+    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: pnpm run update-downloads/,
   );
 });
 
@@ -70,6 +83,6 @@ test("release refreshes authenticate with the public GitHub token", async () => 
   assert.ok(batch !== -1 && upload > batch);
   assert.match(
     workflow.slice(batch, upload),
-    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: pnpm run run-refresh-batch/
+    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: pnpm run run-refresh-batch/,
   );
 });
