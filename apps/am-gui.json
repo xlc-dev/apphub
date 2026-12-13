@@ -1,0 +1,125 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.shikakiben.am_gui",
+      "name": "AM-GUI",
+      "summary": "Manage, install, and update AppImages and portable packages with an intuitive interface",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "AM-GUI is a graphical frontend designed to simplify managing AppImages and other portable application formats on Linux. Built with modern web technologies using Electron and powered by the AM package manager engine, it provides an accessible desktop application store experience for standalone software."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "By wrapping the AM and appman command-line utilities, AM-GUI offers an intuitive way to discover software, maintain software libraries, and handle updates across a wide range of Linux distributions."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Search and discover portable Linux software catalogs directly from a visual store"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Install, reinstall, and remove applications with one-click package operations"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Seamless system desktop integration for standalone packages and AppImages"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Check for updates and manage versions of installed portable software"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Support for both light and dark visual themes to match desktop preferences"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Shikakiben",
+        "url": "https://github.com/Shikakiben"
+      },
+      "homepage": "https://github.com/Shikakiben/AM-GUI",
+      "repository": "https://github.com/Shikakiben/AM-GUI",
+      "keywords": [
+        "package-manager",
+        "software-store",
+        "appman",
+        "software-center",
+        "installer",
+        "updater",
+        "portable-apps"
+      ],
+      "categories": ["System", "PackageManager"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/am-gui.png",
+      "screenshots": [
+        {
+          "caption": "AM-GUI software manager showing the light theme interface",
+          "source": "https://raw.githubusercontent.com/Shikakiben/AM-GUI/main/screenshots/light.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-09-16",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/Shikakiben/AM-GUI/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "Shikakiben/AM-GUI"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "fuse"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
