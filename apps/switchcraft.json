@@ -33,6 +33,10 @@
       {
         "location": "pictures",
         "access": "read-only"
+      },
+      {
+        "location": "~/.config",
+        "access": "read-write"
       }
     ],
     "devices": ["gpu"],
