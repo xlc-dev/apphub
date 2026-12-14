@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "a17a19eed372e0837e549ad434f015df7278b4c9b074fa488a31e3ddf3835e99",
-  "generatedAt": "2026-12-14T08:52:45.874Z",
+  "revision": "dba7e7ea83780542dfab48ea35fc4550ea94b2a84a380e935e74f8db949e4274",
+  "generatedAt": "2026-12-14T08:59:35.375Z",
   "apps": [
     {
       "id": "io.github.uowuo.abaddon",
@@ -2091,6 +2091,113 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 5928,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.KiwiWeather",
+      "slug": "kiwi-weather",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"33252703\",\"projectId\":\"1494154936\",\"configuredUrl\":\"https://github.com/kem-a/kiwi-weather\"}",
+        "evidence": "https://github.com/kem-a/kiwi-weather"
+      },
+      "sandbox": {
+        "sha256": "4ba33aa9f7c03bebc8d9cf0da8dc5dd6ab05601165c4bfcd6601277276553769",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.KiwiWeather",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.KiwiWeather",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.github.KiwiWeather",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.GeoClue2",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "v1.0.0",
+        "publishedAt": "2026-12-13T20:57:43Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-x86_64.AppImage",
+            "size": 33080925,
+            "sha256": "fb1348e3fa77f185c63e749e900f30addf1a3ebd97eafd4b09adf536c30ab2e4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1574,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-aarch64.AppImage",
+            "size": 32432557,
+            "sha256": "b0e21a97509fbf4c70dce6115e21feaa92ace78754d46a4d31a274b9e24c44fa",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1572,
                 "inodes": 4,
                 "blockSize": 131072
               }

@@ -1,0 +1,74 @@
+{
+  "appId": "com.github.KiwiWeather",
+  "releases": [
+    {
+      "version": "v1.0.0",
+      "publishedAt": "2026-12-13T20:57:43Z",
+      "page": "https://github.com/kem-a/kiwi-weather/releases/tag/v1.0.0",
+      "notes": "**Full Changelog**: https://github.com/kem-a/kiwi-weather/commits/v1.0.0",
+      "releaseId": "480801397",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KiwiWeather-1.0.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-x86_64.AppImage",
+          "assetId": "876389278",
+          "size": 33080925,
+          "sha256": "fb1348e3fa77f185c63e749e900f30addf1a3ebd97eafd4b09adf536c30ab2e4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1574,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/kem-a/kiwi-weather/releases/tag/v1.0.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KiwiWeather-1.0.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-aarch64.AppImage",
+          "assetId": "876389277",
+          "size": 32432557,
+          "sha256": "b0e21a97509fbf4c70dce6115e21feaa92ace78754d46a4d31a274b9e24c44fa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1572,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/kem-a/kiwi-weather/releases/tag/v1.0.0"
+          }
+        }
+      ]
+    }
+  ]
+}

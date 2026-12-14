@@ -1,0 +1,100 @@
+{
+  "id": "com.github.KiwiWeather",
+  "name": "Kiwi Weather",
+  "summary": "Forecasts with animated skies",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kiwi Weather shows the weather for your cities in a compact dashboard over an animated sky that matches the conditions: drifting clouds, rain, snow, fog, stars and lightning."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Hourly forecast with temperature, precipitation and wind views"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "10-day forecast with temperature ranges"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Wind, UV index, sunrise and sunset, moon phase, precipitation, visibility, humidity and pressure"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Details for every card, day by day, with charts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Ten-year averages for the date"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Metric or imperial units, and your current location if you allow it"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Weather data comes from Open-Meteo.com."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Arnis Kemlers",
+    "url": "https://github.com/kem-a"
+  },
+  "homepage": "https://github.com/kem-a/kiwi-weather",
+  "repository": "https://github.com/kem-a/kiwi-weather",
+  "links": {
+    "bugtracker": "https://github.com/kem-a/kiwi-weather/issues",
+    "donation": "https://github.com/sponsors/kem-a",
+    "faq": "https://github.com/kem-a/kiwi-weather/discussions/categories/q-a"
+  },
+  "contentRating": {
+    "scheme": "oars-1.1"
+  },
+  "keywords": [
+    "weather",
+    "forecast",
+    "temperature",
+    "rain",
+    "wind"
+  ],
+  "categories": [
+    "Utility"
+  ]
+}
