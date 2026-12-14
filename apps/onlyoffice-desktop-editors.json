@@ -18,7 +18,7 @@
   "sandbox": {
     "network": "none",
     "audio": "none",
-    "display": "wayland-or-x11",
+    "display": "x11",
     "processes": "isolated",
     "ipc": false,
     "filesystem": [
