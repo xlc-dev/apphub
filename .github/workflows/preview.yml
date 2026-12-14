@@ -40,6 +40,7 @@ jobs:
       - name: Generate changed applications
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
         run: sh scripts/generate-changed-apps.sh "$BASE_SHA"
 
       - name: Build preview

@@ -355,11 +355,20 @@ function sameManifest(left: AppManifest, right: AppManifest) {
   return canonicalJson(left) === canonicalJson(right);
 }
 
+export function withCatalogAddedAt<T extends { addedAt: string }>(
+  reviewed: T,
+  existing: T | undefined,
+  addedAt: string,
+): T {
+  return { ...reviewed, addedAt: existing?.addedAt ?? addedAt };
+}
+
 async function evaluate(
   slug: string,
   app: AnyLinuxApp,
   reviewed: ReviewedManifests,
   existing: Awaited<ReturnType<typeof readExistingCatalog>>,
+  addedAt: string,
 ): Promise<{ result: ImportResult; manifest?: AppManifest }> {
   const base = { slug, name: app.name, repository: app.repository };
   const existingManifest = existing.manifests.get(slug);
@@ -432,15 +441,17 @@ async function evaluate(
     };
   }
 
+  const candidate = withCatalogAddedAt(manifest, existingManifest, addedAt);
+
   if (existingManifest) {
-    if (sameManifest(existingManifest, manifest)) {
+    if (sameManifest(existingManifest, candidate)) {
       return { result: { ...base, status: "skipped", reason: "up-to-date" } };
     }
 
-    return { result: { ...base, status: "ready", action: "update" }, manifest };
+    return { result: { ...base, status: "ready", action: "update" }, manifest: candidate };
   }
 
-  return { result: { ...base, status: "ready", action: "add" }, manifest };
+  return { result: { ...base, status: "ready", action: "add" }, manifest: candidate };
 }
 
 function summarise(results: ImportResult[]) {
@@ -485,9 +496,10 @@ async function run(options: Options) {
       );
   const results: ImportResult[] = [];
   const ready: Array<{ slug: string; manifest: AppManifest }> = [];
+  const addedAt = new Date().toISOString().slice(0, 10);
 
   await forEachConcurrent(slugs, 4, async (slug) => {
-    const { result, manifest } = await evaluate(slug, apps.get(slug)!, reviewed, existing);
+    const { result, manifest } = await evaluate(slug, apps.get(slug)!, reviewed, existing, addedAt);
 
     results.push(result);
 
@@ -609,8 +621,10 @@ async function main() {
   }
 }
 
-try {
-  await main();
-} catch {
-  process.exitCode = 1;
+if (import.meta.main) {
+  try {
+    await main();
+  } catch {
+    process.exitCode = 1;
+  }
 }

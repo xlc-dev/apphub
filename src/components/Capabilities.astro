@@ -1,4 +1,5 @@
 ---
+import { namedFilesystemLocations } from "#catalog/sandbox-v1";
 import type { App } from "#catalog/schema";
 import Section from "@/components/ui/Section.astro";
 import { getLocale, translate, translateValue, translatedLabel } from "@/lib/i18n";
@@ -12,77 +13,81 @@ const locale = getLocale(Astro.currentLocale);
 const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
   translate(locale, key, values);
 
-const labels = (values: string[]) =>
-  values.map((value) => translatedLabel(locale, value)).join(", ");
+const namedLocations = new Set<string>(namedFilesystemLocations);
+
+const filesystemAccess = {
+  "read-only": "filters.filesystem.read-only",
+  "read-write": "filters.filesystem.read-write",
+} as const;
+
+const locationLabel = (location: string) =>
+  namedLocations.has(location) ? translatedLabel(locale, location) : location;
 
 const filesystem = sandbox.filesystem.length
-  ? sandbox.filesystem
-      .map(
-        ({ location, access }) =>
-          `${translatedLabel(locale, location)} (${translateValue(locale, access)})`,
-      )
-      .join(", ")
-  : t("sandbox.privateStorage");
+  ? sandbox.filesystem.map(
+      ({ location, access }) => `${locationLabel(location)} (${t(filesystemAccess[access])})`,
+    )
+  : [t("sandbox.privateStorage")];
 
-const devices = sandbox.devices.length ? labels(sandbox.devices) : t("sandbox.none");
+const devices = sandbox.devices.length
+  ? sandbox.devices.map((device) => translatedLabel(locale, device))
+  : [t("sandbox.none")];
 
 const busAccess = (bus: App["sandbox"]["sessionBus"]) => {
   if (bus.access === "none") {
-    return t("sandbox.none");
+    return [t("sandbox.none")];
   }
   if (bus.access === "full") {
-    return t("sandbox.fullAccess");
+    return [t("sandbox.fullAccess")];
   }
 
-  return bus.rules
-    .map(({ name, access }) => `${name} (${translateValue(locale, access)})`)
-    .join(", ");
+  return bus.rules.map(({ name, access }) => `${name} (${translateValue(locale, access)})`);
 };
 
 const capabilities = [
   {
     name: t("sandbox.network"),
-    value: t(`filters.network.${sandbox.network}`),
+    values: [t(`filters.network.${sandbox.network}`)],
     granted: sandbox.network !== "none",
   },
   {
     name: t("sandbox.display"),
-    value: t(`filters.display.${sandbox.display}`),
+    values: [t(`filters.display.${sandbox.display}`)],
     granted: sandbox.display !== "none",
   },
   {
     name: t("sandbox.audio"),
-    value: t(`filters.audio.${sandbox.audio}`),
+    values: [t(`filters.audio.${sandbox.audio}`)],
     granted: sandbox.audio !== "none",
   },
   {
     name: t("sandbox.files"),
-    value: filesystem,
+    values: filesystem,
     granted: sandbox.filesystem.length > 0,
   },
   {
     name: t("sandbox.devices"),
-    value: devices,
+    values: devices,
     granted: sandbox.devices.length > 0,
   },
   {
     name: t("sandbox.processes"),
-    value: t(`filters.process.${sandbox.processes}`),
+    values: [t(`filters.process.${sandbox.processes}`)],
     granted: sandbox.processes !== "isolated",
   },
   {
     name: t("sandbox.ipc"),
-    value: sandbox.ipc ? t("sandbox.allowed") : t("sandbox.denied"),
+    values: [sandbox.ipc ? t("sandbox.allowed") : t("sandbox.denied")],
     granted: sandbox.ipc,
   },
   {
     name: t("sandbox.sessionBus"),
-    value: busAccess(sandbox.sessionBus),
+    values: busAccess(sandbox.sessionBus),
     granted: sandbox.sessionBus.access !== "none",
   },
   {
     name: t("sandbox.systemBus"),
-    value: busAccess(sandbox.systemBus),
+    values: busAccess(sandbox.systemBus),
     granted: sandbox.systemBus.access !== "none",
   },
 ];
@@ -96,23 +101,27 @@ const capabilities = [
   aria-labelledby="capabilities-heading"
 >
   <dl class="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--border)] shadow-sm sm:grid-cols-3">
-    {capabilities.map(({ name, value, granted }) => (
+    {capabilities.map(({ name, values, granted }) => (
       <div class="min-w-0 bg-[var(--card)] p-4">
         <dt class="font-semibold">{name}</dt>
         <dd
           class:list={[
-            "m-0 mt-2 flex min-w-0 items-center gap-2 text-sm break-words",
+            "m-0 mt-2 flex min-w-0 items-start gap-2 text-sm",
             granted ? "text-[var(--text)]" : "text-[var(--muted)]",
           ]}
         >
           <span
             class:list={[
-              "size-1.5 shrink-0 rounded-full",
+              "mt-[7px] size-1.5 shrink-0 rounded-full",
               granted ? "bg-[var(--primary)]" : "bg-[var(--muted)]",
             ]}
             aria-hidden="true"
           />
-          {value}
+          <span class="min-w-0">
+            {values.map((value) => (
+              <span class="block break-words">{value}</span>
+            ))}
+          </span>
         </dd>
       </div>
     ))}
