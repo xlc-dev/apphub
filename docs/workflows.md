@@ -120,10 +120,12 @@ application before opening the pull request. A generation failure removes a new 
 the committed version of an updated one, so a dead screenshot, a missing release, or a missing
 architecture never reaches review. Generated state stays out of the commit.
 
-Reviewed manifests are parsed with AppHub's manifest schema, including `addedAt`, origin, release
-source, sandbox rules, and optional fields. The importer checks that each icon and screenshot is live
-and rejects the AnyLinux placeholder banner; an application with unusable media is skipped instead
-of being edited.
+Reviewed manifests are parsed with AppHub's manifest schema, including origin, release source,
+sandbox rules, and optional fields. A new listing takes the sync date as `addedAt`, because the
+reviewed copy records when the application entered AnyLinux Metadata rather than AppHub, and an
+existing listing keeps the date it was originally added. The importer checks that each icon and
+screenshot is live and rejects the AnyLinux placeholder banner; an application with unusable media
+is skipped instead of being edited.
 
 Each generation failure is captured in `/tmp/apphub-anylinux-failure.log`, printed in the job log,
 and uploaded with the import report. The report records every skipped application and its reason, so
