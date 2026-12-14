@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "d9230b38d8e0b6b8ac87c9717054c0c06e0dcbbdb96a16bd0817a993c1362785",
-  "generatedAt": "2026-12-13T19:29:59.357Z",
+  "revision": "26fa7b78a4f2678ef8e8778ad27917893e94166291069f74461de3f031572edf",
+  "generatedAt": "2026-12-14T08:38:29.573Z",
   "apps": [
     {
       "id": "io.github.uowuo.abaddon",
@@ -830,7 +830,7 @@
         "evidence": "https://github.com/bitwarden/clients"
       },
       "sandbox": {
-        "sha256": "a5d7e98a8805996e541102665c0fe20927200b284a1ccf714be2f7b1c12e4834",
+        "sha256": "3e33f31c2eb0bf21dc1561ffe9eeaf3bb5a3fc71ffcbfe458f12aeb9174e0733",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -840,6 +840,10 @@
           "filesystem": [
             {
               "location": "downloads",
+              "access": "read-write"
+            },
+            {
+              "location": "~/.config/mozilla/native-messaging-hosts",
               "access": "read-write"
             }
           ],
@@ -2959,7 +2963,7 @@
         "evidence": "https://github.com/kem-a/switchcraft"
       },
       "sandbox": {
-        "sha256": "47e85fedb8afc3215a2e855ff683a60a1485543758c7dac819bae4a709b58bcb",
+        "sha256": "e0354589046db1beb8d1343bc43f2629edbf2bcd281ff5a0db2906368d3c6602",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -2974,6 +2978,10 @@
             {
               "location": "pictures",
               "access": "read-only"
+            },
+            {
+              "location": "~/.config",
+              "access": "read-write"
             }
           ],
           "devices": [
