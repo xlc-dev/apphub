@@ -26,6 +26,10 @@
       {
         "location": "downloads",
         "access": "read-write"
+      },
+      {
+        "location": "~/.config/mozilla/native-messaging-hosts",
+        "access": "read-write"
       }
     ],
     "devices": ["gpu"],
