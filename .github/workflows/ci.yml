@@ -57,6 +57,8 @@ jobs:
           fi
 
       - name: Generate changed applications
+        env:
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
         run: sh scripts/generate-changed-apps.sh "$MERGE_BASE_SHA"
 
       - name: Validate
