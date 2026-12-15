@@ -1,0 +1,117 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
+      "name": "adobe-flash-player",
+      "summary": "Play offline Shockwave Flash content and SWF files",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Adobe Flash Player Projector is a standalone offline player designed to open and execute legacy Shockwave Flash (SWF) files, interactive animations, and multimedia applications without requiring a web browser."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged for maximum portability, this build incorporates runtime compatibility layers ensuring it operates reliably across virtually any modern or legacy Linux distribution."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Standalone offline playback for SWF interactive media and animations"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fully self-contained package bundling all necessary runtime dependencies"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Execution without FUSE requirements via an embedded user-space runtime"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Broad compatibility across modern, legacy, and musl-based distributions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated prompt-driven self-updater with package manager integration"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "adobe-flash-player Developers",
+        "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage"
+      },
+      "homepage": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage",
+      "repository": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage",
+      "keywords": [
+        "flash",
+        "swf",
+        "shockwave",
+        "projector",
+        "player",
+        "multimedia",
+        "animation",
+        "legacy"
+      ],
+      "categories": ["AudioVideo", "Graphics", "Viewer"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/adobe-flash-player.png",
+      "screenshots": [
+        {
+          "caption": "Adobe Flash Player 32 standalone window showing File, View, Control, Bookmarks, and Help menus alongside URL bar",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/adobe-flash-player/main-window.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-15",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Adobe-Flash-Player-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
