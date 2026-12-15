@@ -1,0 +1,65 @@
+{
+  "id": "win.linuxping.git.12to11",
+  "name": "12to11",
+  "summary": "Run Wayland applications seamlessly on an X11 display server",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "12to11 is a display server bridge designed to run Wayland client applications directly on an X11 desktop environment. It translates Wayland protocols to X11 calls, enabling modern Wayland-exclusive software to integrate smoothly within existing X11 sessions."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Bridges Wayland-only client applications to X11 display servers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Enables seamless window management and desktop integration under X11"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Translates Wayland surface rendering and input events directly to X11"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Operates without requiring full Wayland compositor sessions"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "12to11 Developers",
+    "url": "https://git.linuxping.win/12to11/12to11"
+  },
+  "homepage": "https://git.linuxping.win/12to11/12to11",
+  "repository": "https://github.com/pkgforge-dev/12to11-AppImage",
+  "keywords": [
+    "wayland",
+    "x11",
+    "xorg",
+    "display server",
+    "bridge",
+    "compatibility",
+    "window management"
+  ],
+  "categories": [
+    "System",
+    "Utility"
+  ]
+}

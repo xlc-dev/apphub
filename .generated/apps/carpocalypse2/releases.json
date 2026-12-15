@@ -1,0 +1,70 @@
+{
+  "appId": "io.github.link4electronics.carpocalypse2",
+  "releases": [
+    {
+      "version": "0.81",
+      "publishedAt": "2026-11-09T01:34:02Z",
+      "page": "https://github.com/Link4Electronics/Carpocalypse2/releases/tag/0.81",
+      "notes": "Progress:\n\n- fog\n- skybox\n- improve car rendering\n- peds rendering\n- Fix windows crash when going in-race (https://github.com/Link4Electronics/Carpocalypse2/commit/4a6589e445340389d04854ecaf10fc42f1badb7e)\n\nit's driveable-ish, physics issues\nbrender hardware acceleration is used for sdl3gpu or opengl renderers (by default sdl3gpu is being used, still no toggle option implemented to choose between them)",
+      "releaseId": "438655470",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "carpocalypse2-dbe5060-anylinux-x86_64.AppImage",
+          "url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-dbe5060-anylinux-x86_64.AppImage",
+          "assetId": "725828919",
+          "size": 24754682,
+          "sha256": "dc874b643ca1361f7be7d83af98ff9b41d877ed6f5c13568c9aa6b06f21877b9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 23247666
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/Link4Electronics/Carpocalypse2/releases/tag/0.81"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "carpocalypse2-dbe5060-anylinux-aarch64.AppImage",
+          "url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-dbe5060-anylinux-aarch64.AppImage",
+          "assetId": "725828918",
+          "size": 24708502,
+          "sha256": "7980eb73b2d9f388480c95fdacb008b976e526909f5651d29f127e0064c06edd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 23330454
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/Link4Electronics/Carpocalypse2/releases/tag/0.81"
+          }
+        }
+      ]
+    }
+  ]
+}

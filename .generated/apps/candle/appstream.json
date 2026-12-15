@@ -1,0 +1,76 @@
+{
+  "id": "io.github.denvi.candle",
+  "name": "Candle",
+  "summary": "GRBL controller application with 3D G-Code visualizer built in Qt",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Candle is a desktop GRBL controller and G-Code visualizer built with Qt for operating CNC routers and engraving machines. It connects to GRBL-based controllers over serial ports and renders toolpaths in real time."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Packaged as a portable AnyLinux AppImage, it bundles Qt and runtime libraries so operators can run machine control workflows across Linux distributions without manual setup."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Controls GRBL-based CNC machines via console commands, jog buttons, and numpad controls"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Monitors real-time CNC machine coordinates, status, and execution state"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Loads, edits, saves, and streams G-Code files with live 3D toolpath visualization"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Includes heightmap probing and compensation tools for uneven workpieces"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Denvi",
+    "url": "https://github.com/Denvi"
+  },
+  "homepage": "https://github.com/Denvi/Candle",
+  "repository": "https://github.com/Denvi/Candle",
+  "keywords": [
+    "cnc",
+    "grbl",
+    "gcode",
+    "visualizer",
+    "qt",
+    "milling",
+    "controller"
+  ],
+  "categories": [
+    "Science",
+    "Engineering",
+    "Electronics",
+    "Utility"
+  ]
+}

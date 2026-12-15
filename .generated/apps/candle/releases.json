@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.denvi.candle",
+  "releases": [
+    {
+      "version": "0c2812439@2026-12-02_1796197055",
+      "publishedAt": "2026-12-02T07:37:37Z",
+      "page": "https://github.com/pkgforge-dev/Candle-AppImage/releases/tag/0c2812439%402026-12-02_1796197055",
+      "releaseId": "465958833",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Candle-0c2812439-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Candle-AppImage/releases/download/0c2812439%402026-12-02_1796197055/Candle-0c2812439-anylinux-x86_64.AppImage",
+          "assetId": "821157509",
+          "size": 52872312,
+          "sha256": "1db307c25a5a7ecb0137dc764c761ff8abf63f811046aa8c034a58ce2399a5b9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15848,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Candle-AppImage/releases/tag/0c2812439%402026-12-02_1796197055"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Candle-0c2812439-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Candle-AppImage/releases/download/0c2812439%402026-12-02_1796197055/Candle-0c2812439-anylinux-aarch64.AppImage",
+          "assetId": "821157520",
+          "size": 52467838,
+          "sha256": "4a38fbb6ba7ab3e2d766c4485b0dd31d4ab4937dcca3f2b285ba48d3a7391b77",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 15849,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Candle-AppImage/releases/tag/0c2812439%402026-12-02_1796197055"
+          }
+        }
+      ]
+    }
+  ]
+}

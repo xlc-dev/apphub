@@ -1,0 +1,69 @@
+{
+  "appId": "win.linuxping.git.12to11",
+  "releases": [
+    {
+      "version": "1.0.0.r1.g9d4d9fd-1@2026-11-01_1793557699",
+      "publishedAt": "2026-11-01T18:28:21Z",
+      "page": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699",
+      "releaseId": "430772725",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "12to11-1.0.0.r1.g9d4d9fd-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-x86_64.AppImage",
+          "assetId": "699152996",
+          "size": 15990935,
+          "sha256": "b0289a9eb353b23fa030098fb769d8a6e3f354fc37784d7a56190923b5853600",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 14483919
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "12to11-1.0.0.r1.g9d4d9fd-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-aarch64.AppImage",
+          "assetId": "699152991",
+          "size": 15172880,
+          "sha256": "798072ce9420fd6f9ad951441ef70a3e002e84c7f253c75ae2f5107e0bc5e452",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 13794832
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699"
+          }
+        }
+      ]
+    }
+  ]
+}

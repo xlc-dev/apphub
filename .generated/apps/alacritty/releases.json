@@ -1,0 +1,73 @@
+{
+  "appId": "org.alacritty.alacritty",
+  "releases": [
+    {
+      "version": "v0.17.0@2026-12-02_1796197183",
+      "publishedAt": "2026-12-02T07:39:45Z",
+      "page": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-02_1796197183",
+      "releaseId": "465960686",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Alacritty-v0.17.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-x86_64.AppImage",
+          "assetId": "821163904",
+          "size": 20123033,
+          "sha256": "f069aaae19d2a64d291d9454b83ee5e24b4f0d424945754dfd42b71f3dd16f49",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3745,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-02_1796197183"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Alacritty-v0.17.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-aarch64.AppImage",
+          "assetId": "821163902",
+          "size": 19498403,
+          "sha256": "74c07b7d79364c7d7de4f6212cde98f06ab2b55c1c57a8577a43da900aac3b96",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3746,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-02_1796197183"
+          }
+        }
+      ]
+    }
+  ]
+}

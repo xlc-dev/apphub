@@ -1,8 +1,81 @@
 {
   "version": 1,
-  "revision": "68acf0427a4c418f92760e1179898d25ef9ca07ddadaf7136348369c6a0fb8dd",
-  "generatedAt": "2026-12-14T20:39:21.208Z",
+  "revision": "872d44e2929d3937f42c5f1fc13b6d762da7054e31bf60f098b70d21b5e4a44c",
+  "generatedAt": "2026-12-15T09:04:54.303Z",
   "apps": [
+    {
+      "id": "win.linuxping.git.12to11",
+      "slug": "12to11",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1129024387\",\"configuredUrl\":\"https://github.com/pkgforge-dev/12to11-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/12to11-AppImage"
+      },
+      "sandbox": {
+        "sha256": "95d9c88a3e8c8324b8fa9833357950f634af3696dae50ef661a644354c849a66",
+        "policy": {
+          "network": "none",
+          "display": "x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.0.r1.g9d4d9fd-1@2026-11-01_1793557699",
+        "publishedAt": "2026-11-01T18:28:21Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-x86_64.AppImage",
+            "size": 15990935,
+            "sha256": "b0289a9eb353b23fa030098fb769d8a6e3f354fc37784d7a56190923b5853600",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 14483919
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-aarch64.AppImage",
+            "size": 15172880,
+            "sha256": "798072ce9420fd6f9ad951441ef70a3e002e84c7f253c75ae2f5107e0bc5e452",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 13794832
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
     {
       "id": "io.github.uowuo.abaddon",
       "slug": "abaddon",
@@ -87,6 +160,145 @@
                 "format": "dwarfs",
                 "offset": 1531512,
                 "bytesUsed": 42281951
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
+      "slug": "adobe-flash-player",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1233240588\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage"
+      },
+      "sandbox": {
+        "sha256": "3201d51272a7800cd036fc4886703169d86a9801a0aca3a5e89e4aa7df0ed4e1",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "32.0.0.465-1@2026-12-06_1796575383",
+        "publishedAt": "2026-12-06T16:43:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-06_1796575383/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
+            "size": 37742064,
+            "sha256": "3bd4d170e43105a9a0ea2c4cba9da47ad743bce6efd27676fda297ce8dbfb07b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2113,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.alacritty.alacritty",
+      "slug": "alacritty",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"986508161\",\"configuredUrl\":\"https://github.com/pkgforge-dev/alacritty-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/alacritty-AppImage"
+      },
+      "sandbox": {
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.17.0@2026-12-02_1796197183",
+        "publishedAt": "2026-12-02T07:39:45Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-x86_64.AppImage",
+            "size": 20123033,
+            "sha256": "f069aaae19d2a64d291d9454b83ee5e24b4f0d424945754dfd42b71f3dd16f49",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3745,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-aarch64.AppImage",
+            "size": 19498403,
+            "sha256": "74c07b7d79364c7d7de4f6212cde98f06ab2b55c1c57a8577a43da900aac3b96",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3746,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -225,6 +437,84 @@
                 "format": "squashfs",
                 "offset": 1500392,
                 "bytesUsed": 10451,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.pkgforge_dev.android_translation_layer_appimage",
+      "slug": "android-translation-layer",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1086811270\",\"configuredUrl\":\"https://github.com/pkgforge-dev/android_translation_layer-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/android_translation_layer-AppImage"
+      },
+      "sandbox": {
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "b87f0455@2026-12-07_1796660343",
+        "publishedAt": "2026-12-07T16:19:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-x86_64.AppImage",
+            "size": 140632459,
+            "sha256": "624bd43114d7d0c78073ff7b3c4c3bfd74b94a62880ff8ba5503c7aa161921d4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2473,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-aarch64.AppImage",
+            "size": 143871239,
+            "sha256": "c80f6bd7aaec84fb1d36feb6e113bfad33e1f53ab8c9c38959b709b25fd15f6f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2475,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -926,6 +1216,162 @@
       }
     },
     {
+      "id": "io.github.revosucks.bm64recomp",
+      "slug": "bm64recomp",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226253294\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.0@2026-12-02_1796196858",
+        "publishedAt": "2026-12-02T07:34:19Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
+            "size": 45967871,
+            "sha256": "f92fa1ca7fd3ff3a9b4763e92453b8e8deb18de6886c9596c3761bc30443ff81",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3441,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
+            "size": 46962103,
+            "sha256": "a3fa7f8e2b47058af89d20fbb47d6bb26a0ad258f964b853d8361b9a548cd2a4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3441,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.revosucks.bmherorecomp",
+      "slug": "bmherorecomp",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226265823\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.7.1@2026-12-02_1796193529",
+        "publishedAt": "2026-12-02T06:38:50Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced/releases/download/0.7.1%402026-12-02_1796193529/BMHeroRecompiled-0.7.1-anylinux-x86_64.AppImage",
+            "size": 39714077,
+            "sha256": "3a99d83082aa73ff3fce67def20dd0757a9148559ef64cdf68f469a3d49c8a38",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 25321,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced/releases/download/0.7.1%402026-12-02_1796193529/BMHeroRecompiled-0.7.1-anylinux-aarch64.AppImage",
+            "size": 41023118,
+            "sha256": "e1848f36987fd763d943e1a9fc2448950e1d9d40da7aa9093ed5ea3c393590e7",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 25322,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.brave.Browser.Origin",
       "slug": "brave-origin",
       "status": "current",
@@ -1009,6 +1455,88 @@
       }
     },
     {
+      "id": "io.github.linuxmint.bulky",
+      "slug": "bulky",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187665947\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Bulky-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Bulky-AppImage"
+      },
+      "sandbox": {
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "4.2-1@2026-12-02_1796190924",
+        "publishedAt": "2026-12-02T05:55:25Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402026-12-02_1796190924/Bulky-4.2-1-anylinux-x86_64.AppImage",
+            "size": 30798926,
+            "sha256": "7c3245e0df2218be7a5991d926dbb2cadf166bac8c37b7ae298e59c39c69fedc",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 6944,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402026-12-02_1796190924/Bulky-4.2-1-anylinux-aarch64.AppImage",
+            "size": 30589414,
+            "sha256": "159455be9d0f831073cf20c841e57da3d79f1e38866a0ce9f26bd0b0fa7fa579",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 6944,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.gnome.Calculator",
       "slug": "calculator",
       "status": "current",
@@ -1078,6 +1606,168 @@
                 "bytesUsed": 8120,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.denvi.candle",
+      "slug": "candle",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1443623328\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Candle-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Candle-AppImage"
+      },
+      "sandbox": {
+        "sha256": "5ea5abafe020d14d908f3c89005f68a9b5dd1e52a0c31945b6cae9dc6690c0ce",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "serial"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0c2812439@2026-12-02_1796197055",
+        "publishedAt": "2026-12-02T07:37:37Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Candle-AppImage/releases/download/0c2812439%402026-12-02_1796197055/Candle-0c2812439-anylinux-x86_64.AppImage",
+            "size": 52872312,
+            "sha256": "1db307c25a5a7ecb0137dc764c761ff8abf63f811046aa8c034a58ce2399a5b9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 15848,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Candle-AppImage/releases/download/0c2812439%402026-12-02_1796197055/Candle-0c2812439-anylinux-aarch64.AppImage",
+            "size": 52467838,
+            "sha256": "4a38fbb6ba7ab3e2d766c4485b0dd31d4ab4937dcca3f2b285ba48d3a7391b77",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 15849,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.link4electronics.carpocalypse2",
+      "slug": "carpocalypse2",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"179417190\",\"projectId\":\"1342143341\",\"configuredUrl\":\"https://github.com/Link4Electronics/Carpocalypse2\"}",
+        "evidence": "https://github.com/Link4Electronics/Carpocalypse2"
+      },
+      "sandbox": {
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.81",
+        "publishedAt": "2026-11-09T01:34:02Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-dbe5060-anylinux-x86_64.AppImage",
+            "size": 24754682,
+            "sha256": "dc874b643ca1361f7be7d83af98ff9b41d877ed6f5c13568c9aa6b06f21877b9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 23247666
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-dbe5060-anylinux-aarch64.AppImage",
+            "size": 24708502,
+            "sha256": "7980eb73b2d9f388480c95fdacb008b976e526909f5651d29f127e0064c06edd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 23330454
               }
             },
             "installable": true
@@ -2657,10 +3347,10 @@
         "evidence": "https://github.com/ONLYOFFICE/DesktopEditors"
       },
       "sandbox": {
-        "sha256": "6de64cdd5a42a43adfd0a5cfdc4b35ffc7c3c0b314e27fb9fa91b85d15bfa052",
+        "sha256": "6dd9e449c593910a075f8d610fb948d5a7e0f2381f4e7ffb3eb41ba1ddc5e951",
         "policy": {
           "network": "none",
-          "display": "wayland-or-x11",
+          "display": "x11",
           "audio": "none",
           "processes": "isolated",
           "ipc": false,

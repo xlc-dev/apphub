@@ -1,0 +1,73 @@
+{
+  "id": "io.github.link4electronics.carpocalypse2",
+  "name": "Carpocalypse2",
+  "summary": "Decompilation and native cross-platform port of Carmageddon 2",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Carpocalypse2 is an open-source decompilation and native port of the 1998 vehicular combat racing game Carmageddon 2. Built with SDL3 and modern GPU shaders via glslang, it runs the classic game natively on Linux without Wine or DOS emulation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Players must supply their own original Carmageddon 2 game data files, as the project does not ship copyrighted assets."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Native Linux port powered by SDL3 and modern SPIR-V GPU rendering"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Faithful decompilation of Carmageddon 2 physics, driving, and gameplay logic"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports original game data directories and optional CD audio tracks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cross-platform builds without legacy DirectX or Wine layers"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Link4Electronics",
+    "url": "https://github.com/Link4Electronics"
+  },
+  "homepage": "https://github.com/Link4Electronics/Carpocalypse2",
+  "repository": "https://github.com/Link4Electronics/Carpocalypse2",
+  "keywords": [
+    "carmageddon",
+    "racing",
+    "decompilation",
+    "sdl3",
+    "vehicular-combat",
+    "port"
+  ],
+  "categories": [
+    "Game",
+    "ActionGame"
+  ]
+}

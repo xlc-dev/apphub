@@ -1,0 +1,74 @@
+{
+  "id": "io.github.linuxmint.bulky",
+  "name": "Bulky",
+  "summary": "Rename multiple files and directories in bulk with preview support",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bulky is a dedicated bulk file and folder renaming utility created by the Linux Mint team under the XApps project. It allows users to rename multiple files and directories at once across desktop environments like Cinnamon, MATE, and GNOME."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Batch renaming for both files and directories"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cross-desktop compatibility across Cinnamon, MATE, GNOME, and other Linux desktop environments"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Side-by-side preview of original names and modified names before applying changes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for finding, replacing, and reformatting character patterns"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Seamless integration with file managers as part of the XApps ecosystem"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Bulky Developers",
+    "url": "https://github.com/linuxmint/bulky"
+  },
+  "homepage": "https://github.com/linuxmint/bulky",
+  "repository": "https://github.com/pkgforge-dev/Bulky-AppImage",
+  "keywords": [
+    "rename",
+    "batch",
+    "xapps",
+    "cinnamon",
+    "mate",
+    "gnome",
+    "files",
+    "directories",
+    "reorganize"
+  ],
+  "categories": [
+    "Utility",
+    "System",
+    "FileTransfer"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.pkgforge_dev.android_translation_layer_appimage",
+  "releases": [
+    {
+      "version": "b87f0455@2026-12-07_1796660343",
+      "publishedAt": "2026-12-07T16:19:05Z",
+      "page": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343",
+      "releaseId": "472569955",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Android_Translation_Layer-b87f0455-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-x86_64.AppImage",
+          "assetId": "846374347",
+          "size": 140632459,
+          "sha256": "624bd43114d7d0c78073ff7b3c4c3bfd74b94a62880ff8ba5503c7aa161921d4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2473,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Android_Translation_Layer-b87f0455-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-aarch64.AppImage",
+          "assetId": "846374349",
+          "size": 143871239,
+          "sha256": "c80f6bd7aaec84fb1d36feb6e113bfad33e1f53ab8c9c38959b709b25fd15f6f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2475,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343"
+          }
+        }
+      ]
+    }
+  ]
+}

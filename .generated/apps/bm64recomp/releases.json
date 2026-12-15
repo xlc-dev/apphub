@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.revosucks.bm64recomp",
+  "releases": [
+    {
+      "version": "1.0.0@2026-12-02_1796196858",
+      "publishedAt": "2026-12-02T07:34:19Z",
+      "page": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858",
+      "releaseId": "465956006",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
+          "assetId": "821145875",
+          "size": 45967871,
+          "sha256": "f92fa1ca7fd3ff3a9b4763e92453b8e8deb18de6886c9596c3761bc30443ff81",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3441,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
+          "assetId": "821145876",
+          "size": 46962103,
+          "sha256": "a3fa7f8e2b47058af89d20fbb47d6bb26a0ad258f964b853d8361b9a548cd2a4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3441,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
+  "releases": [
+    {
+      "version": "32.0.0.465-1@2026-12-06_1796575383",
+      "publishedAt": "2026-12-06T16:43:05Z",
+      "page": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-06_1796575383",
+      "releaseId": "471355003",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-06_1796575383/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
+          "assetId": "841718938",
+          "size": 37742064,
+          "sha256": "3bd4d170e43105a9a0ea2c4cba9da47ad743bce6efd27676fda297ce8dbfb07b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2113,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-06_1796575383"
+          }
+        }
+      ]
+    }
+  ]
+}
