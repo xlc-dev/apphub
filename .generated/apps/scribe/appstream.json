@@ -1,0 +1,108 @@
+{
+  "id": "io.github.gnacho.Scribe",
+  "name": "Scribe",
+  "summary": "Markdown editor with live rendering",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Scribe is a native GNOME Markdown editor that renders the document as you type: the text is decorated in place, with no separate preview pane to switch to. It is written in Rust on GTK 4 and libadwaita."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Markdown editing with syntax highlighting"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Live in-place rendering of headings, tables, quotes, lists and code blocks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multiple documents in tabs, with a list of recent files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Light and dark themes that follow the system"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Spell checking with suggestions from the context menu"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Find and replace, with regular expressions and case sensitivity"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Export to PDF"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Draft recovery and automatic reload when the file changes on disk"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-or-later",
+  "developer": {
+    "name": "gnacho",
+    "url": "https://github.com/gnacho"
+  },
+  "homepage": "https://scribe.cloudless.club",
+  "repository": "https://github.com/gnacho/scribe",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.github.gnacho.Scribe/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "markdown",
+    "editor",
+    "notes"
+  ],
+  "categories": [
+    "Office",
+    "WordProcessor"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

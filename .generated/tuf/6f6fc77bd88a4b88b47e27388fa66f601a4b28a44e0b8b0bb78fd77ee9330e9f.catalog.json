@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "4dc13d99aef06dcf2b9686ddf70c95ff762281f9c416ea76dfd339ae47a67ee4",
-  "generatedAt": "2026-12-16T00:11:08.735Z",
+  "revision": "b7dae43d988529f93674a54b8b34eb469a8068e0cff569445d9fe0f97fd088a9",
+  "generatedAt": "2026-12-16T09:52:50.131Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -3688,6 +3688,94 @@
                 "offset": 1373592,
                 "bytesUsed": 8614,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.gnacho.Scribe",
+      "slug": "scribe",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"10582292\",\"projectId\":\"90312040\",\"configuredUrl\":\"https://github.com/gnacho/scribe\"}",
+        "evidence": "https://github.com/gnacho/scribe"
+      },
+      "sandbox": {
+        "sha256": "61883af0f639ed17bebb6e7d3867285887c6b1be89a5abea4577eaf691f300d1",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.gnacho.Scribe",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.Scribe",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.gnacho.Scribe",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "v0.3.54",
+        "publishedAt": "2026-12-11T23:09:20Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/gnacho/scribe/releases/download/v0.3.54/Scribe-0.3.54-x86_64.AppImage",
+            "size": 33339896,
+            "sha256": "1ccfce13ace55e0d1923ee2bbcfac406bfa9e2f5430347a8dd8cb8213b72d723",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 32391427,
+                "inodes": 140,
                 "blockSize": 131072
               }
             },

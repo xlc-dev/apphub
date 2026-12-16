@@ -1,0 +1,44 @@
+{
+  "appId": "io.github.gnacho.Scribe",
+  "releases": [
+    {
+      "version": "v0.3.54",
+      "publishedAt": "2026-12-11T23:09:20Z",
+      "page": "https://github.com/gnacho/scribe/releases/tag/v0.3.54",
+      "notes": "Indented code blocks keep their lines in the same column while you write, and the document text and background can now use any GtkSourceView style scheme installed on the system.\n\n### Added\n\n- **Style scheme in Preferences > Appearance** (#227): GtkSourceView paints the body text and the background, so a dark theme could leave the text grey while the headings looked right. The list shows every scheme installed on the system, with Automatic first, which keeps the current behaviour.\n\n### Fixed\n\n- **The lines of an indented code block stay aligned** (#229): the style range started at the first non-space character, so the first line was painted with the proportional font and the lines below with the monospace one, four columns apart.\n\nThanks to [@MLX-JAY](https://github.com/MLX-JAY) for the report and the screenshot, and to [@DWW256](https://github.com/DWW256) for the reproduction that made the cause obvious.\n\n**Full changelog**: https://github.com/gnacho/scribe/compare/v0.3.52...v0.3.54",
+      "releaseId": "478966897",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Scribe-0.3.54-x86_64.AppImage",
+          "url": "https://github.com/gnacho/scribe/releases/download/v0.3.54/Scribe-0.3.54-x86_64.AppImage",
+          "assetId": "867678591",
+          "size": 33339896,
+          "sha256": "1ccfce13ace55e0d1923ee2bbcfac406bfa9e2f5430347a8dd8cb8213b72d723",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 944632,
+              "bytesUsed": 32391427,
+              "inodes": 140,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/gnacho/scribe/releases/tag/v0.3.54"
+          }
+        }
+      ]
+    }
+  ]
+}
