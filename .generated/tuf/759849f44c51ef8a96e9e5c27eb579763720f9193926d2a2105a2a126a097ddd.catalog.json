@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "95fac0f41e8f1c345d59621de82ea5ab8994376f44fb0033b532ecc1e70257e2",
-  "generatedAt": "2026-12-15T09:06:01.600Z",
+  "revision": "4dc13d99aef06dcf2b9686ddf70c95ff762281f9c416ea76dfd339ae47a67ee4",
+  "generatedAt": "2026-12-16T00:11:08.735Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -2851,14 +2851,14 @@
         }
       },
       "release": {
-        "version": "v1.0.0",
-        "publishedAt": "2026-12-13T20:57:43Z",
+        "version": "v1.0.1",
+        "publishedAt": "2026-12-15T21:11:07Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-x86_64.AppImage",
-            "size": 33080925,
-            "sha256": "fb1348e3fa77f185c63e749e900f30addf1a3ebd97eafd4b09adf536c30ab2e4",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.1/KiwiWeather-1.0.1-anylinux-x86_64.AppImage",
+            "size": 25331903,
+            "sha256": "f9dae88dc6571957214c9e4abd668ea23d9495663c443d287faea74ee3e9cbb7",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2867,7 +2867,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 1574,
+                "bytesUsed": 1573,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -2876,9 +2876,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.0/KiwiWeather-1.0.0-anylinux-aarch64.AppImage",
-            "size": 32432557,
-            "sha256": "b0e21a97509fbf4c70dce6115e21feaa92ace78754d46a4d31a274b9e24c44fa",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.1/KiwiWeather-1.0.1-anylinux-aarch64.AppImage",
+            "size": 24607095,
+            "sha256": "d066f0eea28a108c9fd8af9b14c5ac4efb8f56619b11b6e3b43d063395c1cf28",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
