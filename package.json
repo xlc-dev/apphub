@@ -39,9 +39,9 @@
     "validate": "oxfmt --check . && oxlint --deny-warnings . && pnpm run test && pnpm run validate:project"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.2",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.1",
     "fast-xml-parser": "^5.12.1",
     "sharp": "^0.35.6",
     "spdx-expression-parse": "^5.0.0",
@@ -50,8 +50,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/compiler-rs": "^0.5.3",
-    "@types/node": "^26.6.11",
+    "@astrojs/compiler-rs": "^0.6.0",
+    "@types/node": "^26.6.12",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
