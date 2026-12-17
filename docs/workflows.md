@@ -93,7 +93,7 @@ JavaScript, styles, and catalog assets. It has no runtime server or database.
 
 ## AnyLinux metadata sync
 
-The `Sync AnyLinux applications` workflow runs weekly and on manual dispatch. It copies manifests
+The `Sync AnyLinux applications` workflow runs daily and on manual dispatch. It copies manifests
 from the reviewed [AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog for
 applications listed in [AnyLinux AppImages](https://github.com/pkgforge-dev/Anylinux-AppImages).
 
