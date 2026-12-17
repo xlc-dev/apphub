@@ -1,0 +1,98 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.github.IsmaelMartinez.teams_for_linux"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/ISMAELMARTINEZ/teams-for-linux"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "IsmaelMartinez/teams-for-linux"
+  },
+  "sandbox": {
+    "network": "full",
+    "audio": "full",
+    "display": "wayland-or-x11",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      },
+      {
+        "location": "documents",
+        "access": "read-write"
+      },
+      {
+        "location": "pictures",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical", "kvm"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.github.IsmaelMartinez.teams_for_linux",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.portal.Desktop",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.TeamsforLinux",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.github.IsmaelMartinez.teams_for_linux",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.teams_for_linux",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
