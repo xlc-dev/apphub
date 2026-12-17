@@ -1,0 +1,51 @@
+{
+  "id": "com.github.IsmaelMartinez.teams_for_linux",
+  "name": "Portal for Teams",
+  "summary": "Unofficial Microsoft Teams client for Linux",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Experience seamless integration with the Microsoft Teams Web App in a standalone Electron application."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This application is an unofficial client for Microsoft Teams."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "Ismael Martinez",
+    "url": "https://github.com/IsmaelMartinez/teams-for-linux"
+  },
+  "homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
+  "links": {
+    "bugtracker": "https://github.com/IsmaelMartinez/teams-for-linux/issues",
+    "help": "https://github.com/IsmaelMartinez/teams-for-linux/blob/main/KNOWN_ISSUES.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Chat",
+    "Network",
+    "Office"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

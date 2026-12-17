@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "18f8885c21ce07ca47b2fbfcdeb303b0a36faa04b1bb3235c1a25e5f572d6598",
-  "generatedAt": "2026-12-17T10:53:56.102Z",
+  "revision": "b050afd565f58a0db7e65979930d12f4bfa5898ed92a7710ca1e555d040f0fc8",
+  "generatedAt": "2026-12-17T16:45:13.710Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -3930,6 +3930,152 @@
                 "offset": 1373592,
                 "bytesUsed": 8295,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.IsmaelMartinez.teams_for_linux",
+      "slug": "teams-for-linux",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"430992\",\"projectId\":\"151476958\",\"configuredUrl\":\"https://github.com/IsmaelMartinez/teams-for-linux\"}",
+        "evidence": "https://github.com/IsmaelMartinez/teams-for-linux"
+      },
+      "sandbox": {
+        "sha256": "6fd1aa3679237383529930b768054279d9c129abecd770a4d8b9f27930f88eba",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            },
+            {
+              "location": "documents",
+              "access": "read-write"
+            },
+            {
+              "location": "pictures",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical",
+            "kvm"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.IsmaelMartinez.teams_for_linux",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.portal.Desktop",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.TeamsforLinux",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.github.IsmaelMartinez.teams_for_linux",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.teams_for_linux",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "v2.35.0",
+        "publishedAt": "2026-12-12T08:03:25Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux-2.35.0.AppImage",
+            "size": 135063538,
+            "sha256": "ee1264d88c05ada9a781e5a99968716e4d734c16e9061dbe78be8468b72d54e9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 133974359,
+                "inodes": 140,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux-2.35.0-arm64.AppImage",
+            "size": 135125078,
+            "sha256": "6388e9cb4d28e99c90d3effc200327a38d16a999069e3478d82a838542cfefb6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 936456,
+                "bytesUsed": 134045156,
+                "inodes": 140,
                 "blockSize": 131072
               }
             },

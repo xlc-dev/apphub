@@ -1,0 +1,74 @@
+{
+  "appId": "com.github.IsmaelMartinez.teams_for_linux",
+  "releases": [
+    {
+      "version": "v2.35.0",
+      "publishedAt": "2026-12-12T08:03:25Z",
+      "page": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.35.0",
+      "notes": "## [2.35.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.34.0...v2.35.0) (2026-12-11)\n\n\n### Features\n\n* **control:** declare the automation contract and generate its reference ([#3275](https://github.com/IsmaelMartinez/teams-for-linux/issues/3275)) ([8a1fe0a](https://github.com/IsmaelMartinez/teams-for-linux/commit/8a1fe0a6709a87f9ba82dc61d69c6a69684122e6))\n* **mqtt:** make calendar export over MQTT opt-in ([#3277](https://github.com/IsmaelMartinez/teams-for-linux/issues/3277)) ([fbf9c69](https://github.com/IsmaelMartinez/teams-for-linux/commit/fbf9c698b17c720439b0172abaa9ac81d65056b3))\n* **security:** refuse IPC from untrusted pages and add a navigation lock ([#3274](https://github.com/IsmaelMartinez/teams-for-linux/issues/3274)) ([055f2e9](https://github.com/IsmaelMartinez/teams-for-linux/commit/055f2e922751ee77749b0b8c81b4d6a50ccb545a))\n\n\n### Bug Fixes\n\n* **auth:** close the hidden sign-in window on every outcome ([#3333](https://github.com/IsmaelMartinez/teams-for-linux/issues/3333)) ([45d4549](https://github.com/IsmaelMartinez/teams-for-linux/commit/45d45495a8a14796b78e06d4444a6a48e426710e))\n* **build:** retry the snap's PipeWire package download on transient errors ([#3328](https://github.com/IsmaelMartinez/teams-for-linux/issues/3328)) ([b1a4381](https://github.com/IsmaelMartinez/teams-for-linux/commit/b1a438113475d254c8a9677b9dda2a3ab02b236f))\n* **call:** release the screen-lock blocker when a call ends without a disconnect event ([#3339](https://github.com/IsmaelMartinez/teams-for-linux/issues/3339)) ([9f80a34](https://github.com/IsmaelMartinez/teams-for-linux/commit/9f80a3413722434659d00958c05e71b84452c453))\n* **custom-background:** stop downloading a background list nothing reads ([#3332](https://github.com/IsmaelMartinez/teams-for-linux/issues/3332)) ([7794fad](https://github.com/IsmaelMartinez/teams-for-linux/commit/7794fadc5e2d02014c8642978f8a2eac683ad502))\n* **deps:** override vulnerable tar, minimatch and websocket-driver ([#3336](https://github.com/IsmaelMartinez/teams-for-linux/issues/3336)) ([b476524](https://github.com/IsmaelMartinez/teams-for-linux/commit/b4765247d55b060cde71a78769f8b09c274bd3dd))\n* **deps:** raise docs-site serialize-javascript override to ^7.1.3 ([#3337](https://github.com/IsmaelMartinez/teams-for-linux/issues/3337)) ([0873847](https://github.com/IsmaelMartinez/teams-for-linux/commit/0873847e8c0143c834e2214bffdc7af6d429842e))\n* **idle:** read GNOME's idle time when powerMonitor is stuck on active ([#3279](https://github.com/IsmaelMartinez/teams-for-linux/issues/3279)) ([d3539ee](https://github.com/IsmaelMartinez/teams-for-linux/commit/d3539eeadfecc955aabb39b7e839db27a7d243fd))\n* **incoming-call:** never pass caller text to the call command as an option ([#3331](https://github.com/IsmaelMartinez/teams-for-linux/issues/3331)) ([57f7f08](https://github.com/IsmaelMartinez/teams-for-linux/commit/57f7f08329e6bdf798b5d864bab8adfc80c4ce0a))\n* **logging:** disable electron-log IPC transport by default ([#3340](https://github.com/IsmaelMartinez/teams-for-linux/issues/3340)) ([f603dbe](https://github.com/IsmaelMartinez/teams-for-linux/commit/f603dbe24e517aba5712a18bc6871161c24ff9a9))\n* **mqtt:** validate commands and published values against the contract ([#3276](https://github.com/IsmaelMartinez/teams-for-linux/issues/3276)) ([91a9c32](https://github.com/IsmaelMartinez/teams-for-linux/commit/91a9c32bbeed072db4d9e2fa1fbde699ec945e64))\n* **multi-account:** run auth recovery on the profile that lost its session ([#3263](https://github.com/IsmaelMartinez/teams-for-linux/issues/3263)) ([c63494e](https://github.com/IsmaelMartinez/teams-for-linux/commit/c63494e5a86f48c4d4732b750117ed70874d6a4c))\n* **quit:** let Teams pages unload when quitting during a call ([#3231](https://github.com/IsmaelMartinez/teams-for-linux/issues/3231)) ([a749fc6](https://github.com/IsmaelMartinez/teams-for-linux/commit/a749fc65a3fa62887f2a83fa94d86087764b4078))\n* **stickers:** check every redirect of a URL im...",
+      "releaseId": "479271707",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "teams-for-linux-2.35.0.AppImage",
+          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux-2.35.0.AppImage",
+          "assetId": "869174103",
+          "size": 135063538,
+          "sha256": "ee1264d88c05ada9a781e5a99968716e4d734c16e9061dbe78be8468b72d54e9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 944632,
+              "bytesUsed": 133974359,
+              "inodes": 140,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.35.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "teams-for-linux-2.35.0-arm64.AppImage",
+          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux-2.35.0-arm64.AppImage",
+          "assetId": "869174394",
+          "size": 135125078,
+          "sha256": "6388e9cb4d28e99c90d3effc200327a38d16a999069e3478d82a838542cfefb6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 936456,
+              "bytesUsed": 134045156,
+              "inodes": 140,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.35.0"
+          }
+        }
+      ]
+    }
+  ]
+}
