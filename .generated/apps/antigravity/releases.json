@@ -2,18 +2,18 @@
   "appId": "google.antigravity.antigravity",
   "releases": [
     {
-      "version": "2.39.0@2026-12-08_1796757867",
-      "publishedAt": "2026-12-08T19:24:28Z",
-      "page": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.39.0%402026-12-08_1796757867",
-      "releaseId": "474224164",
+      "version": "2.41.1@2026-12-16_1797389578",
+      "publishedAt": "2026-12-16T02:53:00Z",
+      "page": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.41.1%402026-12-16_1797389578",
+      "releaseId": "484190995",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Antigravity-2.39.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.39.0%402026-12-08_1796757867/Antigravity-2.39.0-anylinux-x86_64.AppImage",
-          "assetId": "851939027",
-          "size": 219683283,
-          "sha256": "3c3c3d144473f254062fa6d28342b548b9035476919fd81157888c1d00b20fbb",
+          "name": "Antigravity-2.41.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.41.1%402026-12-16_1797389578/Antigravity-2.41.1-anylinux-x86_64.AppImage",
+          "assetId": "888333150",
+          "size": 230356956,
+          "sha256": "a5f811e22268a70109993bd0c963c21472e527bdb4d639346d25a7161b8edc2d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.39.0%402026-12-08_1796757867"
+            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.41.1%402026-12-16_1797389578"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Antigravity-2.39.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.39.0%402026-12-08_1796757867/Antigravity-2.39.0-anylinux-aarch64.AppImage",
-          "assetId": "851939024",
-          "size": 211481054,
-          "sha256": "f94d852a01b065cdf80af5a5419ac2c68ba91e0f42d1177a5e9b72dc9e060b9f",
+          "name": "Antigravity-2.41.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/download/2.41.1%402026-12-16_1797389578/Antigravity-2.41.1-anylinux-aarch64.AppImage",
+          "assetId": "888333159",
+          "size": 221544364,
+          "sha256": "b97dc7a201d9a4b0fe4406aafa0d40570181cd380d7440cb1d0d3fae127929d2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.39.0%402026-12-08_1796757867"
+            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-AppImage/releases/tag/2.41.1%402026-12-16_1797389578"
           }
         }
       ]

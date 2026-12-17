@@ -2,18 +2,18 @@
   "appId": "google.antigravity.antigravity_ide",
   "releases": [
     {
-      "version": "2.10.0@2026-12-08_1796758078",
-      "publishedAt": "2026-12-08T19:28:00Z",
-      "page": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-08_1796758078",
-      "releaseId": "474227938",
+      "version": "2.10.0@2026-12-16_1797389904",
+      "publishedAt": "2026-12-16T02:58:26Z",
+      "page": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-16_1797389904",
+      "releaseId": "484195143",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-08_1796758078/Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
-          "assetId": "851952314",
-          "size": 184774350,
-          "sha256": "223ce8422abd9f53b66bd2a451ca89a78b6fb0fec7c647ef42b05fd7cccfe9df",
+          "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-16_1797389904/Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
+          "assetId": "888350934",
+          "size": 184857256,
+          "sha256": "288604dd71e61a87094f02c1309b76ddb0db5db2640aba4ab045d8a529ebde76",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-08_1796758078"
+            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-16_1797389904"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-08_1796758078/Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
-          "assetId": "851952317",
-          "size": 176095698,
-          "sha256": "140448146fc1e2dba0d153f9f612aaf197e4773c46aba661c748529fccde8058",
+          "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-16_1797389904/Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
+          "assetId": "888350930",
+          "size": 176119212,
+          "sha256": "49051f1c72a9da70bafc3ef2ef0fafb8d90dd9c37834cc3e67fe0c61671561ec",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-08_1796758078"
+            "sourceUrl": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/tag/2.10.0%402026-12-16_1797389904"
           }
         }
       ]
