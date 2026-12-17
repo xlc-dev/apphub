@@ -1,7 +1,7 @@
 # GitHub Actions workflows
 
-GitHub Actions validates pull requests, builds previews, refreshes the catalog, and deploys the
-website. Every JavaScript job uses Node.js and pnpm with the committed lockfile.
+GitHub Actions validates pull requests, refreshes the catalog, and deploys the website. Every
+JavaScript job uses Node.js and pnpm with the committed lockfile.
 
 ## Continuous integration
 
@@ -28,19 +28,6 @@ The job has read-only repository access. It never commits generated pull-request
 
 Remote data must pass the checks in [Security](security.md). Pull-request generation receives no
 GitHub API token.
-
-## Pull request previews
-
-Pull requests originating from this repository receive a static preview artifact. The preview
-workflow:
-
-1. Generates changed apps and builds the pull request at the production base path.
-2. Validates the complete static output.
-3. Uploads it as a seven-day workflow artifact named with the commit SHA.
-
-Forked pull requests do not receive previews because their remote inputs are untrusted. Preview
-artifacts are not deployed or combined with production, so they cannot consume the production Pages
-size budget. Production HTML and generated media are never committed to `gh-pages`.
 
 ## Catalog refresh and production deployment
 
@@ -106,7 +93,7 @@ JavaScript, styles, and catalog assets. It has no runtime server or database.
 
 ## AnyLinux metadata sync
 
-The `Sync AnyLinux applications` workflow runs weekly and on manual dispatch. It copies manifests
+The `Sync AnyLinux applications` workflow runs daily and on manual dispatch. It copies manifests
 from the reviewed [AnyLinux Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata) catalog for
 applications listed in [AnyLinux AppImages](https://github.com/pkgforge-dev/Anylinux-AppImages).
 

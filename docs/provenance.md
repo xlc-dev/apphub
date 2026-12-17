@@ -19,12 +19,14 @@ in the upstream project's own repository, and `upstream-link` when a project-con
 to a build hosted elsewhere.
 
 The pull request records who submitted the listing, and the reviewed manifest can store that person
-as `submittedBy`. That person is not necessarily the app developer or AppImage publisher.
+as `submittedBy`. That person is not necessarily the app developer.
 
-The app page also names the account or group that owns the release source as the publisher. AppHub
-derives it from the recorded source URL: the first path segment for GitHub and Codeberg, the
-namespace without the project for GitLab, and the host for a release feed. This is a description of
-the release source, not an endorsement.
+The app page shows the listing publisher under “Published by”. It uses `submittedBy` when present;
+otherwise it reads the first human GitHub account that added the manifest from repository history.
+When neither is available, it falls back to the account or group that owns the release source: the
+first path segment for GitHub and Codeberg, the namespace without the project for GitLab, and the
+host for a release feed. This is attribution, not an endorsement. The signed catalog’s publisher
+identity remains the release source.
 
 ## Recorded provenance
 

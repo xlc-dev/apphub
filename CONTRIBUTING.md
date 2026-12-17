@@ -96,5 +96,4 @@ either tool disagrees with.
 
 Explain what changed and why. App listing pull requests must contain only the manifest.
 
-Continuous integration runs the complete validation for every pull request. Pull requests from
-branches in this repository also receive a static preview deployment.
+Continuous integration runs the complete validation for every pull request.

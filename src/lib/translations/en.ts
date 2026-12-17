@@ -137,7 +137,6 @@ export const en = {
   "app.details": "Details",
   "app.by": "By",
   "app.publishedBy": "Published by",
-  "app.submittedBy": "Submitted by",
   "app.categories": "Categories",
   "app.appImage": "AppImage",
   "app.appImageType": "Type {type}",

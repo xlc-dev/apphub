@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 
@@ -19,6 +20,7 @@ import { getRepositoryStarData } from "#lib/repository-stars";
 import { mediaUrl } from "#media-loader";
 
 const downloadsUrl = pathToFileURL(`${process.cwd()}/.generated/downloads.json`);
+const githubNoreplySuffix = "@users.noreply.github.com";
 
 let appsPromise: Promise<CatalogApp[]> | undefined;
 let downloadHistoryPromise: Promise<z.infer<typeof downloadHistorySchema>> | undefined;
@@ -35,11 +37,49 @@ export function getCatalogSnapshotTime() {
   return snapshotTime;
 }
 
+function githubLogin(email: string) {
+  if (!email.endsWith(githubNoreplySuffix)) {
+    return undefined;
+  }
+
+  const local = email.slice(0, -githubNoreplySuffix.length);
+  const login = local.slice(local.lastIndexOf("+") + 1);
+
+  return /^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?$/.test(login) ? login : undefined;
+}
+
+function manifestSubmitter(slug: string) {
+  try {
+    const authors = execFileSync(
+      "git",
+      ["log", "--diff-filter=A", "--reverse", "--format=%ae", "--", `apps/${slug}.json`],
+      {
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "ignore"],
+        timeout: 2000,
+      },
+    );
+
+    for (const line of authors.split("\n")) {
+      const login = githubLogin(line.trim());
+
+      if (login) {
+        return { name: login, url: `https://github.com/${login}` };
+      }
+    }
+  } catch {
+    return undefined;
+  }
+
+  return undefined;
+}
+
 async function loadApps() {
   const [entries, revoked] = await Promise.all([readApps(), readRevokedHashes()]);
   const apps = entries
     .map(({ slug, iconFile, app, lock }) => {
       const { assets: _assets, releaseSource: _releaseSource, ...manifest } = app;
+      const submittedBy = app.submittedBy ?? manifestSubmitter(slug);
       const { validator: _metadataValidator, ...metadataProvenance } = app.provenance.metadata;
       const { validator: _releaseValidator, ...releaseProvenance } = app.provenance.releaseSource;
 
@@ -63,6 +103,7 @@ async function loadApps() {
 
       return {
         ...manifest,
+        ...(submittedBy ? { submittedBy } : {}),
         slug,
         icon: {
           ...app.icon,

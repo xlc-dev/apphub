@@ -33,7 +33,8 @@ Do not add optional fields unless they apply:
 - `assets` overrides automatic AppImage architecture detection when filenames are ambiguous.
 - `releaseSource.tags` limits a GitHub, GitLab, or Codeberg source to one release channel.
 - `submittedBy` records the person who submitted the listing, as `{ "name": "...", "url": "..." }`.
-  The name is required and the URL is optional. It is attribution, not a trust statement.
+  The name is required and the URL is optional. It is shown as “Published by” attribution, not a
+  trust statement.
 
 The generator gets names, descriptions, links, media, releases, and checksums from the configured
 sources. Do not add generated data to the pull request.

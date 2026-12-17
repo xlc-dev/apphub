@@ -140,7 +140,6 @@ export const nl: Record<MessageKey, string> = {
   "app.details": "Details",
   "app.by": "Door",
   "app.publishedBy": "Gepubliceerd door",
-  "app.submittedBy": "Ingediend door",
   "app.categories": "Categorieën",
   "app.appImage": "AppImage",
   "app.appImageType": "Type {type}",
