@@ -110,7 +110,8 @@ latest release. They do not include descriptions, screenshots, sandbox rules, or
 screenshots, sandbox permissions, provenance, statistics, and the latest release. Downloads include
 their size, the SHA-256 calculated by AppHub, inspection evidence, and an `installable` decision.
 `latestRelease.notes` contains the latest release notes as plain text when the source provides them.
-`submittedBy` names the reviewed listing submitter when the manifest records one. Artifact URLs can
+`submittedBy` names the listing submitter when the manifest records one or repository history
+identifies a GitHub account. Artifact URLs can
 remain in the machine-readable record for review and auditing. A client must never use API v1 alone
 to authorize an installation: it must verify the signed TUF catalog and require an installable
 `current` or `stale` target that exactly matches the artifact and sandbox policy.
