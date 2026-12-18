@@ -98,7 +98,20 @@
     "audio": "none",
     "processes": "isolated",
     "ipc": false,
-    "filesystem": [],
+    "filesystem": [
+      {
+        "location": "videos",
+        "access": "read-only"
+      },
+      {
+        "location": "music",
+        "access": "read-only"
+      },
+      {
+        "location": "downloads",
+        "access": "read-only"
+      }
+    ],
     "devices": ["gpu"],
     "sessionBus": {
       "access": "none",

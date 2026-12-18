@@ -102,19 +102,33 @@
   },
   "sandbox": {
     "network": "full",
-    "display": "wayland-or-x11",
-    "audio": "none",
+    "display": "x11",
+    "audio": "full",
     "processes": "isolated",
     "ipc": false,
     "filesystem": [],
     "devices": ["gpu"],
     "sessionBus": {
-      "access": "none",
-      "rules": []
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        }
+      ]
     },
     "systemBus": {
-      "access": "none",
-      "rules": []
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
     }
   }
 }
