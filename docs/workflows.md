@@ -102,6 +102,9 @@ differs, so sandbox rules, release sources, media, and optional fields follow up
 drifting. A manifest identical to its reviewed copy is skipped as up to date, and an application
 absent from reviewed metadata is reported and left untouched.
 
+The workflow keeps a single rolling sync branch and pull request, updating them in place on each
+run instead of opening another pull request while an earlier one is still open.
+
 The workflow opens a pull request containing only `apps/*.json`. It generates every changed
 application before opening the pull request. A generation failure removes a new manifest and restores
 the committed version of an updated one, so a dead screenshot, a missing release, or a missing
