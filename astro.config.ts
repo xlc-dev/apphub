@@ -25,13 +25,13 @@ export default defineConfig({
         "default-src 'self'",
         "font-src 'self'",
         "form-action 'self'",
-        "img-src 'self' https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com",
+        "img-src 'self' blob: https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com",
         "object-src 'none'",
       ],
       scriptDirective: {
         hashes: [
           "sha256-UiQ2QbAWVhGrITPPz3nr37pLONmU9b8FUheXIA6iSAk=",
-          "sha256-OH7waKCcMGj0YWw3IeEPxchl4dpBtQMqmQ7LogemPEQ=",
+          "sha256-/U0NugL+CBUdmjjsL4sh1v/6lhSht0hd5CEkdnBYoQw=",
         ],
       },
     },

@@ -73,6 +73,7 @@ const icons = {
       document
         .querySelector("[data-theme-color]")
         ?.setAttribute("content", theme === "dark" ? "#1e1e1e" : "#fafafa");
+      document.querySelector('meta[name="color-scheme"]')?.setAttribute("content", theme);
 
       for (const menu of menus) {
         for (const icon of menu.querySelectorAll<HTMLElement>("[data-theme-current]")) {
@@ -96,13 +97,27 @@ const icons = {
       }
     };
 
-    let stored: string | null = null;
+    const applyStored = () => {
+      let stored: string | null = null;
 
-    try {
-      stored = localStorage.getItem("apphub-theme");
-    } catch {}
+      try {
+        stored = localStorage.getItem("apphub-theme");
+      } catch {}
 
-    apply(parseThemeMode(stored), false);
+      apply(parseThemeMode(stored), false);
+    };
+
+    applyStored();
+    window.addEventListener("pageshow", (event) => {
+      if (event.persisted) {
+        applyStored();
+      }
+    });
+    window.addEventListener("storage", (event) => {
+      if (event.key === null || event.key === "apphub-theme") {
+        applyStored();
+      }
+    });
 
     for (const option of options) {
       option.addEventListener("click", () => {
