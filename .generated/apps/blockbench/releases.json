@@ -1,0 +1,44 @@
+{
+  "appId": "net.blockbench.Blockbench",
+  "releases": [
+    {
+      "version": "v5.2.4",
+      "publishedAt": "2026-11-30T12:13:53Z",
+      "page": "https://github.com/JannisX11/blockbench/releases/tag/v5.2.4",
+      "notes": "## Fixes\n* Fixed texture not displaying correctly in the UV editor in some formats\n* Fixed inconsistent search result messages in plugin browser\n* Fixed IK jitter and spinning when a parent of the chain is animated (#3870, thanks @aromancev)\n* Fixed IK chains not bending when straight and in line with the target (#3871⁠, thanks @aromancev)\n* Fixed console error when selecting null object in graph editor",
+      "releaseId": "463301833",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Blockbench_5.2.4.AppImage",
+          "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.AppImage",
+          "assetId": "812488682",
+          "size": 137877604,
+          "sha256": "13769af8dae7b4563aec02604db373dd833bc566644523a5214b1fc868a486b7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 188392,
+              "bytesUsed": 137540329,
+              "inodes": 98,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/JannisX11/blockbench/releases/tag/v5.2.4"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "appId": "fr.morfredus.AntRenamerQt",
+  "releases": [
+    {
+      "version": "v3.5.0",
+      "publishedAt": "2026-12-14T08:50:33Z",
+      "page": "https://github.com/morfredus/ant-renamer-qt/releases/tag/v3.5.0",
+      "notes": "## Ant Renamer Qt 3.5.0\n\nAnt Renamer Qt is a C++/Qt 6 port of [Ant Renamer](https://www.antp.be/software/renamer/) by Antoine Potten: batch file renaming (replace, insert, move, delete, enumerate, change case, regular expressions, EXIF/IPTC/XMP/ID3 tags...) on Windows and Linux.\n\nThis is the final version of 3.5.0. It brings together 3.5.0-beta.1 to beta.4. What changes since 3.4.0:\n\n- **Presets for every action.** Name the settings of an action (\"Photos: date + counter\") and pick them later from the list under the settings. About thirty ready-made presets come with the program, taken from the recipes (spaces to underscores, numbering, date in front, EXIF names, regular expressions for common cleanups...).\n- **New mask tags**: `%size%` (size in bytes) and `%crc32%`, `%md5%`, `%sha1%` (checksum of the content).\n- **Repair badly encoded names** (`CafÃ©` becomes `Café`): an option of the multiple string replacement.\n- **Enumeration by letters** (`A`...`Z`, `AA`, `AB`...) and **random names from chosen characters** (digits, lower case, capitals, your own, without look-alikes, length, prefix, suffix); a random name is never given twice in a run, even in different folders.\n- **The font and size from the options apply to the whole window at start-up** (toolbars, tabs, lists), and the open window follows a change of size at once. Reported by @RobyOne77 (#90), thank you.\n- **Portable mode**: the single-instance lock file stays in the program folder, and no Explorer context menu can be added.\n- **Linux ARM64**: the `.deb` is built by the continuous integration on an ARM64 machine instead of being cross-compiled.\n- **Help**: the EPUB and MP3 tags pages warn that a file name is limited in bytes, not in characters.\n- **winget**: the Windows installer is also available with `winget install morfredus.AntRenamerQt` (the 3.5.0 package follows some time after this release).\n\n### Tested\n\nThe unit tests pass and the continuous integration is green. The betas were tried by hand: on Windows 11 (installer and local build: presets, font at start-up and on the fly, renaming, undo, history), on Linux Mint (`.deb` and AppImage), on Fedora KDE and on a Raspberry Pi 4 (arm64 `.deb`). The packages of this final version themselves are not installed yet at the time of writing. Not tried: Windows 10.\n\n### Downloads\n\n| Platform | File |\n|---|---|\n| Windows 64-bit, installer | `AntRenamerQt-3.5.0-win64-setup.exe` |\n| Windows 64-bit, portable | `AntRenamerQt-3.5.0-win64-portable.zip` |\n| Linux x86-64 (Debian/Ubuntu) | `AntRenamerQt-3.5.0-linux-amd64.deb` |\n| Linux ARM64 (Debian/Ubuntu) | `AntRenamerQt-3.5.0-linux-arm64.deb` |\n| Linux x86-64, any distribution | `AntRenamerQt-3.5.0-x86_64.AppImage` (and its `.zsync` file) |\n\nChecksums: `SHA256SUMS.txt` (Windows) and `SHA256SUMS-linux.txt` (Linux).\n\nBug? Open an [issue](https://github.com/morfredus/ant-renamer-qt/issues). Support by e-mail for people without a GitHub account: [ant-renamer-qt@morfredus.fr](mailto:ant-renamer-qt@morfredus.fr). Question or idea? Use the [discussions](https://github.com/morfredus/ant-renamer-qt/discussions). Full list of changes: [CHANGELOG](https://github.com/morfredus/ant-renamer-qt/blob/main/CHANGELOG.md), what is new version by version: [WHATS_NEW](https://github.com/morfredus/ant-renamer-qt/blob/main/docs/WHATS_NEW.md). Many thanks to Antoine Potten for the original program.\n\n---\n## Ant Renamer Qt 3.5.0\n\nAnt Renamer Qt est un portage C++/Qt 6 d'[Ant Renamer](https://www.antp.be/software/renamer/) d'Antoine Potten : renommage de fichiers par lots (remplacer, insérer, déplacer, supprimer, énumérer, changer la casse, expressions régulières, tags EXIF/IPTC/XMP/ID3...) sous Windows et Linux.\n\nC'est la version finale de la 3.5.0. Elle réunit les 3.5.0-beta.1 à beta.4. Ce qui change depuis la 3.4.0 :\n\n- **Préréglages pour toutes les opérations.** Donnez un nom aux réglages d'une opération (« Photos : date + compteur ») et retrouvez-les ensuite dans la liste sous les réglages. Une tren...",
+      "releaseId": "481329817",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "AntRenamerQt-3.5.0-x86_64.AppImage",
+          "url": "https://github.com/morfredus/ant-renamer-qt/releases/download/v3.5.0/AntRenamerQt-3.5.0-x86_64.AppImage",
+          "assetId": "878709367",
+          "size": 29600248,
+          "sha256": "82e3ed40777f8b9439206905d3e6ea2a7f7c0b2cc15cac4224149945cf6c5bab",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 944632,
+              "bytesUsed": 28655578,
+              "inodes": 334,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/morfredus/ant-renamer-qt/releases/tag/v3.5.0"
+          }
+        }
+      ]
+    }
+  ]
+}

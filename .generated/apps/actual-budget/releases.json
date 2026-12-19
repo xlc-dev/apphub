@@ -1,0 +1,74 @@
+{
+  "appId": "com.actualbudget.actual",
+  "releases": [
+    {
+      "version": "v26.12.0",
+      "publishedAt": "2026-12-01T17:24:32Z",
+      "page": "https://github.com/actualbudget/actual/releases/tag/v26.12.0",
+      "notes": ":link: [View release notes](https://actualbudget.org/blog/release-26.12.0)\n\n## Desktop releases\nPlease note: Microsoft store updates can sometimes lag behind the main release by a couple of days while they verify the new version.\n\n<p>\n  <a href=\"https://apps.microsoft.com/detail/9p2hmlhsdbrm?cid=Github+Releases&mode=direct\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"200\" /></a>\n  <img src=\"data:image/gif;base64,R0lGODlhAQABAAAAACw=\" width=\"12\" height=\"1\" alt=\"\" />\n  <a href=\"https://flathub.org/apps/com.actualbudget.actual\"><img width=\"165\" style=\"margin-left:12px;\" alt=\"Get it on Flathub\" src=\"https://flathub.org/api/badge?locale=en\" /></a>\n</p>",
+      "releaseId": "465090302",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Actual-linux-x86_64.AppImage",
+          "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage",
+          "assetId": "818366798",
+          "size": 151585516,
+          "sha256": "9bac3da9ab2f921a9255cfab1ac310fb6b30c3a88648f33e5cdd4a29b0788dfd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 188392,
+              "bytesUsed": 151235528,
+              "inodes": 247,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/actualbudget/actual/releases/tag/v26.12.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Actual-linux-arm64.AppImage",
+          "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage",
+          "assetId": "818366800",
+          "size": 152770182,
+          "sha256": "4691ccfec0eab14119cee9a85c66c0f820cf648a16a700d97f7ba44ca1fd2eb9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 197808,
+              "bytesUsed": 152411261,
+              "inodes": 244,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/actualbudget/actual/releases/tag/v26.12.0"
+          }
+        }
+      ]
+    }
+  ]
+}

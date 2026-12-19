@@ -1,0 +1,44 @@
+{
+  "appId": "io.github.meypod.al-quran",
+  "releases": [
+    {
+      "version": "v1.1.1",
+      "publishedAt": "2026-07-08T01:06:13Z",
+      "page": "https://github.com/meypod/al-quran/releases/tag/v1.1.1",
+      "notes": "Re-release of v1.1.0 with correct version code for f-droid",
+      "releaseId": "350645550",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "AlQuran-1.1.1-x86_64.AppImage",
+          "url": "https://github.com/meypod/al-quran/releases/download/v1.1.1/AlQuran-1.1.1-x86_64.AppImage",
+          "assetId": "469745467",
+          "size": 11216064,
+          "sha256": "ebe7b9ecb7faefeb8d820f294892270d0cae3dcc33524c9b715683714f2cdeb6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 193728,
+              "bytesUsed": 11019329,
+              "inodes": 47,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/meypod/al-quran/releases/tag/v1.1.1"
+          }
+        }
+      ]
+    }
+  ]
+}

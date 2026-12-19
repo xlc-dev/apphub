@@ -1,0 +1,104 @@
+{
+  "id": "io.github.meypod.al-quran",
+  "name": "Al-Quran - Simple",
+  "summary": "A simple open-source Quran reader",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "**This app is only available in Arabic.**"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "A simple open-source Quran reader Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Clean Arabic interface"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic light/dark theme"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast search functionality"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Customizable font size"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Remembers your exact reading position"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Bookmarks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Open-source, ad-free, and lightweight"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Focus on what matters - reading the Holy Quran."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-only",
+  "developer": {
+    "name": "Meypod",
+    "url": "https://github.com/meypod/al-quran"
+  },
+  "homepage": "https://github.com/meypod/al-quran",
+  "links": {
+    "bugtracker": "https://github.com/meypod/al-quran/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Education"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

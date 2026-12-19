@@ -1,0 +1,95 @@
+{
+  "id": "io.github.gerryferdinandus.bittorrent-tracker-editor",
+  "name": "bittorrent-tracker-editor",
+  "summary": "Add or remove tracker from torrent files.",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Warning: There is no backup function in this software. Use it at your own risk."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Select one torrent file or a folder with torrent files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Add one or more trackers at the same time"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Remove one or more trackers at the same time"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Remove all the trackers to create trackerless torrent. DHT torrent"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Change public/private flag. Warning: This will change the torrent info HASH"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Show torrent files content"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Download stable trackers from newTrackon or ngosang"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "BitTorrent works fine without this program. You probably don't need this software."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "Gerry Ferdinandus",
+    "url": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor"
+  },
+  "homepage": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor",
+  "links": {
+    "bugtracker": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

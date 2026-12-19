@@ -1,0 +1,74 @@
+{
+  "appId": "bd.com.zihad.BengalDownloadManager",
+  "releases": [
+    {
+      "version": "v0.3.25",
+      "publishedAt": "2026-11-23T10:10:53Z",
+      "page": "https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.25",
+      "notes": "### 🐧 Linux\n\n<table>\n  <thead>\n    <tr>\n      <th style=\"width: 15%;\">Package / Format</th>\n      <th style=\"text-align: center; width: 12%;\">Architecture</th>\n      <th style=\"white-space: nowrap;\">Download Link</th>\n      <th style=\"width: 25%;\">Notes</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td rowspan=\"2\"><b>AppImage</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.AppImage\">bengal-download-manager-0.3.25-x86_64.AppImage</a></td>\n      <td rowspan=\"2\">Universal standalone bundle</td>\n    </tr>\n    <tr>\n      <td style=\"text-align: center;\"><code>aarch64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.AppImage\">bengal-download-manager-0.3.25-aarch64.AppImage</a></td>\n    </tr>\n    <tr>\n      <td rowspan=\"2\"><b>Flatpak</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.flatpak\">bengal-download-manager-0.3.25-x86_64.flatpak</a></td>\n      <td rowspan=\"2\">Single-file offline bundle</td>\n    </tr>\n    <tr>\n      <td style=\"text-align: center;\"><code>aarch64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.flatpak\">bengal-download-manager-0.3.25-aarch64.flatpak</a></td>\n    </tr>\n    <tr>\n      <td rowspan=\"2\"><b>Snap</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.snap\">bengal-download-manager-0.3.25-x86_64.snap</a></td>\n      <td rowspan=\"2\">Canonical Snap package</td>\n    </tr>\n    <tr>\n      <td style=\"text-align: center;\"><code>aarch64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.snap\">bengal-download-manager-0.3.25-aarch64.snap</a></td>\n    </tr>\n    <tr>\n      <td rowspan=\"2\"><b>Debian / Ubuntu (.deb)</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.deb\">bengal-download-manager-0.3.25-x86_64.deb</a></td>\n      <td rowspan=\"2\">Native package for Debian, Ubuntu, Linux Mint</td>\n    </tr>\n    <tr>\n      <td style=\"text-align: center;\"><code>aarch64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.deb\">bengal-download-manager-0.3.25-aarch64.deb</a></td>\n    </tr>\n    <tr>\n      <td rowspan=\"2\"><b>Fedora / RHEL (.rpm)</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.rpm\">bengal-download-manager-0.3.25-x86_64.rpm</a></td>\n      <td rowspan=\"2\">Native package for Fedora, RHEL, openSUSE</td>\n    </tr>\n    <tr>\n      <td style=\"text-align: center;\"><code>aarch64</code></td>\n      <td style=\"white-space: nowrap;\"><a href=\"https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.rpm\">bengal-download-manager-0.3.25-aarch64.rpm</a></td>\n    </tr>\n    <tr>\n      <td rowspan=\"2\"><b>.tar.xz</b></td>\n      <td style=\"text-align: center;\"><code>x86_64</c...",
+      "releaseId": "455251780",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "bengal-download-manager-0.3.25-x86_64.AppImage",
+          "url": "https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.AppImage",
+          "assetId": "782615242",
+          "size": 81488376,
+          "sha256": "4b58f7c3e4dc3ff196bb06da021601248a5fa5a1ea03f9ddb65fbf25d36c96dd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 944632,
+              "bytesUsed": 80541778,
+              "inodes": 960,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.25"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "bengal-download-manager-0.3.25-aarch64.AppImage",
+          "url": "https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.AppImage",
+          "assetId": "782615253",
+          "size": 79362568,
+          "sha256": "2300300eb9320caccba0da431f0827207489166c657c542109ad493e8724cc55",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 936456,
+              "bytesUsed": 78422056,
+              "inodes": 939,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/tazihad/bengal-download-manager/releases/tag/v0.3.25"
+          }
+        }
+      ]
+    }
+  ]
+}

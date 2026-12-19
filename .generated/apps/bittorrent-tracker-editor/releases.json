@@ -1,0 +1,68 @@
+{
+  "appId": "io.github.gerryferdinandus.bittorrent-tracker-editor",
+  "releases": [
+    {
+      "version": "V1.33.1",
+      "publishedAt": "2024-12-08T12:19:05Z",
+      "page": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/releases/tag/V1.33.1",
+      "notes": "Released for:\n**FIX**: Cannot open torrent file V2 format (Issue #51 )\n**macOS**: The app is signed and notarized. Tested on macOS 15.2",
+      "releaseId": "189585226",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "trackereditor_linux_amd64_qt6.AppImage",
+          "url": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/releases/download/V1.33.1/trackereditor_linux_amd64_qt6.AppImage",
+          "assetId": "248189155",
+          "size": 37378552,
+          "sha256": "7ab7fac94a4cd1a859bd3cd9c7681515d4279924a6991b94d0db023c750e60d5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 944632,
+              "bytesUsed": 36433424,
+              "inodes": 347,
+              "blockSize": 131072
+            }
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "trackereditor_linux_arm64_qt6.AppImage",
+          "url": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/releases/download/V1.33.1/trackereditor_linux_arm64_qt6.AppImage",
+          "assetId": "248189183",
+          "size": 36420104,
+          "sha256": "35aee03ce5f0e012c1826a364e746e7aa058e88cefbc4eaafeb3f745b78f9b48",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 936456,
+              "bytesUsed": 35482480,
+              "inodes": 347,
+              "blockSize": 131072
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

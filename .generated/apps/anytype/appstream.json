@@ -1,0 +1,68 @@
+{
+  "id": "io.anytype.anytype",
+  "name": "Anytype",
+  "summary": "The everything app for those who celebrate trust and autonomy",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anytype is a local-first, E2E encrypted software designed as a secure place to create and store digital assets."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "You can use Anytype to create and connect your tasks, notes, ideas, documents, workflows, and more."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Future versions will allow you to share your work and safely collaborate with others. Our long-term vision is for Anytype to enable large-scale collaboration to create a global repository of interconnected knowledge."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Explore the documentation to learn more about using the product, troubleshooting your account, and data privacy."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Any Association",
+    "url": "https://github.com/anyproto"
+  },
+  "homepage": "https://anytype.io/",
+  "repository": "https://github.com/anyproto/anytype-ts/",
+  "links": {
+    "bugtracker": "https://github.com/anyproto/anytype-ts/issues/",
+    "help": "https://doc.anytype.io/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

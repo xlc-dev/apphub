@@ -1,0 +1,119 @@
+{
+  "id": "com.github.keriew.augustus",
+  "name": "Augustus",
+  "summary": "Augustus is an open source re-implementation of Caesar III with changes to gameplay",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Augustus is an open source re-implementation of Caesar III with changes to gameplay."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The aim of this project is to provide enhanced, customizable gameplay to Caesar 3 using project Julius UI enhancements."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Support for widescreen resolutions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Windowed mode support for 32-bit desktops"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Several small in-game quality of life improvements"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Zoom controls"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Roadblocks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Market special orders"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Partial warehouse storage"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Increased game limits"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Augustus requires the original assets (graphics, sounds, etc) from Caesar 3 to run. It optionally supports the high-quality MP3 files once provided on the Sierra website."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0",
+  "developer": {
+    "name": "Tomasz Drzewiecki",
+    "url": "https://github.com/keriew/augustus"
+  },
+  "homepage": "https://github.com/keriew/augustus",
+  "contentRating": {
+    "label": "Everyone",
+    "minimumAge": 7,
+    "warnings": [
+      "Characters in aggressive conflict easily distinguishable from reality"
+    ]
+  },
+  "categories": [
+    "Game",
+    "Simulation"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "7",
+        "warnings": [
+          "Personages in agressief conflict, gemakkelĳk te onderscheiden van de werkelijkheid"
+        ]
+      }
+    }
+  }
+}

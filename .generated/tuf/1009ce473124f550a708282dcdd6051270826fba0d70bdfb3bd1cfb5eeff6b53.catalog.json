@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "02a5ecf6f244d4161c2fa6790096623142f00a76e0f85fc82f67bb2de0cf5276",
-  "generatedAt": "2026-12-19T15:54:06.953Z",
+  "revision": "5cbb4ff92a283c3ec2edf014b8c3cb8cf28e8e4efb33b5db39c0c85d3d6eeda6",
+  "generatedAt": "2026-12-19T20:14:39.240Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -183,6 +183,93 @@
       }
     },
     {
+      "id": "com.actualbudget.actual",
+      "slug": "actual-budget",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"37879538\",\"projectId\":\"486815039\",\"configuredUrl\":\"https://github.com/actualbudget/actual\"}",
+        "evidence": "https://github.com/actualbudget/actual"
+      },
+      "sandbox": {
+        "sha256": "3fd77bcdd5d8e69ef89e4b983a4337f23b58ccde43a5fedd3f0fa007bec413ab",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "documents",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.actualbudget.actual",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v26.12.0",
+        "publishedAt": "2026-12-01T17:24:32Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage",
+            "size": 151585516,
+            "sha256": "9bac3da9ab2f921a9255cfab1ac310fb6b30c3a88648f33e5cdd4a29b0788dfd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 151235528,
+                "inodes": 247,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage",
+            "size": 152770182,
+            "sha256": "4691ccfec0eab14119cee9a85c66c0f820cf648a16a700d97f7ba44ca1fd2eb9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 197808,
+                "bytesUsed": 152411261,
+                "inodes": 244,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
       "slug": "adobe-flash-player",
       "status": "current",
@@ -236,6 +323,68 @@
                 "offset": 1500392,
                 "bytesUsed": 2113,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.meypod.al-quran",
+      "slug": "al-quran-simple",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"106489260\",\"projectId\":\"1069343440\",\"configuredUrl\":\"https://github.com/meypod/al-quran\"}",
+        "evidence": "https://github.com/meypod/al-quran"
+      },
+      "sandbox": {
+        "sha256": "be0c3b71dc1f2b88efa1670bdb892df6445a399250940a0a81086ad0f1830e33",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.meypod.al-quran",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v1.1.1",
+        "publishedAt": "2026-07-08T01:06:13Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/meypod/al-quran/releases/download/v1.1.1/AlQuran-1.1.1-x86_64.AppImage",
+            "size": 11216064,
+            "sha256": "ebe7b9ecb7faefeb8d820f294892270d0cae3dcc33524c9b715683714f2cdeb6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 193728,
+                "bytesUsed": 11019329,
+                "inodes": 47,
                 "blockSize": 131072
               }
             },
@@ -318,6 +467,76 @@
                 "offset": 1373592,
                 "bytesUsed": 3746,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.altaqwaa.Altaqwaa",
+      "slug": "altaqwaa",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"76129163\",\"projectId\":\"461658430\",\"configuredUrl\":\"https://github.com/rn0x/altaqwaa-desktop\"}",
+        "evidence": "https://github.com/rn0x/altaqwaa-desktop"
+      },
+      "sandbox": {
+        "sha256": "e3d32dc96a60f854ae5e8464ed2cbca7473be2fd4fd62f67e91191f157aae1b4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.altaqwaa.Altaqwaa",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.altaqwaa.Altaqwaa",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v4.0.1",
+        "publishedAt": "2026-09-04T03:11:28Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa-4.0.1.AppImage",
+            "size": 213788079,
+            "sha256": "7ef66eeaa22d532fb2e55f04deb52dd43b511f1eff330b1a46c0c37cdc7d0fee",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 213376471,
+                "inodes": 163,
                 "blockSize": 131072
               }
             },
@@ -431,6 +650,76 @@
                 "offset": 1373592,
                 "bytesUsed": 80588,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.OrangeDrangon.android-messages-desktop",
+      "slug": "android-messages",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"25403517\",\"projectId\":\"269664115\",\"configuredUrl\":\"https://github.com/OrangeDrangon/android-messages-desktop\"}",
+        "evidence": "https://github.com/OrangeDrangon/android-messages-desktop"
+      },
+      "sandbox": {
+        "sha256": "1e099da589954b544d1abf0b599020c500624ba49455640e352dac529fcd90f1",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.OrangeDrangon.android-messages-desktop",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.OrangeDrangon.android-messages-desktop",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v7.2.0",
+        "publishedAt": "2026-12-08T01:02:57Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.2.0/Android-Messages-v7.2.0-linux-x86_64.AppImage",
+            "size": 118473179,
+            "sha256": "4bfe7c69c1dcca87b14b37a80ab9abffe75ec10ca2dcd29da9b6e74d6f3762d9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 117400672,
+                "inodes": 123,
                 "blockSize": 131072
               }
             },
@@ -593,6 +882,80 @@
                 "offset": 1373592,
                 "bytesUsed": 2475,
                 "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr.morfredus.AntRenamerQt",
+      "slug": "ant-renamer-qt",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"229213967\",\"projectId\":\"1418131617\",\"configuredUrl\":\"https://github.com/morfredus/ant-renamer-qt\"}",
+        "evidence": "https://github.com/morfredus/ant-renamer-qt"
+      },
+      "sandbox": {
+        "sha256": "a987ead865ddb006a88e6fae7555a81c5f7f408be718263a7156d72aacf154a8",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "fr.morfredus.AntRenamerQt",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v3.5.0",
+        "publishedAt": "2026-12-14T08:50:33Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/morfredus/ant-renamer-qt/releases/download/v3.5.0/AntRenamerQt-3.5.0-x86_64.AppImage",
+            "size": 29600248,
+            "sha256": "82e3ed40777f8b9439206905d3e6ea2a7f7c0b2cc15cac4224149945cf6c5bab",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 28655578,
+                "inodes": 334,
                 "blockSize": 131072
               }
             },
@@ -818,6 +1181,80 @@
       }
     },
     {
+      "id": "io.anytype.anytype",
+      "slug": "anytype",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"128061343\",\"projectId\":\"643874750\",\"configuredUrl\":\"https://github.com/anyproto/anytype-ts\"}",
+        "evidence": "https://github.com/anyproto/anytype-ts"
+      },
+      "sandbox": {
+        "sha256": "e8a7f2d54ee2af43edc785c5f90bd4462734f20e07cbc66ec47077167df96ead",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.anytype.anytype",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.anytype.anytype",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.58.0",
+        "publishedAt": "2026-12-17T09:07:28Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/anyproto/anytype-ts/releases/download/v0.58.0/Anytype-0.58.0.AppImage",
+            "size": 293096572,
+            "sha256": "b6b5341b4446599faeb003a8740d516f01ef4e0e50ef78b86d6ca8b74d0ea902",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 292604765,
+                "inodes": 5587,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.github.AppManager",
       "slug": "appmanager",
       "status": "current",
@@ -923,6 +1360,72 @@
                 "format": "dwarfs",
                 "offset": 1333032,
                 "bytesUsed": 42200737
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.keriew.augustus",
+      "slug": "augustus",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"59965174\",\"projectId\":\"234331549\",\"configuredUrl\":\"https://github.com/keriew/augustus\"}",
+        "evidence": "https://github.com/Keriew/augustus"
+      },
+      "sandbox": {
+        "sha256": "a7398a2446c2ea93132125770e8fea32f57cda46579621867dcad35816b024a6",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.keriew.augustus",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.github.keriew.augustus",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v4.0.0",
+        "publishedAt": "2023-12-28T13:18:10Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-linux.AppImage",
+            "size": 21001408,
+            "sha256": "a0a0a0737666479ecb7b941eafe7dee991ddd7631fde9fb1944009cc0a09a82e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 193728,
+                "bytesUsed": 20805092,
+                "inodes": 202,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -1234,6 +1737,117 @@
       }
     },
     {
+      "id": "bd.com.zihad.BengalDownloadManager",
+      "slug": "bengal-download-manager",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"19417232\",\"projectId\":\"945161544\",\"configuredUrl\":\"https://github.com/tazihad/bengal-download-manager\"}",
+        "evidence": "https://github.com/tazihad/bengal-download-manager"
+      },
+      "sandbox": {
+        "sha256": "2d9c56ab8859b3ac601db573dfc9b303d7e598197a8a73b88b6a0fdeb997c2b4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "bd.com.zihad.BengalDownloadManager",
+                "access": "own"
+              },
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.FileManager1",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.3.25",
+        "publishedAt": "2026-11-23T10:10:53Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-x86_64.AppImage",
+            "size": 81488376,
+            "sha256": "4b58f7c3e4dc3ff196bb06da021601248a5fa5a1ea03f9ddb65fbf25d36c96dd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 80541778,
+                "inodes": 960,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/tazihad/bengal-download-manager/releases/download/v0.3.25/bengal-download-manager-0.3.25-aarch64.AppImage",
+            "size": 79362568,
+            "sha256": "2300300eb9320caccba0da431f0827207489166c657c542109ad493e8724cc55",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 936456,
+                "bytesUsed": 78422056,
+                "inodes": 939,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.dvershinin.bettermediainfo",
       "slug": "bettermediainfo",
       "status": "current",
@@ -1294,6 +1908,105 @@
                 "format": "dwarfs",
                 "offset": 1507016,
                 "bytesUsed": 92565335
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.gerryferdinandus.bittorrent-tracker-editor",
+      "slug": "bittorrent-tracker-editor",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"6232089\",\"projectId\":\"33399768\",\"configuredUrl\":\"https://github.com/GerryFerdinandus/bittorrent-tracker-editor\"}",
+        "evidence": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor"
+      },
+      "sandbox": {
+        "sha256": "84ca80dd4b92c964ea2ad3ed448bc183b5ad405df84387ea285ed156677ce431",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "io.github.gerryferdinandus.bittorrent-tracker-editor",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "V1.33.1",
+        "publishedAt": "2024-12-08T12:19:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/releases/download/V1.33.1/trackereditor_linux_amd64_qt6.AppImage",
+            "size": 37378552,
+            "sha256": "7ab7fac94a4cd1a859bd3cd9c7681515d4279924a6991b94d0db023c750e60d5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 944632,
+                "bytesUsed": 36433424,
+                "inodes": 347,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/GerryFerdinandus/bittorrent-tracker-editor/releases/download/V1.33.1/trackereditor_linux_arm64_qt6.AppImage",
+            "size": 36420104,
+            "sha256": "35aee03ce5f0e012c1826a364e746e7aa058e88cefbc4eaafeb3f745b78f9b48",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 936456,
+                "bytesUsed": 35482480,
+                "inodes": 347,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -1397,6 +2110,109 @@
                 "offset": 188392,
                 "bytesUsed": 163779463,
                 "inodes": 120,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "net.blockbench.Blockbench",
+      "slug": "blockbench",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"29278436\",\"projectId\":\"93747383\",\"configuredUrl\":\"https://github.com/JannisX11/blockbench\"}",
+        "evidence": "https://github.com/JannisX11/blockbench"
+      },
+      "sandbox": {
+        "sha256": "51919c0497401ab18123ad48ca2dea18c9774349854d05d3069852f104f6368d",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "documents",
+              "access": "read-write"
+            },
+            {
+              "location": "desktop",
+              "access": "read-write"
+            },
+            {
+              "location": "music",
+              "access": "read-write"
+            },
+            {
+              "location": "downloads",
+              "access": "read-write"
+            },
+            {
+              "location": "pictures",
+              "access": "read-write"
+            },
+            {
+              "location": "videos",
+              "access": "read-write"
+            },
+            {
+              "location": "public-share",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "net.blockbench.Blockbench",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.blockbench.Blockbench",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v5.2.4",
+        "publishedAt": "2026-11-30T12:13:53Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.AppImage",
+            "size": 137877604,
+            "sha256": "13769af8dae7b4563aec02604db373dd833bc566644523a5214b1fc868a486b7",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 188392,
+                "bytesUsed": 137540329,
+                "inodes": 98,
                 "blockSize": 131072
               }
             },

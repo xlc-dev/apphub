@@ -1,0 +1,92 @@
+{
+  "id": "org.altaqwaa.Altaqwaa",
+  "name": "Altaqwaa",
+  "summary": "Quran, adhkar, and prayer times",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "**NOTE: Currently only supports Arabic**"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Free and open source Islamic desktop application that contains multiple features useful to Muslims. Customizable and easy to use."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Modern interface"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The Holy Quran with text and audio"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A large collection of adhkar"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Prayer times using coordinates and time zones"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multple methods to calculate prayer time (Umm Al-Qura, Muslim World League, and more)."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Audible notifications for adhkar and prayer times"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "Ryan Almalki",
+    "url": "https://github.com/rn0x"
+  },
+  "homepage": "https://github.com/rn0x/altaqwaa-desktop",
+  "repository": "https://github.com/rn0x/altaqwaa-desktop",
+  "links": {
+    "bugtracker": "https://github.com/rn0x/altaqwaa-desktop/issues",
+    "donation": "https://github.com/sponsors/rn0x"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Education",
+    "Spirituality"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "bd.com.zihad.BengalDownloadManager",
+  "name": "Bengal Download Manager",
+  "summary": "High speed downloader",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "A friendly download helper for your Linux computer. It speeds up large files, catches links straight from your browser, and keeps everything neatly sorted in one place."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Speeds up big downloads by grabbing several parts at once"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Saves files from your browser with a single click"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Downloads video and music from popular websites"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Grabs whole websites at once and can run on a schedule"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Lets you cap speeds and files sort themselves into folders"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "tazihad",
+    "url": "https://github.com/tazihad"
+  },
+  "homepage": "https://zihad.com.bd/bengal-download-manager",
+  "repository": "https://github.com/tazihad/bengal-download-manager",
+  "links": {
+    "bugtracker": "https://github.com/tazihad/bengal-download-manager/issues",
+    "help": "https://github.com/tazihad/bengal-download-manager/blob/main/docs/README.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "download",
+    "manager",
+    "aria2"
+  ],
+  "categories": [
+    "Network",
+    "FileTransfer"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

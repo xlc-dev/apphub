@@ -1,0 +1,72 @@
+{
+  "id": "io.github.OrangeDrangon.android-messages-desktop",
+  "name": "Android Messages",
+  "summary": "Send and receive SMS and RCS messages from your desktop",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Android Messages Desktop is an unofficial desktop wrapper around the Google Messages web interface, letting you text from your computer without keeping a browser tab open."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features include optional system tray integration with unread indicators and recent conversations, desktop notifications with configurable content privacy, taskbar alerts, custom CSS styling, and spell checking."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Not affiliated with Google in any way. Android is a trademark of Google LLC."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "OrangeDrangon",
+    "url": "https://github.com/OrangeDrangon"
+  },
+  "homepage": "https://github.com/OrangeDrangon/android-messages-desktop",
+  "repository": "https://github.com/OrangeDrangon/android-messages-desktop",
+  "links": {
+    "bugtracker": "https://github.com/OrangeDrangon/android-messages-desktop/issues"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 13,
+    "warnings": [
+      "Uncontrolled chat functionality between users"
+    ]
+  },
+  "keywords": [
+    "SMS",
+    "RCS",
+    "Text"
+  ],
+  "categories": [
+    "Network",
+    "InstantMessaging",
+    "Chat",
+    "Telephony"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Ongecontroleerde chatfunctionaliteit tussen gebruikers"
+        ]
+      }
+    }
+  }
+}

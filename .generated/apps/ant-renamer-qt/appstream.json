@@ -1,0 +1,56 @@
+{
+  "id": "fr.morfredus.AntRenamerQt",
+  "name": "Ant Renamer Qt",
+  "summary": "Rename many files at once",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ant Renamer Qt renames many files and folders in one go: replace, insert, move or delete text, enumerate, change case, regular expressions, names taken from a list, and tags read from MP3 files (ID3) and from images (EXIF, IPTC, XMP)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It is the C++/Qt 6 port of Ant Renamer by Antoine Potten, developed alongside the original program, with its language files and help."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "morfredus",
+    "url": "https://github.com/morfredus"
+  },
+  "homepage": "https://github.com/morfredus/ant-renamer-qt",
+  "repository": "https://github.com/morfredus/ant-renamer-qt",
+  "links": {
+    "bugtracker": "https://github.com/morfredus/ant-renamer-qt/issues",
+    "donation": "https://github.com/sponsors/morfredus"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "rename",
+    "renaming",
+    "files"
+  ],
+  "categories": [
+    "Utility",
+    "FileTools"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

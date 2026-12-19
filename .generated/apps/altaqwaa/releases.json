@@ -1,0 +1,44 @@
+{
+  "appId": "org.altaqwaa.Altaqwaa",
+  "releases": [
+    {
+      "version": "v4.0.1",
+      "publishedAt": "2026-09-04T03:11:28Z",
+      "page": "https://github.com/rn0x/altaqwaa-desktop/releases/tag/v4.0.1",
+      "notes": "**Full Changelog**: https://github.com/rn0x/altaqwaa-desktop/compare/v4.0.0...v4.0.1\n\n[![Download altaqwaa](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/altaqwaa/files/v4.0.1/)",
+      "releaseId": "382454184",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Altaqwaa-4.0.1.AppImage",
+          "url": "https://github.com/rn0x/altaqwaa-desktop/releases/download/v4.0.1/Altaqwaa-4.0.1.AppImage",
+          "assetId": "543705861",
+          "size": 213788079,
+          "sha256": "7ef66eeaa22d532fb2e55f04deb52dd43b511f1eff330b1a46c0c37cdc7d0fee",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": true,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 188392,
+              "bytesUsed": 213376471,
+              "inodes": 163,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/rn0x/altaqwaa-desktop/releases/tag/v4.0.1"
+          }
+        }
+      ]
+    }
+  ]
+}
