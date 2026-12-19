@@ -31,7 +31,7 @@ export default defineConfig({
       scriptDirective: {
         hashes: [
           "sha256-UiQ2QbAWVhGrITPPz3nr37pLONmU9b8FUheXIA6iSAk=",
-          "sha256-/U0NugL+CBUdmjjsL4sh1v/6lhSht0hd5CEkdnBYoQw=",
+          "sha256-OH7waKCcMGj0YWw3IeEPxchl4dpBtQMqmQ7LogemPEQ=",
         ],
       },
     },
