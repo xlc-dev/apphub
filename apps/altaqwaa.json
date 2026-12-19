@@ -1,0 +1,48 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.altaqwaa.Altaqwaa"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/rn0x/altaqwaa-desktop/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "rn0x/altaqwaa-desktop"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.altaqwaa.Altaqwaa",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.altaqwaa.Altaqwaa",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.github.keriew.augustus"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/keriew/augustus/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "keriew/augustus"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.github.keriew.augustus",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.github.keriew.augustus",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
