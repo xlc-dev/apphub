@@ -109,21 +109,30 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
       }
     </script>
     <script is:inline>
-      try {
-        const saved = localStorage.getItem("apphub-theme");
-        const savedTheme = saved === "light" || saved === "dark" ? saved : undefined;
-        const systemTheme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      function applyStoredTheme() {
+        try {
+          const saved = localStorage.getItem("apphub-theme");
+          const savedTheme = saved === "light" || saved === "dark" ? saved : undefined;
+          const systemTheme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          const theme = savedTheme ?? systemTheme;
 
-        document.documentElement.dataset.theme = savedTheme ?? systemTheme;
-        document.documentElement.dataset.themeMode =
-          saved === "light" || saved === "dark" || saved === "system" ? saved : "system";
-        document
-          .querySelector("[data-theme-color]")
-          ?.setAttribute(
-            "content",
-            document.documentElement.dataset.theme === "dark" ? "#1e1e1e" : "#fafafa",
-          );
-      } catch {}
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.dataset.themeMode =
+            saved === "light" || saved === "dark" || saved === "system" ? saved : "system";
+          document
+            .querySelector("[data-theme-color]")
+            ?.setAttribute("content", theme === "dark" ? "#1e1e1e" : "#fafafa");
+          document.querySelector('meta[name="color-scheme"]')?.setAttribute("content", theme);
+        } catch {}
+      }
+
+      applyStoredTheme();
+      window.addEventListener("pageshow", applyStoredTheme);
+      window.addEventListener("storage", (event) => {
+        if (event.key === null || event.key === "apphub-theme") {
+          applyStoredTheme();
+        }
+      });
     </script>
     <a
       class="fixed top-2 left-2 z-[100] -translate-y-20 rounded-lg bg-[var(--text)] px-4 py-2 text-[var(--page)] focus:translate-y-0"
