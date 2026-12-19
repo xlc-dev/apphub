@@ -1,0 +1,40 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "tech.digiroad.Convertidor"
+  },
+  "addedAt": "2026-12-19",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/GS90/Convertidor/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "GS90/Convertidor"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "tech.digiroad.Convertidor",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
