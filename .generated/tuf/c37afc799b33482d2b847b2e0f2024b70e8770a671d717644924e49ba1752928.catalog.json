@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "revision": "b050afd565f58a0db7e65979930d12f4bfa5898ed92a7710ca1e555d040f0fc8",
-  "generatedAt": "2026-12-17T16:45:13.710Z",
+  "revision": "02a5ecf6f244d4161c2fa6790096623142f00a76e0f85fc82f67bb2de0cf5276",
+  "generatedAt": "2026-12-19T15:54:06.953Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
       "slug": "12to11",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1129024387\",\"configuredUrl\":\"https://github.com/pkgforge-dev/12to11-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/12to11-AppImage"
@@ -85,24 +85,39 @@
         "evidence": "https://github.com/pkgforge-dev/Abaddon-AppImage"
       },
       "sandbox": {
-        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
+        "sha256": "40a49896d4220daf7cd164a69b03d7a5eb678e04db9515ec46c35c75fa13c141",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
           "audio": "full",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
           "devices": [
             "gpu"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -176,14 +191,19 @@
         "evidence": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage"
       },
       "sandbox": {
-        "sha256": "3201d51272a7800cd036fc4886703169d86a9801a0aca3a5e89e4aa7df0ed4e1",
+        "sha256": "6e1b17a876d2588f785ecdc9609272c7ee943b9c65170ad8fe7f92336dda971e",
         "policy": {
           "network": "none",
-          "display": "wayland-or-x11",
+          "display": "x11",
           "audio": "full",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-only"
+            }
+          ],
           "devices": [
             "gpu"
           ],
@@ -227,7 +247,7 @@
     {
       "id": "org.alacritty.alacritty",
       "slug": "alacritty",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"986508161\",\"configuredUrl\":\"https://github.com/pkgforge-dev/alacritty-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/alacritty-AppImage"
@@ -315,7 +335,7 @@
         "evidence": "https://github.com/Shikakiben/AM-GUI"
       },
       "sandbox": {
-        "sha256": "72f2f48ea220fa3663dcbff8342ab7d20131cde62232c411260c7a819ab1ae78",
+        "sha256": "223e24cfb48cfaacaf9b3adc2080c28de959f13d5d9c28b2d4e345f102b63312",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -333,12 +353,42 @@
             "fuse"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -398,14 +448,19 @@
         "evidence": "https://github.com/pkgforge-dev/android-tools-AppImage"
       },
       "sandbox": {
-        "sha256": "a833d125b6514db44c157f52848c880ea6ed9699bfc369cda3698b971c7bdd72",
+        "sha256": "69b4c27f24822cec71708cbb7d29bf0b80d58841133d2c76da053ab8f0e363c7",
         "policy": {
           "network": "full",
           "display": "none",
           "audio": "none",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
           "devices": [
             "usb"
           ],
@@ -455,21 +510,43 @@
         "evidence": "https://github.com/pkgforge-dev/android_translation_layer-AppImage"
       },
       "sandbox": {
-        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
+        "sha256": "78f68c58d69232346dc2f1a3b23b0a9f6a6ba19f18bd38e8c18a03ae7a098b2f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
           "audio": "full",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-only"
+            }
+          ],
           "devices": [
             "gpu",
             "input"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
             "access": "none",
@@ -533,7 +610,7 @@
         "evidence": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage"
       },
       "sandbox": {
-        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -550,12 +627,38 @@
             "gpu"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -615,7 +718,7 @@
         "evidence": "https://github.com/pkgforge-dev/Antigravity-AppImage"
       },
       "sandbox": {
-        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -632,12 +735,38 @@
             "gpu"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -697,7 +826,7 @@
         "evidence": "https://github.com/kem-a/AppManager"
       },
       "sandbox": {
-        "sha256": "72f2f48ea220fa3663dcbff8342ab7d20131cde62232c411260c7a819ab1ae78",
+        "sha256": "968f664c911c02a79a528bf7eeda07e54df878513f25d1841e74a73120c6fb8e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -715,12 +844,46 @@
             "fuse"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.AppManager",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -853,11 +1016,11 @@
         "evidence": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced"
       },
       "sandbox": {
-        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
+        "sha256": "3ab61da698637916fa2bb291cb2175a027ed4754d7f96a0472aa305026a0f7ef",
         "policy": {
           "network": "full",
-          "display": "wayland-or-x11",
-          "audio": "none",
+          "display": "x11",
+          "audio": "full",
           "processes": "isolated",
           "ipc": false,
           "filesystem": [],
@@ -865,12 +1028,26 @@
             "gpu"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -1065,14 +1242,27 @@
         "evidence": "https://github.com/pkgforge-dev/BetterMediaInfo-AppImage-Enhanced"
       },
       "sandbox": {
-        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
+        "sha256": "50cc5e5561df02270d4bc7460f1e2ff830261e31a1a7c0bc015599c8502aafcd",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
           "audio": "none",
           "processes": "isolated",
           "ipc": false,
-          "filesystem": [],
+          "filesystem": [
+            {
+              "location": "videos",
+              "access": "read-only"
+            },
+            {
+              "location": "music",
+              "access": "read-only"
+            },
+            {
+              "location": "downloads",
+              "access": "read-only"
+            }
+          ],
           "devices": [
             "gpu"
           ],
@@ -1218,7 +1408,7 @@
     {
       "id": "io.github.revosucks.bm64recomp",
       "slug": "bm64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226253294\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced"
@@ -1296,7 +1486,7 @@
     {
       "id": "io.github.revosucks.bmherorecomp",
       "slug": "bmherorecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226265823\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced"
@@ -1374,7 +1564,7 @@
     {
       "id": "com.brave.Browser.Origin",
       "slug": "brave-origin",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1267489258\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Brave-Origin-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Brave-Origin-AppImage"
@@ -1457,7 +1647,7 @@
     {
       "id": "io.github.linuxmint.bulky",
       "slug": "bulky",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187665947\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Bulky-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Bulky-AppImage"
@@ -1616,7 +1806,7 @@
     {
       "id": "io.github.denvi.candle",
       "slug": "candle",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1443623328\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Candle-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Candle-AppImage"
@@ -1699,7 +1889,7 @@
     {
       "id": "io.github.link4electronics.carpocalypse2",
       "slug": "carpocalypse2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"179417190\",\"projectId\":\"1342143341\",\"configuredUrl\":\"https://github.com/Link4Electronics/Carpocalypse2\"}",
         "evidence": "https://github.com/Link4Electronics/Carpocalypse2"
@@ -3341,7 +3531,7 @@
     {
       "id": "org.onlyoffice.desktopeditors",
       "slug": "onlyoffice-desktop-editors",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"1426033\",\"projectId\":\"69867298\",\"configuredUrl\":\"https://github.com/ONLYOFFICE/DesktopEditors\"}",
         "evidence": "https://github.com/ONLYOFFICE/DesktopEditors"
