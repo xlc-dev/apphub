@@ -1,0 +1,48 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.github.OrangeDrangon.android-messages-desktop"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "OrangeDrangon/android-messages-desktop"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.OrangeDrangon.android-messages-desktop",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.github.OrangeDrangon.android-messages-desktop",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

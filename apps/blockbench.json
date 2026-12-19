@@ -1,0 +1,81 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "net.blockbench.Blockbench"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/JannisX11/blockbench/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "JannisX11/blockbench"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      },
+      {
+        "location": "desktop",
+        "access": "read-write"
+      },
+      {
+        "location": "music",
+        "access": "read-write"
+      },
+      {
+        "location": "downloads",
+        "access": "read-write"
+      },
+      {
+        "location": "pictures",
+        "access": "read-write"
+      },
+      {
+        "location": "videos",
+        "access": "read-write"
+      },
+      {
+        "location": "public-share",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "net.blockbench.Blockbench",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.ScreenSaver",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.net.blockbench.Blockbench",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

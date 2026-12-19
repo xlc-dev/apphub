@@ -1,0 +1,69 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "bd.com.zihad.BengalDownloadManager"
+  },
+  "addedAt": "2026-12-17",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/tazihad/bengal-download-manager/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "tazihad/bengal-download-manager"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "bd.com.zihad.BengalDownloadManager",
+          "access": "own"
+        },
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.FileManager1",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kconfig.notify",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KGlobalSettings",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
