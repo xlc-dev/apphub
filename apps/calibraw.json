@@ -1,0 +1,45 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.github.Duecki1.CalibRaw"
+  },
+  "addedAt": "2026-12-19",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/Duecki1/CalibRaw/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "Duecki1/CalibRaw"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "pictures",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.Duecki1.CalibRaw",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
