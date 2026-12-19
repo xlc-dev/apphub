@@ -99,11 +99,16 @@
   },
   "sandbox": {
     "network": "none",
-    "display": "wayland-or-x11",
+    "display": "x11",
     "audio": "full",
     "processes": "isolated",
     "ipc": false,
-    "filesystem": [],
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-only"
+      }
+    ],
     "devices": ["gpu"],
     "sessionBus": {
       "access": "none",
