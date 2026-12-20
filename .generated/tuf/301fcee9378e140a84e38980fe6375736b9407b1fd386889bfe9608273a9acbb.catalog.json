@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "revision": "5cbb4ff92a283c3ec2edf014b8c3cb8cf28e8e4efb33b5db39c0c85d3d6eeda6",
-  "generatedAt": "2026-12-19T20:14:39.240Z",
+  "revision": "e6cf65f00e85df584dbeeb534312c42dd50d656135e1e302b4d456a300bf37b1",
+  "generatedAt": "2026-12-20T10:02:03.626Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
       "slug": "12to11",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1129024387\",\"configuredUrl\":\"https://github.com/pkgforge-dev/12to11-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/12to11-AppImage"
@@ -396,7 +396,7 @@
     {
       "id": "org.alacritty.alacritty",
       "slug": "alacritty",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"986508161\",\"configuredUrl\":\"https://github.com/pkgforge-dev/alacritty-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/alacritty-AppImage"
@@ -2092,14 +2092,14 @@
         }
       },
       "release": {
-        "version": "desktop-v2026.11.1",
-        "publishedAt": "2026-12-10T22:52:09Z",
+        "version": "desktop-v2026.11.2",
+        "publishedAt": "2026-12-17T21:42:55Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x86_64.AppImage",
-            "size": 164144187,
-            "sha256": "14092682b55cea6deddcf1b6fe5809d1e6c106aca90134aa236537bea2135bb0",
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-x86_64.AppImage",
+            "size": 164139740,
+            "sha256": "888d714bf05ce838e731cc22cdf90c0c68023a6e5617a0fcb75fe566a3aecf24",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2108,7 +2108,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 188392,
-                "bytesUsed": 163779463,
+                "bytesUsed": 163778516,
                 "inodes": 120,
                 "blockSize": 131072
               }
@@ -2224,7 +2224,7 @@
     {
       "id": "io.github.revosucks.bm64recomp",
       "slug": "bm64recomp",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226253294\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced"
@@ -2302,7 +2302,7 @@
     {
       "id": "io.github.revosucks.bmherorecomp",
       "slug": "bmherorecomp",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226265823\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced"
@@ -2380,7 +2380,7 @@
     {
       "id": "com.brave.Browser.Origin",
       "slug": "brave-origin",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1267489258\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Brave-Origin-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Brave-Origin-AppImage"
@@ -2463,7 +2463,7 @@
     {
       "id": "io.github.linuxmint.bulky",
       "slug": "bulky",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187665947\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Bulky-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Bulky-AppImage"
@@ -2622,7 +2622,7 @@
     {
       "id": "io.github.denvi.candle",
       "slug": "candle",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1443623328\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Candle-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Candle-AppImage"
@@ -2705,7 +2705,7 @@
     {
       "id": "io.github.link4electronics.carpocalypse2",
       "slug": "carpocalypse2",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"179417190\",\"projectId\":\"1342143341\",\"configuredUrl\":\"https://github.com/Link4Electronics/Carpocalypse2\"}",
         "evidence": "https://github.com/Link4Electronics/Carpocalypse2"
@@ -3857,14 +3857,14 @@
         }
       },
       "release": {
-        "version": "v1.0.1",
-        "publishedAt": "2026-12-15T21:11:07Z",
+        "version": "v1.1.0",
+        "publishedAt": "2026-12-19T21:19:13Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.1/KiwiWeather-1.0.1-anylinux-x86_64.AppImage",
-            "size": 25331903,
-            "sha256": "f9dae88dc6571957214c9e4abd668ea23d9495663c443d287faea74ee3e9cbb7",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.1.0/KiwiWeather-1.1.0-anylinux-x86_64.AppImage",
+            "size": 25895168,
+            "sha256": "8ed189c3edbd07077c94985f7ada49747554537c337bbf4042576eae57f89762",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -3873,7 +3873,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 1573,
+                "bytesUsed": 3032,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -3882,9 +3882,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.0.1/KiwiWeather-1.0.1-anylinux-aarch64.AppImage",
-            "size": 24607095,
-            "sha256": "d066f0eea28a108c9fd8af9b14c5ac4efb8f56619b11b6e3b43d063395c1cf28",
+            "url": "https://github.com/kem-a/kiwi-weather/releases/download/v1.1.0/KiwiWeather-1.1.0-anylinux-aarch64.AppImage",
+            "size": 25181133,
+            "sha256": "c404420462bb15e81553eb07a11e5a5abe5ba3fb8650a8848b85a7ed7a2223a8",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -3893,7 +3893,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 1572,
+                "bytesUsed": 3030,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -4347,7 +4347,7 @@
     {
       "id": "org.onlyoffice.desktopeditors",
       "slug": "onlyoffice-desktop-editors",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"1426033\",\"projectId\":\"69867298\",\"configuredUrl\":\"https://github.com/ONLYOFFICE/DesktopEditors\"}",
         "evidence": "https://github.com/ONLYOFFICE/DesktopEditors"
@@ -4898,14 +4898,14 @@
         }
       },
       "release": {
-        "version": "v3.1.0",
-        "publishedAt": "2026-12-13T16:27:42Z",
+        "version": "v3.1.1",
+        "publishedAt": "2026-12-19T23:42:33Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-x86_64.AppImage",
-            "size": 31991902,
-            "sha256": "fe9add7ddeed751b9aa882f097f6d01e6553ad1a220e58933a42a769c38358f6",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.1/Switchcraft-3.1.1-anylinux-x86_64.AppImage",
+            "size": 24398231,
+            "sha256": "bd2d536ca0a9abeba8206a01815338821ced899c3a1f806d1b7348b015ab69f7",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -4923,9 +4923,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-aarch64.AppImage",
-            "size": 31661479,
-            "sha256": "6043b69ebeed87261e26a7b0753ffe8add53925d1a8befe49d7aacd69c3ff138",
+            "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.1/Switchcraft-3.1.1-anylinux-aarch64.AppImage",
+            "size": 23795383,
+            "sha256": "f94ac3f1908c6b9907af98b8edcaa56bd4f0df9cd1a7fee10a0af0718cb43aca",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5375,14 +5375,14 @@
         }
       },
       "release": {
-        "version": "1.26b",
-        "publishedAt": "2026-12-10T13:19:53Z",
+        "version": "1.27.1b",
+        "publishedAt": "2026-12-19T12:27:28Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage",
-            "size": 151701632,
-            "sha256": "b6788211701a4d93430e0c1654ad44100258beb67136b18047c50e4a4f23ef46",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage",
+            "size": 151656576,
+            "sha256": "88fdf879f7c1e2c144a54e96bdeabd05fa1885700122bfe89abd84337fe283b9",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5391,7 +5391,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1218688,
-                "bytesUsed": 150482862,
+                "bytesUsed": 150433853,
                 "inodes": 69,
                 "blockSize": 131072
               }
@@ -5400,9 +5400,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage",
-            "size": 139117504,
-            "sha256": "75dd72ec638a88ee05f10cdbc8bac4653f51621be0a009e0e33d9d7180521b60",
+            "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage",
+            "size": 139252672,
+            "sha256": "08c5b8a2744cb11c6c3579849a2375d7f185adb7677c05c7f1b47a3513bf686e",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5411,7 +5411,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1164224,
-                "bytesUsed": 137951073,
+                "bytesUsed": 138087892,
                 "inodes": 69,
                 "blockSize": 131072
               }

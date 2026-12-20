@@ -2,19 +2,19 @@
   "appId": "com.github.Switchcraft",
   "releases": [
     {
-      "version": "v3.1.0",
-      "publishedAt": "2026-12-13T16:27:42Z",
-      "page": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.0",
-      "notes": "## What's Changed\n\n* feat: implement Plasma desktop look on KDE (only css, no Qt) by @kem-a in https://github.com/kem-a/switchcraft/pull/6\n* chroe(i18n): update translations (082010c)\n* feat: add support dialog with sponsorship links and QR code (81b4e29)\n\n**Full Changelog**: https://github.com/kem-a/switchcraft/compare/v3.0.2...v3.1.0",
-      "releaseId": "480591281",
+      "version": "v3.1.1",
+      "publishedAt": "2026-12-19T23:42:33Z",
+      "page": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.1",
+      "notes": "## What's Changed\n\n* appimage: use host drivers by @Samueru-sama in https://github.com/kem-a/switchcraft/pull/8\n* appimage: update AppStream screenshots (f318c0e)\n\n## New Contributors\n* @Samueru-sama made their first contribution in https://github.com/kem-a/switchcraft/pull/8\n\n**Full Changelog**: https://github.com/kem-a/switchcraft/compare/v3.1.0...v3.1.1",
+      "releaseId": "489550318",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Switchcraft-3.1.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-x86_64.AppImage",
-          "assetId": "875398983",
-          "size": 31991902,
-          "sha256": "fe9add7ddeed751b9aa882f097f6d01e6553ad1a220e58933a42a769c38358f6",
+          "name": "Switchcraft-3.1.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.1/Switchcraft-3.1.1-anylinux-x86_64.AppImage",
+          "assetId": "908214234",
+          "size": 24398231,
+          "sha256": "bd2d536ca0a9abeba8206a01815338821ced899c3a1f806d1b7348b015ab69f7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -35,16 +35,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.0"
+            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.1"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Switchcraft-3.1.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.0/Switchcraft-3.1.0-anylinux-aarch64.AppImage",
-          "assetId": "875398984",
-          "size": 31661479,
-          "sha256": "6043b69ebeed87261e26a7b0753ffe8add53925d1a8befe49d7aacd69c3ff138",
+          "name": "Switchcraft-3.1.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/kem-a/switchcraft/releases/download/v3.1.1/Switchcraft-3.1.1-anylinux-aarch64.AppImage",
+          "assetId": "908214235",
+          "size": 23795383,
+          "sha256": "f94ac3f1908c6b9907af98b8edcaa56bd4f0df9cd1a7fee10a0af0718cb43aca",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -65,7 +65,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.0"
+            "sourceUrl": "https://github.com/kem-a/switchcraft/releases/tag/v3.1.1"
           }
         }
       ]

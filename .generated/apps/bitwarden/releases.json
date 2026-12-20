@@ -2,19 +2,19 @@
   "appId": "com.bitwarden.desktop",
   "releases": [
     {
-      "version": "desktop-v2026.11.1",
-      "publishedAt": "2026-12-10T22:52:09Z",
-      "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1",
-      "notes": "<!-- Release notes generated using configuration in .github/release.yml at 18917c0e7b189e7231d073c6b28e4a3de3d212cb -->\n# Overview\n- Improved security of the desktop app\n- Fixed direct import from Chrome 157 on Windows\n- Added Arbalete browser integration on macOS\n- Fixed vault data saving errors on Windows when another app locks the folder\n- Fixed browser integration on Linux when Edge isn't installed\n- Fixed tray icon display on some Linux desktops\n- Improved vault icon loading and Shared Folders filter performance\n- Fixed endless loading spinner and item details not refreshing\n- Turned off auto-start by default for Mac App Store builds\n- Various under-the-hood improvements and minor bug fixes\n\n## What's Changed\n### 💙 Community Highlight\n- [PM-44471] Do not await no-password unlock migrations by @colin-rocks in [#23636](https://github.com/bitwarden/clients/pull/23636)\n- [PM-46258] [Importer] Preserve displaced values on duplicate KeePass2 XML String keys by @arxhr007 in [#24423](https://github.com/bitwarden/clients/pull/24423)\n- [PM-46507] fix(generator): prefix digit-leading Fastmail email prefixes with n_ and drop leading www_ by @padelsbach in [#24521](https://github.com/bitwarden/clients/pull/24521)\n- [PM-46540] fix: Read Sticky Password username from Realname by @Aryan-Techie in [#24539](https://github.com/bitwarden/clients/pull/24539)\n- [PM-46804] Add Arbalete browser integration on mac by @amenophis in [#24717](https://github.com/bitwarden/clients/pull/24717)\n\n### :shipit: Feature Development\n- [PM-39460] Delay migration based on new `request_permission_to_migrate_to_v2` sdk api by @eligrubb in [#22834](https://github.com/bitwarden/clients/pull/22834)\n- Add a login capability to the automation driver by @abergs in [#23803](https://github.com/bitwarden/clients/pull/23803)\n- [PM-45459] Add 1Password SSO import to desktop and extension by @detunized in [#24023](https://github.com/bitwarden/clients/pull/24023)\n- [PM-45508] feat: Verify ECDSA host keys in SSH agent session-bind by @salman-engg in [#24115](https://github.com/bitwarden/clients/pull/24115)\n- [PM-41494] Introduce new import confirmation component  by @harr1424 in [#24221](https://github.com/bitwarden/clients/pull/24221)\n- [PM-46038] feat(unlock): Unlock PIN without clicking button by @quexten in [#24304](https://github.com/bitwarden/clients/pull/24304)\n- [PM-39986] Add item-type Send filter and row icons by @mcamirault in [#24326](https://github.com/bitwarden/clients/pull/24326)\n- [PM-46048] Show item counts on nested folder cards by @jaasen-livefront in [#24406](https://github.com/bitwarden/clients/pull/24406)\n- PM-44318 Add Autotype Default Keyboard Shortcut to Autotype GA Policy by @dan-livefront in [#24427](https://github.com/bitwarden/clients/pull/24427)\n- [PM-45265] Add import/export support for httpAuthenticationEnabled by @jprusik in [#24508](https://github.com/bitwarden/clients/pull/24508)\n- [PM-46091] Use new V2 table component for Send table under VFO1 featu… by @mcamirault in [#24511](https://github.com/bitwarden/clients/pull/24511)\n- [PM-27100] Autotype Desktop URI Label by @coltonhurst in [#24520](https://github.com/bitwarden/clients/pull/24520)\n- [PM-32017] Show password risk type badge on view login by @jaasen-livefront in [#24523](https://github.com/bitwarden/clients/pull/24523)\n- [CL-1091] feat: Add a status slot to the avatar by @BryanCunningham in [#24602](https://github.com/bitwarden/clients/pull/24602)\n- [PM-27100] Autotype Cipher Edit Updates by @coltonhurst in [#24608](https://github.com/bitwarden/clients/pull/24608)\n- [PM-44272] feat: add upgrade-nudge service abstraction and rollout flag by @sbrown-livefront in [#24649](https://github.com/bitwarden/clients/pull/24649)\n- [PM-46204] Show org options menu before suspended warning in vault nav by @jaasen-livefront in [#24689](https://github.com/bitwarden/clients/pull/24689)\n- [PM-44273] feat: Add shared Premium upgrade nudge dialog by @cyprain-okeke in [#24718](https://github.com/bitw...",
-      "releaseId": "477311068",
+      "version": "desktop-v2026.11.2",
+      "publishedAt": "2026-12-17T21:42:55Z",
+      "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2",
+      "notes": "<!-- Release notes generated using configuration in .github/release.yml at 07abacdd9dd21011647c7b679b7ce9a6a7b725a7 -->\n\n## What's Changed\n- Fix Item View bug\n\n### 🐛 Bug fixes\n* [PM-49156] [PM-48499] Cherry-pick cipher decrypt fixes to hotfix-rc-desktop by @trmartin4 in https://github.com/bitwarden/clients/pull/25792\n### ⚙️ Maintenance\n* Cherry-pick desktop version bump to 2026.11.2 to hotfix-rc-desktop by @trmartin4 in https://github.com/bitwarden/clients/pull/25789\n* [BTE-110] Pack the Windows offline installer ZIP in the desktop hotfix by @bwvgrassia in https://github.com/bitwarden/clients/pull/25779\n\n\n**Full Changelog**: https://github.com/bitwarden/clients/compare/desktop-v2026.11.1...desktop-v2026.11.2",
+      "releaseId": "487055708",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "oss-Bitwarden-2026.11.1-x86_64.AppImage",
-          "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x86_64.AppImage",
-          "assetId": "862621723",
-          "size": 164144187,
-          "sha256": "14092682b55cea6deddcf1b6fe5809d1e6c106aca90134aa236537bea2135bb0",
+          "name": "oss-Bitwarden-2026.11.2-x86_64.AppImage",
+          "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-x86_64.AppImage",
+          "assetId": "897929259",
+          "size": 164139740,
+          "sha256": "888d714bf05ce838e731cc22cdf90c0c68023a6e5617a0fcb75fe566a3aecf24",
           "capabilities": {
             "runtimeType": 2,
             "fuse": true,
@@ -29,13 +29,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 188392,
-              "bytesUsed": 163779463,
+              "bytesUsed": 163778516,
               "inodes": 120,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1"
+            "sourceUrl": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2"
           }
         }
       ]

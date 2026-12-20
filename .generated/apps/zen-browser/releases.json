@@ -2,19 +2,19 @@
   "appId": "app.zen_browser.zen",
   "releases": [
     {
-      "version": "1.26b",
-      "publishedAt": "2026-12-10T13:19:53Z",
-      "page": "https://github.com/zen-browser/desktop/releases/tag/1.26b",
-      "notes": "# Zen Stable Release\n\n\n## Security\n- https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/\n\n## New Features\n- Updated to Firefox 162.0\n- Split views have been reworked! Each pane now has its own toolbar with its address, site information and a layout menu to move panes, add a split on any side, separate a tab, or switch between stacked and side by side layouts.<br/><br/>Pane toolbars take the color of their page, which can be turned off in Settings.\n- Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.\n- Introducing Developer Mode! Pages served from localhost now show a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor. It can be turned off for any site from its site information panel.\n- On macOS, right-clicking text now selects the word or link under the pointer, like other macOS apps.\n- On macOS, \"Use Selection for Find\" (Cmd+E) is now in the Edit menu.\n\n## Fixes\n- Fixed bookmark menus being empty on macOS Tahoe. ([#17043](https://github.com/zen-browser/desktop/issues/17043))\n- Fixed the floating search bar being very laggy. ([#16671](https://github.com/zen-browser/desktop/issues/16671))\n- Fixed pressing Ctrl+B twice in sites like Google Docs opening the bookmarks sidebar. ([#17028](https://github.com/zen-browser/desktop/issues/17028))\n- Fixed 1Password not autofilling logins in Little Zen. ([#17030](https://github.com/zen-browser/desktop/issues/17030))\n- Little Zen no longer opens with the sidebar that is open in the main window. ([#17076](https://github.com/zen-browser/desktop/issues/17076))\n- Fixed tabs moved from Little Zen to a space missing from session restore. ([#17087](https://github.com/zen-browser/desktop/issues/17087))\n- The Little Zen address bar can now be dragged to move the window without selecting the URL. ([#17061](https://github.com/zen-browser/desktop/issues/17061))\n- Pinned split views now show the unload button on hover. ([#16182](https://github.com/zen-browser/desktop/issues/16182))\n- Muted tabs now show a slashed speaker icon, making them easier to tell apart from playing tabs. ([#17012](https://github.com/zen-browser/desktop/issues/17012))\n- Fixed Live Folders sometimes showing outdated results. ([#17107](https://github.com/zen-browser/desktop/issues/17107))\n- Fixed the loading bar reacting to tabs loading in the background. ([#17125](https://github.com/zen-browser/desktop/issues/17125))\n- Fixed the page jumping out of view while typing on some sites, such as the New York Times crossword.\n- Fixed context menu items sometimes appearing blank after an update.\n- Fixed address bar results covering the address bar in macOS full screen when the menu bar is shown.\n- Fixed some HDR videos looking washed out in full screen on Windows with a non-HDR display.\n- Windows are now restored to their saved positions on GNOME 51 and later.\n- More bug fixes and improvements.",
-      "releaseId": "476701490",
+      "version": "1.27.1b",
+      "publishedAt": "2026-12-19T12:27:28Z",
+      "page": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b",
+      "notes": "# Zen Stable Release\n\n\n## New Features\n- Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.\n\n## Fixes\n- Fixed several theme issues introduced in 1.27b. ([#17409](https://github.com/zen-browser/desktop/issues/17409))\n- Fixed Little Zen not closing when opening a shared item. ([#17421](https://github.com/zen-browser/desktop/issues/17421))\n- Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. ([#17394](https://github.com/zen-browser/desktop/issues/17394))\n- More bug fixes and improvements.",
+      "releaseId": "489068004",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "zen-x86_64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage",
-          "assetId": "860483533",
-          "size": 151701632,
-          "sha256": "b6788211701a4d93430e0c1654ad44100258beb67136b18047c50e4a4f23ef46",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage",
+          "assetId": "905887710",
+          "size": 151656576,
+          "sha256": "88fdf879f7c1e2c144a54e96bdeabd05fa1885700122bfe89abd84337fe283b9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,22 +29,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1218688,
-              "bytesUsed": 150482862,
+              "bytesUsed": 150433853,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.26b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b"
           }
         },
         {
           "architecture": "aarch64",
           "name": "zen-aarch64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage",
-          "assetId": "860483544",
-          "size": 139117504,
-          "sha256": "75dd72ec638a88ee05f10cdbc8bac4653f51621be0a009e0e33d9d7180521b60",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage",
+          "assetId": "905887727",
+          "size": 139252672,
+          "sha256": "08c5b8a2744cb11c6c3579849a2375d7f185adb7677c05c7f1b47a3513bf686e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -59,13 +59,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1164224,
-              "bytesUsed": 137951073,
+              "bytesUsed": 138087892,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.26b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b"
           }
         }
       ]
