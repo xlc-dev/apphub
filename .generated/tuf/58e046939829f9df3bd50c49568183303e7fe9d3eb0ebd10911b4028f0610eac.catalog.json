@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "e6cf65f00e85df584dbeeb534312c42dd50d656135e1e302b4d456a300bf37b1",
-  "generatedAt": "2026-12-20T10:02:03.626Z",
+  "revision": "297957fd800189ba65e70472bd187f75fffb871d4c0cc2cbf478aabe8f50a0c6",
+  "generatedAt": "2026-12-21T18:10:56.881Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -2386,7 +2386,7 @@
         "evidence": "https://github.com/pkgforge-dev/Brave-Origin-AppImage"
       },
       "sandbox": {
-        "sha256": "8e2f80acb14bce28c4856632a6d4817c7c1c14f5664dc3987c8f76f12310efdf",
+        "sha256": "e00b5fdab196af0773cd49729165d3ea57aa3894d380c2ff90bbd91643d399d2",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2404,12 +2404,46 @@
             "usb"
           ],
           "sessionBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
-            "access": "none",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.bluez",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.UPower",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
           }
         }
       },
@@ -2774,6 +2808,819 @@
                 "format": "dwarfs",
                 "offset": 1378048,
                 "bytesUsed": 23330454
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.codeberg.cartridges",
+      "slug": "cartridges",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1103778591\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cartridges-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Cartridges-AppImage"
+      },
+      "sandbox": {
+        "sha256": "85b0e918851bd7acc97289982b81c5ff565256bfcee92d3230d4fa2f0f2c7148",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "page.kramo.Cartridges",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.13.1-3@2026-12-06_1796575484",
+        "publishedAt": "2026-12-06T16:44:46Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Cartridges-AppImage/releases/download/2.13.1-3%402026-12-06_1796575484/Cartridges-2.13.1-3-anylinux-x86_64.AppImage",
+            "size": 44233607,
+            "sha256": "7114029fcfe54d3d0886c56708a199f70d49d007c5be23c27a9caeec90c1f9e4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3141,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Cartridges-AppImage/releases/download/2.13.1-3%402026-12-06_1796575484/Cartridges-2.13.1-3-anylinux-aarch64.AppImage",
+            "size": 44135936,
+            "sha256": "73f637715649aeb28becd18e8c5d218237dd640d2683ebe5b81585ee6510395c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3140,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.cataclysm_tlg.cataclysm_tlg",
+      "slug": "cataclysm-tlg",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1375083257\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "50038f49d@2026-10-22_1792688980",
+        "publishedAt": "2026-10-22T17:09:42Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/50038f49d%402026-10-22_1792688980/Cataclysm-TLG-50038f49d-anylinux-x86_64.AppImage",
+            "size": 44576382,
+            "sha256": "6cfa5f9bd216c1e8485e00954c0e581b734ca11b1b2eae8b358486ac7c757a39",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 43069366
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/50038f49d%402026-10-22_1792688980/Cataclysm-TLG-50038f49d-anylinux-aarch64.AppImage",
+            "size": 42830260,
+            "sha256": "2262eecf517be01513bc39124473c482196cb6412f3d0185056aa9b078e692ed",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 41452212
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.arnoansems.catacombgl",
+      "slug": "catacombgl",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1168178441\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CatacombGL-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/CatacombGL-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.5.7-beta@2026-12-02_1796197499",
+        "publishedAt": "2026-12-02T07:45:01Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-02_1796197499/CatacombGL-0.5.7-beta-anylinux-x86_64.AppImage",
+            "size": 18253158,
+            "sha256": "37cb66ab742fe9f783f69d919613b7495bbf2e3997b9e7095d2930d2d46df1dd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1771,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-02_1796197499/CatacombGL-0.5.7-beta-anylinux-aarch64.AppImage",
+            "size": 17655656,
+            "sha256": "48565a3cc3eda860412de4a59616598aee497b3f2b4afeeffaf9a0a4d0cd8dc0",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1772,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-02_1796197499/CatacombGL-0.5.7-beta-anylinux-riscv64.AppImage",
+            "size": 15858740,
+            "sha256": "790fc1610d8fa863d8484f2ee739faf966a8d4b81d2b669a528b67ebb3568678",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1507328,
+                "bytesUsed": 1772,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.xfce.gitlab.catfish",
+      "slug": "catfish",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1242428610\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Catfish-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Catfish-AppImage"
+      },
+      "sandbox": {
+        "sha256": "9e3dc0227f4053912949b45048c008f6045a2bd752a31d5289abe2d08bfb301d",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-only"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.xfce.Catfish",
+                "access": "own"
+              },
+              {
+                "name": "org.xfce.FileManager",
+                "access": "talk"
+              },
+              {
+                "name": "org.xfce.Thunar",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "4.20.1-2@2026-12-02_1796197038",
+        "publishedAt": "2026-12-02T07:37:20Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage",
+            "size": 30883443,
+            "sha256": "cb885825728cfa73b32f9d865b59a2e7d27d0168d9bc96fadce7a3ec35e32547",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 10288,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage",
+            "size": 30711534,
+            "sha256": "cf9fb250d77f0391829e0f1e452e553ca88cde181b10afd9521bd16d2922f12b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 10288,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.openai.chatgpt",
+      "slug": "chatgpt",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1336220545\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage"
+      },
+      "sandbox": {
+        "sha256": "0e76d95e2970d790bd75386c1fd624d4a08c4023b3eb95c79356be1a42bc58e1",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "camera"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.login1",
+                "access": "talk"
+              }
+            ]
+          }
+        }
+      },
+      "release": {
+        "version": "26.1123.92249@2026-12-02_1796231703",
+        "publishedAt": "2026-12-02T17:15:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/download/26.1123.92249%402026-12-02_1796231703/ChatGPT-26.1123.92249-anylinux-x86_64.AppImage",
+            "size": 498664308,
+            "sha256": "3b670ecf30023d8d7f10c2bc015e03a8f9cf996211d0366cce5c5ce2b062bd97",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 118997,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/download/26.1123.92249%402026-12-02_1796231703/ChatGPT-26.1123.92249-anylinux-aarch64.AppImage",
+            "size": 499902180,
+            "sha256": "e1fbe39f1ab2b0a36598a6850716146762c41d47904d33cf2ba3787315299703",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 118998,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.commonloon102.chocolate_stunts",
+      "slug": "chocolate-stunts",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1409985406\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.4.1@2026-12-02_1796197162",
+        "publishedAt": "2026-12-02T07:39:24Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/download/1.4.1%402026-12-02_1796197162/Chocolate_Stunts-1.4.1-anylinux-x86_64.AppImage",
+            "size": 20976759,
+            "sha256": "b0af1985c52cf502b26e4640216e0e6945158c1a90ca83da78be6bcdc8ec7ee8",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 699,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/download/1.4.1%402026-12-02_1796197162/Chocolate_Stunts-1.4.1-anylinux-aarch64.AppImage",
+            "size": 20269838,
+            "sha256": "857587ab1bea9083a9fe4d9cf5f9b842317d784098d330544401357286efe05c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 698,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.classicimageviewer.classicimageviewer",
+      "slug": "classicimageviewer",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1247848891\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "5ad32be1f87580d0446466e1b318dbc5a35b26f9841be395cc618bae3c0c4756",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "pictures",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "eb88afab7@2026-10-22_1792689172",
+        "publishedAt": "2026-10-22T17:12:54Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-x86_64.AppImage",
+            "size": 35364567,
+            "sha256": "b2d23166d134b47b712d1b0eace1c7fa65c56a7d06d31c2fc2e95f8ff66a6569",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 33857551
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-aarch64.AppImage",
+            "size": 34745559,
+            "sha256": "68b2b2f4c142b67dfb9304bd32af1630feb7f62cc20b93fd8cabff4fdbab8fe4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 33367511
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-riscv64.AppImage",
+            "size": 42431605,
+            "sha256": "b8c0841ec7783fdcbfd930d3d547d877040bd03bbd0a6c433afd8344176947ec",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 40900093
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.classicube.classicube",
+      "slug": "classicube",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1140359171\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ClassiCube-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/ClassiCube-AppImage"
+      },
+      "sandbox": {
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input"
+          ],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "24617284a@2026-10-22_1792689300",
+        "publishedAt": "2026-10-22T17:15:03Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-x86_64.AppImage",
+            "size": 25798164,
+            "sha256": "90e648d4b62ad18768ae551350551aedf4d1755a8416c626fbf74169b0383a40",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 24291148
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-aarch64.AppImage",
+            "size": 25322423,
+            "sha256": "ee3bd82b81802fecd7d30802352ca88b96f2486bd77c362268da077f461a6e0d",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 23944375
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-riscv64.AppImage",
+            "size": 22922556,
+            "sha256": "f9910c89bc61a017d7e351c0c9061a4c6d29043aa23e2d2b610517e57c3a4bff",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 21391044
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.anthropics.claude_code",
+      "slug": "claude-code",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1234424637\",\"configuredUrl\":\"https://github.com/pkgforge-dev/claude-code-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/claude-code-AppImage"
+      },
+      "sandbox": {
+        "sha256": "d8a2927019ee3c85fcd8c6d1f6fd901419ab396fcd3a702573b344b3fb41b58b",
+        "policy": {
+          "network": "full",
+          "display": "none",
+          "audio": "none",
+          "processes": "full",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [],
+          "sessionBus": {
+            "access": "none",
+            "rules": []
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.1.346@2026-12-12_1797115854",
+        "publishedAt": "2026-12-12T22:50:56Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.346%402026-12-12_1797115854/claude-2.1.346-anylinux-x86_64.AppImage",
+            "size": 128314475,
+            "sha256": "c4d56f504e252ca0393361554931bbf913eb433f76177dd05a1669418b574b6b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 68701,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.346%402026-12-12_1797115854/claude-2.1.346-anylinux-aarch64.AppImage",
+            "size": 126797199,
+            "sha256": "b13cdbccf8b110f042cf0cffb44a1f4d5ee00c40e9a02e2362d71d7e8a4dbf29",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 68702,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true

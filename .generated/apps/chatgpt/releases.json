@@ -1,0 +1,73 @@
+{
+  "appId": "com.openai.chatgpt",
+  "releases": [
+    {
+      "version": "26.1123.92249@2026-12-02_1796231703",
+      "publishedAt": "2026-12-02T17:15:05Z",
+      "page": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/tag/26.1123.92249%402026-12-02_1796231703",
+      "releaseId": "466645820",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ChatGPT-26.1123.92249-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/download/26.1123.92249%402026-12-02_1796231703/ChatGPT-26.1123.92249-anylinux-x86_64.AppImage",
+          "assetId": "823270972",
+          "size": 498664308,
+          "sha256": "3b670ecf30023d8d7f10c2bc015e03a8f9cf996211d0366cce5c5ce2b062bd97",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 118997,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/tag/26.1123.92249%402026-12-02_1796231703"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ChatGPT-26.1123.92249-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/download/26.1123.92249%402026-12-02_1796231703/ChatGPT-26.1123.92249-anylinux-aarch64.AppImage",
+          "assetId": "823270982",
+          "size": 499902180,
+          "sha256": "e1fbe39f1ab2b0a36598a6850716146762c41d47904d33cf2ba3787315299703",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 118998,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage/releases/tag/26.1123.92249%402026-12-02_1796231703"
+          }
+        }
+      ]
+    }
+  ]
+}

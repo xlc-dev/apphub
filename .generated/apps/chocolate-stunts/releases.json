@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.commonloon102.chocolate_stunts",
+  "releases": [
+    {
+      "version": "1.4.1@2026-12-02_1796197162",
+      "publishedAt": "2026-12-02T07:39:24Z",
+      "page": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/tag/1.4.1%402026-12-02_1796197162",
+      "releaseId": "465960362",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Chocolate_Stunts-1.4.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/download/1.4.1%402026-12-02_1796197162/Chocolate_Stunts-1.4.1-anylinux-x86_64.AppImage",
+          "assetId": "821162949",
+          "size": 20976759,
+          "sha256": "b0af1985c52cf502b26e4640216e0e6945158c1a90ca83da78be6bcdc8ec7ee8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 699,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/tag/1.4.1%402026-12-02_1796197162"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Chocolate_Stunts-1.4.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/download/1.4.1%402026-12-02_1796197162/Chocolate_Stunts-1.4.1-anylinux-aarch64.AppImage",
+          "assetId": "821162955",
+          "size": 20269838,
+          "sha256": "857587ab1bea9083a9fe4d9cf5f9b842317d784098d330544401357286efe05c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 698,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage/releases/tag/1.4.1%402026-12-02_1796197162"
+          }
+        }
+      ]
+    }
+  ]
+}

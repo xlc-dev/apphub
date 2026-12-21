@@ -1,0 +1,81 @@
+{
+  "id": "io.github.arnoansems.catacombgl",
+  "name": "CatacombGL",
+  "summary": "Source port of the classic Catacomb 3D and Catacomb Adventure games featuring hardware-accelerated OpenGL graphics",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "CatacombGL is an open-source port of the early first-person fantasy games Catacomb 3-D and the Catacomb Adventure series, originally developed by id Software and Softdisk. Built using SDL and OpenGL, it upgrades the classic 16-color, 320x200 MS-DOS titles with modern hardware acceleration and visual enhancements while preserving authentic gameplay."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The engine requires original game assets from either the shareware release of The Catacomb Abyss or the commercial Catacombs Pack, providing an integrated launcher to select and manage compatible titles."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Hardware-accelerated 3D rendering with OpenGL, widescreen resolutions, and an uncapped frame rate"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Customizable field of view and configurable mouse and keyboard controls"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Smooth player, monster, and projectile movement with floating-point precision"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in game selection menu with auto-detection for installed game data"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Full compatibility with Catacomb 3-D, The Catacomb Abyss, The Catacomb Armageddon, and The Catacomb Apocalypse"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-only",
+  "developer": {
+    "name": "CatacombGL Developers",
+    "url": "https://github.com/ArnoAnsems/CatacombGL"
+  },
+  "homepage": "https://github.com/ArnoAnsems/CatacombGL",
+  "repository": "https://github.com/pkgforge-dev/CatacombGL-AppImage",
+  "keywords": [
+    "source port",
+    "opengl",
+    "dos",
+    "fps",
+    "retro",
+    "catacomb",
+    "fantasy",
+    "sdl"
+  ],
+  "categories": [
+    "Game",
+    "3DGraphics"
+  ]
+}

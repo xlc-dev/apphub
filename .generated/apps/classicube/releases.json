@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.classicube.classicube",
+  "releases": [
+    {
+      "version": "24617284a@2026-10-22_1792689300",
+      "publishedAt": "2026-10-22T17:15:03Z",
+      "page": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/tag/24617284a%402026-10-22_1792689300",
+      "releaseId": "420992526",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ClassiCube-24617284a-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-x86_64.AppImage",
+          "assetId": "666529489",
+          "size": 25798164,
+          "sha256": "90e648d4b62ad18768ae551350551aedf4d1755a8416c626fbf74169b0383a40",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 24291148
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/tag/24617284a%402026-10-22_1792689300"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ClassiCube-24617284a-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-aarch64.AppImage",
+          "assetId": "666529490",
+          "size": 25322423,
+          "sha256": "ee3bd82b81802fecd7d30802352ca88b96f2486bd77c362268da077f461a6e0d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 23944375
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/tag/24617284a%402026-10-22_1792689300"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "ClassiCube-24617284a-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/download/24617284a%402026-10-22_1792689300/ClassiCube-24617284a-anylinux-riscv64.AppImage",
+          "assetId": "666529492",
+          "size": 22922556,
+          "sha256": "f9910c89bc61a017d7e351c0c9061a4c6d29043aa23e2d2b610517e57c3a4bff",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 21391044
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassiCube-AppImage/releases/tag/24617284a%402026-10-22_1792689300"
+          }
+        }
+      ]
+    }
+  ]
+}

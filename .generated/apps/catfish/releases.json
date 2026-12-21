@@ -1,0 +1,73 @@
+{
+  "appId": "org.xfce.gitlab.catfish",
+  "releases": [
+    {
+      "version": "4.20.1-2@2026-12-02_1796197038",
+      "publishedAt": "2026-12-02T07:37:20Z",
+      "page": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-02_1796197038",
+      "releaseId": "465958598",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage",
+          "assetId": "821156506",
+          "size": 30883443,
+          "sha256": "cb885825728cfa73b32f9d865b59a2e7d27d0168d9bc96fadce7a3ec35e32547",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10288,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-02_1796197038"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-02_1796197038/Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage",
+          "assetId": "821156504",
+          "size": 30711534,
+          "sha256": "cf9fb250d77f0391829e0f1e452e553ca88cde181b10afd9521bd16d2922f12b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 10288,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-02_1796197038"
+          }
+        }
+      ]
+    }
+  ]
+}

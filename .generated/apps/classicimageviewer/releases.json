@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.classicimageviewer.classicimageviewer",
+  "releases": [
+    {
+      "version": "eb88afab7@2026-10-22_1792689172",
+      "publishedAt": "2026-10-22T17:12:54Z",
+      "page": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/tag/eb88afab7%402026-10-22_1792689172",
+      "releaseId": "420990678",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ClassicImageViewer-eb88afab7-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-x86_64.AppImage",
+          "assetId": "666523193",
+          "size": 35364567,
+          "sha256": "b2d23166d134b47b712d1b0eace1c7fa65c56a7d06d31c2fc2e95f8ff66a6569",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 33857551
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/tag/eb88afab7%402026-10-22_1792689172"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ClassicImageViewer-eb88afab7-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-aarch64.AppImage",
+          "assetId": "666523195",
+          "size": 34745559,
+          "sha256": "68b2b2f4c142b67dfb9304bd32af1630feb7f62cc20b93fd8cabff4fdbab8fe4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 33367511
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/tag/eb88afab7%402026-10-22_1792689172"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "ClassicImageViewer-eb88afab7-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/download/eb88afab7%402026-10-22_1792689172/ClassicImageViewer-eb88afab7-anylinux-riscv64.AppImage",
+          "assetId": "666523191",
+          "size": 42431605,
+          "sha256": "b8c0841ec7783fdcbfd930d3d547d877040bd03bbd0a6c433afd8344176947ec",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 40900093
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced/releases/tag/eb88afab7%402026-10-22_1792689172"
+          }
+        }
+      ]
+    }
+  ]
+}

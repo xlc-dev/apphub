@@ -1,0 +1,74 @@
+{
+  "id": "com.openai.chatgpt",
+  "name": "ChatGPT",
+  "summary": "Official ChatGPT desktop application packaged for Linux",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "ChatGPT Desktop brings OpenAI's conversational AI assistant to the Linux desktop in a standalone application window. It provides quick access to chat threads, coding help, writing workflows, and multimodal prompts."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Packaged as a self-contained AnyLinux AppImage, this build bundles its runtime libraries for consistent execution across distributions."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Standalone desktop client for interacting with OpenAI ChatGPT models"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Synchronized conversation history and workspace access"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports code generation, file uploads, and multimodal chat workflows"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Self-contained portable packaging for Linux desktops"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-Proprietary",
+  "developer": {
+    "name": "OpenAI",
+    "url": "https://learn.chatgpt.com/docs/linux/linux-app"
+  },
+  "homepage": "https://learn.chatgpt.com/docs/linux/linux-app",
+  "repository": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage",
+  "keywords": [
+    "chatgpt",
+    "openai",
+    "ai",
+    "assistant",
+    "llm",
+    "chat"
+  ],
+  "categories": [
+    "Network",
+    "Utility",
+    "ArtificialIntelligence"
+  ]
+}
