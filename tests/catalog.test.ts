@@ -18,7 +18,13 @@ import {
   normalizeImage,
   validateImage,
 } from "#catalog/media";
-import { type App, appSchema, generatedMediaSchema, releaseLockSchema } from "#catalog/schema";
+import {
+  type App,
+  appManifestSchema,
+  appSchema,
+  generatedMediaSchema,
+  releaseLockSchema,
+} from "#catalog/schema";
 import { isAppIndexable } from "#lib/catalog-model";
 import { canReuseObservation } from "#scripts/update-releases";
 
@@ -26,7 +32,7 @@ const origin = {
   type: "upstream" as const,
   evidence: {
     method: "upstream-repository" as const,
-    url: "https://example.org/releases",
+    url: "https://github.com/example/app/releases",
   },
 };
 
@@ -121,6 +127,87 @@ describe("catalog schema", () => {
         ...app,
         origin: { type: "upstream" },
       }),
+    );
+  });
+
+  test("requires upstream repository evidence inside the configured release source", () => {
+    const manifest = {
+      appstream: { type: "flathub", id: "org.example.App" },
+      addedAt: "2026-08-20",
+      origin: {
+        type: "upstream",
+        evidence: {
+          method: "upstream-repository",
+          url: "https://github.com/example/app/releases",
+        },
+      },
+      releaseSource: { type: "github", repository: "example/app" },
+      sandbox: app.sandbox,
+    };
+
+    assert.equal(appManifestSchema.safeParse(manifest).success, true);
+    assert.equal(
+      appManifestSchema.safeParse({
+        ...manifest,
+        origin: {
+          type: "upstream",
+          evidence: {
+            method: "upstream-repository",
+            url: "https://github.com/other/app/releases",
+          },
+        },
+      }).success,
+      false,
+    );
+    assert.equal(
+      appManifestSchema.safeParse({
+        ...manifest,
+        releaseSource: { type: "feed", url: "https://example.org/releases.json" },
+      }).success,
+      false,
+    );
+    assert.throws(
+      () =>
+        appSchema.parse({
+          ...app,
+          origin: {
+            type: "upstream",
+            evidence: {
+              method: "upstream-repository",
+              url: "https://github.com/other/app/releases",
+            },
+          },
+        }),
+      /Upstream repository evidence/,
+    );
+  });
+
+  test("requires upstream link evidence inside a project URL", () => {
+    assert.doesNotThrow(() =>
+      appSchema.parse({
+        ...app,
+        origin: {
+          type: "upstream",
+          evidence: {
+            method: "upstream-link",
+            url: "https://example.org/about",
+          },
+        },
+      }),
+    );
+    assert.throws(
+      () =>
+        appSchema.parse({
+          ...app,
+          origin: {
+            type: "upstream",
+            evidence: {
+              method: "upstream-link",
+              url: "https://elsewhere.org/releases",
+            },
+          },
+        }),
+      /Upstream link evidence/,
     );
   });
 
@@ -283,6 +370,7 @@ describe("catalog schema", () => {
     assert.deepEqual(
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: { type: "gitlab", repository: "example/tools/app" },
       }).releaseSource,
       { type: "gitlab", repository: "example/tools/app" },
@@ -290,6 +378,7 @@ describe("catalog schema", () => {
     assert.deepEqual(
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: { type: "codeberg", repository: "example/app" },
       }).releaseSource,
       { type: "codeberg", repository: "example/app" },
@@ -300,6 +389,7 @@ describe("catalog schema", () => {
     assert.deepEqual(
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: {
           type: "github",
           repository: "bitwarden/clients",
@@ -311,12 +401,14 @@ describe("catalog schema", () => {
     assert.throws(() =>
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: { type: "github", repository: "example/app", tags: "" },
       }),
     );
     assert.throws(() =>
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: {
           type: "feed",
           url: "https://example.org/releases.json",
@@ -330,6 +422,7 @@ describe("catalog schema", () => {
     assert.deepEqual(
       appSchema.parse({
         ...app,
+        origin: { type: "third-party" },
         releaseSource: { type: "feed", url: "https://example.org/releases.json" },
       }).releaseSource,
       { type: "feed", url: "https://example.org/releases.json" },

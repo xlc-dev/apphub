@@ -2,7 +2,7 @@ import { z } from "zod";
 
 import { catalogStatusSchema, refreshStateSchema } from "#catalog/refresh";
 import {
-  appSchema,
+  appBaseSchema,
   applicationSlugSchema,
   artifactSchema,
   catalogProvenanceSchema,
@@ -29,7 +29,7 @@ const publicProvenanceSchema = catalogProvenanceSchema
   })
   .strict();
 
-export const catalogAppSchema = appSchema
+export const catalogAppSchema = appBaseSchema
   .omit({ assets: true, provenance: true, releaseSource: true, screenshots: true })
   .extend({
     slug: applicationSlugSchema,

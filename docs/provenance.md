@@ -16,7 +16,10 @@ AppHub controls or audits the upstream project.
 
 The evidence method records which case applies: `upstream-repository` when the AppImage is published
 in the upstream project's own repository, and `upstream-link` when a project-controlled page links
-to a build hosted elsewhere.
+to a build hosted elsewhere. Validation requires `upstream-repository` evidence to point inside the
+configured release repository, and generated apps require `upstream-link` evidence to point inside
+the release repository or another project URL from the app metadata. This checks the recorded link
+relationship, not project ownership.
 
 The pull request records who submitted the listing, and the reviewed manifest can store that person
 as `submittedBy`. That person is not necessarily the app developer.

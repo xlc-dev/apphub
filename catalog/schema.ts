@@ -69,6 +69,40 @@ export const originSchema = z.discriminatedUnion("type", [
     .strict(),
 ]);
 
+type ReleaseSource = z.infer<typeof releaseSourceSchema>;
+
+function releaseSourceBaseUrl(source: ReleaseSource) {
+  switch (source.type) {
+    case "github":
+      return `https://github.com/${source.repository}`;
+    case "gitlab":
+      return `https://gitlab.com/${source.repository}`;
+    case "codeberg":
+      return `https://codeberg.org/${source.repository}`;
+    case "feed":
+      return undefined;
+  }
+}
+
+function urlWithin(candidate: string, base: string) {
+  const candidateUrl = new URL(candidate);
+  const baseUrl = new URL(base);
+
+  if (candidateUrl.origin.toLowerCase() !== baseUrl.origin.toLowerCase()) {
+    return false;
+  }
+
+  const basePath = baseUrl.pathname.replace(/\/+$/, "").toLowerCase();
+
+  if (!basePath) {
+    return true;
+  }
+
+  const candidatePath = candidateUrl.pathname.replace(/\/+$/, "").toLowerCase();
+
+  return candidatePath === basePath || candidatePath.startsWith(`${basePath}/`);
+}
+
 const resourceProvenanceSchema = z
   .object({
     provider: z.enum(["manifest", "flathub", "url"]),
@@ -358,9 +392,26 @@ export const appManifestSchema = z
       .optional(),
   })
   .strict()
-  .meta({ title: "AppHub application manifest" });
+  .meta({ title: "AppHub application manifest" })
+  .superRefine((manifest, context) => {
+    const { origin, releaseSource } = manifest;
 
-export const appSchema = z
+    if (origin.type !== "upstream" || origin.evidence.method !== "upstream-repository") {
+      return;
+    }
+
+    const base = releaseSourceBaseUrl(releaseSource);
+
+    if (!base || !urlWithin(origin.evidence.url, base)) {
+      context.addIssue({
+        code: "custom",
+        path: ["origin", "evidence", "url"],
+        message: "Upstream repository evidence must point to the configured release source",
+      });
+    }
+  });
+
+export const appBaseSchema = z
   .object({
     ...generatedAppstreamFields,
     addedAt: z.iso.date(),
@@ -383,8 +434,44 @@ export const appSchema = z
       .refine((assets) => Object.keys(assets).length > 0, "At least one asset is required")
       .optional(),
   })
-  .strict()
-  .meta({ title: "AppHub application" });
+  .strict();
+
+export const appSchema = appBaseSchema
+  .meta({ title: "AppHub application" })
+  .superRefine((app, context) => {
+    const { origin } = app;
+
+    if (origin.type !== "upstream") {
+      return;
+    }
+
+    const repositoryBase = releaseSourceBaseUrl(app.releaseSource);
+    const bases =
+      origin.evidence.method === "upstream-repository"
+        ? [repositoryBase]
+        : [
+            repositoryBase,
+            app.homepage,
+            app.repository,
+            app.developer.url,
+            ...Object.values(app.links ?? {}),
+          ];
+
+    if (
+      !bases.some(
+        (base): base is string => base !== undefined && urlWithin(origin.evidence.url, base),
+      )
+    ) {
+      context.addIssue({
+        code: "custom",
+        path: ["origin", "evidence", "url"],
+        message:
+          origin.evidence.method === "upstream-repository"
+            ? "Upstream repository evidence must point to the configured release source"
+            : "Upstream link evidence must point to a project URL",
+      });
+    }
+  });
 
 const checksumEvidenceSchema = z.object({ sourceUrl: httpsUrlSchema }).strict();
 
