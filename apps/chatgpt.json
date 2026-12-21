@@ -1,0 +1,137 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "com.openai.chatgpt",
+      "name": "ChatGPT",
+      "summary": "Official ChatGPT desktop application packaged for Linux",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "ChatGPT Desktop brings OpenAI's conversational AI assistant to the Linux desktop in a standalone application window. It provides quick access to chat threads, coding help, writing workflows, and multimodal prompts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a self-contained AnyLinux AppImage, this build bundles its runtime libraries for consistent execution across distributions."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Standalone desktop client for interacting with OpenAI ChatGPT models"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Synchronized conversation history and workspace access"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports code generation, file uploads, and multimodal chat workflows"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Self-contained portable packaging for Linux desktops"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "LicenseRef-Proprietary",
+      "developer": {
+        "name": "OpenAI",
+        "url": "https://learn.chatgpt.com/docs/linux/linux-app"
+      },
+      "homepage": "https://learn.chatgpt.com/docs/linux/linux-app",
+      "repository": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage",
+      "keywords": ["chatgpt", "openai", "ai", "assistant", "llm", "chat"],
+      "categories": ["Network", "Utility", "ArtificialIntelligence"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/chatgpt.png",
+      "screenshots": [
+        {
+          "caption": "ChatGPT desktop coding workspace with sidebar navigation and project prompt composer",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/chatgpt/workspace.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-21",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/ChatGPT-Desktop-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "camera"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
