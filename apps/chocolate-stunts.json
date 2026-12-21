@@ -1,0 +1,102 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.commonloon102.chocolate_stunts",
+      "name": "Chocolate Stunts",
+      "summary": "Cross-platform SDL port and enhanced engine for Stunts 1.1",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Chocolate Stunts is a native C and SDL port of the classic 1991 stunt driving simulator Stunts (4D Sports Driving) built upon the Restunts disassembly. It preserves exact 1:1 replay compatibility while adding optional high-resolution and widescreen enhancements."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Requires original game files from Broderbund Stunts 1.1, which are not bundled with the package."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Faithful engine port verified against thousands of original Stunts 1.1 replays"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Optional enhanced renderer with 4x resolution, 60 FPS, and widescreen support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports custom cars, extended 90x90 track editor, and multi-replay playback"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Customizable controller bindings and MT-32, AdLib, or OGG audio modes"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "LicenseRef-Proprietary",
+      "developer": {
+        "name": "CommonLoon102",
+        "url": "https://github.com/CommonLoon102"
+      },
+      "homepage": "https://commonloon102.github.io/restunts-bb11/",
+      "repository": "https://github.com/CommonLoon102/restunts-bb11",
+      "keywords": ["stunts", "restunts", "racing", "retro", "dos", "sdl", "simulator"],
+      "categories": ["Game", "SportsGame", "Simulation"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/chocolate-stunts.png",
+      "screenshots": [
+        {
+          "caption": "Chocolate Stunts gameplay on DEFAULT.TRK",
+          "source": "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/main/screenshot.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-21",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Chocolate-Stunts-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

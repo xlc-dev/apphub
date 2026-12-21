@@ -1,0 +1,113 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.anthropics.claude_code",
+      "name": "claude-code",
+      "summary": "Agentic command-line coding tool that understands codebases and automates development workflows",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Claude Code is an agentic AI coding assistant developed by Anthropic that operates directly inside the terminal. Built on Node.js, it interfaces deeply with local codebases to accelerate software development, troubleshoot issues, and execute tasks using natural language prompts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The tool bridges command-line interaction with advanced language model reasoning, enabling direct project inspection, intelligent code synthesis, and command orchestration without leaving the development environment."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Executes routine developer tasks, code refactoring, and file edits through natural language"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Analyzes project structures and explains complex code logic directly in the terminal"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Automates Git operations and version control workflows directly from the CLI"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports extensibility via custom plugins, tools, and specialized agents"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Provides integrated feedback and error reporting via dedicated in-tool commands"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "claude-code Developers",
+        "url": "https://github.com/anthropics/claude-code"
+      },
+      "homepage": "https://github.com/anthropics/claude-code",
+      "repository": "https://github.com/pkgforge-dev/claude-code-appimage",
+      "keywords": ["anthropic", "claude", "ai", "assistant", "cli", "coding", "git", "terminal"],
+      "categories": ["Development", "IDE", "RevisionControl", "TextTools"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/claude-code.png",
+      "screenshots": [
+        {
+          "caption": "Claude Code CLI onboarding screen prompting to choose an authentication method",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/claude-code/login.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-21",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/claude-code-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "none",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": [],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
