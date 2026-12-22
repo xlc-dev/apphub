@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "cb1bbdfbfbfff6451eeffcffbef41954f131a6791d1ca55b49c7dd14c497ca86",
-  "generatedAt": "2026-12-22T13:46:53.207Z",
+  "revision": "c3a808f2e159ed9421871ee1e77a444dbf302c6394b9670f99f3d787ac31dd39",
+  "generatedAt": "2026-12-22T14:26:01.507Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -5611,14 +5611,14 @@
         }
       },
       "release": {
-        "version": "v0.3.54",
-        "publishedAt": "2026-12-11T23:09:20Z",
+        "version": "v0.4.0",
+        "publishedAt": "2026-12-21T21:01:32Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/gnacho/scribe/releases/download/v0.3.54/Scribe-0.3.54-x86_64.AppImage",
-            "size": 33339896,
-            "sha256": "1ccfce13ace55e0d1923ee2bbcfac406bfa9e2f5430347a8dd8cb8213b72d723",
+            "url": "https://github.com/gnacho/scribe/releases/download/v0.4.0/Scribe-0.4.0-x86_64.AppImage",
+            "size": 33421816,
+            "sha256": "370757ef645e1592219942aad6db28cdbaa60adea1a8f7fa81913bd9a1f04993",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5627,7 +5627,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 944632,
-                "bytesUsed": 32391427,
+                "bytesUsed": 32474318,
                 "inodes": 140,
                 "blockSize": 131072
               }
