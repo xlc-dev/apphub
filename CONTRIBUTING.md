@@ -7,23 +7,27 @@ one change.
 
 Read the relevant guide before making a change:
 
+- [Application policy](docs/app-policy.md) for which applications may be listed, how maintenance is
+  judged, and how listings are removed.
 - [Catalog documentation](docs/catalog.md) for application listings, assets, sandbox policies, and
   releases.
+- [Admission and provenance](docs/admission.md) for release checks, origin, and recorded provenance.
 - [Sandbox v1](docs/sandbox.md) for the host access a manifest may request.
 - [API documentation](docs/api.md) for public endpoint behavior and response structures.
 - [Client integration](docs/clients.md) before changing anything an installer depends on.
+- [Security](docs/security.md) before changing remote fetches or website security controls.
 - [Workflow documentation](docs/workflows.md) for validation, catalog maintenance, and deployment.
 
 An app listing is one `apps/<slug>.json` file. Do not submit downloaded metadata, images, releases,
 or anything under `.generated/`. CI creates that data from the manifest and deletes generated media
 left behind by a push. Start with the [application template](docs/app.template.json), then read the
 [catalog guide](docs/catalog.md). When the manifest is ready, open an
-[application submission pull request](https://github.com/xlc-dev/apphub/compare/main...HEAD?quick_pull=1&template=app-submission.md)
-to use the application checklist.
+[application submission pull request](https://github.com/xlc-dev/apphub/compare/main...HEAD?quick_pull=1)
+to use the checklist.
 
-An app listing records who submitted it in `submittedBy`. Use the contributor's own profile or
+An app listing can record who submitted it in `submittedBy`. Use the contributor's own profile or
 homepage and keep the field consistent with the pull request author. It records attribution, not
-trust.
+trust. When it is absent, AppHub falls back to repository history and then the release source owner.
 
 ## Development
 

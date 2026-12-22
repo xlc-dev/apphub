@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { createGitHubPublication, maximumAssetsPerMediaRelease } from "#catalog/github-publication";
+import { createGitHubPublication } from "#catalog/github-publication";
 
 const snapshot = {
   revision: "f".repeat(64),
@@ -12,77 +12,92 @@ function asset(hash: string) {
   return { file: `${hash}.webp`, sha256: hash, size: 100 };
 }
 
-test("GitHub publication creates content-addressed immutable release batches", () => {
+test("GitHub publication creates one immutable release per new media asset", () => {
   const first = `00${"a".repeat(62)}`;
   const second = `ff${"b".repeat(62)}`;
-  const publication = createGitHubPublication("example/assets", snapshot, [
-    asset(second),
-    asset(first),
-  ]);
-
-  assert.equal(publication.media.length, 1);
-  assert.equal(publication.media[0]!.tag, "media-0001");
-  assert.deepEqual(
-    publication.media[0]!.assets.map(({ file }) => file),
-    [`${first}.webp`, `${second}.webp`],
-  );
-  assert.equal(
-    publication.media[0]!.assets[0]!.url,
-    `https://github.com/example/assets/releases/download/${publication.media[0]!.tag}/${first}.webp`,
-  );
-  assert.equal(publication.mapping.assets[`${first}.webp`]?.tag, publication.media[0]!.tag);
-});
-
-test("GitHub publication gives new release batches readable sequential tags", () => {
-  const oldHash = "a".repeat(64);
   const publication = createGitHubPublication(
     "example/assets",
     snapshot,
-    [asset(oldHash), asset("b".repeat(64))],
-    {
-      version: 1,
-      assets: {
-        [`${oldHash}.webp`]: { tag: `media-${"c".repeat(64)}`, sha256: oldHash, size: 100 },
-      },
-    },
+    [asset(second), asset(first)],
+    [`${first}.webp`, `${second}.webp`],
   );
 
-  assert.equal(publication.media[0]!.tag, "media-0002");
+  assert.equal(publication.media.length, 2);
+
+  for (const [index, hash] of [first, second].entries()) {
+    const bucket = publication.media[index]!;
+    const file = `${hash}.webp`;
+
+    assert.match(bucket.tag, new RegExp(`^media-${hash}-[a-f0-9]{16}$`));
+    assert.deepEqual(bucket.assets, [
+      {
+        file,
+        sha256: hash,
+        size: 100,
+        url: `https://github.com/example/assets/releases/download/${bucket.tag}/${file}`,
+      },
+    ]);
+    assert.equal(publication.mapping.assets[file]?.tag, bucket.tag);
+  }
 });
 
-test("GitHub publication does not republish mapped media", () => {
+test("GitHub publication keeps existing per-asset media mappings", () => {
   const hash = "a".repeat(64);
-  const tag = `media-${"b".repeat(64)}`;
-  const publication = createGitHubPublication("example/assets", snapshot, [asset(hash)], {
+  const file = `${hash}.webp`;
+  const tag = `media-${hash}-${"1".repeat(16)}`;
+  const publication = createGitHubPublication("example/assets", snapshot, [], [file], {
     version: 1,
-    assets: { [`${hash}.webp`]: { tag, sha256: hash, size: 100 } },
+    assets: { [file]: { tag, sha256: hash, size: 100 } },
   });
 
   assert.deepEqual(publication.media, []);
-  assert.equal(publication.mapping.assets[`${hash}.webp`]?.tag, tag);
+  assert.deepEqual(publication.mapping.assets[file], { tag, sha256: hash, size: 100 });
 });
 
-test("GitHub publication rejects media identity conflicts and duplicates", () => {
+test("GitHub publication prunes unreferenced media and migrates legacy mappings", () => {
+  const active = "a".repeat(64);
+  const orphan = "b".repeat(64);
+  const activeFile = `${active}.webp`;
+  const orphanFile = `${orphan}.webp`;
+  const publication = createGitHubPublication("example/assets", snapshot, [], [activeFile], {
+    version: 1,
+    assets: {
+      [activeFile]: { tag: "media-0002", sha256: active, size: 100 },
+      [orphanFile]: { tag: "media-0002", sha256: orphan, size: 200 },
+    },
+  });
+
+  assert.equal(publication.media.length, 1);
+  assert.equal(publication.media[0]?.assets[0]?.file, activeFile);
+  assert.match(publication.media[0]!.tag, new RegExp(`^media-${active}-[a-f0-9]{16}$`));
+  assert.deepEqual(Object.keys(publication.mapping.assets), [activeFile]);
+  assert.equal(publication.mapping.assets[activeFile]?.tag, publication.media[0]!.tag);
+});
+
+test("GitHub publication rejects media identity conflicts and missing active bytes", () => {
   const hash = "a".repeat(64);
+  const file = `${hash}.webp`;
+
   assert.throws(
     () =>
-      createGitHubPublication("example/assets", snapshot, [
-        { file: `${hash}.webp`, sha256: "b".repeat(64), size: 100 },
-      ]),
+      createGitHubPublication(
+        "example/assets",
+        snapshot,
+        [{ file, sha256: "b".repeat(64), size: 100 }],
+        [file],
+      ),
     /filename does not match/,
   );
   assert.throws(
-    () => createGitHubPublication("example/assets", snapshot, [asset(hash), asset(hash)]),
+    () => createGitHubPublication("example/assets", snapshot, [asset(hash), asset(hash)], [file]),
     /duplicate media asset/,
   );
-});
-
-test("GitHub publication keeps every immutable release below GitHub's asset limit", () => {
-  const assets = Array.from({ length: maximumAssetsPerMediaRelease + 1 }, (_, index) =>
-    asset(index.toString(16).padStart(64, "0")),
+  assert.throws(
+    () => createGitHubPublication("example/assets", snapshot, [], [file]),
+    /no published mapping or local bytes/,
   );
-  const publication = createGitHubPublication("example/assets", snapshot, assets);
-
-  assert.equal(publication.media.length, 2);
-  assert.ok(publication.media.every(({ assets }) => assets.length <= maximumAssetsPerMediaRelease));
+  assert.throws(
+    () => createGitHubPublication("example/assets", snapshot, [asset(hash)], []),
+    /not referenced by any generated app/,
+  );
 });

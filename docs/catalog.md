@@ -6,9 +6,9 @@ Each application has one reviewed manifest:
 apps/example-app.json
 ```
 
-See [Artifact admission](admission.md) for the boundary between a visible listing and an installable
-release. See [Catalog signing](signing.md) for key setup, publication, rotation, and emergency
-revocation.
+See [Admission and provenance](admission.md) for the boundary between a visible listing and an
+installable release. See [Catalog signing](signing.md) for key setup, publication, rotation, and
+emergency revocation.
 
 Copy the [application template](app.template.json) to `apps/<slug>.json`. Use a lowercase slug with
 words separated by hyphens. An app submission should change only this file.
@@ -26,6 +26,23 @@ The template uses Flathub and GitHub by default. Change these fields:
    `owner/repository`. Change the release source when it uses GitLab, Codeberg, or a release feed.
 5. Describe the minimum host access the application needs under `sandbox`.
 
+An `upstream` origin records the reviewed evidence method and URL:
+
+```json
+{
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/owner/appimage-repository"
+    }
+  }
+}
+```
+
+`upstream-repository` evidence must point inside the configured release repository. `upstream-link`
+evidence points to a project-controlled page that links to the AppImage.
+
 The template denies all host access and isolates the app's processes. Grant only what the app needs.
 
 Do not add optional fields unless they apply:
@@ -37,7 +54,8 @@ Do not add optional fields unless they apply:
   trust statement.
 
 The generator gets names, descriptions, links, media, releases, and checksums from the configured
-sources. Do not add generated data to the pull request.
+sources. Do not add generated data to the pull request. Unknown fields are rejected and URLs must use
+HTTPS.
 
 CI writes generated app data and media under `.generated/`. Production commits the compact
 last-known-good JSON state so builds do not need application sources. Generated media is ignored by
@@ -56,17 +74,6 @@ under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths
 catalog data changes. If generated JSON is lost, restore it from Git. Published media is restored
 from its content-addressed GitHub Release URL. Regenerating from current sources cannot recreate
 data that has disappeared upstream.
-
-## Manifest
-
-Each manifest contains source pointers and information AppHub cannot determine safely:
-
-- The AppStream and AppImage release sources.
-- The catalog addition date and reviewed AppImage origin.
-- The required sandbox access.
-- Optional AppImage filename overrides.
-
-Unknown fields are rejected and URLs must use HTTPS.
 
 ## Generated information
 
@@ -94,7 +101,8 @@ including when delivered through the API. Mirroring media for an application lis
 additional rights to that media. See the [license](../README.md#license).
 
 To request a correction or removal, open an issue naming the app, the image, the reason, and an
-authoritative replacement when one exists.
+authoritative replacement when one exists. See the [application policy](app-policy.md) for
+eligibility and delisting rules.
 
 The generator also finds the latest release and records the size and SHA-256 of each AppImage. The
 files remain hosted by their release source. Release notes come from the release body on GitHub and
@@ -221,7 +229,18 @@ AppImage without any architecture in its name is used as x86_64, and its ELF hea
 
 Patterns match filenames only and must end in `.AppImage`.
 
-A release feed exposes a `releases` array:
+A release feed source names the feed URL in the manifest:
+
+```json
+{
+  "releaseSource": {
+    "type": "feed",
+    "url": "https://example.org/releases.json"
+  }
+}
+```
+
+The document at that URL exposes a `releases` array:
 
 ```json
 {
@@ -249,11 +268,10 @@ A release feed exposes a `releases` array:
 calculates its own SHA-256 when it first observes an artifact, and a published SHA-256 must match.
 Signatures are retained as upstream evidence but are not verified by AppHub.
 
-Remote sources must use HTTPS and resolve to public addresses. GitHub's own hosts are exempt because
-hosted runners route them through a loopback egress proxy, and the endpoint is authenticated by its
-TLS certificate. Each download is pinned to the resolved addresses, and redirects and downloads are
-checked and limited.
-A release can have at most ten files. Each file is limited to 2 GiB and a release to 4 GiB.
+Remote sources must pass the request checks in [Security](security.md). GitHub's own hosts are
+exempt because hosted runners route them through a loopback egress proxy, and the endpoint is
+authenticated by its TLS certificate. A release can have at most ten files. Each file is limited to
+2 GiB and a release to 4 GiB.
 
 ## Sandbox policy
 
@@ -262,24 +280,13 @@ runtimes enforce it. Start with the denied defaults in the template and grant on
 Filesystem rules name one of the XDG locations or a `~/` home-relative or absolute folder path. See
 [Sandbox v1](sandbox.md) for every field and the runtime rules.
 
-## Origin and listing state
-
-`origin.type` describes where the AppImage comes from, not whether it is safe:
-
-- `upstream` means the upstream project publishes the exact AppImage source in its own repository,
-  or links to it from a project-controlled page. The manifest records the reviewed evidence URL.
-- `third-party` means someone else builds or publishes the AppImage.
+## Listing identity
 
 The AppStream ID identifies the app. The manifest filename is its current website slug. Before
-AppHub 1.0, renamed or removed slugs do not leave redirects.
-
-See [Origin and provenance](provenance.md) for what AppHub records,
-[Artifact admission](admission.md) for automatic release checks, and
-[Refresh failures and freshness](freshness.md) for failure behavior.
+AppHub 1.0, renamed or removed slugs do not leave redirects. See
+[Admission and provenance](admission.md) for origin, evidence, and recorded provenance.
 
 ## Removing an application
 
-Delete `apps/<slug>.json`. The next catalog generation treats the slug as a removal: it deletes the
-app's generated directory, prunes media no remaining app references, and writes a new snapshot. Do
-not edit `.generated/` by hand. Removal does not revoke published artifacts, delete media from their
-immutable release assets, or redirect the old URL.
+Delete `apps/<slug>.json` in a reviewed pull request and do not edit `.generated/` by hand. See
+[Application policy](app-policy.md) for eligibility, review, media pruning, and incident handling.

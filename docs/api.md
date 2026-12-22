@@ -40,6 +40,9 @@ metadata, and the served file is `{sha256}.catalog.json`. The immutable copies
 `{version}.targets.json` and `{version}.snapshot.json` are served alongside the `targets.json` and
 `snapshot.json` files that the snapshot and timestamp reference. See [Catalog signing](signing.md).
 
+`root.json` and `revocations.json` come from the reviewed `trust/` directory. See
+[Catalog signing](signing.md#revocation) for the revocation document's deployed and raw copies.
+
 Application endpoints use AppStream IDs. Ranking periods are `week`, `month`, and `all-time`.
 
 The paths above do not include the deployment base. The production GitHub Pages site uses `/apphub`.
@@ -125,8 +128,33 @@ hash, and the app never reports `current` or `stale` again until its manifest or
 under review.
 
 Optional fields are left out when absent. A `null` statistic means AppHub has no measurement, not
-that the value is zero. See [Catalog](catalog.md) for catalog fields and [Sandbox v1](sandbox.md)
-for sandbox permissions.
+that the value is zero. [Sandbox v1](sandbox.md) defines the sandbox fields. The JSON Schema at
+`/api/v1/schema.json` is the field-level reference for both summaries and detail records.
+
+### App status
+
+`status` is one of:
+
+| Status        | Meaning                                                                      |
+| ------------- | ---------------------------------------------------------------------------- |
+| `current`     | Metadata and releases refreshed within their limits.                         |
+| `stale`       | A metadata or release refresh exceeded its limit.                            |
+| `unavailable` | The release source repeatedly returned not-found.                            |
+| `quarantined` | Metadata or release validation failed an integrity check.                    |
+| `revoked`     | An artifact of the latest release appears in the signed revocation document. |
+
+See [Refresh failures and freshness](workflows.md#refresh-failures-and-freshness) for the thresholds
+and incident behavior. A detail artifact has `installable: true` only when it has recorded
+inspection evidence, the app status is `current` or `stale`, and the artifact hash is not revoked.
+
+### Detail fields
+
+The detail record adds descriptions, translations, screenshots, links, and rating fields, plus the
+`sandbox` policy, `origin` evidence, `submittedBy`, `provenance`, `statistics` with refresh state,
+and `latestRelease.artifacts` with inspection evidence, checksum evidence, signature URLs, and
+`capabilities`. Refresh state records `lastAttemptAt`, `lastSuccessAt` when present, and an optional
+`incident` with its category and consecutive failure count. `/api/v1/meta.json` counts incidents
+with camelCase keys matching those categories.
 
 ## Categories and architectures
 

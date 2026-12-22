@@ -49,11 +49,6 @@ Download totals never decrease. AppHub keeps the latest 40 daily snapshots for r
 limits simultaneous requests and reuses unchanged responses when possible. A failed source keeps its
 previous value without blocking other providers.
 
-Metadata, releases, downloads, and stars refresh separately for each app. Temporary failures keep
-the last-known-good value and record an incident. Manual runs can force a full refresh. New apps and
-source changes must still succeed before they are accepted. See
-[Refresh failures and freshness](freshness.md) for thresholds, quarantine behavior, and retries.
-
 Each refresh writes a summary and a JSON report. The report is kept as a workflow artifact for 30
 days and is not committed. The workflow locates its catalog maintenance issue by a fixed marker and
 the `catalog-maintenance` label, so an unrelated issue with the same title is never modified. Daily
@@ -73,13 +68,19 @@ The refresh workflow creates at most one generated-state commit. Generated media
 never added to that commit. Pages uploads production directly as a GitHub Pages artifact and never
 reads or writes the `gh-pages` branch.
 
-Generated media is published as immutable GitHub Release assets. New media is placed into
-content-addressed batches of at most 900 assets under readable sequential tags such as `media-0001`.
-Each release remains a draft until every planned asset is present with GitHub's matching SHA-256
-digest; publishing then lets GitHub lock the release. The committed `media-map.json` records the
-immutable tag for each content hash. The publisher rechecks local bytes, rejects mapping collisions
-and unexpected assets, and never replaces a published asset. Release immutability must remain
-enabled; publication fails when GitHub does not confirm that setting.
+Generated media is published as immutable GitHub Release assets. Each media file is uploaded to its
+own release under a unique tag containing its SHA-256, so an unreferenced file can be removed without
+changing a release that still holds active media. Each release remains a draft until its asset is
+present with GitHub's matching SHA-256 digest; publishing then lets GitHub lock the release. The
+committed `media-map.json` records the immutable tag for each active content hash. The publisher
+rechecks local bytes, rejects mapping collisions and unexpected assets, and never replaces a
+published asset. It migrates active media from older batch releases and refuses to drop an active
+file that has no published mapping or local bytes. Release immutability must remain enabled;
+publication fails when GitHub does not confirm that setting.
+
+After every successful deployment, the prune step deletes media releases whose tags are no longer
+referenced by the committed map. Pruning runs after deployment so clients holding the previous site
+keep valid media URLs during publication.
 
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
@@ -90,6 +91,29 @@ latter is used only to fail closed unless GitHub confirms that immutable release
 
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.
+
+## Refresh failures and freshness
+
+Each app refreshes independently. Metadata, releases, download totals, and repository stars also
+refresh separately. Each refreshable unit records `lastAttemptAt`, `lastSuccessAt`, and, after a
+failure, an incident category and consecutive-failure count. `lastSuccessAt` is omitted until the
+unit first succeeds.
+
+Releases become stale after 3 days, download totals and repository stars after 7 days, and metadata
+and media after 30 days. Incident categories are `network`, `rate-limit`, `not-found`, `invalid-data`,
+and `integrity`. Temporary failures are retried before AppHub keeps the previous value. Scheduled
+jobs avoid refreshing data before it is due, failed data is retried sooner, and a rate-limited
+provider is paused without blocking other providers.
+
+New apps and source changes must be downloaded and validated before they enter the catalog.
+Ordinary outages and invalid responses keep the last-known-good data and do not remove an app. An
+integrity or provider-identity change quarantines the affected app and pauses its downloads. Three
+consecutive `not-found` release failures mark downloads unavailable. Neither state deletes the
+listing automatically.
+
+The API exposes app status, refresh records, and summary counts. A source change or removal requires
+a reviewed pull request. Integrity, identity, ownership, source, and removal decisions always need a
+reviewed catalog change; the maintenance workflow never makes those changes itself.
 
 ## AnyLinux metadata sync
 
@@ -144,15 +168,14 @@ publication.
 
 ## Signed catalog and revocation
 
-Every production publication signs the catalog target described in [Catalog signing](signing.md)
-with separate online targets, snapshot, and timestamp keys, while the root stays offline. Missing
-keys or failed validation stop publication and there is no unsigned mode.
+Every production publication signs the catalog chain described in [Catalog signing](signing.md).
+Missing keys or failed validation stop publication, and there is no unsigned mode.
 
-The `Revoke AppImage` workflow only appends a hash and public reason, signs the document with the
-restricted `catalog-revocation` key, commits it to `trust/revocations.json`, and then calls the
-Pages workflow so the site drops its own download controls for the revoked release. Clients can read
-the signed document from the raw GitHub content URL without waiting for that deployment. A monthly
-schedule renews the document's expiry.
+The `Revoke AppImage` workflow appends a hash and public reason, signs `trust/revocations.json` with
+the restricted revocation key, and calls the Pages workflow. Clients can poll the raw GitHub copy
+without waiting for deployment; [Catalog signing](signing.md#revocation) lists the locations and
+checks. Application policy covers when to revoke; catalog signing covers the document format,
+expiry, and rotation.
 
 ## Deployment inputs and indexing
 

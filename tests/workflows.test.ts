@@ -18,6 +18,23 @@ test("production publishes media before building", async () => {
   assert.ok(build > publish);
 });
 
+test("production prunes unreferenced media after deployment", async () => {
+  const pages = await readFile(".github/workflows/pages.yml", "utf8");
+  const refresh = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
+
+  assert.ok(
+    pages.indexOf("run: pnpm run prune-github-media") > pages.indexOf("uses: actions/deploy-pages"),
+  );
+  assert.ok(
+    refresh.indexOf("run: pnpm run prune-github-media") >
+      refresh.indexOf("uses: actions/deploy-pages"),
+  );
+  assert.ok(
+    refresh.indexOf("  prune:\n") > refresh.lastIndexOf("  deploy:\n") ||
+      refresh.indexOf("run: pnpm run prune-github-media") > refresh.lastIndexOf("  deploy:\n"),
+  );
+});
+
 test("automation commits generated state but never application manifests", async () => {
   for (const file of ["pages.yml", "catalog-refresh.yml"]) {
     const workflow = await readFile(`.github/workflows/${file}`, "utf8");
