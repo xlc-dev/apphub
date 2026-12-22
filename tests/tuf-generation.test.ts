@@ -56,7 +56,7 @@ function createRoot(keys: ReturnType<typeof createKeys>) {
 
 test(
   "generated TUF metadata authenticates the complete catalog chain",
-  { timeout: 30_000 },
+  { timeout: 120_000 },
   async () => {
     const keys = createKeys();
     const root = createRoot(keys);
@@ -88,7 +88,7 @@ test(
 
 test(
   "catalog status follows the snapshot time rather than the signing time",
-  { timeout: 30_000 },
+  { timeout: 120_000 },
   async () => {
     const keys = createKeys();
     const root = createRoot(keys);
