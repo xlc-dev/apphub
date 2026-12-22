@@ -61,7 +61,7 @@ test("GitHub publication keeps existing mappings on the permanent media release"
   assert.deepEqual(publication.mapping.assets[file], { tag: "media", sha256: hash, size: 100 });
 });
 
-test("GitHub publication migrates legacy mappings and drops inactive files", () => {
+test("GitHub publication drops inactive mappings", () => {
   const active = "a".repeat(64);
   const orphan = "b".repeat(64);
   const activeFile = `${active}.webp`;
@@ -69,8 +69,8 @@ test("GitHub publication migrates legacy mappings and drops inactive files", () 
   const publication = createGitHubPublication("example/assets", snapshot, [], [activeFile], {
     version: 1,
     assets: {
-      [activeFile]: { tag: "media-0002", sha256: active, size: 100 },
-      [orphanFile]: { tag: "media-0002", sha256: orphan, size: 200 },
+      [activeFile]: { tag: "media", sha256: active, size: 100 },
+      [orphanFile]: { tag: "media", sha256: orphan, size: 200 },
     },
   });
 

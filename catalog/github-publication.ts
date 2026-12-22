@@ -8,13 +8,6 @@ import { catalogSnapshotSchema } from "#catalog/snapshot";
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
 const mediaFileSchema = z.string().regex(/^[a-f0-9]{64}\.webp$/);
 const mediaReleaseTag = "media";
-const mediaTagSchema = z
-  .string()
-  .regex(/^(?:media|media-(?:[0-9]{4,}|[a-f0-9]{64}(?:-[a-f0-9]{16})?))$/);
-
-export function isLegacyMediaTag(tag: string) {
-  return tag !== mediaReleaseTag && mediaTagSchema.safeParse(tag).success;
-}
 
 const appMediaReferencesSchema = z.object({
   icon: z.object({ file: mediaFileSchema }),
@@ -23,7 +16,7 @@ const appMediaReferencesSchema = z.object({
 
 const mappedAssetSchema = z
   .object({
-    tag: mediaTagSchema,
+    tag: z.literal(mediaReleaseTag),
     sha256: hashSchema,
     size: z.number().int().positive(),
   })

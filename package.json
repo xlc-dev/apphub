@@ -21,7 +21,6 @@
     "generate-catalog": "node scripts/generate-catalog.ts",
     "plan-github-publication": "node scripts/media/plan.ts",
     "publish-github-media": "node scripts/media/publish.ts",
-    "prune-github-media": "node scripts/media/prune.ts",
     "plan-refresh": "node scripts/refresh/plan.ts",
     "run-refresh-batch": "node scripts/refresh/run-batch.ts",
     "finalize-refresh-batches": "node scripts/refresh/finalize.ts",
