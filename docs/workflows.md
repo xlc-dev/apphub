@@ -65,28 +65,21 @@ keeps the incident in that account's assigned-issues queue. The `MAINTENANCE_ASS
 Actions variable can select a different maintainer without changing the workflow.
 
 The refresh workflow creates at most one generated-state commit. Generated media is ignored and is
-never added to that commit. Pages uploads production directly as a GitHub Pages artifact and never
-reads or writes the `gh-pages` branch.
+never added to that commit. Pages uploads production directly as a GitHub Pages artifact.
 
 Generated media is published under one permanent `media` GitHub Release. Media files use
 content-addressed `<sha256>.webp` names and are appended to that release. Repository release
 immutability must be disabled so later publications can append to the release. Before writing the
-committed `media-map.json`, the publisher uploads every active file missing from the release and
-verifies GitHub's reported size and SHA-256 digest. It rechecks local bytes, rejects mapping
-collisions, and never replaces a published asset. Active media missing locally is downloaded from
-the previously mapped release tag, including legacy batch and per-asset releases, and an active file
-with neither local bytes nor a published mapping fails publication.
-
-After every successful deployment, the cleanup step deletes legacy media releases and then their
-tags. The permanent `media` release is never deleted. Cleanup runs after deployment so the migrated
-mapping and uploaded assets are live before old URLs disappear.
+committed `media-map.json`, the publisher uploads every active file missing from the release using
+its local bytes and verifies GitHub's reported size and SHA-256 digest. It rechecks local bytes,
+rejects mapping collisions, and never replaces a published asset. Active files already present in the
+release are reused without local bytes; any other missing file fails publication.
 
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
 resolves media from the committed map and GitHub Release URLs.
 
-The publication GitHub App needs repository `Contents: write` access to upload media and delete
-legacy media tags.
+The publication GitHub App needs repository `Contents: write` access to upload media.
 
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.
