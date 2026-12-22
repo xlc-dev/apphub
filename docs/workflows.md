@@ -69,12 +69,13 @@ never added to that commit. Pages uploads production directly as a GitHub Pages 
 reads or writes the `gh-pages` branch.
 
 Generated media is published under one permanent `media` GitHub Release. Media files use
-content-addressed `<sha256>.webp` names and are appended to that release. Before writing the committed
-`media-map.json`, the publisher uploads every active file missing from the release and verifies
-GitHub's reported size and SHA-256 digest. It rechecks local bytes, rejects mapping collisions, and
-never replaces a published asset. Active media missing locally is downloaded from the previously
-mapped release tag, including legacy batch and per-asset releases, and an active file with neither
-local bytes nor a published mapping fails publication.
+content-addressed `<sha256>.webp` names and are appended to that release. Repository release
+immutability must be disabled so later publications can append to the release. Before writing the
+committed `media-map.json`, the publisher uploads every active file missing from the release and
+verifies GitHub's reported size and SHA-256 digest. It rechecks local bytes, rejects mapping
+collisions, and never replaces a published asset. Active media missing locally is downloaded from
+the previously mapped release tag, including legacy batch and per-asset releases, and an active file
+with neither local bytes nor a published mapping fails publication.
 
 After every successful deployment, the cleanup step deletes legacy media releases and then their
 tags. The permanent `media` release is never deleted. Cleanup runs after deployment so the migrated
