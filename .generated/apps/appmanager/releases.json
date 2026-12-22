@@ -2,19 +2,19 @@
   "appId": "com.github.AppManager",
   "releases": [
     {
-      "version": "v3.8.0",
-      "publishedAt": "2026-09-02T08:50:42Z",
-      "page": "https://github.com/kem-a/AppManager/releases/tag/v3.8.0",
-      "notes": "## What's Changed\n\n* feat: add `Ctrl+Shift+U` shortcut to update apps by @ArqamQazi in https://github.com/kem-a/AppManager/pull/170\n* fix: stop leaking stale release tags to manual and zsync upgrades, and resolve pinned zsync tags directly. Fixes #166 (1c564e8)\n* fix: skip sub-desktop entries that duplicate the root entry by content signature. Fixes #172 (c07b5df)\n* feat: create portable home folder for standalone runs (9d013f7)\n* feat: make missing FUSE warning banner dismissiable (8825b5e)\n* fix: resolve relative CLI paths in remote invocations and never overwrite foreign bin symlinks. Fixes #175 (bb9937b)\n* feat: use appimg install protocol by @xlc-dev in https://github.com/kem-a/AppManager/pull/173\n* feat: Add support for one-click web installs via appmgr:// links (71ac7ad)\n* fix: Skip runtime helper binaries when installing multi-desktop AppImages. Fixes #156 (e966157)\n* fix: Simplify empty-state hints and remove import buttons. Fixes #154 confusion (c91bfdf)\n* fix: Keep UI responsive while stopping background daemon during migration (eb60c17)\n* fix: Migrate extra desktop files and bin symlinks for multi-component AppImages (b938bf0)\n* docs: Update AppHub link by @xlc-dev in https://github.com/kem-a/AppManager/pull/171\n\n\n### Translations\n* French translation by @denisrennes in https://github.com/kem-a/AppManager/pull/155\n* Update Spanish translation by @haggen88 in https://github.com/kem-a/AppManager/pull/167\n\n\n## New Contributors\n* @xlc-dev made their first contribution in https://github.com/kem-a/AppManager/pull/171\n* @ArqamQazi made their first contribution in https://github.com/kem-a/AppManager/pull/170\n\n**Full Changelog**: https://github.com/kem-a/AppManager/compare/v3.7.3...v3.8.0",
-      "releaseId": "381100806",
+      "version": "v4.0.1",
+      "publishedAt": "2026-12-21T21:49:26Z",
+      "page": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1",
+      "notes": "## What's changed\n\n* fix(grid): show launch spinner instead of icon spin on launch (9de2e2f)\n* fix(ui): align apps title bar across views and reduce side panel counter font size (81beda1)\n* feat(apphub): add tooltips to submission form fields (776f261)\n* feat(sandbox): grant Location portal access when location is enabled (c225bb7)\n* feat(ui): animate grid reflow and sidebar folding on window resize (2d7213b)\n* feat(settings): enable app updates by default for new installations (95015a9)\n* build(appimage): explicitly bundle AppStream metainfo (d35b431)\n\n**Full Changelog**: https://github.com/kem-a/AppManager/compare/v4.0.0...v4.0.1",
+      "releaseId": "491908727",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "AppManager-3.8.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/kem-a/AppManager/releases/download/v3.8.0/AppManager-3.8.0-anylinux-x86_64.AppImage",
-          "assetId": "540894678",
-          "size": 43457125,
-          "sha256": "599685be011e11971a3115c38f40b00ad84b123b0dd925a655d109e0ad93fac2",
+          "name": "AppManager-4.0.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-x86_64.AppImage",
+          "assetId": "918066212",
+          "size": 38587095,
+          "sha256": "2b881693aad21347ebed746dd29382bed94a61e5c0ac8b51adecce574c25464b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -27,22 +27,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1454864,
-              "bytesUsed": 42002261
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 4178,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v3.8.0"
+            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "AppManager-3.8.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/kem-a/AppManager/releases/download/v3.8.0/AppManager-3.8.0-anylinux-aarch64.AppImage",
-          "assetId": "540894674",
-          "size": 43533769,
-          "sha256": "a2a990162b45fef8f28ef7f6975d796d87ea01990e9c618e9ac27048f421474f",
+          "name": "AppManager-4.0.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-aarch64.AppImage",
+          "assetId": "918066210",
+          "size": 37852575,
+          "sha256": "222a5c1dd5f0d2ca62a943bea320461b634b22063dd1e6845cadff9fcf77a69f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -55,13 +57,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1333032,
-              "bytesUsed": 42200737
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 4178,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v3.8.0"
+            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1"
           }
         }
       ]
