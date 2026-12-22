@@ -7,7 +7,7 @@ if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository)) {
 }
 
 const apps = await readFile("dist/api/v1/apps.json", "utf8");
-const expected = `https://github.com/${repository}/releases/download/media-`;
+const expected = `https://github.com/${repository}/releases/download/media/`;
 
 if (!apps.includes(expected)) {
   throw new Error("API does not reference GitHub Release media");
