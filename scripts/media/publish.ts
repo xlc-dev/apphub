@@ -6,27 +6,26 @@ import { z } from "zod";
 import {
   githubMediaMapSchema,
   githubPublicationSchema,
-  mediaTagSchema,
+  isLegacyMediaTag,
 } from "#catalog/github-publication";
 import { writeJsonAtomic } from "#scripts/files";
 
 const releaseSchema = z.object({
   id: z.number().int().positive(),
   upload_url: z.string(),
-  draft: z.boolean(),
 });
 const listedReleaseSchema = z.object({
   id: z.number().int().positive(),
   tag_name: z.string(),
-  created_at: z.iso.datetime(),
 });
-const minimumMediaReleaseAge = 24 * 60 * 60 * 1000;
+const listedTagSchema = z.object({
+  name: z.string(),
+});
 const releaseAssetSchema = z.object({
   name: z.string(),
   size: z.number().int().nonnegative(),
   digest: z.string().nullable().optional(),
 });
-const immutableReleasesSchema = z.object({ enabled: z.literal(true) });
 
 export interface GitHubClientOptions {
   apiUrl: string;
@@ -93,7 +92,7 @@ async function release(options: GitHubClientOptions, tag: string) {
       body: JSON.stringify({
         tag_name: tag,
         name: tag,
-        draft: true,
+        draft: false,
         prerelease: true,
       }),
     }),
@@ -230,60 +229,33 @@ export async function publishGitHubMedia(
   if (publication.repository !== options.repository) {
     throw new Error("publication repository does not match upload repository");
   }
-  const immutable = await github(
-    options,
-    `/repos/${options.repository}/immutable-releases`,
-    {},
-    true,
-  );
-  if (!immutable) {
-    throw new Error("GitHub immutable releases must be enabled before publication");
-  }
-  immutableReleasesSchema.parse(immutable);
   const previousMap = await readExistingMediaMap(mapPath);
-
+  const { tag, assets } = publication.media;
+  const target = await release(options, tag);
+  const existing = await releaseAssets(options, target.id);
+  const missing = missingMediaAssets(assets, existing);
+  const uploadUrl = target.upload_url.replace("{?name,label}", "");
   let uploaded = 0;
 
-  for (const bucket of publication.media) {
-    const target = await release(options, bucket.tag);
-    const existing = await releaseAssets(options, target.id);
-    const plannedNames = new Set(bucket.assets.map(({ file }) => file));
-    const unexpected = existing.find(({ name }) => !plannedNames.has(name));
-    if (unexpected) {
-      throw new Error(`${bucket.tag}: unexpected release asset ${unexpected.name}`);
-    }
-    const missing = missingMediaAssets(bucket.assets, existing);
-    const uploadUrl = target.upload_url.replace("{?name,label}", "");
+  for (const asset of missing) {
+    const data = await readMediaAsset(asset, mediaDirectory, previousMap, options.repository);
 
-    for (const asset of missing) {
-      const data = await readMediaAsset(asset, mediaDirectory, previousMap, options.repository);
+    const response = await fetch(`${uploadUrl}?name=${encodeURIComponent(asset.file)}`, {
+      method: "POST",
+      headers: headers(options.token, "image/webp"),
+      body: new Uint8Array(data),
+    });
 
-      const response = await fetch(`${uploadUrl}?name=${encodeURIComponent(asset.file)}`, {
-        method: "POST",
-        headers: headers(options.token, "image/webp"),
-        body: new Uint8Array(data),
-      });
-
-      if (!response.ok) {
-        throw new Error(`GitHub upload ${bucket.tag}/${asset.file}: ${response.status}`);
-      }
-
-      uploaded++;
+    if (!response.ok) {
+      throw new Error(`GitHub upload ${tag}/${asset.file}: ${response.status}`);
     }
 
-    const completed = await releaseAssets(options, target.id);
-    if (
-      completed.length !== bucket.assets.length ||
-      missingMediaAssets(bucket.assets, completed).length
-    ) {
-      throw new Error(`${bucket.tag}: release is incomplete or contains unexpected assets`);
-    }
-    if (target.draft) {
-      await github(options, `/repos/${options.repository}/releases/${target.id}`, {
-        method: "PATCH",
-        body: JSON.stringify({ draft: false, prerelease: true }),
-      });
-    }
+    uploaded++;
+  }
+
+  const completed = await releaseAssets(options, target.id);
+  if (missingMediaAssets(assets, completed).length) {
+    throw new Error(`${tag}: release is incomplete or contains conflicting assets`);
   }
 
   await writeJsonAtomic(mapPath, publication.mapping);
@@ -291,9 +263,7 @@ export async function publishGitHubMedia(
   return uploaded;
 }
 
-export async function pruneGitHubMedia(mappingValue: unknown, options: GitHubClientOptions) {
-  const mapping = githubMediaMapSchema.parse(mappingValue);
-  const activeTags = new Set(Object.values(mapping.assets).map(({ tag }) => tag));
+export async function pruneGitHubMedia(options: GitHubClientOptions) {
   const releases: Array<z.infer<typeof listedReleaseSchema>> = [];
 
   for (let page = 1; ; page++) {
@@ -309,15 +279,8 @@ export async function pruneGitHubMedia(mappingValue: unknown, options: GitHubCli
     }
   }
 
-  let deleted = 0;
-  const cutoff = Date.now() - minimumMediaReleaseAge;
-
   for (const release of releases) {
-    if (
-      !mediaTagSchema.safeParse(release.tag_name).success ||
-      activeTags.has(release.tag_name) ||
-      Date.parse(release.created_at) > cutoff
-    ) {
+    if (!isLegacyMediaTag(release.tag_name)) {
       continue;
     }
 
@@ -326,6 +289,35 @@ export async function pruneGitHubMedia(mappingValue: unknown, options: GitHubCli
       `/repos/${options.repository}/releases/${release.id}`,
       { method: "DELETE" },
       true,
+    );
+  }
+
+  const tags: Array<z.infer<typeof listedTagSchema>> = [];
+
+  for (let page = 1; ; page++) {
+    const batch = z
+      .array(listedTagSchema)
+      .parse(await github(options, `/repos/${options.repository}/tags?per_page=100&page=${page}`));
+    tags.push(...batch);
+
+    if (batch.length < 100) {
+      break;
+    }
+  }
+
+  let deleted = 0;
+
+  for (const { name } of tags) {
+    if (!isLegacyMediaTag(name)) {
+      continue;
+    }
+
+    await github(
+      options,
+      `/repos/${options.repository}/git/refs/tags/${encodeURIComponent(name)}`,
+      {
+        method: "DELETE",
+      },
     );
     deleted++;
   }

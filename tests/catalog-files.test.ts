@@ -237,7 +237,7 @@ describe("catalog files", () => {
     });
   });
 
-  test("allows catalog state to reference immutable external media", async () => {
+  test("allows catalog state to reference external media", async () => {
     const root = await temporaryDirectory();
     const { mediaDirectory } = await writeApp(root);
     await rm(mediaDirectory, { recursive: true });

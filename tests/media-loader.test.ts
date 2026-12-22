@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 
-test("all site media uses immutable GitHub Release URLs", async () => {
+test("all site media uses GitHub Release URLs", async () => {
   const source = await readFile("src/lib/media-loader.ts", "utf8");
 
   assert.match(source, /releases\/download\/\$\{asset\.tag\}/);

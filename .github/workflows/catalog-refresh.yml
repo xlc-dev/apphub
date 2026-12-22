@@ -180,7 +180,6 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
-          permission-administration: read
           permission-contents: write
 
       - name: Plan GitHub publication
@@ -189,7 +188,7 @@ jobs:
           APPHUB_PUBLICATION_PLAN: /tmp/apphub-publication-plan.json
         run: pnpm run plan-github-publication
 
-      - name: Publish immutable media
+      - name: Publish media
         env:
           APPHUB_PUBLICATION_PLAN: /tmp/apphub-publication-plan.json
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
@@ -319,7 +318,7 @@ jobs:
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
           permission-contents: write
 
-      - name: Prune unreferenced media
+      - name: Delete legacy media
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
         run: pnpm run prune-github-media

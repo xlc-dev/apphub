@@ -68,26 +68,25 @@ The refresh workflow creates at most one generated-state commit. Generated media
 never added to that commit. Pages uploads production directly as a GitHub Pages artifact and never
 reads or writes the `gh-pages` branch.
 
-Generated media is published as immutable GitHub Release assets. Each media file is uploaded to its
-own release under a unique tag containing its SHA-256, so an unreferenced file can be removed without
-changing a release that still holds active media. Each release remains a draft until its asset is
-present with GitHub's matching SHA-256 digest; publishing then lets GitHub lock the release. The
-committed `media-map.json` records the immutable tag for each active content hash. The publisher
-rechecks local bytes, rejects mapping collisions and unexpected assets, and never replaces a
-published asset. It migrates active media from older batch releases and refuses to drop an active
-file that has no published mapping or local bytes. Release immutability must remain enabled;
-publication fails when GitHub does not confirm that setting.
+Generated media is published under one permanent `media` GitHub Release. Media files use
+content-addressed `<sha256>.webp` names and are appended to that release. Repository release
+immutability must be disabled so later publications can append to the release. Before writing the
+committed `media-map.json`, the publisher uploads every active file missing from the release and
+verifies GitHub's reported size and SHA-256 digest. It rechecks local bytes, rejects mapping
+collisions, and never replaces a published asset. Active media missing locally is downloaded from
+the previously mapped release tag, including legacy batch and per-asset releases, and an active file
+with neither local bytes nor a published mapping fails publication.
 
-After every successful deployment, the prune step deletes media releases whose tags are no longer
-referenced by the committed map. Pruning runs after deployment so clients holding the previous site
-keep valid media URLs during publication.
+After every successful deployment, the cleanup step deletes legacy media releases and then their
+tags. The permanent `media` release is never deleted. Cleanup runs after deployment so the migrated
+mapping and uploaded assets are live before old URLs disappear.
 
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
-resolves media from the committed map and immutable Release URLs.
+resolves media from the committed map and GitHub Release URLs.
 
-The publication GitHub App needs repository `Contents: write` and `Administration: read` access. The
-latter is used only to fail closed unless GitHub confirms that immutable releases are enabled.
+The publication GitHub App needs repository `Contents: write` access to upload media and delete
+legacy media tags.
 
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.
@@ -163,8 +162,7 @@ publishes for them. Applications whose only screenshot is the AnyLinux placehold
 reported until a real screenshot exists.
 
 Opening the pull request uses the publication GitHub App so the pull request receives checks. The
-app needs `Contents: write` and `Pull requests: write`; `Administration: read` remains required for
-publication.
+app needs `Contents: write` and `Pull requests: write`.
 
 ## Signed catalog and revocation
 

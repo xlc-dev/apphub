@@ -1,4 +1,4 @@
-import { createHash, randomBytes } from "node:crypto";
+import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 
 import { z } from "zod";
@@ -7,9 +7,14 @@ import { catalogSnapshotSchema } from "#catalog/snapshot";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
 const mediaFileSchema = z.string().regex(/^[a-f0-9]{64}\.webp$/);
-export const mediaTagSchema = z
+const mediaReleaseTag = "media";
+const mediaTagSchema = z
   .string()
-  .regex(/^media-(?:[0-9]{4,}|[a-f0-9]{64}(?:-[a-f0-9]{16})?)$/);
+  .regex(/^(?:media|media-(?:[0-9]{4,}|[a-f0-9]{64}(?:-[a-f0-9]{16})?))$/);
+
+export function isLegacyMediaTag(tag: string) {
+  return tag !== mediaReleaseTag && mediaTagSchema.safeParse(tag).success;
+}
 
 const appMediaReferencesSchema = z.object({
   icon: z.object({ file: mediaFileSchema }),
@@ -56,14 +61,12 @@ export const githubPublicationSchema = z
     repository: z.string().regex(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/),
     revision: hashSchema,
     generatedAt: z.iso.datetime(),
-    media: z.array(
-      z
-        .object({
-          tag: mediaTagSchema,
-          assets: z.array(publicationAssetSchema).length(1),
-        })
-        .strict(),
-    ),
+    media: z
+      .object({
+        tag: z.literal(mediaReleaseTag),
+        assets: z.array(publicationAssetSchema),
+      })
+      .strict(),
     mapping: githubMediaMapSchema,
   })
   .strict();
@@ -80,14 +83,6 @@ function releaseUrl(repository: string, tag: string, file: string) {
 
 function mediaHash(file: string) {
   return file.slice(0, -".webp".length);
-}
-
-function isPerAssetMediaTag(file: string, tag: string) {
-  return tag.startsWith(`media-${mediaHash(file)}-`);
-}
-
-function newMediaTag(sha256: string) {
-  return `media-${sha256}-${randomBytes(8).toString("hex")}`;
 }
 
 export function createGitHubPublication(
@@ -126,7 +121,7 @@ export function createGitHubPublication(
   }
 
   const nextAssets: z.infer<typeof githubMediaMapSchema>["assets"] = {};
-  const unpublished: MediaAsset[] = [];
+  const plannedAssets: MediaAsset[] = [];
 
   for (const file of [...active].sort((left, right) => left.localeCompare(right))) {
     const sha256 = mediaHash(file);
@@ -142,40 +137,27 @@ export function createGitHubPublication(
       }
     }
 
-    if (previous && isPerAssetMediaTag(file, previous.tag)) {
-      nextAssets[file] = previous;
-      continue;
-    }
-
     const source = local ?? (previous ? { file, sha256, size: previous.size } : undefined);
     if (!source) {
       throw new Error(`${file}: active media has no published mapping or local bytes`);
     }
 
-    unpublished.push(source);
+    plannedAssets.push(source);
+    nextAssets[file] = { tag: mediaReleaseTag, sha256, size: source.size };
   }
-
-  const media = unpublished.map((asset) => {
-    const tag = newMediaTag(asset.sha256);
-    nextAssets[asset.file] = { tag, sha256: asset.sha256, size: asset.size };
-
-    return {
-      tag,
-      assets: [
-        {
-          ...asset,
-          url: releaseUrl(repository, tag, asset.file),
-        },
-      ],
-    };
-  });
 
   return githubPublicationSchema.parse({
     version: 1,
     repository,
     revision: snapshot.revision,
     generatedAt: snapshot.generatedAt,
-    media,
+    media: {
+      tag: mediaReleaseTag,
+      assets: plannedAssets.map((asset) => ({
+        ...asset,
+        url: releaseUrl(repository, mediaReleaseTag, asset.file),
+      })),
+    },
     mapping: { version: 1, assets: nextAssets },
   });
 }

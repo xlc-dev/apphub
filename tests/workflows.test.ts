@@ -18,7 +18,14 @@ test("production publishes media before building", async () => {
   assert.ok(build > publish);
 });
 
-test("production prunes unreferenced media after deployment", async () => {
+test("media publication does not request repository administration access", async () => {
+  for (const file of ["pages.yml", "catalog-refresh.yml"]) {
+    const workflow = await readFile(`.github/workflows/${file}`, "utf8");
+    assert.doesNotMatch(workflow, /permission-administration/);
+  }
+});
+
+test("production deletes legacy media after deployment", async () => {
   const pages = await readFile(".github/workflows/pages.yml", "utf8");
   const refresh = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
 

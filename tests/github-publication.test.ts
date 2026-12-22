@@ -12,7 +12,7 @@ function asset(hash: string) {
   return { file: `${hash}.webp`, sha256: hash, size: 100 };
 }
 
-test("GitHub publication creates one immutable release per new media asset", () => {
+test("GitHub publication uses one permanent media release", () => {
   const first = `00${"a".repeat(62)}`;
   const second = `ff${"b".repeat(62)}`;
   const publication = createGitHubPublication(
@@ -22,39 +22,46 @@ test("GitHub publication creates one immutable release per new media asset", () 
     [`${first}.webp`, `${second}.webp`],
   );
 
-  assert.equal(publication.media.length, 2);
-
-  for (const [index, hash] of [first, second].entries()) {
-    const bucket = publication.media[index]!;
-    const file = `${hash}.webp`;
-
-    assert.match(bucket.tag, new RegExp(`^media-${hash}-[a-f0-9]{16}$`));
-    assert.deepEqual(bucket.assets, [
-      {
-        file,
-        sha256: hash,
-        size: 100,
-        url: `https://github.com/example/assets/releases/download/${bucket.tag}/${file}`,
-      },
-    ]);
-    assert.equal(publication.mapping.assets[file]?.tag, bucket.tag);
-  }
+  assert.equal(publication.media.tag, "media");
+  assert.deepEqual(publication.media.assets, [
+    {
+      ...asset(first),
+      url: `https://github.com/example/assets/releases/download/media/${first}.webp`,
+    },
+    {
+      ...asset(second),
+      url: `https://github.com/example/assets/releases/download/media/${second}.webp`,
+    },
+  ]);
+  assert.deepEqual(publication.mapping, {
+    version: 1,
+    assets: {
+      [`${first}.webp`]: { tag: "media", sha256: first, size: 100 },
+      [`${second}.webp`]: { tag: "media", sha256: second, size: 100 },
+    },
+  });
 });
 
-test("GitHub publication keeps existing per-asset media mappings", () => {
+test("GitHub publication keeps existing mappings on the permanent media release", () => {
   const hash = "a".repeat(64);
   const file = `${hash}.webp`;
-  const tag = `media-${hash}-${"1".repeat(16)}`;
   const publication = createGitHubPublication("example/assets", snapshot, [], [file], {
     version: 1,
-    assets: { [file]: { tag, sha256: hash, size: 100 } },
+    assets: { [file]: { tag: "media", sha256: hash, size: 100 } },
   });
 
-  assert.deepEqual(publication.media, []);
-  assert.deepEqual(publication.mapping.assets[file], { tag, sha256: hash, size: 100 });
+  assert.deepEqual(publication.media.assets, [
+    {
+      file,
+      sha256: hash,
+      size: 100,
+      url: `https://github.com/example/assets/releases/download/media/${file}`,
+    },
+  ]);
+  assert.deepEqual(publication.mapping.assets[file], { tag: "media", sha256: hash, size: 100 });
 });
 
-test("GitHub publication prunes unreferenced media and migrates legacy mappings", () => {
+test("GitHub publication migrates legacy mappings and drops inactive files", () => {
   const active = "a".repeat(64);
   const orphan = "b".repeat(64);
   const activeFile = `${active}.webp`;
@@ -67,11 +74,11 @@ test("GitHub publication prunes unreferenced media and migrates legacy mappings"
     },
   });
 
-  assert.equal(publication.media.length, 1);
-  assert.equal(publication.media[0]?.assets[0]?.file, activeFile);
-  assert.match(publication.media[0]!.tag, new RegExp(`^media-${active}-[a-f0-9]{16}$`));
+  assert.equal(publication.media.tag, "media");
+  assert.equal(publication.media.assets.length, 1);
+  assert.equal(publication.media.assets[0]?.file, activeFile);
   assert.deepEqual(Object.keys(publication.mapping.assets), [activeFile]);
-  assert.equal(publication.mapping.assets[activeFile]?.tag, publication.media[0]!.tag);
+  assert.equal(publication.mapping.assets[activeFile]?.tag, "media");
 });
 
 test("GitHub publication rejects media identity conflicts and missing active bytes", () => {
