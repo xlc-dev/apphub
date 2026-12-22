@@ -283,7 +283,7 @@ describe("catalog schema", () => {
     assert.equal(
       appSchema.parse({
         ...app,
-        projectLicense: "LicenseRef-proprietary=https://obsidian.md/eula",
+        projectLicense: "LicenseRef-proprietary=https://example.com/eula",
       }).projectLicense,
       "LicenseRef-proprietary",
     );
@@ -392,11 +392,11 @@ describe("catalog schema", () => {
         origin: { type: "third-party" },
         releaseSource: {
           type: "github",
-          repository: "bitwarden/clients",
+          repository: "example/app",
           tags: "desktop-v*",
         },
       }).releaseSource,
-      { type: "github", repository: "bitwarden/clients", tags: "desktop-v*" },
+      { type: "github", repository: "example/app", tags: "desktop-v*" },
     );
     assert.throws(() =>
       appSchema.parse({
@@ -591,14 +591,14 @@ describe("asset matching", () => {
   test("treats an untagged AppImage as x86_64", () => {
     assert.deepEqual(
       selectAssets(app, [
-        { name: "Obsidian-1.15.1-arm64.AppImage" },
-        { name: "Obsidian-1.15.1.AppImage" },
-        { name: "obsidian_1.15.1_amd64.deb" },
-        { name: "Obsidian-1.15.1.dmg" },
+        { name: "Example-1.15.1-arm64.AppImage" },
+        { name: "Example-1.15.1.AppImage" },
+        { name: "example_1.15.1_amd64.deb" },
+        { name: "Example-1.15.1.dmg" },
       ]),
       [
-        { architecture: "x86_64", asset: { name: "Obsidian-1.15.1.AppImage" } },
-        { architecture: "aarch64", asset: { name: "Obsidian-1.15.1-arm64.AppImage" } },
+        { architecture: "x86_64", asset: { name: "Example-1.15.1.AppImage" } },
+        { architecture: "aarch64", asset: { name: "Example-1.15.1-arm64.AppImage" } },
       ],
     );
   });

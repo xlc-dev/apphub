@@ -36,6 +36,13 @@ test("automation commits generated state but never application manifests", async
   }
 });
 
+test("AnyLinux import verification keeps dead application deletions", async () => {
+  const workflow = await readFile(".github/workflows/import-anylinux.yml", "utf8");
+
+  assert.match(workflow, /if ! test -e "\$path"; then\n\s+continue\n\s+fi/);
+  assert.match(workflow, /## Removed dead applications/);
+});
+
 test("the AnyLinux importer proposes manifests without generated state", async () => {
   const workflow = await readFile(".github/workflows/import-anylinux.yml", "utf8");
   const stagedPaths = [...workflow.matchAll(/^\s*git add (.+)$/gm)].map((match) => match[1]!);

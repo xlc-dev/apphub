@@ -118,20 +118,34 @@ differs, so sandbox rules, release sources, media, and optional fields follow up
 drifting. A manifest identical to its reviewed copy is skipped as up to date, and an application
 absent from reviewed metadata is reported and left untouched.
 
+Existing applications whose GitHub release repository is missing, archived, disabled, or has not
+been pushed to within 12 months, or whose latest stable release is older than 12 months, are removed
+from `apps/` and listed under removed dead applications in the rolling pull request. Transient API or
+network check failures leave existing listings untouched. Removal still enters the catalog only when
+that reviewed pull request is merged.
+
 The workflow keeps a single rolling sync branch and pull request, updating them in place on each
 run instead of opening another pull request while an earlier one is still open.
 
 The workflow opens a pull request containing only `apps/*.json`. It generates every changed
 application before opening the pull request. A generation failure removes a new manifest and restores
 the committed version of an updated one, so a dead screenshot, a missing release, or a missing
-architecture never reaches review. Generated state stays out of the commit.
+architecture never reaches review. Deleted manifests for dead applications remain deleted. Generated
+state stays out of the commit.
 
 Reviewed manifests are parsed with AppHub's manifest schema, including origin, release source,
 sandbox rules, and optional fields. A new listing takes the sync date as `addedAt`, because the
 reviewed copy records when the application entered AnyLinux Metadata rather than AppHub, and an
-existing listing keeps the date it was originally added. The importer checks that each icon and
-screenshot is live and rejects the AnyLinux placeholder banner; an application with unusable media
-is skipped instead of being edited.
+existing listing keeps the date it was originally added. Up-to-date listings are skipped before
+remote media and release checks.
+
+The importer checks that each icon and screenshot is live and rejects the AnyLinux placeholder
+banner; an application with unusable media is skipped instead of being edited. It also skips
+applications whose GitHub release repository is missing, archived, disabled, or has not been pushed
+to within 12 months, and applications whose latest stable release is older than 12 months. Duplicate
+AppStream IDs and duplicate release repositories are skipped, including collisions among candidates
+in the same run. The candidate sync uses the public GitHub token so repository and release metadata
+reads are not limited to anonymous API quotas.
 
 Each generation failure is captured in `/tmp/apphub-anylinux-failure.log`, printed in the job log,
 and uploaded with the import report. The report records every skipped application and its reason, so
@@ -144,10 +158,11 @@ pnpm run import-anylinux
 pnpm run import-anylinux --write --limit 5
 ```
 
-Without `--write` it only reports additions, updates, and why other applications are skipped. The
-report distinguishes applications that are already up to date, applications absent from reviewed
-metadata, applications without a reviewed sandbox policy, applications whose screenshots are dead or
-placeholders, and applications whose release repository has no stable release.
+Without `--write` it only reports additions, updates, removals, and why other applications are
+skipped. The report distinguishes applications that are already up to date, applications absent from
+reviewed metadata, applications without a reviewed sandbox policy, applications whose screenshots
+are dead or placeholders, applications whose release repository has no stable release, and existing
+dead applications that would be removed.
 
 The importer never invents metadata. Applications on Flathub but absent from AnyLinux Metadata are
 reported, not guessed, because AppHub requires a reviewed sandbox policy that neither source

@@ -76,9 +76,9 @@ type ForgeRelease = Parameters<typeof forgeSourceReleases>[2][number];
 
 const appImage = {
   id: "20000",
-  name: "oss-Bitwarden-2026.10.0-x86_64.AppImage",
+  name: "Example-2026.10.0-x86_64.AppImage",
   browser_download_url:
-    "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.0/oss-Bitwarden-2026.10.0-x86_64.AppImage",
+    "https://github.com/example/app/releases/download/desktop-v2026.10.0/Example-2026.10.0-x86_64.AppImage",
   size: 100,
 };
 
@@ -91,7 +91,7 @@ function forgeRelease(
     id: version,
     tag_name: version,
     published_at: publishedAt,
-    html_url: `https://github.com/bitwarden/clients/releases/tag/${version}`,
+    html_url: `https://github.com/example/app/releases/tag/${version}`,
     draft: false,
     prerelease: false,
     assets,
@@ -104,20 +104,20 @@ const channelReleases = [
   forgeRelease("desktop-v2026.10.0", "2026-11-10T00:00:00Z", [appImage]),
 ];
 
-const bitwarden = {
-  id: "com.bitwarden.desktop",
+const channelApp = {
+  id: "org.example.App",
   releaseSource: {
     type: "github",
-    repository: "bitwarden/clients",
+    repository: "example/app",
     tags: "desktop-v*",
   },
 } as App;
 
-const emptyLock = { appId: bitwarden.id, releases: [] } satisfies ReleaseLock;
+const emptyLock = { appId: channelApp.id, releases: [] } satisfies ReleaseLock;
 
 describe("release tag filters", () => {
   test("selects the newest release from the configured channel", () => {
-    const releases = forgeSourceReleases(bitwarden, emptyLock, channelReleases);
+    const releases = forgeSourceReleases(channelApp, emptyLock, channelReleases);
 
     assert.deepEqual(
       releases.map(({ version }) => version),
@@ -133,7 +133,7 @@ describe("release tag filters", () => {
     assert.throws(
       () =>
         forgeSourceReleases(
-          bitwarden,
+          channelApp,
           emptyLock,
           channelReleases.filter(({ tag_name }) => !tag_name.startsWith("desktop-")),
         ),
@@ -143,10 +143,10 @@ describe("release tag filters", () => {
 
   test("without a filter the newest channel is considered", () => {
     const untagged = {
-      ...bitwarden,
+      ...channelApp,
       releaseSource: {
         type: "github",
-        repository: "bitwarden/clients",
+        repository: "example/app",
       },
     } as App;
 
