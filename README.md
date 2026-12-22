@@ -15,7 +15,9 @@
 ---
 
 AppHub is a static storefront for AppImages. It brings releases, permissions, source details, and
-download information together without rehosting the apps.
+download information together without rehosting the apps. The site and unsigned JSON API are
+discovery interfaces; installation authority comes from the signed TUF catalog and revocation
+document.
 
 ## Features
 
@@ -29,20 +31,31 @@ download information together without rehosting the apps.
 Installing clients must follow the [signed client contract](docs/clients.md). The website and
 unsigned API remain available to any read-only catalog consumer.
 
+## Quick start
+
+The deployed site is at <https://xlc-dev.github.io/apphub/>. Local development requires Node.js
+22.23.4 or newer and pnpm.
+
+```sh
+pnpm install
+pnpm dev
+```
+
+See [Contributing](CONTRIBUTING.md) for validation, repository layout, and development rules.
+
 ## Documentation
 
 - [Contributing](CONTRIBUTING.md)
+- [Application policy](docs/app-policy.md)
 - [Catalog](docs/catalog.md)
-- [Artifact admission](docs/admission.md)
+- [Admission and provenance](docs/admission.md)
 - [API](docs/api.md)
-- [Client integration](docs/clients.md)
 - [Sandbox v1](docs/sandbox.md)
-- [Origin and provenance](docs/provenance.md)
-- [Refresh failures and freshness](docs/freshness.md)
+- [Client integration](docs/clients.md)
 - [Catalog signing](docs/signing.md)
 - [Security](docs/security.md)
-- [Security policy](SECURITY.md)
 - [Workflows](docs/workflows.md)
+- [Security policy](SECURITY.md)
 
 ## License
 
