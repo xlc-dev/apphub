@@ -10,8 +10,13 @@ replaced on every publication.
 
 ## Initial setup
 
-Run `create-tuf-root` on a trusted offline machine and give it an absolute directory outside the
-repository. The command refuses to place private keys inside the checkout. It creates:
+On a trusted offline machine, run:
+
+```sh
+pnpm run create-tuf-root -- /absolute/offline/private-directory
+```
+
+The command refuses to place private keys inside the checkout. It creates:
 
 - `trust/root.json`, containing the self-signed public root;
 - `trust/revocations.json`, containing the initial empty revocation state;
@@ -25,16 +30,13 @@ fails verification for every build and client. Replace the root well before that
 rotation.
 
 Keep the revocation key in the `catalog-revocation` environment so only that workflow receives it.
-For this single-maintainer repository, do not configure an approval count the maintainer cannot
-satisfy. Protect `main` by requiring human source changes to arrive through pull requests, and allow
-only the publication GitHub App to bypass that rule for its generated-state commits. Configure every
+The environment must stay usable by its maintainers; a repository maintained by one person should
+not require an approval count that the maintainer cannot satisfy. Protect `main` by requiring human
+source changes to arrive through pull requests, and allow only the publication GitHub App to bypass
+that rule for its generated-state commits. Configure every
 signing secret before enabling production publication. Production always generates and validates
 signed metadata; there is no unsigned deployment mode. Missing keys, missing trust metadata, or
 invalid signatures fail the workflow.
-
-Enable immutable releases in the repository settings before publishing media. AppHub uploads
-complete content-addressed draft releases and only then publishes them, allowing GitHub to lock
-their tags and assets permanently.
 
 ## Publication
 
@@ -52,14 +54,27 @@ entry binds that decision to the publisher identity, complete sandbox policy, an
 
 ## Revocation
 
-`trust/revocations.json` holds the list and is the only copy clients may trust. There is no second
-working copy: the update command reads the current signed document, verifies its signature against
-the root, and appends to it before signing a new version.
+`trust/revocations.json` holds the list and is the source of truth. There is no second working copy:
+the update command reads the current signed document, verifies its signature against the root, and
+appends to it before signing a new version.
 
-The `update-revocations` command only appends a SHA-256 and public reason. It refuses a duplicate
-hash, requires the hash and reason together, increments the document version, and signs with the
-revocations key. It can renew an expired document, which is how a missed month recovers. It cannot
-approve, replace, or reinstate an artifact, and there is no un-revoke path.
+The `update-revocations` command only appends a SHA-256 and public reason:
+
+```sh
+pnpm run update-revocations
+```
+
+It requires `APPHUB_TUF_REVOCATIONS_KEY` and reads `APPHUB_REVOKE_SHA256` and `APPHUB_REVOKE_REASON`
+together when adding a hash. With both omitted it only renews the expiry and bumps the version,
+which is how a missed monthly renewal recovers. It refuses a duplicate hash, increments the document
+version, and signs with the revocations key. It cannot approve, replace, or reinstate an artifact,
+and there is no un-revoke path.
+
+The signed file is committed to `trust/revocations.json`, so the raw GitHub copy at
+`https://raw.githubusercontent.com/xlc-dev/apphub/main/trust/revocations.json` updates as soon as the
+workflow commits. The site serves the same signed file at `/api/v1/tuf/revocations.json` after the
+next deployment. Either copy is valid when its signature, version, expiry, and content pass the
+client checks.
 
 A revocation applies to the app, not only to the hash. When any artifact of the latest release is
 revoked, the app's status becomes `revoked` and every artifact of that release becomes
