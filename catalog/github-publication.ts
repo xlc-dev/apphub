@@ -1,4 +1,4 @@
-import { createHash } from "node:crypto";
+import { createHash, randomBytes } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 
 import { z } from "zod";
@@ -7,8 +7,14 @@ import { catalogSnapshotSchema } from "#catalog/snapshot";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
 const mediaFileSchema = z.string().regex(/^[a-f0-9]{64}\.webp$/);
-const mediaTagSchema = z.string().regex(/^media-(?:[0-9]{4,}|[a-f0-9]{64})$/);
-export const maximumAssetsPerMediaRelease = 900;
+export const mediaTagSchema = z
+  .string()
+  .regex(/^media-(?:[0-9]{4,}|[a-f0-9]{64}(?:-[a-f0-9]{16})?)$/);
+
+const appMediaReferencesSchema = z.object({
+  icon: z.object({ file: mediaFileSchema }),
+  screenshots: z.array(z.object({ file: mediaFileSchema })).min(1),
+});
 
 const mappedAssetSchema = z
   .object({
@@ -54,7 +60,7 @@ export const githubPublicationSchema = z
       z
         .object({
           tag: mediaTagSchema,
-          assets: z.array(publicationAssetSchema).min(1).max(maximumAssetsPerMediaRelease),
+          assets: z.array(publicationAssetSchema).length(1),
         })
         .strict(),
     ),
@@ -72,67 +78,97 @@ function releaseUrl(repository: string, tag: string, file: string) {
   return `https://github.com/${repository}/releases/download/${tag}/${file}`;
 }
 
-function nextMediaRelease(mapping: z.infer<typeof githubMediaMapSchema>) {
-  const tags = new Set(Object.values(mapping.assets).map(({ tag }) => tag));
-  let next = 1 + [...tags].filter((tag) => /^media-[a-f0-9]{64}$/.test(tag)).length;
+function mediaHash(file: string) {
+  return file.slice(0, -".webp".length);
+}
 
-  for (const tag of tags) {
-    const sequence = /^media-([0-9]{4,})$/.exec(tag)?.[1];
-    if (sequence) {
-      next = Math.max(next, Number(sequence) + 1);
-    }
-  }
+function isPerAssetMediaTag(file: string, tag: string) {
+  return tag.startsWith(`media-${mediaHash(file)}-`);
+}
 
-  return next;
+function newMediaTag(sha256: string) {
+  return `media-${sha256}-${randomBytes(8).toString("hex")}`;
 }
 
 export function createGitHubPublication(
   repository: string,
   snapshot: z.infer<typeof catalogSnapshotSchema>,
   assets: MediaAsset[],
+  activeFiles: Iterable<string>,
   previousMap: unknown = { version: 1, assets: {} },
 ) {
   const mapping = githubMediaMapSchema.parse(previousMap);
-  const nextAssets = { ...mapping.assets };
-  const unpublished: MediaAsset[] = [];
-  const seen = new Set<string>();
-  let releaseNumber = nextMediaRelease(mapping);
+  const localAssets = new Map<string, MediaAsset>();
 
-  for (const asset of [...assets].sort((left, right) => left.file.localeCompare(right.file))) {
+  for (const asset of assets) {
     mediaFileSchema.parse(asset.file);
     hashSchema.parse(asset.sha256);
     if (asset.file !== `${asset.sha256}.webp`) {
       throw new Error(`${asset.file}: filename does not match its SHA-256`);
     }
-    if (seen.has(asset.file)) {
+    if (localAssets.has(asset.file)) {
       throw new Error(`${asset.file}: duplicate media asset`);
     }
-    seen.add(asset.file);
-    const previous = nextAssets[asset.file];
-    if (previous) {
-      if (previous.sha256 !== asset.sha256 || previous.size !== asset.size) {
-        throw new Error(`${asset.file}: published media mapping conflicts with local bytes`);
-      }
-    } else {
-      unpublished.push(asset);
+    localAssets.set(asset.file, asset);
+  }
+
+  const active = new Set(activeFiles);
+  for (const file of active) {
+    mediaFileSchema.parse(file);
+    if (!localAssets.has(file) && !mapping.assets[file]) {
+      throw new Error(`${file}: active media has no published mapping or local bytes`);
+    }
+  }
+  for (const file of localAssets.keys()) {
+    if (!active.has(file)) {
+      throw new Error(`${file}: local media is not referenced by any generated app`);
     }
   }
 
-  const media = [];
-  for (let offset = 0; offset < unpublished.length; offset += maximumAssetsPerMediaRelease) {
-    const batch = unpublished.slice(offset, offset + maximumAssetsPerMediaRelease);
-    const tag = `media-${String(releaseNumber++).padStart(4, "0")}`;
-    media.push({
-      tag,
-      assets: batch.map((asset) => ({
-        ...asset,
-        url: releaseUrl(repository, tag, asset.file),
-      })),
-    });
-    for (const asset of batch) {
-      nextAssets[asset.file] = { tag, sha256: asset.sha256, size: asset.size };
+  const nextAssets: z.infer<typeof githubMediaMapSchema>["assets"] = {};
+  const unpublished: MediaAsset[] = [];
+
+  for (const file of [...active].sort((left, right) => left.localeCompare(right))) {
+    const sha256 = mediaHash(file);
+    const previous = mapping.assets[file];
+    const local = localAssets.get(file);
+
+    if (previous) {
+      if (previous.sha256 !== sha256) {
+        throw new Error(`${file}: published media mapping does not match its filename`);
+      }
+      if (local && (local.sha256 !== previous.sha256 || local.size !== previous.size)) {
+        throw new Error(`${file}: published media mapping conflicts with local bytes`);
+      }
     }
+
+    if (previous && isPerAssetMediaTag(file, previous.tag)) {
+      nextAssets[file] = previous;
+      continue;
+    }
+
+    const source = local ?? (previous ? { file, sha256, size: previous.size } : undefined);
+    if (!source) {
+      throw new Error(`${file}: active media has no published mapping or local bytes`);
+    }
+
+    unpublished.push(source);
   }
+
+  const media = unpublished.map((asset) => {
+    const tag = newMediaTag(asset.sha256);
+    nextAssets[asset.file] = { tag, sha256: asset.sha256, size: asset.size };
+
+    return {
+      tag,
+      assets: [
+        {
+          ...asset,
+          url: releaseUrl(repository, tag, asset.file),
+        },
+      ],
+    };
+  });
 
   return githubPublicationSchema.parse({
     version: 1,
@@ -153,6 +189,28 @@ async function optionalJson(path: URL, fallback: unknown) {
     }
     throw error;
   }
+}
+
+async function readActiveMediaFiles(directory: URL) {
+  const appsDirectory = new URL("apps/", directory);
+  const active = new Set<string>();
+
+  for (const entry of await readdir(appsDirectory, { withFileTypes: true })) {
+    if (!entry.isDirectory()) {
+      continue;
+    }
+
+    const media = appMediaReferencesSchema.parse(
+      JSON.parse(await readFile(new URL(`${entry.name}/media.json`, appsDirectory), "utf8")),
+    );
+
+    active.add(media.icon.file);
+    for (const screenshot of media.screenshots) {
+      active.add(screenshot.file);
+    }
+  }
+
+  return active;
 }
 
 export async function readGitHubPublication(
@@ -187,6 +245,7 @@ export async function readGitHubPublication(
     version: 1,
     assets: {},
   });
+  const activeFiles = await readActiveMediaFiles(directory);
 
-  return createGitHubPublication(repository, snapshot, assets, mapping);
+  return createGitHubPublication(repository, snapshot, assets, activeFiles, mapping);
 }

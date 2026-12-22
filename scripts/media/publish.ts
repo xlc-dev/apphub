@@ -3,7 +3,11 @@ import { readFile } from "node:fs/promises";
 
 import { z } from "zod";
 
-import { githubPublicationSchema } from "#catalog/github-publication";
+import {
+  githubMediaMapSchema,
+  githubPublicationSchema,
+  mediaTagSchema,
+} from "#catalog/github-publication";
 import { writeJsonAtomic } from "#scripts/files";
 
 const releaseSchema = z.object({
@@ -11,6 +15,12 @@ const releaseSchema = z.object({
   upload_url: z.string(),
   draft: z.boolean(),
 });
+const listedReleaseSchema = z.object({
+  id: z.number().int().positive(),
+  tag_name: z.string(),
+  created_at: z.iso.datetime(),
+});
+const minimumMediaReleaseAge = 24 * 60 * 60 * 1000;
 const releaseAssetSchema = z.object({
   name: z.string(),
   size: z.number().int().nonnegative(),
@@ -18,7 +28,7 @@ const releaseAssetSchema = z.object({
 });
 const immutableReleasesSchema = z.object({ enabled: z.literal(true) });
 
-interface GitHubClientOptions {
+export interface GitHubClientOptions {
   apiUrl: string;
   repository: string;
   token: string;
@@ -133,6 +143,82 @@ export function missingMediaAssets<T extends { file: string; size: number; sha25
   });
 }
 
+async function readExistingMediaMap(path: URL) {
+  try {
+    return githubMediaMapSchema.parse(JSON.parse(await readFile(path, "utf8")));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return { version: 1 as const, assets: {} };
+    }
+    throw error;
+  }
+}
+
+async function downloadPreviousMediaAsset(
+  file: string,
+  sha256: string,
+  size: number,
+  previousMap: z.infer<typeof githubMediaMapSchema>,
+  repository: string,
+) {
+  const previous = previousMap.assets[file];
+
+  if (!previous || previous.sha256 !== sha256 || previous.size !== size) {
+    throw new Error(`${file}: missing local media bytes and previous release mapping`);
+  }
+
+  const response = await fetch(
+    `https://github.com/${repository}/releases/download/${previous.tag}/${file}`,
+    { signal: AbortSignal.timeout(60_000) },
+  );
+
+  if (!response.ok) {
+    throw new Error(`${file}: previous media download failed with HTTP ${response.status}`);
+  }
+
+  const data = Buffer.from(await response.arrayBuffer());
+
+  if (data.byteLength !== size || createHash("sha256").update(data).digest("hex") !== sha256) {
+    throw new Error(`${file}: previous media does not match its mapping`);
+  }
+
+  return data;
+}
+
+async function readMediaAsset(
+  asset: { file: string; sha256: string; size: number },
+  mediaDirectory: URL,
+  previousMap: z.infer<typeof githubMediaMapSchema>,
+  repository: string,
+) {
+  let data: Buffer;
+
+  try {
+    data = await readFile(new URL(asset.file, mediaDirectory));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+      throw error;
+    }
+
+    return downloadPreviousMediaAsset(
+      asset.file,
+      asset.sha256,
+      asset.size,
+      previousMap,
+      repository,
+    );
+  }
+
+  if (
+    data.byteLength !== asset.size ||
+    createHash("sha256").update(data).digest("hex") !== asset.sha256
+  ) {
+    throw new Error(`${asset.file}: local media changed after planning`);
+  }
+
+  return data;
+}
+
 export async function publishGitHubMedia(
   publicationValue: unknown,
   mediaDirectory: URL,
@@ -154,6 +240,7 @@ export async function publishGitHubMedia(
     throw new Error("GitHub immutable releases must be enabled before publication");
   }
   immutableReleasesSchema.parse(immutable);
+  const previousMap = await readExistingMediaMap(mapPath);
 
   let uploaded = 0;
 
@@ -169,19 +256,12 @@ export async function publishGitHubMedia(
     const uploadUrl = target.upload_url.replace("{?name,label}", "");
 
     for (const asset of missing) {
-      const data = await readFile(new URL(asset.file, mediaDirectory));
-
-      if (
-        data.byteLength !== asset.size ||
-        createHash("sha256").update(data).digest("hex") !== asset.sha256
-      ) {
-        throw new Error(`${asset.file}: local media changed after planning`);
-      }
+      const data = await readMediaAsset(asset, mediaDirectory, previousMap, options.repository);
 
       const response = await fetch(`${uploadUrl}?name=${encodeURIComponent(asset.file)}`, {
         method: "POST",
         headers: headers(options.token, "image/webp"),
-        body: data,
+        body: new Uint8Array(data),
       });
 
       if (!response.ok) {
@@ -209,6 +289,48 @@ export async function publishGitHubMedia(
   await writeJsonAtomic(mapPath, publication.mapping);
 
   return uploaded;
+}
+
+export async function pruneGitHubMedia(mappingValue: unknown, options: GitHubClientOptions) {
+  const mapping = githubMediaMapSchema.parse(mappingValue);
+  const activeTags = new Set(Object.values(mapping.assets).map(({ tag }) => tag));
+  const releases: Array<z.infer<typeof listedReleaseSchema>> = [];
+
+  for (let page = 1; ; page++) {
+    const batch = z
+      .array(listedReleaseSchema)
+      .parse(
+        await github(options, `/repos/${options.repository}/releases?per_page=100&page=${page}`),
+      );
+    releases.push(...batch);
+
+    if (batch.length < 100) {
+      break;
+    }
+  }
+
+  let deleted = 0;
+  const cutoff = Date.now() - minimumMediaReleaseAge;
+
+  for (const release of releases) {
+    if (
+      !mediaTagSchema.safeParse(release.tag_name).success ||
+      activeTags.has(release.tag_name) ||
+      Date.parse(release.created_at) > cutoff
+    ) {
+      continue;
+    }
+
+    await github(
+      options,
+      `/repos/${options.repository}/releases/${release.id}`,
+      { method: "DELETE" },
+      true,
+    );
+    deleted++;
+  }
+
+  return deleted;
 }
 
 async function main() {
