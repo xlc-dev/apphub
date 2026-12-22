@@ -59,15 +59,15 @@ HTTPS.
 
 CI writes generated app data and media under `.generated/`. Production commits the compact
 last-known-good JSON state so builds do not need application sources. Generated media is ignored by
-Git and published separately as immutable GitHub Release assets. Contributor pull requests must not
-change generated state. Preview builds serve media that is not published yet from the build output
-under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths as production.
+Git and published separately to one permanent `media` GitHub Release. Contributor pull requests must
+not change generated state. Preview builds serve media that is not published yet from the build
+output under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths as production.
 
 ## Stored data
 
 - `apps/*.json` contains reviewed source settings.
 - `.generated/` contains the last-known-good catalog, media references, history, and statistics.
-- `.generated/media/` is temporary refresh output awaiting publication to GitHub Releases.
+- `.generated/media/` is temporary refresh output awaiting publication to the `media` GitHub Release.
 - `dist/`, `.astro/`, and installed dependencies are disposable.
 
 `.generated/snapshot.json` identifies the complete catalog snapshot. Its revision changes only when
@@ -91,10 +91,11 @@ Descriptions preserve AppStream paragraphs, ordered and unordered lists, emphasi
 structured data. Unsupported description markup fails the build.
 
 Images are downloaded, checked, converted to WebP, and staged under `.generated/media/` by their
-SHA-256. Production uses immutable GitHub Release URLs instead of loading images from upstream or
-putting generated media in Git or the Pages artifact. Local builds use the same Release URLs and
-therefore require network access and the committed `.generated/media-map.json`. AppHub keeps icons
-at no more than 256 by 256 pixels and up to five screenshots fitted within 1280 by 800 pixels.
+SHA-256. Production uses content-addressed URLs under the permanent `media` GitHub Release instead of
+loading images from upstream or putting generated media in Git or the Pages artifact. Local builds
+use the same Release URLs and therefore require network access and the committed
+`.generated/media-map.json`. AppHub keeps icons at no more than 256 by 256 pixels and up to five
+screenshots fitted within 1280 by 800 pixels.
 
 Catalog content keeps the rights of its sources and is not covered by AppHub's source-code license,
 including when delivered through the API. Mirroring media for an application listing grants no

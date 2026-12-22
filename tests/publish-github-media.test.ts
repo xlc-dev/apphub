@@ -81,9 +81,6 @@ test("a partial upload never publishes the media mapping", async () => {
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/immutable-releases")) {
-      return Promise.resolve(Response.json({ enabled: true }));
-    }
     if (url.includes("/releases/tags/")) {
       return Promise.resolve(new Response(null, { status: 404 }));
     }
@@ -92,7 +89,6 @@ test("a partial upload never publishes the media mapping", async () => {
         Response.json({
           id: 1,
           upload_url: "https://uploads.example/assets{?name,label}",
-          draft: true,
         }),
       );
     }
@@ -121,7 +117,7 @@ test("a partial upload never publishes the media mapping", async () => {
   await assert.rejects(readFile(mapPath), /ENOENT/);
 });
 
-test("media mapping is written only after the complete draft is published", async () => {
+test("media mapping is written only after all uploads complete", async () => {
   const directory = await mkdtemp(join(tmpdir(), "apphub-media-publication-"));
   temporaryDirectories.push(directory);
   const data = Buffer.from("media");
@@ -136,13 +132,9 @@ test("media mapping is written only after the complete draft is published", asyn
   const mapPath = pathToFileURL(`${directory}/media-map.json`);
   await writeFile(join(directory, file), data);
   let uploaded = false;
-  let published = false;
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/immutable-releases")) {
-      return Promise.resolve(Response.json({ enabled: true }));
-    }
     if (url.includes("/releases/tags/")) {
       return Promise.resolve(new Response(null, { status: 404 }));
     }
@@ -151,7 +143,6 @@ test("media mapping is written only after the complete draft is published", asyn
         Response.json({
           id: 1,
           upload_url: "https://uploads.example/assets{?name,label}",
-          draft: true,
         }),
       );
     }
@@ -166,10 +157,6 @@ test("media mapping is written only after the complete draft is published", asyn
       uploaded = true;
       return Promise.resolve(new Response(null, { status: 201 }));
     }
-    if (url.endsWith("/releases/1") && init?.method === "PATCH") {
-      published = true;
-      return Promise.resolve(Response.json({}));
-    }
     throw new Error(`Unexpected request: ${init?.method ?? "GET"} ${url}`);
   };
 
@@ -182,11 +169,10 @@ test("media mapping is written only after the complete draft is published", asyn
     ),
     1,
   );
-  assert.equal(published, true);
   assert.deepEqual(JSON.parse(await readFile(mapPath, "utf8")), publication.mapping);
 });
 
-test("legacy media is downloaded and republished before its old release is pruned", async () => {
+test("legacy media is downloaded and published to the permanent media release", async () => {
   const directory = await mkdtemp(join(tmpdir(), "apphub-media-publication-"));
   temporaryDirectories.push(directory);
   const data = Buffer.from("media");
@@ -208,14 +194,10 @@ test("legacy media is downloaded and republished before its old release is prune
   const mapPath = pathToFileURL(`${directory}/media-map.json`);
   await writeFile(mapPath, `${JSON.stringify(oldMapping)}\n`);
   let uploaded = false;
-  let published = false;
   let downloaded = false;
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/immutable-releases")) {
-      return Promise.resolve(Response.json({ enabled: true }));
-    }
     if (url === `https://github.com/example/apphub/releases/download/media-0002/${file}`) {
       downloaded = true;
       return Promise.resolve(new Response(data));
@@ -228,7 +210,6 @@ test("legacy media is downloaded and republished before its old release is prune
         Response.json({
           id: 1,
           upload_url: "https://uploads.example/assets{?name,label}",
-          draft: true,
         }),
       );
     }
@@ -242,10 +223,6 @@ test("legacy media is downloaded and republished before its old release is prune
     if (url.startsWith("https://uploads.example/")) {
       uploaded = true;
       return Promise.resolve(new Response(null, { status: 201 }));
-    }
-    if (url.endsWith("/releases/1") && init?.method === "PATCH") {
-      published = true;
-      return Promise.resolve(Response.json({}));
     }
     throw new Error(`Unexpected request: ${init?.method ?? "GET"} ${url}`);
   };
@@ -261,48 +238,40 @@ test("legacy media is downloaded and republished before its old release is prune
   );
   assert.equal(downloaded, true);
   assert.equal(uploaded, true);
-  assert.equal(published, true);
-  assert.equal(
-    JSON.parse(await readFile(mapPath, "utf8")).assets[file].tag,
-    publication.mapping.assets[file]?.tag,
-  );
+  assert.equal(JSON.parse(await readFile(mapPath, "utf8")).assets[file].tag, "media");
 });
 
-test("media pruning deletes only unreferenced media releases", async () => {
+test("legacy media cleanup deletes only legacy media tags", async () => {
   const sha256 = "a".repeat(64);
-  const file = `${sha256}.webp`;
-  const activeTag = `media-${sha256}-${"1".repeat(16)}`;
-  const oldCreatedAt = "2020-01-01T00:00:00.000Z";
-  const deleted: number[] = [];
+  const perAssetTag = `media-${sha256}-${"1".repeat(16)}`;
+  const deleted: string[] = [];
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
-    if (url.endsWith("/releases?per_page=100&page=1")) {
+    if (url.endsWith("/tags?per_page=100&page=1")) {
       return Promise.resolve(
         Response.json([
-          { id: 1, tag_name: activeTag, created_at: oldCreatedAt },
-          { id: 2, tag_name: "media-0002", created_at: oldCreatedAt },
-          { id: 3, tag_name: "v1.0.0", created_at: oldCreatedAt },
-          { id: 4, tag_name: "media-0003", created_at: new Date().toISOString() },
+          { name: "media" },
+          { name: "media-0002" },
+          { name: "v1.0.0" },
+          { name: perAssetTag },
         ]),
       );
     }
-    if (url.endsWith("/releases/2") && init?.method === "DELETE") {
-      deleted.push(2);
+    if (url.includes("/git/refs/tags/") && init?.method === "DELETE") {
+      deleted.push(decodeURIComponent(url.split("/git/refs/tags/")[1]!));
       return Promise.resolve(new Response(null, { status: 204 }));
     }
     throw new Error(`Unexpected request: ${init?.method ?? "GET"} ${url}`);
   };
 
   assert.equal(
-    await pruneGitHubMedia(
-      {
-        version: 1,
-        assets: { [file]: { tag: activeTag, sha256, size: 10 } },
-      },
-      { apiUrl: "https://api.example", repository: "example/apphub", token: "test" },
-    ),
-    1,
+    await pruneGitHubMedia({
+      apiUrl: "https://api.example",
+      repository: "example/apphub",
+      token: "test",
+    }),
+    2,
   );
-  assert.deepEqual(deleted, [2]);
+  assert.deepEqual(deleted, ["media-0002", perAssetTag]);
 });

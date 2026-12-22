@@ -57,7 +57,7 @@ function unpublishedMedia(file: string) {
 function mediaAsset(file: string) {
   const asset = mapping.assets[file];
   if (asset?.sha256 !== sha256Of(file)) {
-    throw new Error(`${file}: immutable GitHub media mapping is missing`);
+    throw new Error(`${file}: GitHub media mapping is missing`);
   }
 
   return asset;
@@ -73,7 +73,7 @@ export function mediaUrl(file: string) {
     return sitePath(`/media/${file}`);
   }
 
-  throw new Error(`${file}: immutable GitHub media mapping is missing`);
+  throw new Error(`${file}: GitHub media mapping is missing`);
 }
 
 export function unpublishedMediaFiles() {
