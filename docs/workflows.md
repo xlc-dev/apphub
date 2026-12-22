@@ -67,19 +67,29 @@ Actions variable can select a different maintainer without changing the workflow
 The refresh workflow creates at most one generated-state commit. Generated media is ignored and is
 never added to that commit. Pages uploads production directly as a GitHub Pages artifact.
 
-Generated media is published under one permanent `media` GitHub Release. Media files use
-content-addressed `<sha256>.webp` names and are appended to that release. Repository release
-immutability must be disabled so later publications can append to the release. Before writing the
-committed `media-map.json`, the publisher uploads every active file missing from the release using
-its local bytes and verifies GitHub's reported size and SHA-256 digest. It rechecks local bytes,
-rejects mapping collisions, and never replaces a published asset. Active files already present in the
-release are reused without local bytes; any other missing file fails publication.
+Generated media is published to bounded permanent GitHub Releases. The `media` release is the first
+shard; `media-2`, `media-3`, and so on are created only when existing shards reach GitHub's
+1,000-asset release limit. Media files use content-addressed `<sha256>.webp` names and are appended
+to their assigned shard. Repository release immutability must be disabled so later publications can
+append to releases. Before writing the committed `media-map.json`, the publisher uploads every
+active file missing from its assigned shard using local bytes and verifies GitHub's reported size
+and SHA-256 digest. It rechecks local bytes, rejects mapping collisions, and never replaces a
+published asset. Existing mappings keep their shard tag. An unmapped file reuses an identical asset
+already present in a shard, otherwise it fills available shard capacity or the next shard is
+created. Active files already present in a shard are reused without local bytes; any other missing
+file fails publication.
+
+After a successful production deployment, cleanup removes media release assets that are not mapped
+to their shard and were created more than 24 hours earlier. The delay keeps in-flight uploads,
+failed-deployment recovery, and cached previous pages working. Cleanup leaves shard releases in
+place for reuse and never deletes mapped assets.
 
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
 resolves media from the committed map and GitHub Release URLs.
 
-The publication GitHub App needs repository `Contents: write` access to upload media.
+The publication GitHub App needs repository `Contents: write` access to upload media and delete
+unreferenced release assets during cleanup.
 
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.

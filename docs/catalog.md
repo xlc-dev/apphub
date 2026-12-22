@@ -59,15 +59,19 @@ HTTPS.
 
 CI writes generated app data and media under `.generated/`. Production commits the compact
 last-known-good JSON state so builds do not need application sources. Generated media is ignored by
-Git and published separately to one permanent `media` GitHub Release. Contributor pull requests must
-not change generated state. Preview builds serve media that is not published yet from the build
-output under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths as production.
+Git and published separately to bounded media GitHub Releases: `media` is the first shard, and
+`media-2`, `media-3`, and so on are added as needed to stay below GitHub's 1,000-asset release
+limit. After a successful production deployment, release assets that are no longer referenced by the
+committed media map and are older than 24 hours are removed. Contributor pull requests must not
+change generated state. Preview builds serve media that is not published yet from the build output
+under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths as production.
 
 ## Stored data
 
 - `apps/*.json` contains reviewed source settings.
 - `.generated/` contains the last-known-good catalog, media references, history, and statistics.
-- `.generated/media/` is temporary refresh output awaiting publication to the `media` GitHub Release.
+- `.generated/media/` is temporary refresh output awaiting publication to the media GitHub Release
+  shards.
 - `dist/`, `.astro/`, and installed dependencies are disposable.
 
 `.generated/snapshot.json` identifies the complete catalog snapshot. Its revision changes only when
@@ -91,7 +95,7 @@ Descriptions preserve AppStream paragraphs, ordered and unordered lists, emphasi
 structured data. Unsupported description markup fails the build.
 
 Images are downloaded, checked, converted to WebP, and staged under `.generated/media/` by their
-SHA-256. Production uses content-addressed URLs under the permanent `media` GitHub Release instead of
+SHA-256. Production uses content-addressed URLs under permanent media GitHub Releases instead of
 loading images from upstream or putting generated media in Git or the Pages artifact. Local builds
 use the same Release URLs and therefore require network access and the committed
 `.generated/media-map.json`. AppHub keeps icons at no more than 256 by 256 pixels and up to five
