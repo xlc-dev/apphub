@@ -5,7 +5,11 @@
   },
   "addedAt": "2026-12-15",
   "origin": {
-    "type": "third-party"
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/gnacho/scribe/releases"
+    }
   },
   "releaseSource": {
     "type": "github",
