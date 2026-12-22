@@ -1,0 +1,69 @@
+{
+  "appId": "org.freedesktop.gitlab.xeyes",
+  "releases": [
+    {
+      "version": "1.3.1-1@2026-11-01_1793557661",
+      "publishedAt": "2026-11-01T18:27:43Z",
+      "page": "https://github.com/pkgforge-dev/xeyes-AppImage/releases/tag/1.3.1-1%402026-11-01_1793557661",
+      "releaseId": "430772360",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Xeyes-1.3.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xeyes-AppImage/releases/download/1.3.1-1%402026-11-01_1793557661/Xeyes-1.3.1-1-anylinux-x86_64.AppImage",
+          "assetId": "699151645",
+          "size": 5003276,
+          "sha256": "c420c3a39162d2dfb2cc30516d8c2c5b84f999f65345b7ef7cf1a260f93153cb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 3496260
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xeyes-AppImage/releases/tag/1.3.1-1%402026-11-01_1793557661"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Xeyes-1.3.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xeyes-AppImage/releases/download/1.3.1-1%402026-11-01_1793557661/Xeyes-1.3.1-1-anylinux-aarch64.AppImage",
+          "assetId": "699151647",
+          "size": 4565921,
+          "sha256": "112396560c73180a7331716334fd1f93bb3087db7397220f99594a093c76964f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 3187873
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xeyes-AppImage/releases/tag/1.3.1-1%402026-11-01_1793557661"
+          }
+        }
+      ]
+    }
+  ]
+}

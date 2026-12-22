@@ -1,0 +1,69 @@
+{
+  "appId": "br.gov.receitafederal.itr2026",
+  "releases": [
+    {
+      "version": "1.1@2026-09-09_1788927122",
+      "publishedAt": "2026-09-09T04:12:03Z",
+      "page": "https://github.com/pkgforge-dev/ITR2026-AppImage/releases/tag/1.1%402026-09-09_1788927122",
+      "releaseId": "385220169",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ITR_2026-1.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ITR2026-AppImage/releases/download/1.1%402026-09-09_1788927122/ITR_2026-1.1-anylinux-x86_64.AppImage",
+          "assetId": "551951777",
+          "size": 97675226,
+          "sha256": "19deb1e561af2e7a0dce972d31532523694abba5590460a56785b76afb7b0ce8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1454864,
+              "bytesUsed": 96220362
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ITR2026-AppImage/releases/tag/1.1%402026-09-09_1788927122"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ITR_2026-1.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ITR2026-AppImage/releases/download/1.1%402026-09-09_1788927122/ITR_2026-1.1-anylinux-aarch64.AppImage",
+          "assetId": "551951773",
+          "size": 97863452,
+          "sha256": "9018f3c7370d3ae3f233f374825488b6f69f70e14d49e198e6f52ffb683bc15e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1333032,
+              "bytesUsed": 96530420
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ITR2026-AppImage/releases/tag/1.1%402026-09-09_1788927122"
+          }
+        }
+      ]
+    }
+  ]
+}

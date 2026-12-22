@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.prolog.shadow_of_the_wyrm",
+  "releases": [
+    {
+      "version": "6e079f4a6@2026-12-22_1797965817",
+      "publishedAt": "2026-12-22T18:56:59Z",
+      "page": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817",
+      "releaseId": "493366911",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Shadow_Of_The_Wyrm-6e079f4a6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402026-12-22_1797965817/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-x86_64.AppImage",
+          "assetId": "923365806",
+          "size": 153577806,
+          "sha256": "20436560512781825491001be47fdc12f9e28cb736deab5e44ad94354589744c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 18925,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Shadow_Of_The_Wyrm-6e079f4a6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402026-12-22_1797965817/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-aarch64.AppImage",
+          "assetId": "923365808",
+          "size": 152868596,
+          "sha256": "df3e5f466e99002cd72545c403888b2aa84e6af25a47c70b5236a34ab06ea7c0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 18927,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817"
+          }
+        }
+      ]
+    }
+  ]
+}

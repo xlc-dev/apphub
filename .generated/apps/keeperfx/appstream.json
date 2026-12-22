@@ -1,0 +1,73 @@
+{
+  "id": "net.keeperfx.keeperfx",
+  "name": "KeeperFX",
+  "summary": "Open-source fan expansion and modern engine rewrite of Dungeon Keeper",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KeeperFX (Dungeon Keeper Fan eXpansion) is a full open-source engine rewrite and expansion of the classic dungeon management strategy game Dungeon Keeper. It fixes legacy bugs, improves AI, and enables high resolutions and modern frame rates."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Requires game assets from an original copy of Dungeon Keeper (CD or digital GOG/EA edition)."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Complete open-source rewrite of the Dungeon Keeper game engine"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "High-resolution widescreen rendering, unlocked FPS, and improved pathfinding"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports custom campaigns, maps, Lua scripting, and multiplayer enhancements"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Includes bug fixes and quality-of-life upgrades while preserving original gameplay"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "KeeperFX Team",
+    "url": "https://keeperfx.net"
+  },
+  "homepage": "https://keeperfx.net",
+  "repository": "https://github.com/dkfans/keeperfx",
+  "keywords": [
+    "dungeon-keeper",
+    "keeperfx",
+    "strategy",
+    "rts",
+    "remake",
+    "game"
+  ],
+  "categories": [
+    "Game",
+    "StrategyGame"
+  ]
+}

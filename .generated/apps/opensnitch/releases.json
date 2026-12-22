@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.evilsocket.opensnitch",
+  "releases": [
+    {
+      "version": "1.8.0@2026-12-22_1797965603",
+      "publishedAt": "2026-12-22T18:53:25Z",
+      "page": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603",
+      "releaseId": "493362141",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenSnitch-1.8.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-22_1797965603/OpenSnitch-1.8.0-anylinux-x86_64.AppImage",
+          "assetId": "923348165",
+          "size": 54330564,
+          "sha256": "20589b74668ffd8b9d0a6463f05ef0693bd352ec758a3fd510911f52ba9d931a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3349,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenSnitch-1.8.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-22_1797965603/OpenSnitch-1.8.0-anylinux-aarch64.AppImage",
+          "assetId": "923348164",
+          "size": 54104699,
+          "sha256": "56e6bace9983f083daa365202f42d48e682723cb4c4101d6a7e4d0351aca0fb0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3350,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603"
+          }
+        }
+      ]
+    }
+  ]
+}

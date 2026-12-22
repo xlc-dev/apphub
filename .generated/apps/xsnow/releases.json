@@ -1,0 +1,73 @@
+{
+  "appId": "net.sourceforge.xsnow",
+  "releases": [
+    {
+      "version": "3.9.0@2026-12-22_1797965268",
+      "publishedAt": "2026-12-22T18:47:50Z",
+      "page": "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/tag/3.9.0%402026-12-22_1797965268",
+      "releaseId": "493354548",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "xsnow-3.9.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/download/3.9.0%402026-12-22_1797965268/xsnow-3.9.0-anylinux-x86_64.AppImage",
+          "assetId": "923323178",
+          "size": 23156020,
+          "sha256": "e8e2ace9f6e76ef2e53488c011718b70ef967708e6d31ab361d70b6697a2d3f0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 33317,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/tag/3.9.0%402026-12-22_1797965268"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "xsnow-3.9.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/download/3.9.0%402026-12-22_1797965268/xsnow-3.9.0-anylinux-aarch64.AppImage",
+          "assetId": "923323181",
+          "size": 21861359,
+          "sha256": "b3b47717b57bf4e7477737da6b4ee129bb87dd97621fef0c49d05f5b051a0b38",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 33315,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xsnow-AppImage/releases/tag/3.9.0%402026-12-22_1797965268"
+          }
+        }
+      ]
+    }
+  ]
+}

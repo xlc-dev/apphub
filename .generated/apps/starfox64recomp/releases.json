@@ -1,0 +1,73 @@
+{
+  "appId": "com.gitlab.starfox64recomp",
+  "releases": [
+    {
+      "version": "1.0.3@2026-12-22_1797965190",
+      "publishedAt": "2026-12-22T18:46:32Z",
+      "page": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/tag/1.0.3%402026-12-22_1797965190",
+      "releaseId": "493352888",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Starfox_64_Recompiled-1.0.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/download/1.0.3%402026-12-22_1797965190/Starfox_64_Recompiled-1.0.3-anylinux-x86_64.AppImage",
+          "assetId": "923317262",
+          "size": 44894298,
+          "sha256": "930722a99b7150ab18ee571cf7f9cd90b1f2bf2b1274cbf353100dd5fe658aa3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 44530,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/tag/1.0.3%402026-12-22_1797965190"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Starfox_64_Recompiled-1.0.3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/download/1.0.3%402026-12-22_1797965190/Starfox_64_Recompiled-1.0.3-anylinux-aarch64.AppImage",
+          "assetId": "923317258",
+          "size": 46298995,
+          "sha256": "d75f1b4011e26d7c9851ddc8dab16f905de21c386ea0576f0ad61484fe3b0a01",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 44531,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage/releases/tag/1.0.3%402026-12-22_1797965190"
+          }
+        }
+      ]
+    }
+  ]
+}

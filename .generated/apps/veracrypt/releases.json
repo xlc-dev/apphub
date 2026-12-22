@@ -1,0 +1,43 @@
+{
+  "appId": "io.veracrypt.veracrypt",
+  "releases": [
+    {
+      "version": "1.26.31-1@2026-12-07_1796676313",
+      "publishedAt": "2026-12-07T20:45:14Z",
+      "page": "https://github.com/pkgforge-dev/VeraCrypt-AppImage/releases/tag/1.26.31-1%402026-12-07_1796676313",
+      "releaseId": "472867150",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "VeraCrypt-1.26.31-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/VeraCrypt-AppImage/releases/download/1.26.31-1%402026-12-07_1796676313/VeraCrypt-1.26.31-1-anylinux-x86_64.AppImage",
+          "assetId": "847304302",
+          "size": 32205216,
+          "sha256": "0d543106e7d412c08108dd9140bd4941edbbe4f0fe17ba4622c6319f9c9948a5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8573,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/VeraCrypt-AppImage/releases/tag/1.26.31-1%402026-12-07_1796676313"
+          }
+        }
+      ]
+    }
+  ]
+}

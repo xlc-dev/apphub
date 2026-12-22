@@ -1,0 +1,83 @@
+{
+  "id": "io.github.opentubex.opentubex",
+  "name": "OpenTubeX",
+  "summary": "Privacy-focused desktop YouTube frontend client with enhanced customization",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "OpenTubeX is an open-source, privacy-respecting desktop client for YouTube, originally developed as a fork of FreeTube. It allows you to watch videos without advertisements or tracking, storing subscriptions, playlists, and watch history locally on your device without requiring a Google account."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for maximum control, OpenTubeX enables tailored feed management, flexible multi-tab browsing, and granular playback configurations."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Group channel subscriptions into customizable profiles with filters for videos, Shorts, live streams, or posts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated SponsorBlock support to skip sponsored segments or exempt specific channels"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Per-channel playback preferences including playback speed, video resolution, and silence skipping"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Tabbed browsing interface with persistent queues, mini-player mode, and desktop session restore"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Optional local recommendation engine ranking unwatched videos based on on-device viewing activity"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-or-later",
+  "developer": {
+    "name": "OpenTubeX Team",
+    "url": "https://github.com/OpenTubeX"
+  },
+  "homepage": "https://github.com/OpenTubeX/OpenTubeX",
+  "repository": "https://github.com/OpenTubeX/OpenTubeX",
+  "keywords": [
+    "youtube",
+    "video",
+    "player",
+    "privacy",
+    "freetube",
+    "sponsorblock",
+    "streaming",
+    "adblock"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Video",
+    "Viewer",
+    "Feed"
+  ]
+}

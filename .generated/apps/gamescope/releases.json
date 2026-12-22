@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.valvesoftware.gamescope",
+  "releases": [
+    {
+      "version": "3.17.3-1@2026-12-22_1797965352",
+      "publishedAt": "2026-12-22T18:49:13Z",
+      "page": "https://github.com/pkgforge-dev/gamescope-AppImage/releases/tag/3.17.3-1%402026-12-22_1797965352",
+      "releaseId": "493356394",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "gamescope-3.17.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/gamescope-AppImage/releases/download/3.17.3-1%402026-12-22_1797965352/gamescope-3.17.3-1-anylinux-x86_64.AppImage",
+          "assetId": "923329104",
+          "size": 43020376,
+          "sha256": "6fb3e79cb475202bcf830aae63adcc993914012ddeb65e42f2f86f2578dcb06e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 535,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/gamescope-AppImage/releases/tag/3.17.3-1%402026-12-22_1797965352"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "gamescope-3.17.3-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/gamescope-AppImage/releases/download/3.17.3-1%402026-12-22_1797965352/gamescope-3.17.3-1-anylinux-aarch64.AppImage",
+          "assetId": "923329102",
+          "size": 39669558,
+          "sha256": "23a8c44d22d2072bd2b27966a3f589abc8d6a70ee5c5c5f51d71d12625567725",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 532,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/gamescope-AppImage/releases/tag/3.17.3-1%402026-12-22_1797965352"
+          }
+        }
+      ]
+    }
+  ]
+}

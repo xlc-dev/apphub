@@ -1,0 +1,41 @@
+{
+  "appId": "io.github.bk_tn.sanicball",
+  "releases": [
+    {
+      "version": "0.8.2@2026-11-01_1793557752",
+      "publishedAt": "2026-11-01T18:29:13Z",
+      "page": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402026-11-01_1793557752",
+      "releaseId": "430773216",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Sanicball-0.8.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/download/0.8.2%402026-11-01_1793557752/Sanicball-0.8.2-anylinux-x86_64.AppImage",
+          "assetId": "699154979",
+          "size": 134887697,
+          "sha256": "b9908548fa0077454ef95017e2665047e7bf3371bc50bd059778de0c3ed27f10",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 133380681
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402026-11-01_1793557752"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ai.cognition.devin_desktop",
+  "name": "Devin Desktop",
+  "summary": "Desktop application for Cognition Devin AI software engineering workflows",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Devin Desktop is the standalone desktop client for Cognition's Devin AI engineering environment, built on the Windsurf desktop distribution. It provides an integrated workspace for coding, reviewing patches, and collaborating with autonomous engineering sessions."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Packaged as an AnyLinux AppImage, it bundles required runtime libraries for portable execution across Linux systems."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Integrated desktop workspace for AI-assisted coding and project navigation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports managing coding tasks, repository edits, and terminal sessions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in editor integration and real-time diff inspection"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Self-contained portable AppImage distribution"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-Proprietary",
+  "developer": {
+    "name": "Cognition AI",
+    "url": "https://cognition.ai"
+  },
+  "homepage": "https://cognition.ai",
+  "repository": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage",
+  "keywords": [
+    "devin",
+    "cognition",
+    "ai",
+    "ide",
+    "coding",
+    "agent",
+    "developer"
+  ],
+  "categories": [
+    "Development",
+    "IDE"
+  ]
+}

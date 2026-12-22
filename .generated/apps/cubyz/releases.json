@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.pixelguys.cubyz",
+  "releases": [
+    {
+      "version": "0.5.0-1@2026-12-22_1797961133",
+      "publishedAt": "2026-12-22T17:38:54Z",
+      "page": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133",
+      "releaseId": "493264416",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Cubyz-0.5.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0-1%402026-12-22_1797961133/Cubyz-0.5.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923000501",
+          "size": 132864507,
+          "sha256": "c4d4c80a8136cc7ff6b1d0b978ffe3b49bf06547898b063f2d4bcc61a0334090",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 18754,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Cubyz-0.5.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0-1%402026-12-22_1797961133/Cubyz-0.5.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923000503",
+          "size": 133224718,
+          "sha256": "3755e25c733e8027e2b60ad9671aa9f0792fac170623d0add28694073ce637e2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 18756,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.x.editor",
+  "releases": [
+    {
+      "version": "3.9.4-1@2026-12-22_1797951161",
+      "publishedAt": "2026-12-22T14:52:42Z",
+      "page": "https://github.com/pkgforge-dev/Xed-AppImage/releases/tag/3.9.4-1%402026-12-22_1797951161",
+      "releaseId": "493019522",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Xed-3.9.4-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xed-AppImage/releases/download/3.9.4-1%402026-12-22_1797951161/Xed-3.9.4-1-anylinux-x86_64.AppImage",
+          "assetId": "922197755",
+          "size": 36789037,
+          "sha256": "62583c68cc07aebd3e4575b1cb2b46813a8c55fa811ba59d4e66cbc5b5700ff1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8842,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xed-AppImage/releases/tag/3.9.4-1%402026-12-22_1797951161"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Xed-3.9.4-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xed-AppImage/releases/download/3.9.4-1%402026-12-22_1797951161/Xed-3.9.4-1-anylinux-aarch64.AppImage",
+          "assetId": "922197757",
+          "size": 36574167,
+          "sha256": "f26ead407961c2bb349c260db7dbdaa759800b6266b49c4650dab7648f6c36b8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8841,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xed-AppImage/releases/tag/3.9.4-1%402026-12-22_1797951161"
+          }
+        }
+      ]
+    }
+  ]
+}

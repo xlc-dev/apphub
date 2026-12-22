@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.crenedecotret.vibeprint_vibeprint_studio",
+  "releases": [
+    {
+      "version": "b68967c54@2026-12-22_1797965108",
+      "publishedAt": "2026-12-22T18:45:10Z",
+      "page": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/tag/b68967c54%402026-12-22_1797965108",
+      "releaseId": "493351087",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Vibeprint_Studio-b68967c54-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/download/b68967c54%402026-12-22_1797965108/Vibeprint_Studio-b68967c54-anylinux-x86_64.AppImage",
+          "assetId": "923311234",
+          "size": 34055098,
+          "sha256": "4f00cf388199050664f17c7a011a7c88f7ef3a84fe85a0a1bffb4931c00c7bcb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3118,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/tag/b68967c54%402026-12-22_1797965108"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Vibeprint_Studio-b68967c54-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/download/b68967c54%402026-12-22_1797965108/Vibeprint_Studio-b68967c54-anylinux-aarch64.AppImage",
+          "assetId": "923311238",
+          "size": 32914581,
+          "sha256": "dac8fbafb7c03c53d5ca618d6e7483da1d57e8403305050083291fac9341428b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3119,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage/releases/tag/b68967c54%402026-12-22_1797965108"
+          }
+        }
+      ]
+    }
+  ]
+}

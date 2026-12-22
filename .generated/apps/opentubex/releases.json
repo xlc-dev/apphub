@@ -1,0 +1,74 @@
+{
+  "appId": "io.github.opentubex.opentubex",
+  "releases": [
+    {
+      "version": "v0.39.0-beta",
+      "publishedAt": "2026-12-17T23:31:48Z",
+      "page": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta",
+      "notes": "## Highlights\n\n- Comments, descriptions, posts, captions, and live chat can now be translated on your device with Mozilla's language models, so no text leaves it. Live chat messages get a Translate button and can translate automatically, and your own Twitch messages can be sent in the stream's language. (#4063, #4406)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/b5033924-3df7-4b12-a310-0755fcc8bd1e\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/d2ce4eed-b227-4e36-8bda-29b5731170a3\">\n    <img src=\"https://github.com/user-attachments/assets/b5033924-3df7-4b12-a310-0755fcc8bd1e\" alt=\"Live chat with German and Japanese messages translated into English below them\" width=\"378\">\n  </picture>\n\n## New features\n\n- Up Next can leave out videos saved in your playlists. A menu beside its title switches this and hiding subscribed channels. (#4377, #4379)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/fcee0e37-5e90-4a81-8cc2-2b11e350b349\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/f5664364-2ab9-4985-ba84-9d1fb07a4919\">\n    <img src=\"https://github.com/user-attachments/assets/fcee0e37-5e90-4a81-8cc2-2b11e350b349\" alt=\"Up Next menu with the Hide saved videos choices and the Hide subscribed channels switch\" width=\"376\">\n  </picture>\n- Twitch streams that several channels stream together name all of them, with each one's viewers, and their chat explains refused messages in the app's language. (#4390)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/cdec3829-68b6-41fe-8760-afa5332e60f0\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/98208215-9232-4eca-83cf-e59803c543e6\">\n    <img src=\"https://github.com/user-attachments/assets/cdec3829-68b6-41fe-8760-afa5332e60f0\" alt=\"Twitch stream with two other channels, a Stream Together label and the total viewer count\">\n  </picture>\n- When you paste several video links into the search bar, even mixed with other text, you can add them all to the queue or a playlist, or open each in a new tab. (#4372, #4399)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/c1cc9475-7af5-47dc-9303-fcf071e6177a\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/8f4ed8c7-6202-410c-9920-da347048c0c4\">\n    <img src=\"https://github.com/user-attachments/assets/c1cc9475-7af5-47dc-9303-fcf071e6177a\" alt=\"Search dropdown with three pasted video links and actions to add them to the queue or a playlist, or open them in new tabs\">\n  </picture>\n- The Channels page can list channels with their groups and last upload, and add several to groups, change their subscription settings or unsubscribe from them at once. Groups get an Ungrouped tab and channels a Recently Added sort. Its search also subscribes to pasted YouTube channel addresses. (#2491, #4401, #4412)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/d4505bfa-68e3-452d-8e15-601bb075afab\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/ab4ba151-6a38-4620-8303-14efc917118a\">\n    <img src=\"https://github.com/user-attachments/assets/d4505bfa-68e3-452d-8e15-601bb075afab\" alt=\"Channels list view with groups, activity and two selected channels\" width=\"642\">\n  </picture>\n- Encrypted sync can now keep your pinned comments, and your search history once you turn it on, the same on all your devices. Backups now include pinned comments too. (#3445, #2048)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/fdc4abab-bfd1-46a9-ba6d-be286c194437\">\n    <...",
+      "releaseId": "487149550",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "opentubex-0.39.0-beta-amd64.AppImage",
+          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.0-beta/opentubex-0.39.0-beta-amd64.AppImage",
+          "assetId": "898351535",
+          "size": 151329231,
+          "sha256": "5b656f84b980344693f6f983ed5ecf4c892aab001c1bd25ca1425c612a12d5fc",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1708,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "opentubex-0.39.0-beta-arm64.AppImage",
+          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.0-beta/opentubex-0.39.0-beta-arm64.AppImage",
+          "assetId": "898343967",
+          "size": 148289789,
+          "sha256": "f0cc8a22137777679f8e0204e2d06f3f9f48802c95fc9b16e29b91f9a33f91da",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1708,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta"
+          }
+        }
+      ]
+    }
+  ]
+}

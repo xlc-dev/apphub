@@ -1,0 +1,42 @@
+{
+  "appId": "io.github.lseurttyuu.gpu_t",
+  "releases": [
+    {
+      "version": "v0.2.2",
+      "publishedAt": "2026-08-13T17:57:48Z",
+      "page": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.2",
+      "notes": "### Quality of Life & Stellar Optimizations\n\nIt's been a few months since our last release, and this update brings a steady wave of Quality of Life (QoL) improvements. While there were no burning bugs forcing a rushed patch, we've used this time to migrate the project to a modern LTS foundation, substantially optimize the Linux payload, and smooth out several edge-cases in AMD hardware detection.\n\n### ✨ Highlights & Architecture Upgrade\n* **.NET 10 migration:** The entire project has been upgraded to .NET 10 (LTS) and Avalonia 12. With .NET 9 officially reaching End of Life (EOL) this coming November, this proactive upgrade ensures GPU-T remains on a stable, long-term foundation.\n* **Massively optimized AppImage:** Huge shoutout to @Samueru-sama for this! GPU-T is now built as a self-contained, partially trimmed binary. By stripping out unused runtime code, **the total AppImage file size has been cut almost in half** 🥳\n* **First launch crash fix:** We completely resolved (#114) the rare crash that could occur on a user's very first launch. This was caused by a memory collision between SkiaSharp and the Linux host system, which we now bypass entirely by dynamically bundling and symlinking a unified native HarfBuzz library.\n\n### 🐛 Bug Fixes & Detection Improvements\n* **More accurate RDNA3 Video Clocks:** GPU-T now properly reads the last active DPM state instead of defaulting to the _highest_ clocked one. This fixes visual bug where the Core clock appeared inaccurate when encoding/decoding video on AMD RDNA3 GPUs.\n* **Clean Vulkan profile parsing:** Fixed an issue where the Vulkan tab would display a confusing literal `placeholder` string for video capabilities. `vulkaninfo` output is now properly parsed into readable encoding/decoding identifiers.\n\n### 🗄️ Database Updates\n* **Added hardware specs for:** Radeon RX 550 and Radeon Mobile Barcelo (512SP variant).\n\n\n**Installation:** Download the `.AppImage`, make it executable (`chmod +x`), and run! For detailed instructions or alternative installation methods, check the [README](https://github.com/lseurttyuu/GPU-T/).\n\n**A quick note on availability:** From now (August 13th) until roughly mid-September, I will have a lot of personal responsibilities to tackle, so my activity on GitHub may be lower than usual. It simply means bug triage and PR reviews might take me a little longer than normal over the next ~month. Worry not, I'm coming back to the usual activity, thank you for your patience!",
+      "releaseId": "368417015",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GPU-T-0.2.2-x86_64.AppImage",
+          "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.2/GPU-T-0.2.2-x86_64.AppImage",
+          "assetId": "509868399",
+          "size": 25498753,
+          "sha256": "7ea98d2cdbb073b3cccda6d281a9ff80fa19366107192e24f2a041bca19408ef",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1487344,
+              "bytesUsed": 24011409
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.2"
+          }
+        }
+      ]
+    }
+  ]
+}

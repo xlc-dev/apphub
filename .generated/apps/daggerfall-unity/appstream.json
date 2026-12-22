@@ -1,0 +1,79 @@
+{
+  "id": "io.github.interkarma.daggerfall_unity",
+  "name": "Daggerfall Unity",
+  "summary": "Recreation of The Elder Scrolls II: Daggerfall in the Unity engine",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Daggerfall Unity is an open-source recreation of the classic role-playing game The Elder Scrolls II: Daggerfall powered by the Unity engine. It allows players to experience the expansive world of the original title natively on modern operating systems without emulation, pairing classic gameplay with engine modernizations and hundreds of bug fixes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The project preserves the charm of the original game while providing quality-of-life enhancements and an extensible architecture for community mods, requiring only the original game assets to run."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Native cross-platform execution without relying on DOS emulation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "High-resolution widescreen support alongside optional classic 320x200 and 640x400 retro modes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Enhanced modern lighting, expanded draw distances, and smooth first-person controls"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Hundreds of bug fixes and gameplay quality-of-life enhancements over the original DOS release"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensive community modding and translation support"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Daggerfall Unity Developers",
+    "url": "https://github.com/Interkarma/daggerfall-unity"
+  },
+  "homepage": "https://github.com/Interkarma/daggerfall-unity",
+  "repository": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage",
+  "keywords": [
+    "daggerfall",
+    "elder scrolls",
+    "rpg",
+    "unity",
+    "engine recreation",
+    "retro",
+    "first-person"
+  ],
+  "categories": [
+    "Game"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ai.storyteller.lightcraft",
+  "name": "LightCraft",
+  "summary": "Open-source non-destructive photo library and RAW developer in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "LightCraft is a fast, open-source photo organizer and non-destructive RAW image developer written in pure Rust as part of the ArtCraft suite. It combines catalog management with precision color grading and exposure tools."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Built to run natively on Linux without cloud lock-in, your photos and edits stay locally on your machine."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Non-destructive RAW development with tone curves, color grading, and local masks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast photo library management, culling, tagging, and metadata inspection"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "GPU-accelerated image pipeline with responsive real-time previews"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Native pure Rust implementation free from subscriptions or telemetry"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT OR Apache-2.0",
+  "developer": {
+    "name": "ArtCraft / storytold",
+    "url": "https://github.com/storytold"
+  },
+  "homepage": "https://github.com/storytold/lightcraft",
+  "repository": "https://github.com/storytold/lightcraft",
+  "keywords": [
+    "photography",
+    "raw",
+    "photo-editor",
+    "lightroom",
+    "color-grading",
+    "rust",
+    "artcraft"
+  ],
+  "categories": [
+    "Graphics",
+    "Photography",
+    "RasterGraphics"
+  ]
+}

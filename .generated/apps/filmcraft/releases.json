@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.filmcraft",
+  "releases": [
+    {
+      "version": "0.21.1@2026-12-22_1797965431",
+      "publishedAt": "2026-12-22T18:50:32Z",
+      "page": "https://github.com/pkgforge-dev/FilmCraft-AppImage/releases/tag/0.21.1%402026-12-22_1797965431",
+      "releaseId": "493358137",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "FilmCraft-0.21.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FilmCraft-AppImage/releases/download/0.21.1%402026-12-22_1797965431/FilmCraft-0.21.1-anylinux-x86_64.AppImage",
+          "assetId": "923335272",
+          "size": 54262221,
+          "sha256": "34f5f79b058a784417c8e3252d770042755d71861076de4c3bf4d03b69ec331c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 59580,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FilmCraft-AppImage/releases/tag/0.21.1%402026-12-22_1797965431"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "FilmCraft-0.21.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FilmCraft-AppImage/releases/download/0.21.1%402026-12-22_1797965431/FilmCraft-0.21.1-anylinux-aarch64.AppImage",
+          "assetId": "923335270",
+          "size": 51184013,
+          "sha256": "376652725445f426d4832ff1e281d1bcd2facdac7ec570b60437ce6094027cc3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 59582,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FilmCraft-AppImage/releases/tag/0.21.1%402026-12-22_1797965431"
+          }
+        }
+      ]
+    }
+  ]
+}

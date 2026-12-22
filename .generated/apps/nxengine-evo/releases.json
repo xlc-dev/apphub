@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.nxengine.nxengine_evo",
+  "releases": [
+    {
+      "version": "decfe2406@2026-12-22_1797965009",
+      "publishedAt": "2026-12-22T18:43:31Z",
+      "page": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009",
+      "releaseId": "493349075",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Cave_Story_NX-evo-decfe2406-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402026-12-22_1797965009/Cave_Story_NX-evo-decfe2406-anylinux-x86_64.AppImage",
+          "assetId": "923304401",
+          "size": 28526206,
+          "sha256": "00880e37ae1e527fc76a58819585c7d2dfa0eb2555f5529bc83d426e8c03ea81",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1319,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Cave_Story_NX-evo-decfe2406-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402026-12-22_1797965009/Cave_Story_NX-evo-decfe2406-anylinux-aarch64.AppImage",
+          "assetId": "923304399",
+          "size": 27778640,
+          "sha256": "dcafe7e8c4a3bbe7edac584ac6658247e9ba327d0dd78ee7c83b7f2f9adcb416",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1318,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009"
+          }
+        }
+      ]
+    }
+  ]
+}

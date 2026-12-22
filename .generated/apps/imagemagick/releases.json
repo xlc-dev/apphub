@@ -1,0 +1,73 @@
+{
+  "appId": "org.imagemagick.ImageMagick",
+  "releases": [
+    {
+      "version": "7.1.2.37-1@2026-12-07_1796675878",
+      "publishedAt": "2026-12-07T20:38:00Z",
+      "page": "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/tag/7.1.2.37-1%402026-12-07_1796675878",
+      "releaseId": "472859365",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ImageMagick-7.1.2.37-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-x86_64.AppImage",
+          "assetId": "847279444",
+          "size": 33157954,
+          "sha256": "476d52c6f18223c74c5f9be2a2f3bbd94922a6fb4db22c22697f9f70cfca1264",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8581,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/tag/7.1.2.37-1%402026-12-07_1796675878"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ImageMagick-7.1.2.37-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/download/7.1.2.37-1%402026-12-07_1796675878/ImageMagick-7.1.2.37-1-anylinux-aarch64.AppImage",
+          "assetId": "847279449",
+          "size": 31384389,
+          "sha256": "537c7634016ee13fe00a4adfe0aa1e162b7d913257770c22c4edae7ce107fcbd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8582,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ImageMagick-AppImage/releases/tag/7.1.2.37-1%402026-12-07_1796675878"
+          }
+        }
+      ]
+    }
+  ]
+}

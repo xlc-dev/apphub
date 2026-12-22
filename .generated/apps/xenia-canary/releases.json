@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.xenia_canary.xenia_canary",
+  "releases": [
+    {
+      "version": "02d2cb5@2026-12-22_1797965192",
+      "publishedAt": "2026-12-22T18:46:33Z",
+      "page": "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/tag/02d2cb5%402026-12-22_1797965192",
+      "releaseId": "493352931",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-22_1797965192/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage",
+          "assetId": "923317366",
+          "size": 43397315,
+          "sha256": "118adeec812e6426c42e59d32a464011987d0c2b6a2741568b5111621afe92c3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 16877,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/tag/02d2cb5%402026-12-22_1797965192"
+          }
+        }
+      ]
+    }
+  ]
+}

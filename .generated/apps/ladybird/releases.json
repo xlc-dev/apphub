@@ -1,0 +1,73 @@
+{
+  "appId": "org.ladybird.ladybird",
+  "releases": [
+    {
+      "version": "2026.50.1@2026-12-12_1797116071",
+      "publishedAt": "2026-12-12T22:54:32Z",
+      "page": "https://github.com/pkgforge-dev/ladybird-appimage/releases/tag/2026.50.1%402026-12-12_1797116071",
+      "releaseId": "479906024",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Ladybird-2026.50.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ladybird-appimage/releases/download/2026.50.1%402026-12-12_1797116071/Ladybird-2026.50.1-anylinux-x86_64.AppImage",
+          "assetId": "872107853",
+          "size": 134514760,
+          "sha256": "405adb2ae99310552e276daebf58d32ddaeb1acb75965083a65b31dd166637af",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2351,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ladybird-appimage/releases/tag/2026.50.1%402026-12-12_1797116071"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Ladybird-2026.50.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ladybird-appimage/releases/download/2026.50.1%402026-12-12_1797116071/Ladybird-2026.50.1-anylinux-aarch64.AppImage",
+          "assetId": "872107851",
+          "size": 125666243,
+          "sha256": "2c1f5836135400efa9ae6e2f2ad985fea8270a7575298f612aae717c68879a21",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2351,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ladybird-appimage/releases/tag/2026.50.1%402026-12-12_1797116071"
+          }
+        }
+      ]
+    }
+  ]
+}

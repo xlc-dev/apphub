@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.samueru_sama.rofi_appimage_rofi",
+  "releases": [
+    {
+      "version": "c68ff75@2026-12-22_1797965521",
+      "publishedAt": "2026-12-22T18:52:03Z",
+      "page": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521",
+      "releaseId": "493360323",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "rofi-c68ff75-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-x86_64.AppImage",
+          "assetId": "923342215",
+          "size": 13669347,
+          "sha256": "90190f40321234609c84fd743708636ed49071ccfc8a0091878dc8edad964e2d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2641,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "rofi-c68ff75-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-aarch64.AppImage",
+          "assetId": "923342213",
+          "size": 13091829,
+          "sha256": "133f3211ac68752fb8089b8bdf46adfef57c6dd0e291c155c36d9b79f5b8cf21",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2640,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521"
+          }
+        }
+      ]
+    }
+  ]
+}

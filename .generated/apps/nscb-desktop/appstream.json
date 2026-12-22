@@ -1,0 +1,76 @@
+{
+  "id": "io.github.cxfcxf.nscb_desktop",
+  "name": "NSCB Desktop",
+  "summary": "Modern desktop GUI for Nintendo Switch NSP and XCI file operations",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NSCB Desktop is a modern Tauri v2 and React graphical application for managing Nintendo Switch backup container formats. Powered by nscb_rust, it handles compression, decompression, merging, splitting, conversion, and integrity verification."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for batch and interactive workflows, it supports NSP, XCI, NSZ, XCZ, and NCZ files with live console progress tracking."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Compress NSP and XCI containers to NSZ/XCZ and decompress back seamlessly"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Merge, split, convert, repack, and batch-rename Switch game, update, and DLC files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Verify container integrity across decryption, signature, and full verification levels"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports drag-and-drop input, NUTDB lookups, and encryption key management"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "ISC",
+  "developer": {
+    "name": "cxfcxf",
+    "url": "https://github.com/cxfcxf"
+  },
+  "homepage": "https://github.com/cxfcxf/nscb-desktop",
+  "repository": "https://github.com/cxfcxf/nscb-desktop",
+  "keywords": [
+    "nintendo-switch",
+    "nsp",
+    "xci",
+    "nsz",
+    "compression",
+    "tauri",
+    "utility"
+  ],
+  "categories": [
+    "Utility",
+    "FileTools",
+    "Compression",
+    "GameTool"
+  ]
+}

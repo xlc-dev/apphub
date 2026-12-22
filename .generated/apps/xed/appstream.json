@@ -1,0 +1,74 @@
+{
+  "id": "org.x.editor",
+  "name": "xed",
+  "summary": "Small and lightweight GTK text editor with syntax highlighting and plugins",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Xed is a lightweight, feature-rich text editor developed as part of the Linux Mint X-Apps project. Built on GTK, it offers a clean traditional toolbar and menu interface designed to integrate across all Linux desktop environments."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It supports full UTF-8 editing, syntax highlighting across dozens of languages, remote file access, and a configurable plugin system."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Syntax highlighting, line numbers, bracket matching, and color themes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multi-tab document editing with search, replace, and regular expression support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Print preview, file revert, and remote file editing over GIO/GVfs"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensible plugin architecture with optional Python plugin support"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "Linux Mint X-Apps Team",
+    "url": "https://xapp-project.org"
+  },
+  "homepage": "https://github.com/linuxmint/xed",
+  "repository": "https://github.com/linuxmint/xed",
+  "keywords": [
+    "text-editor",
+    "xed",
+    "xapps",
+    "gtk",
+    "syntax-highlighting",
+    "code"
+  ],
+  "categories": [
+    "Utility",
+    "TextEditor",
+    "GTK"
+  ]
+}

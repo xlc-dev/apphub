@@ -1,0 +1,75 @@
+{
+  "id": "ai.storyteller.effectcraft",
+  "name": "EffectCraft",
+  "summary": "Open-source motion graphics and visual effects compositor built in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "EffectCraft is an open-source motion graphics, compositing, and visual effects studio built from scratch in Rust as part of the ArtCraft suite. It provides node and layer-based compositing with keyframe animation, 3D cameras, and expression support."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for hardware-accelerated native performance on Linux, it enables professional VFX workflows without proprietary licensing."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Layer and node graph compositing with keyframe curves and expressions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Over 300 built-in visual effects, layer styles, and blend modes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "3D camera system, tracking, and motion graphics typography tools"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Native Rust rendering engine built for high throughput"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT OR Apache-2.0",
+  "developer": {
+    "name": "ArtCraft / storytold",
+    "url": "https://github.com/storytold"
+  },
+  "homepage": "https://github.com/storytold/effectcraft",
+  "repository": "https://github.com/storytold/effectcraft",
+  "keywords": [
+    "vfx",
+    "compositor",
+    "motion-graphics",
+    "animation",
+    "video",
+    "rust",
+    "artcraft"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Video",
+    "AudioVideoEditing"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "icon": {
+    "file": "6ba92d46c748ce22e44cbfd279b61dc880b4b0b9830a29faaf7e590b9415debc.webp",
+    "validator": {
+      "etag": "\"b5287838f5e83cd3e4932fe025acfe8b2289ee523dd7a5c9f58046941121bb87\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/webamp-desktop.png"
+  },
+  "screenshots": [
+    {
+      "file": "3dfd9d6d8cc612039af87c96ac8b1c56e47be348e232940de4bf9b820e805b78.webp",
+      "caption": "Webamp Desktop running on Linux with classic Winamp skin",
+      "source": "https://raw.githubusercontent.com/durasj/webamp-desktop/master/res/screen-linux.png",
+      "validator": {
+        "etag": "\"8351b8626b07c80fd2425d5a70b8ef3e76353d3941645c022b8d862df2d4a60f\""
+      }
+    },
+    {
+      "file": "dfab922113a5c8a20e9fea5799a63eeefd2e235f6a3ee23079b645f1f3d8d780.webp",
+      "caption": "Webamp Desktop interface with player, equalizer, and playlist windows",
+      "source": "https://raw.githubusercontent.com/durasj/webamp-desktop/master/res/screen-mac.png",
+      "validator": {
+        "etag": "\"cc282ac1865151f23004434e50c64cd1c210d9bbb62f3d0270748187082e6017\""
+      }
+    }
+  ]
+}

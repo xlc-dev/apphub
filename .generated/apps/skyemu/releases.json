@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.skylersaleh.skyemu",
+  "releases": [
+    {
+      "version": "5@2026-12-22_1797965257",
+      "publishedAt": "2026-12-22T18:47:38Z",
+      "page": "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/tag/5%402026-12-22_1797965257",
+      "releaseId": "493354339",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "SkyEmu-5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/download/5%402026-12-22_1797965257/SkyEmu-5-anylinux-x86_64.AppImage",
+          "assetId": "923322311",
+          "size": 38471723,
+          "sha256": "745332292438078d25815d731bf58b48523bea7326188c7f5ff327b15316ce98",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 19962,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/tag/5%402026-12-22_1797965257"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "SkyEmu-5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/download/5%402026-12-22_1797965257/SkyEmu-5-anylinux-aarch64.AppImage",
+          "assetId": "923322312",
+          "size": 38298920,
+          "sha256": "7f5417ddae14d6a9b98b422293681a61e7980b79954c8a5ab916464d0951f449",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 19963,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SkyEmu-AppImage/releases/tag/5%402026-12-22_1797965257"
+          }
+        }
+      ]
+    }
+  ]
+}

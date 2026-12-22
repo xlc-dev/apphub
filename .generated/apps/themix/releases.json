@@ -1,0 +1,73 @@
+{
+  "appId": "com.github.themix_project.Oomox",
+  "releases": [
+    {
+      "version": "1.15.1.r320.ge733949a-1@2026-12-22_1797965649",
+      "publishedAt": "2026-12-22T18:54:10Z",
+      "page": "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/tag/1.15.1.r320.ge733949a-1%402026-12-22_1797965649",
+      "releaseId": "493363155",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Themix-1.15.1.r320.ge733949a-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/download/1.15.1.r320.ge733949a-1%402026-12-22_1797965649/Themix-1.15.1.r320.ge733949a-1-anylinux-x86_64.AppImage",
+          "assetId": "923351779",
+          "size": 66154157,
+          "sha256": "93c9168d8f317b3311ebcdff44a876af3baf848ed8144603882257de1fbfb1da",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1271,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/tag/1.15.1.r320.ge733949a-1%402026-12-22_1797965649"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Themix-1.15.1.r320.ge733949a-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/download/1.15.1.r320.ge733949a-1%402026-12-22_1797965649/Themix-1.15.1.r320.ge733949a-1-anylinux-aarch64.AppImage",
+          "assetId": "923351785",
+          "size": 65361914,
+          "sha256": "dc1243e67201d7a737480df355cfa70ddcee6158ee75fa7d361581651ddadb8c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1272,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Themix-GUI-AppImage/releases/tag/1.15.1.r320.ge733949a-1%402026-12-22_1797965649"
+          }
+        }
+      ]
+    }
+  ]
+}

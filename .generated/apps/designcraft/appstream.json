@@ -1,0 +1,75 @@
+{
+  "id": "ai.storyteller.designcraft",
+  "name": "DesignCraft",
+  "summary": "Open-source desktop publishing and page layout studio built in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "DesignCraft is a modern, open-source desktop publishing and page layout application written in pure Rust as part of the ArtCraft suite. It targets multi-page editorial design, print layout, typography, and pre-press production."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Built for native speed on Linux, it avoids heavy web runtimes while offering structured spreads, master pages, and print-ready export."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Multi-page document layout with facing spreads, master pages, and grids"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Rich typography controls, linked text frames, and style sheets"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vector, image placement, and color-managed print-ready PDF export"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast native Rust engine with zero external runtime dependencies"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT OR Apache-2.0",
+  "developer": {
+    "name": "ArtCraft / storytold",
+    "url": "https://github.com/storytold"
+  },
+  "homepage": "https://github.com/storytold/designcraft",
+  "repository": "https://github.com/storytold/designcraft",
+  "keywords": [
+    "publishing",
+    "dtp",
+    "layout",
+    "typography",
+    "editorial",
+    "rust",
+    "artcraft"
+  ],
+  "categories": [
+    "Graphics",
+    "Publishing",
+    "Office"
+  ]
+}

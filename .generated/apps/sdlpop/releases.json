@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.nagyd.sdlpop",
+  "releases": [
+    {
+      "version": "aa2a17b55@2026-12-22_1797965889",
+      "publishedAt": "2026-12-22T18:58:11Z",
+      "page": "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/tag/aa2a17b55%402026-12-22_1797965889",
+      "releaseId": "493368515",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "SDLPoP-aa2a17b55-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/download/aa2a17b55%402026-12-22_1797965889/SDLPoP-aa2a17b55-anylinux-x86_64.AppImage",
+          "assetId": "923371748",
+          "size": 19214413,
+          "sha256": "360e411c785256e980676a51ebd957ea04689418ad4a8347350897673e91331f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1132,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/tag/aa2a17b55%402026-12-22_1797965889"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "SDLPoP-aa2a17b55-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/download/aa2a17b55%402026-12-22_1797965889/SDLPoP-aa2a17b55-anylinux-aarch64.AppImage",
+          "assetId": "923371754",
+          "size": 18606267,
+          "sha256": "5b2c378d43293e9461350e325037f37ef2f46571b71dc39b4f2db4d7306b6f61",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1132,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SDLPoP-AppImage/releases/tag/aa2a17b55%402026-12-22_1797965889"
+          }
+        }
+      ]
+    }
+  ]
+}

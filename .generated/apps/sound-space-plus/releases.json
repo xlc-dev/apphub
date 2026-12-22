@@ -1,0 +1,41 @@
+{
+  "appId": "io.github.david20122.sound_space_plus",
+  "releases": [
+    {
+      "version": "jun21-2026@2026-11-01_1793557852",
+      "publishedAt": "2026-11-01T18:30:53Z",
+      "page": "https://github.com/pkgforge-dev/sound-space-plus-AppImage/releases/tag/jun21-2026%402026-11-01_1793557852",
+      "releaseId": "430774230",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Sound_Space_Plus-jun21-2026-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/sound-space-plus-AppImage/releases/download/jun21-2026%402026-11-01_1793557852/Sound_Space_Plus-jun21-2026-anylinux-x86_64.AppImage",
+          "assetId": "699159262",
+          "size": 113845597,
+          "sha256": "d9ecfff59e173b586111d35ea225c2377ee138dad3627fa43a956d2d51645890",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 112338581
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/sound-space-plus-AppImage/releases/tag/jun21-2026%402026-11-01_1793557852"
+          }
+        }
+      ]
+    }
+  ]
+}

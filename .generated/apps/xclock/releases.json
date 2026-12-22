@@ -1,0 +1,73 @@
+{
+  "appId": "org.freedesktop.gitlab.xclock",
+  "releases": [
+    {
+      "version": "1.2.1-1@2026-12-22_1797964098",
+      "publishedAt": "2026-12-22T18:28:20Z",
+      "page": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098",
+      "releaseId": "493329899",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "xclock-1.2.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-22_1797964098/xclock-1.2.1-1-anylinux-x86_64.AppImage",
+          "assetId": "923233956",
+          "size": 7594618,
+          "sha256": "e3db002717b08cdae7a7cf20cdd1ab71f36c23a950b54dbd4de114b97dbe4e1e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1079,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "xclock-1.2.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-22_1797964098/xclock-1.2.1-1-anylinux-aarch64.AppImage",
+          "assetId": "923233957",
+          "size": 7046302,
+          "sha256": "7def13c1718f03bf8ffd85ca516469adc1dfafd010a6dd008ecde4d2b551221b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1080,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098"
+          }
+        }
+      ]
+    }
+  ]
+}

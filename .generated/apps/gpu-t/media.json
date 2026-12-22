@@ -1,0 +1,27 @@
+{
+  "icon": {
+    "file": "8de9432f4c754e029c169e3ae7d82a706bfe5e44816f036d967c54d67e110660.webp",
+    "validator": {
+      "etag": "\"3a2ce8029b8433e460ce6f61e65ed31f4e56e4916c6e30a001a4de1393e0668d\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gpu-t.png"
+  },
+  "screenshots": [
+    {
+      "file": "0a40d6530d861724d525a01631107a93b7de5ad55786bfdf1477b18a7198184a.webp",
+      "caption": "GPU-T main window displaying GPU specifications and telemetry in dark mode",
+      "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_dark.png#gh-dark-mode-only",
+      "validator": {
+        "etag": "\"5ed25549fe813c7baf314ccfb67b4b4d99a8a9f5f00df4ec3401b545667aedd4\""
+      }
+    },
+    {
+      "file": "583adaf5589111ff0dd6d70a5e8b7b68e95188187a462cf8cf79636b8180eff4.webp",
+      "caption": "GPU-T main window displaying GPU specifications and telemetry in light mode",
+      "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_light_v2.png#gh-light-mode-only",
+      "validator": {
+        "etag": "\"35e3de5cd8802493d955b855bfe1cf3c280d324820dadc3dee0cd9db4d32c9ef\""
+      }
+    }
+  ]
+}

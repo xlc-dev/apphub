@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.uazo.cromite",
+  "releases": [
+    {
+      "version": "v153.0.8010.37@2026-12-13_1797126966",
+      "publishedAt": "2026-12-13T01:56:08Z",
+      "page": "https://github.com/pkgforge-dev/Cromite-AppImage/releases/tag/v153.0.8010.37%402026-12-13_1797126966",
+      "releaseId": "480007110",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Cromite-v153.0.8010.37-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cromite-AppImage/releases/download/v153.0.8010.37%402026-12-13_1797126966/Cromite-v153.0.8010.37-anylinux-x86_64.AppImage",
+          "assetId": "872608182",
+          "size": 196393684,
+          "sha256": "1577e1b8867ef55edc3425ab38664b1d323b871b9542a5302bb13ddcb3b121c7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 24573,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Cromite-AppImage/releases/tag/v153.0.8010.37%402026-12-13_1797126966"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.invent.kdeconnect",
+  "releases": [
+    {
+      "version": "26.08.3-2@2026-12-07_1796676258",
+      "publishedAt": "2026-12-07T20:44:20Z",
+      "page": "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/tag/26.08.3-2%402026-12-07_1796676258",
+      "releaseId": "472866222",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KDE_Connect-26.08.3-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/download/26.08.3-2%402026-12-07_1796676258/KDE_Connect-26.08.3-2-anylinux-x86_64.AppImage",
+          "assetId": "847300792",
+          "size": 61488275,
+          "sha256": "6d410de16ce6d046fccb189fec052bbcccd1dedb38e59888579c9d37e158ff05",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5786,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/tag/26.08.3-2%402026-12-07_1796676258"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KDE_Connect-26.08.3-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/download/26.08.3-2%402026-12-07_1796676258/KDE_Connect-26.08.3-2-anylinux-aarch64.AppImage",
+          "assetId": "847300785",
+          "size": 61749024,
+          "sha256": "11eede9a40020dfcadecee3efadb46e592dcc6c0ab19ab3443b5270e0cf2bec5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 5785,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/kdeconnect-AppImage/releases/tag/26.08.3-2%402026-12-07_1796676258"
+          }
+        }
+      ]
+    }
+  ]
+}

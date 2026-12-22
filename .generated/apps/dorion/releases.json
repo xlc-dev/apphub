@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.spikehd.dorion",
+  "releases": [
+    {
+      "version": "7.1.0@2026-12-22_1797965678",
+      "publishedAt": "2026-12-22T18:54:40Z",
+      "page": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/tag/7.1.0%402026-12-22_1797965678",
+      "releaseId": "493363856",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Dorion-7.1.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/download/7.1.0%402026-12-22_1797965678/Dorion-7.1.0-anylinux-x86_64.AppImage",
+          "assetId": "923354085",
+          "size": 122360254,
+          "sha256": "96cb82276655f6519bb2116b3c0422c63fb1617a4c80c9c363c67b1159897d10",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 17097,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/tag/7.1.0%402026-12-22_1797965678"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Dorion-7.1.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/download/7.1.0%402026-12-22_1797965678/Dorion-7.1.0-anylinux-aarch64.AppImage",
+          "assetId": "923354088",
+          "size": 117112666,
+          "sha256": "6f58ba1e32a87fe8c2f785c632dc27b58851bdcfef99c04f0ed8a5e7dd0d8ab4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 17098,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced/releases/tag/7.1.0%402026-12-22_1797965678"
+          }
+        }
+      ]
+    }
+  ]
+}

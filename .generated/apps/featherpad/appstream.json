@@ -1,0 +1,78 @@
+{
+  "id": "io.github.tsujan.featherpad",
+  "name": "FeatherPad",
+  "summary": "Lightweight and feature-rich Qt plain text editor",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "FeatherPad is a lightweight, desktop-independent plain-text editor built with Qt and C++. Designed for efficiency and ease of use, it provides a responsive editing environment with extensive document and session management capabilities."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Drag-and-drop support with detachable and attachable tabs"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Syntax highlighting for common programming languages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Instant search match highlighting with per-tab search entries and replacement dock"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Session management and flexible side-pane view modes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Spell checking integration powered by Hunspell"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic saving, text zooming, and line jumping"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "FeatherPad Developers",
+    "url": "https://github.com/tsujan/FeatherPad"
+  },
+  "homepage": "https://github.com/tsujan/FeatherPad",
+  "repository": "https://github.com/pkgforge-dev/FeatherPad-AppImage",
+  "keywords": [
+    "editor",
+    "text",
+    "plaintext",
+    "qt",
+    "code",
+    "syntax",
+    "notes",
+    "hunspell"
+  ],
+  "categories": [
+    "Utility",
+    "TextTools"
+  ]
+}

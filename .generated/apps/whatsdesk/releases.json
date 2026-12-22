@@ -1,0 +1,73 @@
+{
+  "appId": "io.gitlab.zerkc.whatsdesk",
+  "releases": [
+    {
+      "version": "cc1d9c3a3@2026-12-22_1797965604",
+      "publishedAt": "2026-12-22T18:53:26Z",
+      "page": "https://github.com/pkgforge-dev/WhatsDesk-AppImage/releases/tag/cc1d9c3a3%402026-12-22_1797965604",
+      "releaseId": "493362164",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "whatsdesk-cc1d9c3a3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/WhatsDesk-AppImage/releases/download/cc1d9c3a3%402026-12-22_1797965604/whatsdesk-cc1d9c3a3-anylinux-x86_64.AppImage",
+          "assetId": "923348236",
+          "size": 136411310,
+          "sha256": "2acad956fc1358b6234beef20366695a320ab65a3136b3f4a638d248f11e7b3a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 76249,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/WhatsDesk-AppImage/releases/tag/cc1d9c3a3%402026-12-22_1797965604"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "whatsdesk-cc1d9c3a3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/WhatsDesk-AppImage/releases/download/cc1d9c3a3%402026-12-22_1797965604/whatsdesk-cc1d9c3a3-anylinux-aarch64.AppImage",
+          "assetId": "923348223",
+          "size": 136329904,
+          "sha256": "41749d58884e97608cfdef9c65cc95252c5e00a38a0cb041acef7f8eb7c9df86",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 76250,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/WhatsDesk-AppImage/releases/tag/cc1d9c3a3%402026-12-22_1797965604"
+          }
+        }
+      ]
+    }
+  ]
+}

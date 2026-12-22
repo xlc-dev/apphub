@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.satty_org.satty",
+  "releases": [
+    {
+      "version": "0.23.0-1@2026-12-22_1797965430",
+      "publishedAt": "2026-12-22T18:50:32Z",
+      "page": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430",
+      "releaseId": "493358146",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Satty-0.23.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-22_1797965430/Satty-0.23.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923335298",
+          "size": 24737842,
+          "sha256": "f54ec38de71485222cef4d1739b9141df91fbc8e6e630d05587a4f13e8d99b9a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2291,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Satty-0.23.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-22_1797965430/Satty-0.23.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923335295",
+          "size": 24166844,
+          "sha256": "3d2a227905924949a0d1ca93945fc71939e7527839054c6685e853f06d31233f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2292,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430"
+          }
+        }
+      ]
+    }
+  ]
+}

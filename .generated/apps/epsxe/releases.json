@@ -1,0 +1,41 @@
+{
+  "appId": "com.epsxe.epsxe",
+  "releases": [
+    {
+      "version": "2.0.5@2026-11-10_1794324205",
+      "publishedAt": "2026-11-10T15:23:26Z",
+      "page": "https://github.com/pkgforge-dev/ePSXe-AppImage/releases/tag/2.0.5%402026-11-10_1794324205",
+      "releaseId": "440534272",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ePSXe-2.0.5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ePSXe-AppImage/releases/download/2.0.5%402026-11-10_1794324205/ePSXe-2.0.5-anylinux-x86_64.AppImage",
+          "assetId": "731903167",
+          "size": 39246234,
+          "sha256": "cc959b8dbd9c64ead921a1112e6cf9644038be8734c8a161c99ff440d4c46d78",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 37739218
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ePSXe-AppImage/releases/tag/2.0.5%402026-11-10_1794324205"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "io.github.schellingb.dosbox_pure_dosbox_pure_unleashed",
+  "name": "DOSBox Pure Unleashed",
+  "summary": "Play classic DOS games with automatic mounting, gamepad support, and ZIP loading",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "DOSBox Pure Unleashed is a standalone packaging of DOSBox Pure, an emulator fork designed to make running classic DOS games seamless and accessible. Built with simplicity and ease of use in mind, it streamlines DOS gaming without requiring manual drive mounting or complex configuration files."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "By wrapping games into modern convenient workflows, players can jump straight into retro titles with full gamepad navigation and automatic image management."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Load games directly from ZIP archives without prior extraction"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Store modifications and save data in separate save files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Mount CD images and floppy disk images directly from inside archives"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Gamepad-controllable start menu listing all executable files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in on-screen keyboard accessible via controller shortcuts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic startup option to skip menus or loading sequences"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "DOSBox Pure Unleashed Developers",
+    "url": "https://github.com/schellingb/dosbox-pure"
+  },
+  "homepage": "https://github.com/schellingb/dosbox-pure",
+  "repository": "https://github.com/pkgforge-dev/dosbox-pure-unleashed-appimage",
+  "keywords": [
+    "dosbox",
+    "emulator",
+    "retrogaming",
+    "dos",
+    "gamepad",
+    "libretro",
+    "classic"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.photocraft",
+  "releases": [
+    {
+      "version": "0.24.6@2026-12-22_1797967022",
+      "publishedAt": "2026-12-22T19:17:04Z",
+      "page": "https://github.com/pkgforge-dev/PhotoCraft-AppImage/releases/tag/0.24.6%402026-12-22_1797967022",
+      "releaseId": "493392864",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "PhotoCraft-0.24.6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PhotoCraft-AppImage/releases/download/0.24.6%402026-12-22_1797967022/PhotoCraft-0.24.6-anylinux-x86_64.AppImage",
+          "assetId": "923453775",
+          "size": 105562857,
+          "sha256": "1bbfedfdfaf41522a4646741123bb038d2f689770d88e91e5d78790c52834cd4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 57482,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PhotoCraft-AppImage/releases/tag/0.24.6%402026-12-22_1797967022"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "PhotoCraft-0.24.6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PhotoCraft-AppImage/releases/download/0.24.6%402026-12-22_1797967022/PhotoCraft-0.24.6-anylinux-aarch64.AppImage",
+          "assetId": "923453750",
+          "size": 99677212,
+          "sha256": "d849390e0e355d5f72306935ae4ee973c0e57e9363ff2f4f34c6b80b6cb0b177",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 57483,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PhotoCraft-AppImage/releases/tag/0.24.6%402026-12-22_1797967022"
+          }
+        }
+      ]
+    }
+  ]
+}

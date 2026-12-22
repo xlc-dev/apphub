@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.tsujan.featherpad",
+  "releases": [
+    {
+      "version": "1.6.4-1@2026-12-07_1796675933",
+      "publishedAt": "2026-12-07T20:38:54Z",
+      "page": "https://github.com/pkgforge-dev/FeatherPad-AppImage/releases/tag/1.6.4-1%402026-12-07_1796675933",
+      "releaseId": "472860381",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "FeatherPad-1.6.4-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FeatherPad-AppImage/releases/download/1.6.4-1%402026-12-07_1796675933/FeatherPad-1.6.4-1-anylinux-x86_64.AppImage",
+          "assetId": "847282440",
+          "size": 27834535,
+          "sha256": "4bad27494faec7b30b07503077a30690fea04fa181b78d149c24449832199b6d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3220,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FeatherPad-AppImage/releases/tag/1.6.4-1%402026-12-07_1796675933"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "FeatherPad-1.6.4-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FeatherPad-AppImage/releases/download/1.6.4-1%402026-12-07_1796675933/FeatherPad-1.6.4-1-anylinux-aarch64.AppImage",
+          "assetId": "847282447",
+          "size": 27236639,
+          "sha256": "3a44f15211c16962563876897184c9b15cbd95bc98c29a8bb5ebe21536ecf0a6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3219,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FeatherPad-AppImage/releases/tag/1.6.4-1%402026-12-07_1796675933"
+          }
+        }
+      ]
+    }
+  ]
+}

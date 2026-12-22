@@ -1,0 +1,82 @@
+{
+  "id": "io.github.psygreg.linuxtoys",
+  "name": "LinuxToys",
+  "summary": "Software distribution and system configuration platform for multiple Linux distributions",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "LinuxToys is a software distribution platform and system configuration utility designed to make powerful Linux functionality simple and accessible through an intuitive graphical interface. It provides users and developers with a unified solution to manage, tweak, and reliably deploy software across dozens of Linux environments."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "By standardizing application installation workflows and environment setups, LinuxToys bridges differences across packaging ecosystems, from traditional desktop distributions to immutable atomic systems."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Unified software installation and management across diverse Linux distributions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Broad compatibility covering Debian, Ubuntu, Fedora, Arch Linux, openSUSE, and derivatives"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for immutable atomic distributions including Atomic Fedora and Universal Blue images"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Handheld and gaming system compatibility including SteamOS and AppImage deployment"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Intuitive desktop interface offering performance tweaks and system optimization tools"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "LinuxToys Developers",
+    "url": "https://github.com/psygreg/linuxtoys"
+  },
+  "homepage": "https://github.com/psygreg/linuxtoys",
+  "repository": "https://github.com/pkgforge-dev/linuxtoys-appimage",
+  "keywords": [
+    "package",
+    "installer",
+    "software",
+    "distribution",
+    "configuration",
+    "optimization",
+    "tweak",
+    "desktop"
+  ],
+  "categories": [
+    "System",
+    "PackageManager",
+    "DesktopSettings"
+  ]
+}

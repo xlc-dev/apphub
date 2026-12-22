@@ -1,0 +1,69 @@
+{
+  "appId": "io.github.cxfcxf.nscb_desktop",
+  "releases": [
+    {
+      "version": "8a3de3430@2026-11-01_1793557333",
+      "publishedAt": "2026-11-01T18:22:14Z",
+      "page": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced/releases/tag/8a3de3430%402026-11-01_1793557333",
+      "releaseId": "430769320",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "NSCB_Desktop-8a3de3430-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced/releases/download/8a3de3430%402026-11-01_1793557333/NSCB_Desktop-8a3de3430-anylinux-x86_64.AppImage",
+          "assetId": "699138022",
+          "size": 98174711,
+          "sha256": "6f0bc9e2063f48ff6ccde9b9e5cca1cd36586e3f37409da2953d7c678298d069",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 96667695
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced/releases/tag/8a3de3430%402026-11-01_1793557333"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "NSCB_Desktop-8a3de3430-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced/releases/download/8a3de3430%402026-11-01_1793557333/NSCB_Desktop-8a3de3430-anylinux-aarch64.AppImage",
+          "assetId": "699138020",
+          "size": 100028213,
+          "sha256": "640c9ecce20fa65b00267d8b955a597dd2c1e55008f62109a0d17f74a798ff73",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 98650165
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced/releases/tag/8a3de3430%402026-11-01_1793557333"
+          }
+        }
+      ]
+    }
+  ]
+}

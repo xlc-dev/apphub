@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.ocrmypdf.ocrmypdf",
+  "releases": [
+    {
+      "version": "17.15.1-1@2026-12-22_1797965936",
+      "publishedAt": "2026-12-22T18:58:57Z",
+      "page": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/tag/17.15.1-1%402026-12-22_1797965936",
+      "releaseId": "493369510",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ocrmypdf-17.15.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/download/17.15.1-1%402026-12-22_1797965936/ocrmypdf-17.15.1-1-anylinux-x86_64.AppImage",
+          "assetId": "923375156",
+          "size": 85285025,
+          "sha256": "6ba92806a4085fb755bdca239c7b1700760cde75162f5e073e6af1d84304acdb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 14217,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/tag/17.15.1-1%402026-12-22_1797965936"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ocrmypdf-17.15.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/download/17.15.1-1%402026-12-22_1797965936/ocrmypdf-17.15.1-1-anylinux-aarch64.AppImage",
+          "assetId": "923375169",
+          "size": 82598248,
+          "sha256": "789b62ca336a3c173c667d16e293773ed01a4295c90e909754893afde30789d8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 14218,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage/releases/tag/17.15.1-1%402026-12-22_1797965936"
+          }
+        }
+      ]
+    }
+  ]
+}

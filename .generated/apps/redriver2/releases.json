@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.opendriver2.redriver2",
+  "releases": [
+    {
+      "version": "b2d885742@2026-12-22_1797964480",
+      "publishedAt": "2026-12-22T18:34:41Z",
+      "page": "https://github.com/pkgforge-dev/REDRIVER2-AppImage/releases/tag/b2d885742%402026-12-22_1797964480",
+      "releaseId": "493337907",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "REDRIVER2-b2d885742-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/REDRIVER2-AppImage/releases/download/b2d885742%402026-12-22_1797964480/REDRIVER2-b2d885742-anylinux-x86_64.AppImage",
+          "assetId": "923263871",
+          "size": 22729416,
+          "sha256": "0088e8106f8dbd6fd79df40bfd17fa53f2a40dd4eb17d6978cff6e8a235db093",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15202,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/REDRIVER2-AppImage/releases/tag/b2d885742%402026-12-22_1797964480"
+          }
+        }
+      ]
+    }
+  ]
+}

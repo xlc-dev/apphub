@@ -1,0 +1,41 @@
+{
+  "appId": "io.github.yarl.pattypan",
+  "releases": [
+    {
+      "version": "v26.02@2026-05-15_1778856962",
+      "publishedAt": "2026-05-15T14:56:03Z",
+      "page": "https://github.com/pkgforge-dev/Pattypan-AppImage/releases/tag/v26.02%402026-05-15_1778856962",
+      "releaseId": "323316382",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Pattypan-v26.02-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Pattypan-AppImage/releases/download/v26.02%402026-05-15_1778856962/Pattypan-v26.02-anylinux-x86_64.AppImage",
+          "assetId": "421084381",
+          "size": 154821154,
+          "sha256": "7927739624ceeeeb08b9da8690d998f84b6decae66a28912ca5ea98c6d1eb188",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1454544,
+              "bytesUsed": 153366610
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Pattypan-AppImage/releases/tag/v26.02%402026-05-15_1778856962"
+          }
+        }
+      ]
+    }
+  ]
+}

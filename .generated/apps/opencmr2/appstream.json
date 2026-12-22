@@ -1,0 +1,74 @@
+{
+  "id": "io.github.pablocpas.opencmr2",
+  "name": "OpenCMR2",
+  "summary": "Native open-source port of Colin McRae Rally 2.0 using SDL3",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "OpenCMR2 is a native cross-platform port of the 2000 rally racing classic Colin McRae Rally 2.0, built on the CMR2Decomp decompilation project. It replaces legacy DirectX and Bink dependencies with SDL3, SDL GPU API, and OpenGL 3.3."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Players must provide their own PC assets from Colin McRae Rally 2.0 to play."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Native Linux port using SDL3, Vulkan/OpenGL GPU rendering, and SDL audio"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Faithful rally physics, stages, menus, and intro playback from CMR2Decomp"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports LAN and internet multiplayer rally races"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Runs natively without Wine, DOSBox, or DirectX wrappers"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "pablocpas",
+    "url": "https://github.com/pablocpas"
+  },
+  "homepage": "https://github.com/pablocpas/OpenCMR2",
+  "repository": "https://github.com/pablocpas/OpenCMR2",
+  "keywords": [
+    "rally",
+    "racing",
+    "colin-mcrae",
+    "decompilation",
+    "sdl3",
+    "port"
+  ],
+  "categories": [
+    "Game",
+    "SportsGame",
+    "Simulation"
+  ]
+}

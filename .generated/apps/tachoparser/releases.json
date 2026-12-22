@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.traconiq.tachoparser",
+  "releases": [
+    {
+      "version": "0.2.0.2.g55dbeb0-1@2026-12-22_1797965737",
+      "publishedAt": "2026-12-22T18:55:39Z",
+      "page": "https://github.com/pkgforge-dev/tachoparser-AppImage/releases/tag/0.2.0.2.g55dbeb0-1%402026-12-22_1797965737",
+      "releaseId": "493365121",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "tachoparser-0.2.0.2.g55dbeb0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/tachoparser-AppImage/releases/download/0.2.0.2.g55dbeb0-1%402026-12-22_1797965737/tachoparser-0.2.0.2.g55dbeb0-1-anylinux-x86_64.AppImage",
+          "assetId": "923358802",
+          "size": 14331044,
+          "sha256": "c1f6725172ed0035644ef9df2db29d90aa3e26c79e66ba75af8ecd714bac653c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 539,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/tachoparser-AppImage/releases/tag/0.2.0.2.g55dbeb0-1%402026-12-22_1797965737"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "tachoparser-0.2.0.2.g55dbeb0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/tachoparser-AppImage/releases/download/0.2.0.2.g55dbeb0-1%402026-12-22_1797965737/tachoparser-0.2.0.2.g55dbeb0-1-anylinux-aarch64.AppImage",
+          "assetId": "923358799",
+          "size": 12492425,
+          "sha256": "517800ec63d9dc3d28492270f821a359918f81f87bfd6b48c94977509d074b5b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 537,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/tachoparser-AppImage/releases/tag/0.2.0.2.g55dbeb0-1%402026-12-22_1797965737"
+          }
+        }
+      ]
+    }
+  ]
+}

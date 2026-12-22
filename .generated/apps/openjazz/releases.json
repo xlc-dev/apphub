@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.alistert.openjazz",
+  "releases": [
+    {
+      "version": "a1626f4ed@2026-10-26_1792989367",
+      "publishedAt": "2026-10-26T04:36:08Z",
+      "page": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/tag/a1626f4ed%402026-10-26_1792989367",
+      "releaseId": "423862595",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenJazz-a1626f4ed-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/download/a1626f4ed%402026-10-26_1792989367/OpenJazz-a1626f4ed-anylinux-x86_64.AppImage",
+          "assetId": "677020511",
+          "size": 18893764,
+          "sha256": "7ea599378a66a1fbbf129da2a2c5b87a19fa927950caf85f6bdb8a8d238c1087",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 17386748
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/tag/a1626f4ed%402026-10-26_1792989367"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenJazz-a1626f4ed-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/download/a1626f4ed%402026-10-26_1792989367/OpenJazz-a1626f4ed-anylinux-aarch64.AppImage",
+          "assetId": "677020508",
+          "size": 17972896,
+          "sha256": "ebf7bd12210e6c90330e786db77cd858e5a3c62c2e615bd29142ac03011a7c5b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 16594848
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/tag/a1626f4ed%402026-10-26_1792989367"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "OpenJazz-a1626f4ed-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/download/a1626f4ed%402026-10-26_1792989367/OpenJazz-a1626f4ed-anylinux-riscv64.AppImage",
+          "assetId": "677020512",
+          "size": 16292511,
+          "sha256": "c945c57a9958f71c2575cddcaed08d3253c4abffb162a47c336304f6b4ed2421",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 14760999
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenJazz-AppImage/releases/tag/a1626f4ed%402026-10-26_1792989367"
+          }
+        }
+      ]
+    }
+  ]
+}

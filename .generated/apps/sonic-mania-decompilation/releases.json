@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.rubberduckycooly.sonic_mania_decompilation",
+  "releases": [
+    {
+      "version": "9dc699428@2026-12-07_1796675773",
+      "publishedAt": "2026-12-07T20:36:14Z",
+      "page": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage/releases/tag/9dc699428%402026-12-07_1796675773",
+      "releaseId": "472857455",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Sonic_Mania-9dc699428-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage/releases/download/9dc699428%402026-12-07_1796675773/Sonic_Mania-9dc699428-anylinux-x86_64.AppImage",
+          "assetId": "847273377",
+          "size": 20433519,
+          "sha256": "0e5ec2467e556d23edccde5f1a9e266dd1e9230fb788fafbef0af85e0c14637a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 19288,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage/releases/tag/9dc699428%402026-12-07_1796675773"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Sonic_Mania-9dc699428-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage/releases/download/9dc699428%402026-12-07_1796675773/Sonic_Mania-9dc699428-anylinux-aarch64.AppImage",
+          "assetId": "847273371",
+          "size": 19840690,
+          "sha256": "bd1f6f9b4bbbba4911e61ce166a300e32d3e756a09793c98f69887ff3f307b8b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 19291,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage/releases/tag/9dc699428%402026-12-07_1796675773"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.fabiensanglard.another_world_bytecode_interpreter_fabother_world",
+  "releases": [
+    {
+      "version": "170b7d466@2026-12-22_1797954277",
+      "publishedAt": "2026-12-22T15:44:40Z",
+      "page": "https://github.com/pkgforge-dev/Fabother-World-AppImage/releases/tag/170b7d466%402026-12-22_1797954277",
+      "releaseId": "493100899",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Fabother_World-170b7d466-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Fabother-World-AppImage/releases/download/170b7d466%402026-12-22_1797954277/Fabother_World-170b7d466-anylinux-x86_64.AppImage",
+          "assetId": "922450560",
+          "size": 17785959,
+          "sha256": "1a2a31d291d4684745a7f5730720aa2334c0b823eabc29b136d4b21c080d41f0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 4334,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Fabother-World-AppImage/releases/tag/170b7d466%402026-12-22_1797954277"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Fabother_World-170b7d466-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Fabother-World-AppImage/releases/download/170b7d466%402026-12-22_1797954277/Fabother_World-170b7d466-anylinux-aarch64.AppImage",
+          "assetId": "922450550",
+          "size": 17236912,
+          "sha256": "ce2844a19bd89d4daa0f2f702471a3ad7327b17be5826c7c088fa02a1eeb96a6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 4334,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Fabother-World-AppImage/releases/tag/170b7d466%402026-12-22_1797954277"
+          }
+        }
+      ]
+    }
+  ]
+}

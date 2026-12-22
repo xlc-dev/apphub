@@ -1,0 +1,82 @@
+{
+  "id": "io.github.tomharte.clk",
+  "name": "Clock Signal",
+  "summary": "Emulate classic 8-bit and 16-bit computers with automated loading and authentic signal processing",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Clock Signal is an emulator designed to eliminate the learning curves associated with vintage hardware and traditional emulator configurations. Built on modern OpenGL with Qt or SDL backends on Linux, it seeks to be invisible by letting users launch classic games and software directly without manual machine setup."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Through static and runtime analysis of media images, Clock Signal automatically configures the appropriate platform and executes the necessary startup commands while preserving authentic visual and audio fidelity."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Single-step loading that selects and boots software from disk, tape, or ROM automatically"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Authentic signal processing replicating raw composite video decoding and real-time audio filtering"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensive platform emulation including Acorn Electron, BBC Micro, Apple II, Atari ST, and early Macintosh models"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for home computer and console systems such as Commodore Vic-20, MSX, Sega Master System, and ZX Spectrum"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast accelerated loading and minimal latency response during emulation"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "Tom Harte",
+    "url": "https://github.com/TomHarte"
+  },
+  "homepage": "https://github.com/TomHarte/CLK",
+  "repository": "https://github.com/TomHarte/CLK",
+  "keywords": [
+    "emulator",
+    "emulation",
+    "retrogaming",
+    "vintage",
+    "arcade",
+    "apple",
+    "atari",
+    "commodore",
+    "sinclair"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}

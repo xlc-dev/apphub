@@ -1,0 +1,69 @@
+{
+  "appId": "com.aarongiles.dreamm.dreamm",
+  "releases": [
+    {
+      "version": "4.0@2026-11-01_1793550310",
+      "publishedAt": "2026-11-01T16:25:12Z",
+      "page": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310",
+      "releaseId": "430703749",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DREAMM-4.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-x86_64.AppImage",
+          "assetId": "698848003",
+          "size": 46197539,
+          "sha256": "80256e0d5083444bf0e643780a1a5d3de1f3da2b5a29b9d3e91cead22f818577",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 44690523
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DREAMM-4.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-aarch64.AppImage",
+          "assetId": "698847999",
+          "size": 45086222,
+          "sha256": "1717882b0c0de57d8781fd1710eb49978951e808b8a43129a8c56bca36e7253a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 43708174
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310"
+          }
+        }
+      ]
+    }
+  ]
+}

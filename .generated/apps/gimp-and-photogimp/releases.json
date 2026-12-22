@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.diolinux.photogimp",
+  "releases": [
+    {
+      "version": "3.2.8-2@2026-12-22_1797951152",
+      "publishedAt": "2026-12-22T14:52:34Z",
+      "page": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/tag/3.2.8-2%402026-12-22_1797951152",
+      "releaseId": "493019328",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GIMP-3.2.8-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-22_1797951152/GIMP-3.2.8-2-anylinux-x86_64.AppImage",
+          "assetId": "922197173",
+          "size": 207909401,
+          "sha256": "03b7ab2f630afeee67605e4fc709a11b224828fba489108c70557291ec1d2842",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 22604,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/tag/3.2.8-2%402026-12-22_1797951152"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "GIMP-3.2.8-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-22_1797951152/GIMP-3.2.8-2-anylinux-aarch64.AppImage",
+          "assetId": "922197181",
+          "size": 179885777,
+          "sha256": "5c0b85a17fa885b332e51b0afc5200ff7f9817ed5e30250f0857656cc7a5b454",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 22605,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/tag/3.2.8-2%402026-12-22_1797951152"
+          }
+        }
+      ]
+    }
+  ]
+}

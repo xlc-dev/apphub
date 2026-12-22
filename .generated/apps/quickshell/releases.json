@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.outfoxxed.quickshell",
+  "releases": [
+    {
+      "version": "0.3.2-1@2026-12-22_1797965856",
+      "publishedAt": "2026-12-22T18:57:38Z",
+      "page": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856",
+      "releaseId": "493367796",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "quickshell-0.3.2-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-22_1797965856/quickshell-0.3.2-1-anylinux-x86_64.AppImage",
+          "assetId": "923369185",
+          "size": 52028903,
+          "sha256": "75f4c5268db18111d9b6694e81736cd771f598891516470b8c7f95195bcbf925",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1320,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "quickshell-0.3.2-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-22_1797965856/quickshell-0.3.2-1-anylinux-aarch64.AppImage",
+          "assetId": "923369192",
+          "size": 52281223,
+          "sha256": "eae1876fcb618500b8e238f059d4c257d26ef543583c0549644c407154403a5a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1318,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856"
+          }
+        }
+      ]
+    }
+  ]
+}

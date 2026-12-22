@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.mumu_lhl.gram",
+  "releases": [
+    {
+      "version": "3.8.1@2026-12-22_1797965740",
+      "publishedAt": "2026-12-22T18:55:41Z",
+      "page": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced/releases/tag/3.8.1%402026-12-22_1797965740",
+      "releaseId": "493365157",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Gram-3.8.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced/releases/download/3.8.1%402026-12-22_1797965740/Gram-3.8.1-anylinux-x86_64.AppImage",
+          "assetId": "923358993",
+          "size": 63512238,
+          "sha256": "44669725feb475199bc48ed860ea5ee8bb76294bbd39b887274a9b743f9ca03a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2065,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced/releases/tag/3.8.1%402026-12-22_1797965740"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Gram-3.8.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced/releases/download/3.8.1%402026-12-22_1797965740/Gram-3.8.1-anylinux-aarch64.AppImage",
+          "assetId": "923359001",
+          "size": 61888845,
+          "sha256": "e58771a8aa20b783b2ade0f5d782d4bee7061cb95861a561dbabac1b5b6e27d6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2063,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced/releases/tag/3.8.1%402026-12-22_1797965740"
+          }
+        }
+      ]
+    }
+  ]
+}

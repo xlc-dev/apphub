@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.xproger.openlara",
+  "releases": [
+    {
+      "version": "3b268ca4b@2026-10-26_1792990485",
+      "publishedAt": "2026-10-26T04:54:46Z",
+      "page": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/tag/3b268ca4b%402026-10-26_1792990485",
+      "releaseId": "423870780",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenLara-3b268ca4b-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/download/3b268ca4b%402026-10-26_1792990485/OpenLara-3b268ca4b-anylinux-x86_64.AppImage",
+          "assetId": "677057869",
+          "size": 22473806,
+          "sha256": "ff70479391ef3560bd5fde45d602a6902039df1bdff379e3e546983ffcc7583b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 20966790
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/tag/3b268ca4b%402026-10-26_1792990485"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenLara-3b268ca4b-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/download/3b268ca4b%402026-10-26_1792990485/OpenLara-3b268ca4b-anylinux-aarch64.AppImage",
+          "assetId": "677057864",
+          "size": 23861048,
+          "sha256": "89034e9297d9f68304439b1c4457b4102b09ff80ac9e1150f5af7a5219e0e771",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 22483000
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/tag/3b268ca4b%402026-10-26_1792990485"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "OpenLara-3b268ca4b-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/download/3b268ca4b%402026-10-26_1792990485/OpenLara-3b268ca4b-anylinux-riscv64.AppImage",
+          "assetId": "677057866",
+          "size": 16543456,
+          "sha256": "83bd2db720d111af7714647ae096f8c2e4c5c00c4aeff7033e00bd65ec9c5ac5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 15011944
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLara-AppImage/releases/tag/3b268ca4b%402026-10-26_1792990485"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.xoreos.xoreos",
+  "releases": [
+    {
+      "version": "6774724d5@2026-12-22_1797965910",
+      "publishedAt": "2026-12-22T18:58:31Z",
+      "page": "https://github.com/pkgforge-dev/xoreos-AppImage/releases/tag/6774724d5%402026-12-22_1797965910",
+      "releaseId": "493368933",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "xoreos-6774724d5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xoreos-AppImage/releases/download/6774724d5%402026-12-22_1797965910/xoreos-6774724d5-anylinux-x86_64.AppImage",
+          "assetId": "923373104",
+          "size": 27224052,
+          "sha256": "72a9c78e18d3f67d6e88c642011bb6adfad44058ce4c42801e44f79906c6a5ff",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 4138,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xoreos-AppImage/releases/tag/6774724d5%402026-12-22_1797965910"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "xoreos-6774724d5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/xoreos-AppImage/releases/download/6774724d5%402026-12-22_1797965910/xoreos-6774724d5-anylinux-aarch64.AppImage",
+          "assetId": "923373108",
+          "size": 26502362,
+          "sha256": "dd7f32aab709ed16d552f22c2c5d4915ae342a71d0a579431a47bb74643a5c62",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 4139,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/xoreos-AppImage/releases/tag/6774724d5%402026-12-22_1797965910"
+          }
+        }
+      ]
+    }
+  ]
+}

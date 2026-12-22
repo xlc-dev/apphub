@@ -1,0 +1,73 @@
+{
+  "appId": "net.riseup.riseup_vpn",
+  "releases": [
+    {
+      "version": "0.25.8@2026-12-07_1796676505",
+      "publishedAt": "2026-12-07T20:48:27Z",
+      "page": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage/releases/tag/0.25.8%402026-12-07_1796676505",
+      "releaseId": "472870531",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "RiseupVPN-0.25.8-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage/releases/download/0.25.8%402026-12-07_1796676505/RiseupVPN-0.25.8-anylinux-x86_64.AppImage",
+          "assetId": "847315026",
+          "size": 52698840,
+          "sha256": "06e6d0c1b671f64ca500d1cc966ecbb74243e4519adb682192fd20df5f932c6f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 7334,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage/releases/tag/0.25.8%402026-12-07_1796676505"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "RiseupVPN-0.25.8-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage/releases/download/0.25.8%402026-12-07_1796676505/RiseupVPN-0.25.8-anylinux-aarch64.AppImage",
+          "assetId": "847315027",
+          "size": 52202768,
+          "sha256": "1d0e9007e2c19958f620da8fd12a5a2e11ea9a4631d05611fb6cbf01f6066888",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 7335,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage/releases/tag/0.25.8%402026-12-07_1796676505"
+          }
+        }
+      ]
+    }
+  ]
+}

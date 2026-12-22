@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.nab138.iloader",
+  "releases": [
+    {
+      "version": "v2.4.5@2026-12-22_1797964745",
+      "publishedAt": "2026-12-22T18:39:06Z",
+      "page": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745",
+      "releaseId": "493343467",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "iloader-v2.4.5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.5%402026-12-22_1797964745/iloader-v2.4.5-anylinux-x86_64.AppImage",
+          "assetId": "923283521",
+          "size": 103663500,
+          "sha256": "dd2846e5d59b9a6c11dc567f109236e734aa0140afd924c5063b6675ed0f249b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2630,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "iloader-v2.4.5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.5%402026-12-22_1797964745/iloader-v2.4.5-anylinux-aarch64.AppImage",
+          "assetId": "923283519",
+          "size": 106773798,
+          "sha256": "ffdf0e11c09b42a6ea38d93dd590db288bc6cf3e6edb6cb69192ee0140594cea",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2633,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745"
+          }
+        }
+      ]
+    }
+  ]
+}

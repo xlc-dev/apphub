@@ -1,0 +1,103 @@
+{
+  "appId": "io.github.afritz1.opentesarena",
+  "releases": [
+    {
+      "version": "0.18.0@2026-12-22_1797968361",
+      "publishedAt": "2026-12-22T19:39:23Z",
+      "page": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/tag/0.18.0%402026-12-22_1797968361",
+      "releaseId": "493423663",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenTESArena-0.18.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/download/0.18.0%402026-12-22_1797968361/OpenTESArena-0.18.0-anylinux-x86_64.AppImage",
+          "assetId": "923557018",
+          "size": 56985854,
+          "sha256": "1c6870fb68278f23f57dd92519f89e8ff99da9dc4a2cb516a991e21f56132a78",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 25309,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/tag/0.18.0%402026-12-22_1797968361"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenTESArena-0.18.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/download/0.18.0%402026-12-22_1797968361/OpenTESArena-0.18.0-anylinux-aarch64.AppImage",
+          "assetId": "923557021",
+          "size": 57473241,
+          "sha256": "c98388cb702f82458e224f247497c39fd3b4101810ef9f20612694e9b841c86c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 25310,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/tag/0.18.0%402026-12-22_1797968361"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "OpenTESArena-0.18.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/download/0.18.0%402026-12-22_1797968361/OpenTESArena-0.18.0-anylinux-riscv64.AppImage",
+          "assetId": "923557026",
+          "size": 48966944,
+          "sha256": "cd370955fcdc431cccdb690339ffc68dc15714be2b69c96daed630877d744517",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 25310,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTESArena-AppImage/releases/tag/0.18.0%402026-12-22_1797968361"
+          }
+        }
+      ]
+    }
+  ]
+}

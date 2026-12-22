@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.kainjow.glypha",
+  "releases": [
+    {
+      "version": "b0ff71fd9@2026-12-07_1796675802",
+      "publishedAt": "2026-12-07T20:36:44Z",
+      "page": "https://github.com/pkgforge-dev/Glypha-AppImage/releases/tag/b0ff71fd9%402026-12-07_1796675802",
+      "releaseId": "472858018",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Glypha_III-b0ff71fd9-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Glypha-AppImage/releases/download/b0ff71fd9%402026-12-07_1796675802/Glypha_III-b0ff71fd9-anylinux-x86_64.AppImage",
+          "assetId": "847275141",
+          "size": 36609252,
+          "sha256": "0269e1e9c33b6bff1510e24543ead886a4261b70a7a91cd26c4b6b693300c1ee",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 74741,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Glypha-AppImage/releases/tag/b0ff71fd9%402026-12-07_1796675802"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Glypha_III-b0ff71fd9-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Glypha-AppImage/releases/download/b0ff71fd9%402026-12-07_1796675802/Glypha_III-b0ff71fd9-anylinux-aarch64.AppImage",
+          "assetId": "847275142",
+          "size": 37027823,
+          "sha256": "eb83320e19069ed263459236b171427986622b85a794f8e321fcc771390dee09",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 74742,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Glypha-AppImage/releases/tag/b0ff71fd9%402026-12-07_1796675802"
+          }
+        }
+      ]
+    }
+  ]
+}

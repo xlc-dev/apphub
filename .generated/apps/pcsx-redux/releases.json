@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.grumpycoders.pcsx_redux",
+  "releases": [
+    {
+      "version": "4c467106a@2026-12-22_1797965168",
+      "publishedAt": "2026-12-22T18:46:09Z",
+      "page": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168",
+      "releaseId": "493352364",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "PCSX-Redux-4c467106a-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-x86_64.AppImage",
+          "assetId": "923315663",
+          "size": 68436230,
+          "sha256": "da0fce570b5ee6efa26c74872cccbe1126fe9afdd660aea16f202dc713923152",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 22563,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "PCSX-Redux-4c467106a-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-aarch64.AppImage",
+          "assetId": "923315669",
+          "size": 66756853,
+          "sha256": "e3c67304fdb80c00ef7a19a66d03ef73985066b5568e0a21d676898a6cc4114a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 22564,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168"
+          }
+        }
+      ]
+    }
+  ]
+}

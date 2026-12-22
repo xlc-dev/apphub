@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.mralaux.nugget_doom",
+  "releases": [
+    {
+      "version": "6.1.0@2026-10-22_1792689393",
+      "publishedAt": "2026-10-22T17:16:35Z",
+      "page": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/tag/6.1.0%402026-10-22_1792689393",
+      "releaseId": "420993868",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Nugget_Doom-6.1.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/download/6.1.0%402026-10-22_1792689393/Nugget_Doom-6.1.0-anylinux-x86_64.AppImage",
+          "assetId": "666533588",
+          "size": 30763050,
+          "sha256": "d97b3d62772600ce24de712cf954a631c4f70d1ce3c6719e8c6448cb8efa0017",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 29256034
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/tag/6.1.0%402026-10-22_1792689393"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Nugget_Doom-6.1.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/download/6.1.0%402026-10-22_1792689393/Nugget_Doom-6.1.0-anylinux-aarch64.AppImage",
+          "assetId": "666533590",
+          "size": 29754091,
+          "sha256": "1a4901d6722872ded95dd21ac52100ad38bb7c18df4f3b2c9b89d029bfbaf43c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 28376043
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/tag/6.1.0%402026-10-22_1792689393"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "Nugget_Doom-6.1.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/download/6.1.0%402026-10-22_1792689393/Nugget_Doom-6.1.0-anylinux-riscv64.AppImage",
+          "assetId": "666533593",
+          "size": 28063792,
+          "sha256": "493b73bda5ed62418068e40425a61019942e84b77499e084df361a626e0c5d1f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 26532280
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced/releases/tag/6.1.0%402026-10-22_1792689393"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "io.github.89luca89.distrobox",
+  "name": "Distrobox",
+  "summary": "Run any Linux distribution inside your terminal with tight host integration",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Distrobox lets you run any Linux distribution inside a container using Podman, Docker, or Lilipod while seamlessly integrating with your host desktop. Containers share the user's home directory, graphical display, audio, and external devices."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This portable AppImage simplifies launching and managing isolated distribution environments on immutable or minimal host systems."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Create and enter Linux distribution containers backed by Podman, Docker, or Lilipod"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Tight integration with host HOME directory, Wayland/X11 display, and audio"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Export GUI applications and CLI binaries from containers directly to the host"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Includes distrobox-create, distrobox-enter, distrobox-export, and lifecycle utilities"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "Luca Di Maio",
+    "url": "https://github.com/89luca89"
+  },
+  "homepage": "https://distrobox.it",
+  "repository": "https://github.com/89luca89/distrobox",
+  "keywords": [
+    "distrobox",
+    "containers",
+    "podman",
+    "docker",
+    "linux",
+    "terminal",
+    "cli"
+  ],
+  "categories": [
+    "System",
+    "Utility",
+    "ConsoleOnly"
+  ]
+}

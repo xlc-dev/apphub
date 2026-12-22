@@ -1,0 +1,73 @@
+{
+  "appId": "com.gitlab.dnzhrecomp",
+  "releases": [
+    {
+      "version": "0.0.3@2026-12-22_1797965771",
+      "publishedAt": "2026-12-22T18:56:12Z",
+      "page": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage/releases/tag/0.0.3%402026-12-22_1797965771",
+      "releaseId": "493365865",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DNZHRecompiled-0.0.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage/releases/download/0.0.3%402026-12-22_1797965771/DNZHRecompiled-0.0.3-anylinux-x86_64.AppImage",
+          "assetId": "923361684",
+          "size": 45309945,
+          "sha256": "bbca05fcc2d440540e77aab349fa2e3bb55b023117eab6834102c1114525db8c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 75106,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage/releases/tag/0.0.3%402026-12-22_1797965771"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DNZHRecompiled-0.0.3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage/releases/download/0.0.3%402026-12-22_1797965771/DNZHRecompiled-0.0.3-anylinux-aarch64.AppImage",
+          "assetId": "923361681",
+          "size": 45953860,
+          "sha256": "db3038a87a8ee50a9042c310d47f36806c7acef0aa524c88378b93d10e4941ae",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 75107,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage/releases/tag/0.0.3%402026-12-22_1797965771"
+          }
+        }
+      ]
+    }
+  ]
+}

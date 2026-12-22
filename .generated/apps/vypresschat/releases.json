@@ -1,0 +1,41 @@
+{
+  "appId": "com.vyapin.vypresschat",
+  "releases": [
+    {
+      "version": "2.1.9@2026-10-26_1793031426",
+      "publishedAt": "2026-10-26T16:17:07Z",
+      "page": "https://github.com/pkgforge-dev/VypressChat-AppImage/releases/tag/2.1.9%402026-10-26_1793031426",
+      "releaseId": "424479944",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "VypressChat-2.1.9-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/VypressChat-AppImage/releases/download/2.1.9%402026-10-26_1793031426/VypressChat-2.1.9-anylinux-x86_64.AppImage",
+          "assetId": "678716370",
+          "size": 4019902,
+          "sha256": "c61aa05d5a8bffda18192097f24ae93c18c23260433e4bd3aa995489311c5e23",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 2512886
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/VypressChat-AppImage/releases/tag/2.1.9%402026-10-26_1793031426"
+          }
+        }
+      ]
+    }
+  ]
+}

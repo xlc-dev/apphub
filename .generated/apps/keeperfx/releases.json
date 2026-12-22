@@ -1,0 +1,43 @@
+{
+  "appId": "net.keeperfx.keeperfx",
+  "releases": [
+    {
+      "version": "c042c278f@2026-12-02_1796197023",
+      "publishedAt": "2026-12-02T07:37:04Z",
+      "page": "https://github.com/pkgforge-dev/KeeperFX-AppImage/releases/tag/c042c278f%402026-12-02_1796197023",
+      "releaseId": "465958373",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KeeperFX-c042c278f-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KeeperFX-AppImage/releases/download/c042c278f%402026-12-02_1796197023/KeeperFX-c042c278f-anylinux-x86_64.AppImage",
+          "assetId": "821155595",
+          "size": 419553493,
+          "sha256": "2904c5a3de86ced3eb42033bec25c8014281e24d4999e5927fd931f310b2e545",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 66114,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KeeperFX-AppImage/releases/tag/c042c278f%402026-12-02_1796197023"
+          }
+        }
+      ]
+    }
+  ]
+}

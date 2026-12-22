@@ -1,0 +1,82 @@
+{
+  "id": "com.thomasokken.plus42",
+  "name": "Plus42",
+  "summary": "Advanced scientific programmable calculator based on Free42 extending the iconic HP-42S",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Plus42 is an advanced scientific programmable calculator based on Free42 that significantly expands upon the architecture and capabilities of the iconic HP-42S. Designed for engineers, scientists, and calculator enthusiasts, it provides an authentic Reverse Polish Notation (RPN) workflow alongside enhanced multi-line display features and expanded register handling."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Building directly on Free42's complete HP-42S emulation core, Plus42 incorporates additional mathematical operations, larger stack visualization, and improved program navigation while maintaining full backward compatibility with HP-42S code."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Full HP-42S compatibility with classic RPN stack execution and keystroke programming"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extended 8-line display showing multiple stack levels and system status simultaneously"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for dynamic variable names, directories, and extended precision arithmetic"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in matrix operations, complex number handling, and numerical integration"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Programmable solver and statistical functions modeled after advanced scientific calculators"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Plus42 Developers",
+    "url": "https://thomasokken.com/plus42"
+  },
+  "homepage": "https://thomasokken.com/plus42",
+  "repository": "https://github.com/pkgforge-dev/Plus42-AppImage",
+  "keywords": [
+    "calculator",
+    "scientific",
+    "rpn",
+    "free42",
+    "hp-42s",
+    "programmable",
+    "mathematics",
+    "algebra"
+  ],
+  "categories": [
+    "Utility",
+    "Science",
+    "Finance"
+  ]
+}

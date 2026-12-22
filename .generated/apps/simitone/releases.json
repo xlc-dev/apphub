@@ -1,0 +1,41 @@
+{
+  "appId": "io.github.rhy3756547.simitone",
+  "releases": [
+    {
+      "version": "0.8.22-forked@2026-11-22_1795363593",
+      "publishedAt": "2026-11-22T16:06:34Z",
+      "page": "https://github.com/pkgforge-dev/Simitone-AppImage/releases/tag/0.8.22-forked%402026-11-22_1795363593",
+      "releaseId": "454568470",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Simitone-0.8.22-forked-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Simitone-AppImage/releases/download/0.8.22-forked%402026-11-22_1795363593/Simitone-0.8.22-forked-anylinux-x86_64.AppImage",
+          "assetId": "779615346",
+          "size": 122332847,
+          "sha256": "7ded28e65315e3828c95676f087edb9db9d38e108fbd9093155a64938ac261a5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1500392,
+              "bytesUsed": 120832455
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Simitone-AppImage/releases/tag/0.8.22-forked%402026-11-22_1795363593"
+          }
+        }
+      ]
+    }
+  ]
+}

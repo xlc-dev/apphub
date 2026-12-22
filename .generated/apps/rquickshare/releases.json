@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.martichou.rquickshare",
+  "releases": [
+    {
+      "version": "0.11.5-3@2026-12-22_1797965447",
+      "publishedAt": "2026-12-22T18:50:49Z",
+      "page": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced/releases/tag/0.11.5-3%402026-12-22_1797965447",
+      "releaseId": "493358518",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "RQuickShare-0.11.5-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced/releases/download/0.11.5-3%402026-12-22_1797965447/RQuickShare-0.11.5-3-anylinux-x86_64.AppImage",
+          "assetId": "923336622",
+          "size": 101261931,
+          "sha256": "67a61b4ad1480784e1bdd7a49d660121821a08d8c118fee3e62bfaa791b450cc",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 34820,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced/releases/tag/0.11.5-3%402026-12-22_1797965447"
+          }
+        }
+      ]
+    }
+  ]
+}

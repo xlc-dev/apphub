@@ -1,0 +1,73 @@
+{
+  "appId": "org.mesa3d.mesa",
+  "releases": [
+    {
+      "version": "26.3.1-3@2026-12-07_1796675799",
+      "publishedAt": "2026-12-07T20:36:41Z",
+      "page": "https://github.com/pkgforge-dev/MESA-AppImage/releases/tag/26.3.1-3%402026-12-07_1796675799",
+      "releaseId": "472857963",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "MESA-26.3.1-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MESA-AppImage/releases/download/26.3.1-3%402026-12-07_1796675799/MESA-26.3.1-3-anylinux-x86_64.AppImage",
+          "assetId": "847275010",
+          "size": 25222246,
+          "sha256": "dbcb41dd2575e67efa88e7111bc6d0d678a385c2bcbea4ab267b212d193b4d4b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1497,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MESA-AppImage/releases/tag/26.3.1-3%402026-12-07_1796675799"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "MESA-26.3.1-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MESA-AppImage/releases/download/26.3.1-3%402026-12-07_1796675799/MESA-26.3.1-3-anylinux-aarch64.AppImage",
+          "assetId": "847275014",
+          "size": 24628236,
+          "sha256": "0ce41dfa68b04b40ab027b725b3ecf1020792c4fdb50fd0ba5ff90550754c93e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1498,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MESA-AppImage/releases/tag/26.3.1-3%402026-12-07_1796675799"
+          }
+        }
+      ]
+    }
+  ]
+}

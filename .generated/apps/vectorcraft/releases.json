@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.vectorcraft",
+  "releases": [
+    {
+      "version": "0.27.0@2026-12-22_1797965425",
+      "publishedAt": "2026-12-22T18:50:27Z",
+      "page": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/tag/0.27.0%402026-12-22_1797965425",
+      "releaseId": "493358012",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "VectorCraft-0.27.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-22_1797965425/VectorCraft-0.27.0-anylinux-x86_64.AppImage",
+          "assetId": "923334879",
+          "size": 146198685,
+          "sha256": "09c9cbca011a0cd08ba995e7fd023935e92249ec95f11f71256784bcf7adb51a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 58150,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/tag/0.27.0%402026-12-22_1797965425"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "VectorCraft-0.27.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-22_1797965425/VectorCraft-0.27.0-anylinux-aarch64.AppImage",
+          "assetId": "923334876",
+          "size": 136776303,
+          "sha256": "e90dec2410f70ceb9a8816a80c0f57abf4e25a3f95f02eb6ea9ee16c102485e2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 58151,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/tag/0.27.0%402026-12-22_1797965425"
+          }
+        }
+      ]
+    }
+  ]
+}

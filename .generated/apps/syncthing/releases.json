@@ -1,0 +1,73 @@
+{
+  "appId": "net.syncthing.syncthing",
+  "releases": [
+    {
+      "version": "2.2.0-1@2026-12-22_1797964768",
+      "publishedAt": "2026-12-22T18:39:29Z",
+      "page": "https://github.com/pkgforge-dev/Syncthing-AppImage/releases/tag/2.2.0-1%402026-12-22_1797964768",
+      "releaseId": "493343948",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "syncthing-2.2.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Syncthing-AppImage/releases/download/2.2.0-1%402026-12-22_1797964768/syncthing-2.2.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923285171",
+          "size": 17414112,
+          "sha256": "3ccb83e8d97e3e7877f3d6315ceae847f24398d9e8accb9606e9ccca0ccc13d8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1366,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Syncthing-AppImage/releases/tag/2.2.0-1%402026-12-22_1797964768"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "syncthing-2.2.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Syncthing-AppImage/releases/download/2.2.0-1%402026-12-22_1797964768/syncthing-2.2.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923285174",
+          "size": 16380025,
+          "sha256": "939585561ac2e24fb116a07ab568796a80b9ed9a5cf05e6bc36ed5d1e089b92b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1366,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Syncthing-AppImage/releases/tag/2.2.0-1%402026-12-22_1797964768"
+          }
+        }
+      ]
+    }
+  ]
+}

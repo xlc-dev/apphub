@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.drhelius.gearcoleco",
+  "releases": [
+    {
+      "version": "1.8.3@2026-12-22_1797966009",
+      "publishedAt": "2026-12-22T19:00:11Z",
+      "page": "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/tag/1.8.3%402026-12-22_1797966009",
+      "releaseId": "493371094",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Gearcoleco-1.8.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/download/1.8.3%402026-12-22_1797966009/Gearcoleco-1.8.3-anylinux-x86_64.AppImage",
+          "assetId": "923380286",
+          "size": 19413061,
+          "sha256": "108136d1aae4e0d0ba16919a44cd4960c97aa818e8b77529b82a5d564a8545e3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 79090,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/tag/1.8.3%402026-12-22_1797966009"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Gearcoleco-1.8.3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/download/1.8.3%402026-12-22_1797966009/Gearcoleco-1.8.3-anylinux-aarch64.AppImage",
+          "assetId": "923380300",
+          "size": 18758061,
+          "sha256": "9f07a059d0edf5a03b48d16a2fdc6eb49ea28c5b662624d3c61c15220bc51977",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 79091,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearcoleco-AppImage/releases/tag/1.8.3%402026-12-22_1797966009"
+          }
+        }
+      ]
+    }
+  ]
+}

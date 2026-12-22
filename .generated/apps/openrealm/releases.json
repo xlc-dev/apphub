@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.corepunch.open_realm",
+  "releases": [
+    {
+      "version": "0.0.12-alpha@2026-12-22_1797965826",
+      "publishedAt": "2026-12-22T18:57:07Z",
+      "page": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826",
+      "releaseId": "493367113",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenRealm-0.0.12-alpha-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402026-12-22_1797965826/OpenRealm-0.0.12-alpha-anylinux-x86_64.AppImage",
+          "assetId": "923366549",
+          "size": 45726769,
+          "sha256": "4a1fb1c049604eb68e11ca68c6b943d52a327bbbf087d334f7db5d180c0cf767",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 84523,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenRealm-0.0.12-alpha-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402026-12-22_1797965826/OpenRealm-0.0.12-alpha-anylinux-aarch64.AppImage",
+          "assetId": "923366555",
+          "size": 44603997,
+          "sha256": "6bfcf76d2dcbeb34d328e1fc19985b70f1baafad22b5b9f3dc8d9e465365ab50",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 84524,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "appId": "io.github.pickrecalled.sacdextractgui",
+  "releases": [
+    {
+      "version": "0.1@2026-11-01_1793557963",
+      "publishedAt": "2026-11-01T18:32:45Z",
+      "page": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage/releases/tag/0.1%402026-11-01_1793557963",
+      "releaseId": "430775296",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "SACDExtractGUI-0.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage/releases/download/0.1%402026-11-01_1793557963/SACDExtractGUI-0.1-anylinux-x86_64.AppImage",
+          "assetId": "699164649",
+          "size": 72787956,
+          "sha256": "fbf5234d862863deb0e28080388822b5dd9651cf048c7ae4f6ad1e3d52c66079",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 71280940
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage/releases/tag/0.1%402026-11-01_1793557963"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "SACDExtractGUI-0.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage/releases/download/0.1%402026-11-01_1793557963/SACDExtractGUI-0.1-anylinux-aarch64.AppImage",
+          "assetId": "699164645",
+          "size": 71797290,
+          "sha256": "d3404b41553642a263d3530063b6595949f8ed2cf47325ed2bbb615e87c2df3e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 70419242
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage/releases/tag/0.1%402026-11-01_1793557963"
+          }
+        }
+      ]
+    }
+  ]
+}

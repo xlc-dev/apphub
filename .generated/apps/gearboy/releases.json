@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.drhelius.gearboy",
+  "releases": [
+    {
+      "version": "3.8.24@2026-12-22_1797965330",
+      "publishedAt": "2026-12-22T18:48:52Z",
+      "page": "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/tag/3.8.24%402026-12-22_1797965330",
+      "releaseId": "493355922",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Gearboy-3.8.24-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/download/3.8.24%402026-12-22_1797965330/Gearboy-3.8.24-anylinux-x86_64.AppImage",
+          "assetId": "923327571",
+          "size": 19100451,
+          "sha256": "1c74487c78a4f0da520ce57903ee8ebe2a64379b9d52382c4193796551400056",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 83226,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/tag/3.8.24%402026-12-22_1797965330"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Gearboy-3.8.24-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/download/3.8.24%402026-12-22_1797965330/Gearboy-3.8.24-anylinux-aarch64.AppImage",
+          "assetId": "923327572",
+          "size": 18492762,
+          "sha256": "ca7c11c55a46e1a17c0083add6e3a266371ffbbc48b48cbf1b17a8aede40df44",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 83227,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearboy-AppImage/releases/tag/3.8.24%402026-12-22_1797965330"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.soundcraft",
+  "releases": [
+    {
+      "version": "0.21.0@2026-12-22_1797965859",
+      "publishedAt": "2026-12-22T18:57:40Z",
+      "page": "https://github.com/pkgforge-dev/SoundCraft-AppImage/releases/tag/0.21.0%402026-12-22_1797965859",
+      "releaseId": "493367854",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "SoundCraft-0.21.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SoundCraft-AppImage/releases/download/0.21.0%402026-12-22_1797965859/SoundCraft-0.21.0-anylinux-x86_64.AppImage",
+          "assetId": "923369361",
+          "size": 35798797,
+          "sha256": "4c6acbcab7d5d8941b811db7f33cb78ce2ef74ca4f1325c7055b4f13ba73a455",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 17440,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SoundCraft-AppImage/releases/tag/0.21.0%402026-12-22_1797965859"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "SoundCraft-0.21.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SoundCraft-AppImage/releases/download/0.21.0%402026-12-22_1797965859/SoundCraft-0.21.0-anylinux-aarch64.AppImage",
+          "assetId": "923369356",
+          "size": 33888266,
+          "sha256": "10fc2fdad7f6daee91a00b2559616961d9dd899ea5556da5246839a7451e1984",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 17441,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SoundCraft-AppImage/releases/tag/0.21.0%402026-12-22_1797965859"
+          }
+        }
+      ]
+    }
+  ]
+}

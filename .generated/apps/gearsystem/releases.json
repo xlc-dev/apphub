@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.drhelius.gearsystem",
+  "releases": [
+    {
+      "version": "3.9.28@2026-12-22_1797965679",
+      "publishedAt": "2026-12-22T18:54:41Z",
+      "page": "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/tag/3.9.28%402026-12-22_1797965679",
+      "releaseId": "493363890",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Gearsystem-3.9.28-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/download/3.9.28%402026-12-22_1797965679/Gearsystem-3.9.28-anylinux-x86_64.AppImage",
+          "assetId": "923354193",
+          "size": 19289198,
+          "sha256": "97a76de45049369e4df2d156caed5d4c750d90d0ac5759a77c8aad09ec7f7cc9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 21620,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/tag/3.9.28%402026-12-22_1797965679"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Gearsystem-3.9.28-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/download/3.9.28%402026-12-22_1797965679/Gearsystem-3.9.28-anylinux-aarch64.AppImage",
+          "assetId": "923354198",
+          "size": 18641806,
+          "sha256": "3a04971d2d95c9f3695d9c643ec52f571f5f8a0b098af588c665bb405fa58b91",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 21621,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearsystem-AppImage/releases/tag/3.9.28%402026-12-22_1797965679"
+          }
+        }
+      ]
+    }
+  ]
+}

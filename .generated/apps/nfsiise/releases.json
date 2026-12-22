@@ -1,0 +1,69 @@
+{
+  "appId": "io.github.zaps166.nfsiise",
+  "releases": [
+    {
+      "version": "fde04b571@2026-11-01_1793557011",
+      "publishedAt": "2026-11-01T18:16:53Z",
+      "page": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011",
+      "releaseId": "430766538",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage",
+          "assetId": "699124352",
+          "size": 20127210,
+          "sha256": "4307452797ea8118fc52a7123affcdc46b6fbe88ab775c0f30e6930fc380a269",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 18620194
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage",
+          "assetId": "699124353",
+          "size": 19336823,
+          "sha256": "887c35916c8cb4942cd285709c2dedd5f1d1776f8371673a9e3fda38194e5712",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 17958775
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011"
+          }
+        }
+      ]
+    }
+  ]
+}

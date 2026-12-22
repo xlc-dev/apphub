@@ -1,0 +1,41 @@
+{
+  "appId": "net.launchpad.maniadrive",
+  "releases": [
+    {
+      "version": "1.3custom@2026-11-01_1793557882",
+      "publishedAt": "2026-11-01T18:31:24Z",
+      "page": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402026-11-01_1793557882",
+      "releaseId": "430774510",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ManiaDrive-1.3custom-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/download/1.3custom%402026-11-01_1793557882/ManiaDrive-1.3custom-anylinux-x86_64.AppImage",
+          "assetId": "699160734",
+          "size": 28544036,
+          "sha256": "b1f078ef142ef42af7c9b284b8d04e813ce44e2fc6e1b82d0733404b24a0a50f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 27037020
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402026-11-01_1793557882"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "appId": "io.github.durasj.webamp_desktop",
+  "releases": [
+    {
+      "version": "0.3.0@2026-11-01_1793557558",
+      "publishedAt": "2026-11-01T18:25:59Z",
+      "page": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558",
+      "releaseId": "430771385",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Webamp_desktop-0.3.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402026-11-01_1793557558/Webamp_desktop-0.3.0-anylinux-x86_64.AppImage",
+          "assetId": "699147120",
+          "size": 118559847,
+          "sha256": "acbff9f0935135cf112eeee16b26f1535e26f327eb789e8468976346f4b43309",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 117052831
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Webamp_desktop-0.3.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402026-11-01_1793557558/Webamp_desktop-0.3.0-anylinux-aarch64.AppImage",
+          "assetId": "699147121",
+          "size": 118604730,
+          "sha256": "13d712f8e9edf48a2a87fbbb817d78849120828050c0c7ed121bd5f5a081ffef",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 117226682
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558"
+          }
+        }
+      ]
+    }
+  ]
+}

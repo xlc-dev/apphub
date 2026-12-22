@@ -1,0 +1,43 @@
+{
+  "icon": {
+    "file": "a7b461ff6df9b9cbad3e5177524d733a13b20b2a69621de6d8368ce3307b1245.webp",
+    "validator": {
+      "etag": "\"f26e0a4c99567cc292cc6a712834c33290d8745816034cebd1651c5c930692f5\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/github-desktop-plus.png"
+  },
+  "screenshots": [
+    {
+      "file": "296fad088fdda23ba4efa712cca7476de0d09cca4939f49d1a81e9d6598b84a4.webp",
+      "caption": "Searching commit history by title, message, tag, or hash",
+      "source": "https://raw.githubusercontent.com/pol-rivero/github-desktop-plus/main/docs/assets/desktop-plus-demo-search.webp",
+      "validator": {
+        "etag": "\"28ff0daca4e4453ef5ba947a0aecf16fe320b0734f31c93d5dc240c458195511\""
+      }
+    },
+    {
+      "file": "ea6eeb6fc0d939542405cf4bf54d0b54f86b944ff8f2cfd1cc871d8178383ec6.webp",
+      "caption": "Managing multiple accounts across Git platforms",
+      "source": "https://raw.githubusercontent.com/pol-rivero/github-desktop-plus/main/docs/assets/desktop-plus-demo-multiaccount.webp",
+      "validator": {
+        "etag": "\"000dc3f97eb25ace79a80428ac5d8327c7d8251a0837871ddf0a91642402ea01\""
+      }
+    },
+    {
+      "file": "1852b5c125af32116a93edd479c6daa0bed8478053d99c0a603f75afa5eda4cb.webp",
+      "caption": "Managing multiple stashes on a branch",
+      "source": "https://raw.githubusercontent.com/pol-rivero/github-desktop-plus/main/docs/assets/desktop-plus-demo-stashes.webp",
+      "validator": {
+        "etag": "\"999d2ca4980c82ee19914b9f0a95da9edc5f0aedbe8e133e2266e37fd41359c8\""
+      }
+    },
+    {
+      "file": "a4ad3fcf28618fc93c02eb0e2773a68736c29acdb73a37717ee9c84dda471779.webp",
+      "caption": "Visual commit graph displaying branch topology",
+      "source": "https://raw.githubusercontent.com/pol-rivero/github-desktop-plus/main/docs/assets/desktop-plus-demo-commit-graph.webp",
+      "validator": {
+        "etag": "\"601873cf4c0c8be39ed8b8b235199d77fdbd5d418db49e0b759b0a7fd94380c6\""
+      }
+    }
+  ]
+}

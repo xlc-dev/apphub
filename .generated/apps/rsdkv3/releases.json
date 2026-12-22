@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.rubberduckycooly.sonic_cd_11_decompilation_rsdkv3",
+  "releases": [
+    {
+      "version": "2a7fd8b70@2026-12-07_1796675529",
+      "publishedAt": "2026-12-07T20:32:11Z",
+      "page": "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/tag/2a7fd8b70%402026-12-07_1796675529",
+      "releaseId": "472852991",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "RSDKv3-2a7fd8b70-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/download/2a7fd8b70%402026-12-07_1796675529/RSDKv3-2a7fd8b70-anylinux-x86_64.AppImage",
+          "assetId": "847259929",
+          "size": 18567127,
+          "sha256": "e250aeb5b227491b5731f3ec0634dc0bac255c30d26099449f4b9ee177ae40a4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 13928,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/tag/2a7fd8b70%402026-12-07_1796675529"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "RSDKv3-2a7fd8b70-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/download/2a7fd8b70%402026-12-07_1796675529/RSDKv3-2a7fd8b70-anylinux-aarch64.AppImage",
+          "assetId": "847259931",
+          "size": 18007676,
+          "sha256": "c148a1a0974597031ce1f0301e490ef1bf7292039e02ad9b090c4d24f89d3c2c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 13929,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/RSDKv3-AppImage/releases/tag/2a7fd8b70%402026-12-07_1796675529"
+          }
+        }
+      ]
+    }
+  ]
+}

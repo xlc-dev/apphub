@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.designcraft",
+  "releases": [
+    {
+      "version": "0.23.0@2026-12-22_1797964944",
+      "publishedAt": "2026-12-22T18:42:25Z",
+      "page": "https://github.com/pkgforge-dev/DesignCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797964944",
+      "releaseId": "493347692",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DesignCraft-0.23.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DesignCraft-AppImage/releases/download/0.23.0%402026-12-22_1797964944/DesignCraft-0.23.0-anylinux-x86_64.AppImage",
+          "assetId": "923299825",
+          "size": 80438482,
+          "sha256": "56c44e336dbb167732cb6a7aa4cd53a274f189c1e22ab7d4542ed01f6303f720",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 51120,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DesignCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797964944"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DesignCraft-0.23.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DesignCraft-AppImage/releases/download/0.23.0%402026-12-22_1797964944/DesignCraft-0.23.0-anylinux-aarch64.AppImage",
+          "assetId": "923299810",
+          "size": 76210911,
+          "sha256": "1eee684b384857e8b24da58944e60ba297b99983f65d2a46ecc073b54928653c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 51121,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DesignCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797964944"
+          }
+        }
+      ]
+    }
+  ]
+}

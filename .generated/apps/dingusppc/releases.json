@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.dingusdev.dingusppc",
+  "releases": [
+    {
+      "version": "82aa59be4@2026-12-22_1797965401",
+      "publishedAt": "2026-12-22T18:50:03Z",
+      "page": "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/tag/82aa59be4%402026-12-22_1797965401",
+      "releaseId": "493357498",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DingusPPC-82aa59be4-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/download/82aa59be4%402026-12-22_1797965401/DingusPPC-82aa59be4-anylinux-x86_64.AppImage",
+          "assetId": "923332914",
+          "size": 18562123,
+          "sha256": "25a5376755677591ab5d73db851dfea7f60e80dd362d7b60a81b34ac4647d944",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 4546,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/tag/82aa59be4%402026-12-22_1797965401"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DingusPPC-82aa59be4-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/download/82aa59be4%402026-12-22_1797965401/DingusPPC-82aa59be4-anylinux-aarch64.AppImage",
+          "assetId": "923332912",
+          "size": 17913149,
+          "sha256": "6f01d92fa45b511ba75f736a3f03eae5e861ab2464ef3421993f6fb70b1a3bc5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 4547,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DingusPPC-AppImage/releases/tag/82aa59be4%402026-12-22_1797965401"
+          }
+        }
+      ]
+    }
+  ]
+}

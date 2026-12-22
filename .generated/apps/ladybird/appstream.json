@@ -1,0 +1,75 @@
+{
+  "id": "org.ladybird.ladybird",
+  "name": "Ladybird",
+  "summary": "Independent, open-source web browser and engine written from scratch in modern C++",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ladybird is a truly independent, open-source web browser and rendering engine developed from scratch in modern C++. Built without relying on legacy browser engines, Ladybird aims to provide a fresh, standards-compliant alternative for exploring the modern web."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This package delivers a universal, self-contained executable build designed for high portability and compatibility across Linux distributions."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Independent rendering and JavaScript engine implemented entirely from scratch"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built using modern C++ for performance, modularity, and memory safety"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Universal Linux distribution compatibility, including musl-based systems"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Portable, standalone packaging requiring no system-wide modification"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "BSD-2-Clause",
+  "developer": {
+    "name": "Ladybird Developers",
+    "url": "https://ladybird.org"
+  },
+  "homepage": "https://ladybird.org",
+  "repository": "https://github.com/pkgforge-dev/ladybird-appimage",
+  "keywords": [
+    "browser",
+    "web",
+    "rendering engine",
+    "html",
+    "css",
+    "javascript",
+    "c++",
+    "internet"
+  ],
+  "categories": [
+    "Network",
+    "WebBrowser"
+  ]
+}

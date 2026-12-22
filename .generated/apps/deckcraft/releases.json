@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.deckcraft",
+  "releases": [
+    {
+      "version": "0.20.0@2026-12-22_1797965360",
+      "publishedAt": "2026-12-22T18:49:22Z",
+      "page": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360",
+      "releaseId": "493356579",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DeckCraft-0.20.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-x86_64.AppImage",
+          "assetId": "923329756",
+          "size": 43832390,
+          "sha256": "45509c175a2a09f41fe5c40c42cd094469269627c3ae3754a0eb72cf82b20236",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9793,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DeckCraft-0.20.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-aarch64.AppImage",
+          "assetId": "923329758",
+          "size": 40892731,
+          "sha256": "838ecd47fe4e4dc63330bd89a67ff131eed2e12c1160a847526d112b65f3538c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9794,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360"
+          }
+        }
+      ]
+    }
+  ]
+}

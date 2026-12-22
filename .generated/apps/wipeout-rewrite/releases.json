@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.phoboslab.wipeout_rewrite",
+  "releases": [
+    {
+      "version": "b425ecb3b@2026-12-22_1797965777",
+      "publishedAt": "2026-12-22T18:56:19Z",
+      "page": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777",
+      "releaseId": "493365983",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "wipEout_Rewrite-b425ecb3b-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402026-12-22_1797965777/wipEout_Rewrite-b425ecb3b-anylinux-x86_64.AppImage",
+          "assetId": "923362131",
+          "size": 157856385,
+          "sha256": "3aaa78881078e7154b82e9a640ef8475c6e6fbfd28396948ea93504e84b3cb07",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 12404,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "wipEout_Rewrite-b425ecb3b-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402026-12-22_1797965777/wipEout_Rewrite-b425ecb3b-anylinux-aarch64.AppImage",
+          "assetId": "923362137",
+          "size": 157278841,
+          "sha256": "2c0fe9f38ed4d801483d1b125d05cb02cfb822c30bba7d88faeb9d808ae3bf72",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 12405,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777"
+          }
+        }
+      ]
+    }
+  ]
+}

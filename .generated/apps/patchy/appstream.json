@@ -1,0 +1,74 @@
+{
+  "id": "io.github.sethrobinson.patchy",
+  "name": "Patchy",
+  "summary": "Open-source raster and pixel image editor with rich PSD compatibility",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Patchy is a free, open-source image editor built with game art, pixel art, and layered graphic workflows in mind. It prioritizes faithful Adobe Photoshop PSD compatibility, preserving editable text, vectors, masks, layer styles, and Smart Objects."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It also opens Affinity, Krita, GIMP, OpenRaster, Paint.NET, and PDF files while supporting classic plug-ins and JavaScript scripting."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Deep PSD compatibility keeping text, vector shapes, masks, and Smart Objects editable"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports Affinity, Krita, GIMP, OpenRaster, Paint.NET, and PDF imports"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Non-destructive Smart Filters, Levels/color wheels, and indexed pixel art palettes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensible via classic plug-in compatibility and JavaScript scripting"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "Seth A. Robinson",
+    "url": "https://github.com/SethRobinson"
+  },
+  "homepage": "https://github.com/SethRobinson/Patchy",
+  "repository": "https://github.com/SethRobinson/Patchy",
+  "keywords": [
+    "image-editor",
+    "psd",
+    "pixel-art",
+    "raster",
+    "layers",
+    "filters"
+  ],
+  "categories": [
+    "Graphics",
+    "RasterGraphics",
+    "2DGraphics"
+  ]
+}

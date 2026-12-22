@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.deadbeef_player.deadbeef",
+  "releases": [
+    {
+      "version": "1.10.4@2026-12-22_1797965467",
+      "publishedAt": "2026-12-22T18:51:09Z",
+      "page": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage/releases/tag/1.10.4%402026-12-22_1797965467",
+      "releaseId": "493358946",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DeaDBeeF-1.10.4-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage/releases/download/1.10.4%402026-12-22_1797965467/DeaDBeeF-1.10.4-anylinux-x86_64.AppImage",
+          "assetId": "923338126",
+          "size": 34071736,
+          "sha256": "4b847efd1dc20a18e12e339e10af29a5edfb9fe4b49722b5104a06a40269705a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2924,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage/releases/tag/1.10.4%402026-12-22_1797965467"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DeaDBeeF-1.10.4-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage/releases/download/1.10.4%402026-12-22_1797965467/DeaDBeeF-1.10.4-anylinux-aarch64.AppImage",
+          "assetId": "923338130",
+          "size": 33423139,
+          "sha256": "02091e1ec86cc5bd5b44b2f4afbd4b67d385a295b968ff81dc4016dd9825f995",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2920,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage/releases/tag/1.10.4%402026-12-22_1797965467"
+          }
+        }
+      ]
+    }
+  ]
+}

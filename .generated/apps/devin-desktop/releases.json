@@ -1,0 +1,43 @@
+{
+  "appId": "ai.cognition.devin_desktop",
+  "releases": [
+    {
+      "version": "3.18.2@2026-12-22_1797965349",
+      "publishedAt": "2026-12-22T18:49:11Z",
+      "page": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.2%402026-12-22_1797965349",
+      "releaseId": "493356336",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Devin-3.18.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/download/3.18.2%402026-12-22_1797965349/Devin-3.18.2-anylinux-x86_64.AppImage",
+          "assetId": "923328910",
+          "size": 358136727,
+          "sha256": "c481de630bd85911134065d76f95446ba0dbb53cd8d5d7bfe8603bac400c8211",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10828,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.2%402026-12-22_1797965349"
+          }
+        }
+      ]
+    }
+  ]
+}

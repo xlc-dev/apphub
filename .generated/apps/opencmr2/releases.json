@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.pablocpas.opencmr2",
+  "releases": [
+    {
+      "version": "c4c212636@2026-12-22_1797965730",
+      "publishedAt": "2026-12-22T18:55:32Z",
+      "page": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730",
+      "releaseId": "493364990",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenCMR2-c4c212636-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/c4c212636%402026-12-22_1797965730/OpenCMR2-c4c212636-anylinux-x86_64.AppImage",
+          "assetId": "923358247",
+          "size": 24759387,
+          "sha256": "7c5b115d3e1a23998b648e96a98a3fc9bfd46631fdc5605199ec81f52e012484",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 61070,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenCMR2-c4c212636-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/c4c212636%402026-12-22_1797965730/OpenCMR2-c4c212636-anylinux-aarch64.AppImage",
+          "assetId": "923358253",
+          "size": 25862582,
+          "sha256": "3c0a020599c8b08c5bbf730196db9e29923ae7352138445649b29be68a5ab447",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 61071,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730"
+          }
+        }
+      ]
+    }
+  ]
+}

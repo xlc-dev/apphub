@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.korkman.macemu_appimage_builder_sheepshaver",
+  "releases": [
+    {
+      "version": "983210661@2026-12-22_1797964834",
+      "publishedAt": "2026-12-22T18:40:36Z",
+      "page": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834",
+      "releaseId": "493345349",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "SheepShaver-983210661-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-x86_64.AppImage",
+          "assetId": "923290435",
+          "size": 29299313,
+          "sha256": "b5452a15c0ee936a898ef8ec2ebd5feee1ce6a459f91beaa70de9bb64e5230f9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10109,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "SheepShaver-983210661-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-aarch64.AppImage",
+          "assetId": "923290426",
+          "size": 28575001,
+          "sha256": "a8a348d1e9f95c574eedea904261af51b791368effbd40dd0b2e83307866fac0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 10109,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834"
+          }
+        }
+      ]
+    }
+  ]
+}

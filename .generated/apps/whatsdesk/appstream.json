@@ -1,0 +1,74 @@
+{
+  "id": "io.gitlab.zerkc.whatsdesk",
+  "name": "WhatsDesk",
+  "summary": "Unofficial desktop client for WhatsApp Web tailored for Linux",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "WhatsDesk is an unofficial desktop application that brings the WhatsApp Web client directly to the Linux desktop environment. It provides a dedicated desktop window for managing chats, sending media, and staying connected without keeping a standard web browser tab open."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for seamless integration across distributions, it offers built-in update notifications and standalone portability."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Dedicated desktop wrapper for WhatsApp Web messaging"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Native desktop notifications for incoming messages and alerts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated self-updater to check and notify when new versions are available"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Broad compatibility across modern and legacy Linux distributions"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "WhatsDesk Developers",
+    "url": "https://zerkc.gitlab.io/whatsdesk/"
+  },
+  "homepage": "https://zerkc.gitlab.io/whatsdesk/",
+  "repository": "https://github.com/pkgforge-dev/WhatsDesk-AppImage",
+  "keywords": [
+    "whatsapp",
+    "chat",
+    "messaging",
+    "instant messaging",
+    "web client",
+    "communication"
+  ],
+  "categories": [
+    "Network",
+    "InstantMessaging",
+    "Chat"
+  ]
+}

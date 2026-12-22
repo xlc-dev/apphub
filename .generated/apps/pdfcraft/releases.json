@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.pdfcraft",
+  "releases": [
+    {
+      "version": "0.23.2@2026-12-22_1797965487",
+      "publishedAt": "2026-12-22T18:51:29Z",
+      "page": "https://github.com/pkgforge-dev/PdfCraft-AppImage/releases/tag/0.23.2%402026-12-22_1797965487",
+      "releaseId": "493359385",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "PdfCraft-0.23.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PdfCraft-AppImage/releases/download/0.23.2%402026-12-22_1797965487/PdfCraft-0.23.2-anylinux-x86_64.AppImage",
+          "assetId": "923339553",
+          "size": 73989711,
+          "sha256": "bf6bbf2d0dbeb009f09f7ebf14065c3f0028ee52235ead6f08cd1590b9461a3d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 53633,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PdfCraft-AppImage/releases/tag/0.23.2%402026-12-22_1797965487"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "PdfCraft-0.23.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PdfCraft-AppImage/releases/download/0.23.2%402026-12-22_1797965487/PdfCraft-0.23.2-anylinux-aarch64.AppImage",
+          "assetId": "923339552",
+          "size": 69416590,
+          "sha256": "84a28b42210e88a7950b785530f8ec8047fb8439693b2700e602a2099bfe858c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 53634,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/PdfCraft-AppImage/releases/tag/0.23.2%402026-12-22_1797965487"
+          }
+        }
+      ]
+    }
+  ]
+}

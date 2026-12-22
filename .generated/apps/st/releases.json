@@ -1,0 +1,41 @@
+{
+  "appId": "org.suckless.st.st",
+  "releases": [
+    {
+      "version": "0.9.3-1@2026-11-01_1793557798",
+      "publishedAt": "2026-11-01T18:30:00Z",
+      "page": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402026-11-01_1793557798",
+      "releaseId": "430773694",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "st-0.9.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/st-AppImage/releases/download/0.9.3-1%402026-11-01_1793557798/st-0.9.3-1-anylinux-x86_64.AppImage",
+          "assetId": "699156804",
+          "size": 7839477,
+          "sha256": "b86717f49d43178ced5a97d5330632a662d0c4b3884922c822aa87362d99d367",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 6332461
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402026-11-01_1793557798"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "io.github.ocrmypdf.ocrmypdf",
+  "name": "ocrmypdf",
+  "summary": "Add an optical character recognition (OCR) text layer to scanned PDF files",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "OCRmyPDF adds a searchable optical character recognition (OCR) text layer to scanned PDF files and images, making them easy to search or copy and paste from. Utilizing the powerful Tesseract OCR engine, it processes documents across multiple CPU cores to ensure rapid, dependable, and privacy-preserving conversions."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for archival stability, it generates validated PDF/A documents and can perform lossless insertions without disrupting existing document content or degrading image resolution."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Generates searchable, standard-compliant PDF/A files from standard PDFs or images"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Leverages Tesseract OCR engine to recognize more than 100 languages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Deskews, cleans, and corrects page rotation prior to optical character recognition"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Accurately places OCR text underneath original images to enable clean copying and pasting"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Optimizes embedded images while preserving original resolution to reduce output file size"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Distributes processing across all available CPU cores to handle documents with thousands of pages"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "ocrmypdf Developers",
+    "url": "https://github.com/ocrmypdf/OCRmyPDF"
+  },
+  "homepage": "https://github.com/ocrmypdf/OCRmyPDF",
+  "repository": "https://github.com/pkgforge-dev/ocrmypdf-appimage",
+  "keywords": [
+    "ocr",
+    "pdf",
+    "pdfa",
+    "tesseract",
+    "scanner",
+    "searchable",
+    "deskew",
+    "document"
+  ],
+  "categories": [
+    "Office",
+    "Utility",
+    "OCR",
+    "Scanning",
+    "Publishing"
+  ]
+}

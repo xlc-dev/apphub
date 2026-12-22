@@ -1,0 +1,69 @@
+{
+  "appId": "com.cursor.cursor",
+  "releases": [
+    {
+      "version": "3.31.15@2026-11-22_1795372747",
+      "publishedAt": "2026-11-22T18:39:08Z",
+      "page": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced/releases/tag/3.31.15%402026-11-22_1795372747",
+      "releaseId": "454663249",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Cursor-3.31.15-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced/releases/download/3.31.15%402026-11-22_1795372747/Cursor-3.31.15-anylinux-x86_64.AppImage",
+          "assetId": "780061694",
+          "size": 268515996,
+          "sha256": "e398c290ddf32baf4c600f8e182c0ab05ecd416496167d47865b1701664e2711",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1500392,
+              "bytesUsed": 267015604
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced/releases/tag/3.31.15%402026-11-22_1795372747"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Cursor-3.31.15-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced/releases/download/3.31.15%402026-11-22_1795372747/Cursor-3.31.15-anylinux-aarch64.AppImage",
+          "assetId": "780061693",
+          "size": 246053601,
+          "sha256": "82fd33b242f873fd4a3d495a6edd2e4e33708284a852df6559596ee73483a1db",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1373592,
+              "bytesUsed": 244680009
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced/releases/tag/3.31.15%402026-11-22_1795372747"
+          }
+        }
+      ]
+    }
+  ]
+}

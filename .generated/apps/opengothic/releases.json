@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.try.opengothic",
+  "releases": [
+    {
+      "version": "702ebfa@2026-12-22_1797965280",
+      "publishedAt": "2026-12-22T18:48:01Z",
+      "page": "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/tag/702ebfa%402026-12-22_1797965280",
+      "releaseId": "493354802",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenGothic-702ebfa-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/download/702ebfa%402026-12-22_1797965280/OpenGothic-702ebfa-anylinux-x86_64.AppImage",
+          "assetId": "923324003",
+          "size": 25592030,
+          "sha256": "ec70653fffc8b5fbda3d9f8a94da94931678077749b838e9537b55632c9dd184",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 20348,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/tag/702ebfa%402026-12-22_1797965280"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenGothic-702ebfa-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/download/702ebfa%402026-12-22_1797965280/OpenGothic-702ebfa-anylinux-aarch64.AppImage",
+          "assetId": "923324004",
+          "size": 26685455,
+          "sha256": "6b3772ad556527da0c38951ff85df0d6c47e3deac3ad46681889cb7dcf525779",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 20351,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenGothic-AppImage/releases/tag/702ebfa%402026-12-22_1797965280"
+          }
+        }
+      ]
+    }
+  ]
+}

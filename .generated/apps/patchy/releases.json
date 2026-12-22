@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.sethrobinson.patchy",
+  "releases": [
+    {
+      "version": "v1.60@2026-12-22_1797965814",
+      "publishedAt": "2026-12-22T18:56:57Z",
+      "page": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814",
+      "releaseId": "493366873",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Patchy-v1.60-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.60%402026-12-22_1797965814/Patchy-v1.60-anylinux-x86_64.AppImage",
+          "assetId": "923365649",
+          "size": 118312178,
+          "sha256": "46f63403f99b4c4f50d738720a1050a472e2316aa5886b42fdd849629c8a7913",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 6049,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Patchy-v1.60-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.60%402026-12-22_1797965814/Patchy-v1.60-anylinux-aarch64.AppImage",
+          "assetId": "923365644",
+          "size": 110347884,
+          "sha256": "9facd9b7bfe5f2509c0915109d60a879749555c74893e8d4070d260b05488d26",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 6048,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814"
+          }
+        }
+      ]
+    }
+  ]
+}

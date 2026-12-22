@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.touchhle.touchhle",
+  "releases": [
+    {
+      "version": "v0.3.0@2026-12-22_1797964924",
+      "publishedAt": "2026-12-22T18:42:06Z",
+      "page": "https://github.com/pkgforge-dev/TouchHLE-AppImage/releases/tag/v0.3.0%402026-12-22_1797964924",
+      "releaseId": "493347301",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "touchHLE-v0.3.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/TouchHLE-AppImage/releases/download/v0.3.0%402026-12-22_1797964924/touchHLE-v0.3.0-anylinux-x86_64.AppImage",
+          "assetId": "923298263",
+          "size": 31785113,
+          "sha256": "9ec7ea8f6b16510acaa63f95854c1bb81496bc83f31ae520d68184e676be4bf6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 24776,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/TouchHLE-AppImage/releases/tag/v0.3.0%402026-12-22_1797964924"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "touchHLE-v0.3.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/TouchHLE-AppImage/releases/download/v0.3.0%402026-12-22_1797964924/touchHLE-v0.3.0-anylinux-aarch64.AppImage",
+          "assetId": "923298258",
+          "size": 30651102,
+          "sha256": "98754078600423ca347ce186b4e0ec708f2585bffa8b521f2f7c1558863a9a56",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 24777,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/TouchHLE-AppImage/releases/tag/v0.3.0%402026-12-22_1797964924"
+          }
+        }
+      ]
+    }
+  ]
+}

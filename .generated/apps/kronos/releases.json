@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.fcare.kronos",
+  "releases": [
+    {
+      "version": "2.7.0-2@2026-12-07_1796675908",
+      "publishedAt": "2026-12-07T20:38:29Z",
+      "page": "https://github.com/pkgforge-dev/Kronos-AppImage/releases/tag/2.7.0-2%402026-12-07_1796675908",
+      "releaseId": "472859910",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Kronos-2.7.0-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Kronos-AppImage/releases/download/2.7.0-2%402026-12-07_1796675908/Kronos-2.7.0-2-anylinux-x86_64.AppImage",
+          "assetId": "847281130",
+          "size": 41245892,
+          "sha256": "61c95c905d70374d3bb8a83830d46bbba18614b4d4c32749cddad667f0f2687b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2342,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Kronos-AppImage/releases/tag/2.7.0-2%402026-12-07_1796675908"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Kronos-2.7.0-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Kronos-AppImage/releases/download/2.7.0-2%402026-12-07_1796675908/Kronos-2.7.0-2-anylinux-aarch64.AppImage",
+          "assetId": "847281135",
+          "size": 41831765,
+          "sha256": "bf02ade86238293c5cc519444ef7ddff399a79ade21b52817e63fc25cacee7e6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2343,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Kronos-AppImage/releases/tag/2.7.0-2%402026-12-07_1796675908"
+          }
+        }
+      ]
+    }
+  ]
+}

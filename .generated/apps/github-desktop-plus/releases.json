@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.pol_rivero.github_desktop_plus",
+  "releases": [
+    {
+      "version": "4.0.2.0@2026-12-22_1797965459",
+      "publishedAt": "2026-12-22T18:51:01Z",
+      "page": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459",
+      "releaseId": "493358774",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Desktop_Plus-4.0.2.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402026-12-22_1797965459/Desktop_Plus-4.0.2.0-anylinux-x86_64.AppImage",
+          "assetId": "923337523",
+          "size": 263991561,
+          "sha256": "6e2bda7da95e65dea0683622abe74f8dd7ee6843c40a2f69a411414a002b7601",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 43689,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Desktop_Plus-4.0.2.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402026-12-22_1797965459/Desktop_Plus-4.0.2.0-anylinux-aarch64.AppImage",
+          "assetId": "923337522",
+          "size": 224368838,
+          "sha256": "e14631e0926a753bfb4e507b4f583e57fcd847fcb4199416a50dc5c14b50385e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 43690,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459"
+          }
+        }
+      ]
+    }
+  ]
+}

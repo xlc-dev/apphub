@@ -1,0 +1,38 @@
+{
+  "icon": {
+    "file": "7b5f831c84b5c4a579c6c273eef166af0dba18eb1837e87f2f772e5d09dabf6b.webp",
+    "validator": {
+      "etag": "\"1f37e7272144e65f6d3ce031beaff299d0705f1d981d6e02ab11513c5866f2c1\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/dosbox-pure-unleashed.png"
+  },
+  "screenshots": [
+    {
+      "file": "435d3dd6157ab5ce798d71cca63b4b6af032e876aeae6c70b223e4a8140a7842.webp",
+      "caption": "Interactive start menu displaying executable game files and mounting options",
+      "source": "https://codeberg.org/schelling/dosbox-pure/raw/branch/main/images/startmenu.png",
+      "validator": {
+        "etag": "\"f7cdb84c62b4173bffdf45775aa890d1a8ffa8ec\"",
+        "lastModified": "Thu, 30 Nov 2023 17:08:31 GMT"
+      }
+    },
+    {
+      "file": "ccfe956d582ee17d3caf49a753b5a8256f8170e927767c34e57af64975ab64c7.webp",
+      "caption": "Integrated on-screen keyboard for text input with a gamepad",
+      "source": "https://codeberg.org/schelling/dosbox-pure/raw/branch/main/images/onscreenkeyboard.png",
+      "validator": {
+        "etag": "\"b65ff85a70a39c65eb1a7468d5dce1aa6efc9230\"",
+        "lastModified": "Thu, 30 Nov 2023 17:08:31 GMT"
+      }
+    },
+    {
+      "file": "5c3f6f7b892938edeed142347db54b17c3efb9dcaec8b4eac69d38e1ea5b5779.webp",
+      "caption": "Gamepad button and axis mapper interface",
+      "source": "https://codeberg.org/schelling/dosbox-pure/raw/branch/main/images/padmapper.png",
+      "validator": {
+        "etag": "\"fbf4ef7b7ff3049b57a34b724eeef57e380a82c8\"",
+        "lastModified": "Thu, 30 Nov 2023 17:08:31 GMT"
+      }
+    }
+  ]
+}

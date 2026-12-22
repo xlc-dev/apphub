@@ -1,0 +1,27 @@
+{
+  "icon": {
+    "file": "640e5ed1d5054174a0b8c9d02783db68932bb5ecde5d6542980f2680b329e600.webp",
+    "validator": {
+      "etag": "\"a281d2271affdbdda24971582f57fb2447b2bb16c8580c4c0913f598894e416d\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/cli-chess.png"
+  },
+  "screenshots": [
+    {
+      "file": "6f9396c86b3592a0c1776a66cce880ac78fb4c258df61c5aed03b9374f8256e2.webp",
+      "caption": "Playing an offline chess match against Fairy-Stockfish in the terminal",
+      "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/cli-chess/offline-match.webp",
+      "validator": {
+        "etag": "\"31ff4d88a8e3a0ab80f3df7b7e172f166fff1eeac4a880686190511c2a01eff9\""
+      }
+    },
+    {
+      "file": "e7babb28d1be91b8d510462ea3a89a8e7227ba6f19d02b88906f139a089572b0.webp",
+      "caption": "Watching a live UltraBullet game on Lichess TV",
+      "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/cli-chess/lichess-tv.webp",
+      "validator": {
+        "etag": "\"4388621b9d99bb008c318b04cfc0a3093388335df97148f48d717696e4660dc7\""
+      }
+    }
+  ]
+}

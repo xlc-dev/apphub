@@ -1,0 +1,75 @@
+{
+  "id": "ai.storyteller.vectorcraft",
+  "name": "VectorCraft",
+  "summary": "Open-source modern vector illustration and graphic design app in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "VectorCraft is a fast, open-source vector graphics and illustration application written in pure Rust as part of the ArtCraft suite. It provides precision Bezier pen tools, boolean path operations, gradients, and multi-artboard workflows."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Built for native Linux speed, VectorCraft handles complex vector artwork smoothly and exports clean SVG, PDF, and raster formats."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Precision Bezier pen tool, node editing, boolean operations, and strokes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Non-destructive gradients, symbols, artboards, and typography tools"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Import and export standard SVG, PDF, PNG, and layered vector formats"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "GPU-accelerated pure Rust rendering engine"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT OR Apache-2.0",
+  "developer": {
+    "name": "ArtCraft / storytold",
+    "url": "https://github.com/storytold"
+  },
+  "homepage": "https://github.com/storytold/vectorcraft",
+  "repository": "https://github.com/storytold/vectorcraft",
+  "keywords": [
+    "vector",
+    "illustration",
+    "svg",
+    "bezier",
+    "design",
+    "rust",
+    "artcraft"
+  ],
+  "categories": [
+    "Graphics",
+    "VectorGraphics",
+    "2DGraphics"
+  ]
+}

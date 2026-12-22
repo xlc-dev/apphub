@@ -1,0 +1,97 @@
+{
+  "appId": "org.bitbucket.ecwolf",
+  "releases": [
+    {
+      "version": "1.4.2@2026-10-24_1792826086",
+      "publishedAt": "2026-10-24T07:14:48Z",
+      "page": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/tag/1.4.2%402026-10-24_1792826086",
+      "releaseId": "422578579",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ECWolf-1.4.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/download/1.4.2%402026-10-24_1792826086/ECWolf-1.4.2-anylinux-x86_64.AppImage",
+          "assetId": "671566932",
+          "size": 30894066,
+          "sha256": "ef286b063f294dadf1b5c9160bc804417130685eac6cc33e16e23bb7c8ab7a77",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 29387050
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/tag/1.4.2%402026-10-24_1792826086"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ECWolf-1.4.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/download/1.4.2%402026-10-24_1792826086/ECWolf-1.4.2-anylinux-aarch64.AppImage",
+          "assetId": "671566931",
+          "size": 29824294,
+          "sha256": "8a3f6a08609bcec32cae19981a7d32503f3316e6c13eeb83aaa5c10a75f31228",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 28446246
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/tag/1.4.2%402026-10-24_1792826086"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "ECWolf-1.4.2-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/download/1.4.2%402026-10-24_1792826086/ECWolf-1.4.2-anylinux-riscv64.AppImage",
+          "assetId": "671566929",
+          "size": 17263288,
+          "sha256": "c642ac9da5fe7ad7a23be2d67384ff0d8ed64bcdd88823a60b472aaa4447090e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 15731776
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ECWolf-AppImage/releases/tag/1.4.2%402026-10-24_1792826086"
+          }
+        }
+      ]
+    }
+  ]
+}

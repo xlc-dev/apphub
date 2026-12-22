@@ -1,0 +1,69 @@
+{
+  "appId": "io.github.openswe1r.openswe1r",
+  "releases": [
+    {
+      "version": "1fcb4a8e8@2026-11-01_1793557442",
+      "publishedAt": "2026-11-01T18:24:03Z",
+      "page": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage/releases/tag/1fcb4a8e8%402026-11-01_1793557442",
+      "releaseId": "430770301",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenSWE1R-1fcb4a8e8-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage/releases/download/1fcb4a8e8%402026-11-01_1793557442/OpenSWE1R-1fcb4a8e8-anylinux-x86_64.AppImage",
+          "assetId": "699142419",
+          "size": 20316513,
+          "sha256": "214b6664361e296952929a90afb98ede1733ed237918e02c86c4f0b7de4431f6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 18809497
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage/releases/tag/1fcb4a8e8%402026-11-01_1793557442"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenSWE1R-1fcb4a8e8-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage/releases/download/1fcb4a8e8%402026-11-01_1793557442/OpenSWE1R-1fcb4a8e8-anylinux-aarch64.AppImage",
+          "assetId": "699142418",
+          "size": 22913034,
+          "sha256": "6333a1ce87808ebce19cc1b816d7ccb63fc31418caa5c5637b35e6a7db269b9f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 21534986
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage/releases/tag/1fcb4a8e8%402026-11-01_1793557442"
+          }
+        }
+      ]
+    }
+  ]
+}

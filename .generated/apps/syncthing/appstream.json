@@ -1,0 +1,75 @@
+{
+  "id": "net.syncthing.syncthing",
+  "name": "Syncthing",
+  "summary": "Decentralized open-source continuous file synchronization",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Syncthing is a continuous peer-to-peer file synchronization program that keeps folders synchronized across two or more devices in real time. All communication is authenticated and encrypted using TLS with no central cloud server required."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Managed via a local web interface or CLI, Syncthing ensures users retain full ownership and privacy over their synchronized files."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Decentralized peer-to-peer file synchronization across Linux, macOS, Windows, and mobile"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "End-to-end TLS encryption and device cryptographic authentication"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in browser-based administration dashboard and conflict versioning"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Works over local LAN or across the internet with NAT traversal and relays"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MPL-2.0",
+  "developer": {
+    "name": "The Syncthing Foundation",
+    "url": "https://syncthing.net"
+  },
+  "homepage": "https://syncthing.net",
+  "repository": "https://github.com/syncthing/syncthing",
+  "keywords": [
+    "syncthing",
+    "sync",
+    "p2p",
+    "backup",
+    "files",
+    "privacy",
+    "network"
+  ],
+  "categories": [
+    "Network",
+    "FileTransfer",
+    "Utility"
+  ]
+}

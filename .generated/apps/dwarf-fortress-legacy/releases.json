@@ -1,0 +1,41 @@
+{
+  "appId": "com.bay12games.dwarf_fortress_legacy",
+  "releases": [
+    {
+      "version": "0.47.5@2026-08-30_1788107151",
+      "publishedAt": "2026-08-30T16:25:52Z",
+      "page": "https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage/releases/tag/0.47.5%402026-08-30_1788107151",
+      "releaseId": "379336163",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Dwarf_Fortress_Legacy-0.47.5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage/releases/download/0.47.5%402026-08-30_1788107151/Dwarf_Fortress_Legacy-0.47.5-anylinux-x86_64.AppImage",
+          "assetId": "536810691",
+          "size": 34413295,
+          "sha256": "82c9b9d4125650d7dc9e8b84e0d6712aa6e0b0a7fa447731e5e9ef3275e3fa36",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1487344,
+              "bytesUsed": 32925951
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage/releases/tag/0.47.5%402026-08-30_1788107151"
+          }
+        }
+      ]
+    }
+  ]
+}

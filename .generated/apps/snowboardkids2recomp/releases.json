@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.cdlewis.snowboardkids2recomp",
+  "releases": [
+    {
+      "version": "1.0.5@2026-12-22_1797965676",
+      "publishedAt": "2026-12-22T18:54:38Z",
+      "page": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage/releases/tag/1.0.5%402026-12-22_1797965676",
+      "releaseId": "493363808",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Snowboard_Kids_2__Recompiled-1.0.5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage/releases/download/1.0.5%402026-12-22_1797965676/Snowboard_Kids_2__Recompiled-1.0.5-anylinux-x86_64.AppImage",
+          "assetId": "923353947",
+          "size": 48393273,
+          "sha256": "02adf56ff7cbdf5c585887223a75b46e26950cbfc35c2aa1eaf3661f07e31a81",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 63937,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage/releases/tag/1.0.5%402026-12-22_1797965676"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Snowboard_Kids_2__Recompiled-1.0.5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage/releases/download/1.0.5%402026-12-22_1797965676/Snowboard_Kids_2__Recompiled-1.0.5-anylinux-aarch64.AppImage",
+          "assetId": "923353948",
+          "size": 48800939,
+          "sha256": "ae27a1f04b97e2bbc48ca0acac3ada84927d559d8cfa20bb3f1a1d901352b708",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 63938,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage/releases/tag/1.0.5%402026-12-22_1797965676"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "ai.aaif.goose",
+  "releases": [
+    {
+      "version": "1.64.0@2026-12-22_1797965059",
+      "publishedAt": "2026-12-22T18:44:22Z",
+      "page": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-22_1797965059",
+      "releaseId": "493350110",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Goose-1.64.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-x86_64.AppImage",
+          "assetId": "923307654",
+          "size": 193506487,
+          "sha256": "99b3412f88d79015bbc36949cae6c160d64f23ee4dfe6074083f67b9834ecec9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 46635,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-22_1797965059"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Goose-1.64.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-aarch64.AppImage",
+          "assetId": "923307703",
+          "size": 191090950,
+          "sha256": "e082c5070c24c0e8655ef78387e909d4ed4be4eef7466c565a5288a3f781f290",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 46637,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-22_1797965059"
+          }
+        }
+      ]
+    }
+  ]
+}

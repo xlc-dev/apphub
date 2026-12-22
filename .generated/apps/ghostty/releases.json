@@ -1,0 +1,70 @@
+{
+  "appId": "io.github.ghostty_org.ghostty",
+  "releases": [
+    {
+      "version": "v1.4.0",
+      "publishedAt": "2026-10-28T18:45:48Z",
+      "page": "https://github.com/pkgforge-dev/ghostty-appimage/releases/tag/v1.4.0",
+      "notes": "## What's Changed\n* chore(deps): update softprops/action-gh-release action to v2.6.1 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/132\n* fix(ci): revert the original tip build logic for nightly releases by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/134\n* chore(deps): update softprops/action-gh-release action to v2.6.2 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/135\n* chore(deps): update softprops/action-gh-release action to v3 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/136\n* fix: add commit hash as part of the build by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/140\n* fix: disable system freetype stack for appimage build by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/144\n* revert: add `URUNTIME_PRELOAD=1` back by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/145\n* docs: document xterm-ghostty terminfo fix for sudo by @codemedic in https://github.com/pkgforge-dev/ghostty-appimage/pull/146\n* use our setup action by @Samueru-sama in https://github.com/pkgforge-dev/ghostty-appimage/pull/149\n* chore(deps): update softprops/action-gh-release action to v3.0.1 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/151\n* chore(deps): update actions/checkout action to v7 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/150\n* chore(deps): update actions/cache action to v6 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/152\n* chore(deps): update softprops/action-gh-release action to v3.0.2 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/155\n* fix(build): dynamically configure offline cache arguments based on Zig version by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/156\n* chore(deps): update softprops/action-gh-release action to v3.0.3 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/157\n* chore(deps): update pkgforge-dev/anylinux-setup-action action to v3 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/159\n* chore(deps): update pkgforge-dev/anylinux-setup-action action to v4 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/161\n* feat(ci): automate upstream stable release PRs by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/162\n* chore(deps): update pkgforge-dev/anylinux-setup-action action to v5 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/164\n* fix(build): read tip version from tarball VERSION file by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/165\n* feat(ci): automate upstream stable/+N releases and consolidate release logic by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/163\n* chore(deps): update actions/setup-python action to v7 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/166\n* fix(ci): checkout repo in nightly release job by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/167\n* chore(deps): update pkgforge-dev/anylinux-setup-action action to v6 by @renovate[bot] in https://github.com/pkgforge-dev/ghostty-appimage/pull/171\n* fix(build): use ZIG_GLOBAL_CACHE_DIR for Zig 0.17+ by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/172\n* release: v1.4.0 by @psadi in https://github.com/pkgforge-dev/ghostty-appimage/pull/174\n\n\n**Full Changelog**: https://github.com/pkgforge-dev/ghostty-appimage/compare/v1.3.1...v1.4.0",
+      "releaseId": "427055959",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Ghostty-1.4.0-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ghostty-appimage/releases/download/v1.4.0/Ghostty-1.4.0-x86_64.AppImage",
+          "assetId": "686017358",
+          "size": 49217678,
+          "sha256": "50ad4f8b54a01e7d41426e7d12ffae9c88aa1c516ac140755e2bca596e1d2ae6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 47710662
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ghostty-appimage/releases/tag/v1.4.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Ghostty-1.4.0-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ghostty-appimage/releases/download/v1.4.0/Ghostty-1.4.0-aarch64.AppImage",
+          "assetId": "686017356",
+          "size": 47990666,
+          "sha256": "932e21c671c215e6140633027acb4e8705cef3377d335202211c32d88b5bf506",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 46612618
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ghostty-appimage/releases/tag/v1.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

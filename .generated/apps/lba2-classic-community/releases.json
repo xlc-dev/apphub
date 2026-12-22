@@ -1,0 +1,70 @@
+{
+  "appId": "io.github.lbalab.lba2_classic_community",
+  "releases": [
+    {
+      "version": "v0.13.2",
+      "publishedAt": "2026-10-22T12:41:34Z",
+      "page": "https://github.com/LBALab/lba2-classic-community/releases/tag/v0.13.2",
+      "notes": "v0.13.2 is a patch release that makes the game much faster on 64-bit Android phones. On a Galaxy S22+, the attract reel with the Auto camera went from about 110 frames a second in 0.13.0 to about 466.\n\n23 merged PRs since v0.13.1: faster 3D drawing on 64-bit Android, fewer seams outdoors, the 1997 game's rounding restored, particles and scenery drawn the same on every platform, music that needs far less memory, a smooth mouse orbit with VSync off, a macOS build that runs on Intel Macs and on macOS 11 and later, and PlayStation Vita homebrew.\n\nThanks to @sergiou87 for the PlayStation Vita port and for movies and WAV music read as they play, to EPmager for the mouse orbit report and the island seam checks, and to lev1voloshin for reporting that the macOS build would not open.\n\nBinaries for Linux (AppImage and static tarball, x86_64 and aarch64), Windows x64, macOS (one universal app for Apple Silicon and Intel), and Android (arm64-v8a and armeabi-v7a) are attached below. Both APKs carry the release signing key, so they install over 0.13.1. On macOS the first launch needs a right-click then Open to get past Gatekeeper; the app is not signed or notarized yet. The Switch and Vita builds come with the rolling `latest` pre-release, not with this one.\n\n---\n\n### Display & render\n\n- Particle effects and scenery come out the same on every platform, and as in the 1997 game. Where a particle's spread draws two or three random numbers in one call, the order they were drawn in was left to the compiler, so in builds made with clang (macOS, Android) the particles flew in other directions; they now follow the order the 1997 game draws them in. Scenery objects at the same depth were drawn in whatever order the system's sort left them in, which differs from one system to the next; they are now sorted with the 1997 game's own sort, so where two meet, such as a shop awning under its roof in the Citadel Island rain, the one-pixel edge between them is the original's. A recording made on macOS or Android before this change can play out differently where a particle effect fires ([#821](https://github.com/LBALab/lba2-classic-community/pull/821)).\n- Outdoors, the thin seams where two parts of an island meet are mostly gone. The ground, sea and sky are now drawn with the whole-number maths the 1997 game used on 486 and non-Intel processors, so neighbouring parts agree on the edge they share, and they draw the same on every platform. On a 64-bit Android phone, frames with the camera turning outdoors took about a third less time. It is a retail fix, so **Fix retail bugs** set to No in Advanced options brings back the old drawing, seams included ([#807](https://github.com/LBALab/lba2-classic-community/pull/807)).\n- On 64-bit Android, characters, objects and scenery cost far less to place on screen. Their maths imitated the 1997 processor with a number type that 64-bit ARM phones can only work out in software; it now uses the one the phone has, which gives the same picture as before on every other platform and moves a point by one pixel about once in 100,000 on these phones ([#817](https://github.com/LBALab/lba2-classic-community/pull/817)).\n- On 64-bit Android, drawing the 3D scene takes about a third of the time it did, measured outdoors on a Galaxy S22+. The polygon drawing still worked out each triangle's edges and texture steps in the number type the phone can only handle in software; it now uses the one the phone has, and the picture is the same as before on every platform ([#825](https://github.com/LBALab/lba2-classic-community/pull/825)).\n- Movies are read as they play. The game read and unpacked a whole movie before its first frame and held it twice while it played. Long movies were slow to start on the Nintendo Switch, and on the PlayStation Vita the New Game intro loaded for about a minute and then crashed ([#805](https://github.com/LBALab/lba2-classic-community/pull/805)).\n- Outdoors in the storm, raindrops splash on the ground again while the...",
+      "releaseId": "420708329",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "lba2cc-0.13.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/LBALab/lba2-classic-community/releases/download/v0.13.2/lba2cc-0.13.2-anylinux-x86_64.AppImage",
+          "assetId": "665849236",
+          "size": 19312327,
+          "sha256": "53b36f90c917d11bf77a96a5903f25c1b5ebe3314a69a51dcd876a6cab2b9e25",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 17805311
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/LBALab/lba2-classic-community/releases/tag/v0.13.2"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "lba2cc-0.13.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/LBALab/lba2-classic-community/releases/download/v0.13.2/lba2cc-0.13.2-anylinux-aarch64.AppImage",
+          "assetId": "665849243",
+          "size": 18376112,
+          "sha256": "1fcacfeb9226cfa1444c0250e95e1f0695584d61423113ea3c09e29b19da6579",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 16998064
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/LBALab/lba2-classic-community/releases/tag/v0.13.2"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ai.storyteller.photocraft",
+  "name": "PhotoCraft",
+  "summary": "Open-source layered image and photo editing studio built in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "PhotoCraft is a clean-room, open-source layered photo and raster image editor written in pure Rust as part of the ArtCraft suite. It delivers professional retouching, compositing, brushes, masks, adjustment layers, and real PSD compatibility."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Designed for speed and native Linux integration, PhotoCraft runs entirely offline without subscriptions or cloud requirements."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Non-destructive adjustment layers, layer masks, blend modes, and layer styles"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Customizable raster brush engine, vector shapes, and rich typography layers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Native PSD file support for opening and saving multi-layer projects"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Hardware-accelerated native Rust canvas engine"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT OR Apache-2.0",
+  "developer": {
+    "name": "ArtCraft / storytold",
+    "url": "https://github.com/storytold"
+  },
+  "homepage": "https://github.com/storytold/photocraft",
+  "repository": "https://github.com/storytold/photocraft",
+  "keywords": [
+    "photo-editor",
+    "raster",
+    "psd",
+    "layers",
+    "retouching",
+    "rust",
+    "artcraft"
+  ],
+  "categories": [
+    "Graphics",
+    "RasterGraphics",
+    "Photography"
+  ]
+}

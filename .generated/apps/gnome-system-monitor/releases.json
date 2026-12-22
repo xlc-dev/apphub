@@ -1,0 +1,73 @@
+{
+  "appId": "org.gnome.gitlab.gnome_system_monitor",
+  "releases": [
+    {
+      "version": "51.1-1@2026-12-22_1797965030",
+      "publishedAt": "2026-12-22T18:43:52Z",
+      "page": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage/releases/tag/51.1-1%402026-12-22_1797965030",
+      "releaseId": "493349505",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "System_Monitor-51.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage/releases/download/51.1-1%402026-12-22_1797965030/System_Monitor-51.1-1-anylinux-x86_64.AppImage",
+          "assetId": "923305690",
+          "size": 35481989,
+          "sha256": "1dc5ac3fbe9d1c35d862394fb2cbf4b833cd861a222dc5feff0ef03bdcbe25d4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 12650,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage/releases/tag/51.1-1%402026-12-22_1797965030"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "System_Monitor-51.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage/releases/download/51.1-1%402026-12-22_1797965030/System_Monitor-51.1-1-anylinux-aarch64.AppImage",
+          "assetId": "923305701",
+          "size": 34694413,
+          "sha256": "1cd5d4b3886a275d064f3d76adfb74c5e25aee92ca548bf42a0b9a301ab46410",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 12650,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage/releases/tag/51.1-1%402026-12-22_1797965030"
+          }
+        }
+      ]
+    }
+  ]
+}

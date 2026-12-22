@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.universal_debloater_alliance.universal_android_debloater_next_generation_uad_ng",
+  "releases": [
+    {
+      "version": "v1.3.1@2026-12-02_1796183220",
+      "publishedAt": "2026-12-02T03:47:01Z",
+      "page": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-02_1796183220",
+      "releaseId": "465787115",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/download/v1.3.1%402026-12-02_1796183220/Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
+          "assetId": "820482227",
+          "size": 31287168,
+          "sha256": "3c4fa1c833a7bbf7eb07efa044b9cfe26eeac642b1efb30a5ca89a0d0129761e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 12777,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-02_1796183220"
+          }
+        }
+      ]
+    }
+  ]
+}

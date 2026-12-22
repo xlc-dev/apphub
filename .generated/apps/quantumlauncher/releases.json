@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.mrmaydie.quantumlauncher",
+  "releases": [
+    {
+      "version": "0.5.1-2@2026-12-22_1797964786",
+      "publishedAt": "2026-12-22T18:39:48Z",
+      "page": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/tag/0.5.1-2%402026-12-22_1797964786",
+      "releaseId": "493344312",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "QuantumLauncher-0.5.1-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.5.1-2%402026-12-22_1797964786/QuantumLauncher-0.5.1-2-anylinux-x86_64.AppImage",
+          "assetId": "923286422",
+          "size": 30535361,
+          "sha256": "28771fb8e18d2d67ac0e4f21a21b354f10604cfa12710348338af5c226d1705e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 20366,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/tag/0.5.1-2%402026-12-22_1797964786"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "QuantumLauncher-0.5.1-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.5.1-2%402026-12-22_1797964786/QuantumLauncher-0.5.1-2-anylinux-aarch64.AppImage",
+          "assetId": "923286420",
+          "size": 31387987,
+          "sha256": "11b78ffed79c446e1d3ca5e046ff7126d487ced1a896478a0a456d811515dd59",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 20367,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/tag/0.5.1-2%402026-12-22_1797964786"
+          }
+        }
+      ]
+    }
+  ]
+}

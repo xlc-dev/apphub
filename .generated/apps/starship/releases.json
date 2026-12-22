@@ -1,0 +1,73 @@
+{
+  "appId": "rs.starship.starship",
+  "releases": [
+    {
+      "version": "2.0.0@2026-12-07_1796676213",
+      "publishedAt": "2026-12-07T20:43:34Z",
+      "page": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced/releases/tag/2.0.0%402026-12-07_1796676213",
+      "releaseId": "472865452",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Starship-2.0.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced/releases/download/2.0.0%402026-12-07_1796676213/Starship-2.0.0-anylinux-x86_64.AppImage",
+          "assetId": "847298757",
+          "size": 25637787,
+          "sha256": "a922bb8e0aff0d2a8dbcdc696286a08711eb63a273793cf14ab24636bfe8c551",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8926,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced/releases/tag/2.0.0%402026-12-07_1796676213"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Starship-2.0.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced/releases/download/2.0.0%402026-12-07_1796676213/Starship-2.0.0-anylinux-aarch64.AppImage",
+          "assetId": "847298758",
+          "size": 25157195,
+          "sha256": "dcc0f9c82140146213c7c93763438bfce53f536e094f6f20521c1e6696ea83e0",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8928,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced/releases/tag/2.0.0%402026-12-07_1796676213"
+          }
+        }
+      ]
+    }
+  ]
+}

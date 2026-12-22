@@ -1,0 +1,70 @@
+{
+  "appId": "io.github.trevorbayless.cli_chess",
+  "releases": [
+    {
+      "version": "v1.8.0",
+      "publishedAt": "2026-08-30T21:25:32Z",
+      "page": "https://github.com/trb346/cli-chess/releases/tag/v1.8.0",
+      "notes": "- Add AppImage build status to README (thanks @ArqamQazi)\n- Reduce size of AppImage by removing unnecessary packages (thanks @Samueru-sama)\n- Presenter/model code cleanup\n- Fix bug that misaligned containers under certain situations\n- Add styling to the notation help sheet",
+      "releaseId": "379406425",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "cli-chess-1.8.0-x86_64.AppImage",
+          "url": "https://github.com/trb346/cli-chess/releases/download/v1.8.0/cli-chess-1.8.0-x86_64.AppImage",
+          "assetId": "537083675",
+          "size": 18217742,
+          "sha256": "46929e70f785c87405f80becceb5118b61d321f9101ad48f1ff51a3152dec947",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1487344,
+              "bytesUsed": 16730398
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/trb346/cli-chess/releases/tag/v1.8.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "cli-chess-1.8.0-aarch64.AppImage",
+          "url": "https://github.com/trb346/cli-chess/releases/download/v1.8.0/cli-chess-1.8.0-aarch64.AppImage",
+          "assetId": "537084165",
+          "size": 18041144,
+          "sha256": "71af1d5694f6f4b33e518756964f5dd6c19b4397b72d2affef6811268c3ce438",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1347632,
+              "bytesUsed": 16693512
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/trb346/cli-chess/releases/tag/v1.8.0"
+          }
+        }
+      ]
+    }
+  ]
+}

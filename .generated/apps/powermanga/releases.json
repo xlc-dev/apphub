@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.brunonymous.powermanga",
+  "releases": [
+    {
+      "version": "da3de3382@2026-12-07_1796675457",
+      "publishedAt": "2026-12-07T20:30:58Z",
+      "page": "https://github.com/pkgforge-dev/Powermanga-AppImage/releases/tag/da3de3382%402026-12-07_1796675457",
+      "releaseId": "472851657",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Powermanga-da3de3382-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Powermanga-AppImage/releases/download/da3de3382%402026-12-07_1796675457/Powermanga-da3de3382-anylinux-x86_64.AppImage",
+          "assetId": "847255607",
+          "size": 28072785,
+          "sha256": "bb053a022a922e937274adc5bcb01ec7067b96415a50d646616f2e87b3ba58b3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3040,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Powermanga-AppImage/releases/tag/da3de3382%402026-12-07_1796675457"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Powermanga-da3de3382-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Powermanga-AppImage/releases/download/da3de3382%402026-12-07_1796675457/Powermanga-da3de3382-anylinux-aarch64.AppImage",
+          "assetId": "847255602",
+          "size": 27430754,
+          "sha256": "da8c3b1d8c936e36d756e6a9e1ad6ede91db3c9912cb9e6dadefd1e15d030501",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3041,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Powermanga-AppImage/releases/tag/da3de3382%402026-12-07_1796675457"
+          }
+        }
+      ]
+    }
+  ]
+}

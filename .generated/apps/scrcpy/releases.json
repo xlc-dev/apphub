@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.genymobile.scrcpy",
+  "releases": [
+    {
+      "version": "v5.2@2026-12-22_1797965602",
+      "publishedAt": "2026-12-22T18:53:24Z",
+      "page": "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/tag/v5.2%402026-12-22_1797965602",
+      "releaseId": "493362121",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "scrcpy-v5.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/download/v5.2%402026-12-22_1797965602/scrcpy-v5.2-anylinux-x86_64.AppImage",
+          "assetId": "923348088",
+          "size": 28252681,
+          "sha256": "303bbc2e02640d106a3a01a70e8b2cd10945ce03345d3910e08d99f0b8c6aa81",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 7049,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/tag/v5.2%402026-12-22_1797965602"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "scrcpy-v5.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/download/v5.2%402026-12-22_1797965602/scrcpy-v5.2-anylinux-aarch64.AppImage",
+          "assetId": "923348091",
+          "size": 27064402,
+          "sha256": "426af26cab762e863dcdefc97f692036834e31338e443c6572dff33c25cd5dde",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 7050,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/scrcpy-AppImage/releases/tag/v5.2%402026-12-22_1797965602"
+          }
+        }
+      ]
+    }
+  ]
+}

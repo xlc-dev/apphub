@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.azo234.np2kai",
+  "releases": [
+    {
+      "version": "5939e0c6d@2026-12-22_1797965622",
+      "publishedAt": "2026-12-22T18:53:43Z",
+      "page": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622",
+      "releaseId": "493362558",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Neko_Project_II_kai-5939e0c6d-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402026-12-22_1797965622/Neko_Project_II_kai-5939e0c6d-anylinux-x86_64.AppImage",
+          "assetId": "923349740",
+          "size": 35421913,
+          "sha256": "389f0df10924fb8d4620af2996bdd8eebc1440387bf2d0658e5e0102ffb73707",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9264,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Neko_Project_II_kai-5939e0c6d-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402026-12-22_1797965622/Neko_Project_II_kai-5939e0c6d-anylinux-aarch64.AppImage",
+          "assetId": "923349739",
+          "size": 34603634,
+          "sha256": "313428e3ec8d1c71f065819432ec6748196e4fcaf172473187ad896cbce3c6b8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9265,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622"
+          }
+        }
+      ]
+    }
+  ]
+}

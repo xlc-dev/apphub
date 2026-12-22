@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.yt_dlp.yt_dlp",
+  "releases": [
+    {
+      "version": "2026.12.12-1@2026-12-22_1797965379",
+      "publishedAt": "2026-12-22T18:49:41Z",
+      "page": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379",
+      "releaseId": "493356998",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "yt-dlp-2026.12.12-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402026-12-22_1797965379/yt-dlp-2026.12.12-1-anylinux-x86_64.AppImage",
+          "assetId": "923331174",
+          "size": 21192076,
+          "sha256": "5d3311f7ba75c799d38ddbdd0758f7d2db40a4e5f34671c2d38967fbdf81573c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10601,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "yt-dlp-2026.12.12-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402026-12-22_1797965379/yt-dlp-2026.12.12-1-anylinux-aarch64.AppImage",
+          "assetId": "923331167",
+          "size": 20899521,
+          "sha256": "05751f2e753aac9c74628f00befe4d55db5a4bcd7c65dfda312931d4dc29f2ce",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 10599,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379"
+          }
+        }
+      ]
+    }
+  ]
+}

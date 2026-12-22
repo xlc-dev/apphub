@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.interkarma.daggerfall_unity",
+  "releases": [
+    {
+      "version": "1.1.1@2026-12-22_1797965908",
+      "publishedAt": "2026-12-22T18:58:30Z",
+      "page": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402026-12-22_1797965908",
+      "releaseId": "493368896",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Daggerfall-1.1.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/download/1.1.1%402026-12-22_1797965908/Daggerfall-1.1.1-anylinux-x86_64.AppImage",
+          "assetId": "923372971",
+          "size": 152111327,
+          "sha256": "de02a17f50bef86de937efb3955f3f0a3084e64c4beb669fb2f9bc6f990720e4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 70712,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402026-12-22_1797965908"
+          }
+        }
+      ]
+    }
+  ]
+}

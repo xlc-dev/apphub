@@ -1,0 +1,97 @@
+{
+  "appId": "io.github.nukeykt.nblood",
+  "releases": [
+    {
+      "version": "497385d64@2026-10-26_1792987095",
+      "publishedAt": "2026-10-26T03:58:17Z",
+      "page": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/497385d64%402026-10-26_1792987095",
+      "releaseId": "423844835",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "NBlood-497385d64-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/497385d64%402026-10-26_1792987095/NBlood-497385d64-anylinux-x86_64.AppImage",
+          "assetId": "676941997",
+          "size": 29735680,
+          "sha256": "3123d0975cd902e71662cc8eb76e74bfedd13597cb59591d76cb78d1bcb593a4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 28228664
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/497385d64%402026-10-26_1792987095"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "NBlood-497385d64-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/497385d64%402026-10-26_1792987095/NBlood-497385d64-anylinux-aarch64.AppImage",
+          "assetId": "676941994",
+          "size": 28729282,
+          "sha256": "cd39e69c4249f10436f5a445c38531c45104f8b830dda052f5573947e647684d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 27351234
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/497385d64%402026-10-26_1792987095"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "NBlood-497385d64-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/497385d64%402026-10-26_1792987095/NBlood-497385d64-anylinux-riscv64.AppImage",
+          "assetId": "676941996",
+          "size": 18973502,
+          "sha256": "89625822bd3fe3f71063a2f84cd401e2d437b44b36f6cbcfc2aee61a2ac7a96b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 17441990
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/497385d64%402026-10-26_1792987095"
+          }
+        }
+      ]
+    }
+  ]
+}

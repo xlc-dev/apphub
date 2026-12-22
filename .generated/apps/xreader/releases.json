@@ -1,0 +1,73 @@
+{
+  "appId": "org.x.reader",
+  "releases": [
+    {
+      "version": "4.6.12-1@2026-12-22_1797964187",
+      "publishedAt": "2026-12-22T18:29:49Z",
+      "page": "https://github.com/pkgforge-dev/Xreader-AppImage/releases/tag/4.6.12-1%402026-12-22_1797964187",
+      "releaseId": "493331726",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Document_Viewer-4.6.12-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xreader-AppImage/releases/download/4.6.12-1%402026-12-22_1797964187/Document_Viewer-4.6.12-1-anylinux-x86_64.AppImage",
+          "assetId": "923241018",
+          "size": 51869458,
+          "sha256": "c016e98371dadf55d443f44881486d8db1692b5f36aae6f50dd069790f04292d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9546,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xreader-AppImage/releases/tag/4.6.12-1%402026-12-22_1797964187"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Document_Viewer-4.6.12-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xreader-AppImage/releases/download/4.6.12-1%402026-12-22_1797964187/Document_Viewer-4.6.12-1-anylinux-aarch64.AppImage",
+          "assetId": "923241020",
+          "size": 51405170,
+          "sha256": "ddfea7fe6e3b76d6da20841d2d6acb8fd42b98878bf900f232bb1f6948f8dba6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9547,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Xreader-AppImage/releases/tag/4.6.12-1%402026-12-22_1797964187"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.pkgforge_dev.commander_genius_appimage_commander_genius",
+  "releases": [
+    {
+      "version": "58a3c4fd0@2026-12-22_1797965151",
+      "publishedAt": "2026-12-22T18:45:52Z",
+      "page": "https://github.com/pkgforge-dev/Commander-Genius-AppImage/releases/tag/58a3c4fd0%402026-12-22_1797965151",
+      "releaseId": "493352001",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Commander_Genius-58a3c4fd0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Commander-Genius-AppImage/releases/download/58a3c4fd0%402026-12-22_1797965151/Commander_Genius-58a3c4fd0-anylinux-x86_64.AppImage",
+          "assetId": "923314396",
+          "size": 28055536,
+          "sha256": "4222e40e86663cbf534dda200d0bc87862f790b35740626d61aa7a0cb829e84a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9155,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Commander-Genius-AppImage/releases/tag/58a3c4fd0%402026-12-22_1797965151"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Commander_Genius-58a3c4fd0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Commander-Genius-AppImage/releases/download/58a3c4fd0%402026-12-22_1797965151/Commander_Genius-58a3c4fd0-anylinux-aarch64.AppImage",
+          "assetId": "923314390",
+          "size": 27601077,
+          "sha256": "fa46e4445f41ce316c5a7442e75ab36929d599de2de06a380301f7de3a7bf70b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9155,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Commander-Genius-AppImage/releases/tag/58a3c4fd0%402026-12-22_1797965151"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "io.github.nota_daw.nota",
+  "name": "Nota DAW",
+  "summary": "Free open-source music production studio and modular DAW",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nota is a free, open-source digital audio workstation (DAW) for Linux, macOS, and Windows designed with zero subscriptions, no accounts, and no locked feature tiers."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It combines linear arrangement tracks, MIDI editing, and modular audio routing so musicians and producers can compose and mix out of the box."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Multi-track audio and MIDI arrangement timeline with real-time playback"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Modular routing workspace for chaining instruments and audio effects"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in synthesizers, sampler, mixer, and piano roll editor"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Licensed under AGPL-3.0-or-later with no paywalled features"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-or-later",
+  "developer": {
+    "name": "Nota DAW Developers",
+    "url": "https://github.com/nota-daw"
+  },
+  "homepage": "https://github.com/nota-daw/nota",
+  "repository": "https://github.com/nota-daw/nota",
+  "keywords": [
+    "daw",
+    "music",
+    "audio",
+    "midi",
+    "synthesizer",
+    "production",
+    "modular"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Music",
+    "Midi",
+    "Sequencer"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "ai.storyteller.gridcraft",
+  "releases": [
+    {
+      "version": "0.20.0@2026-12-22_1797965441",
+      "publishedAt": "2026-12-22T18:50:43Z",
+      "page": "https://github.com/pkgforge-dev/GridCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965441",
+      "releaseId": "493358378",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GridCraft-0.20.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GridCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965441/GridCraft-0.20.0-anylinux-x86_64.AppImage",
+          "assetId": "923336106",
+          "size": 39488225,
+          "sha256": "73b4d225120d328cfaeaa6ce354e3c0ddc8ab7aa3aac08eb29bdb2389d5844b4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9856,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GridCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965441"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "GridCraft-0.20.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GridCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965441/GridCraft-0.20.0-anylinux-aarch64.AppImage",
+          "assetId": "923336101",
+          "size": 37480432,
+          "sha256": "ecdff249d5cb793cb1b6101f498b44d12de132bb10f36535ffc93040946bcc39",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9857,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GridCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965441"
+          }
+        }
+      ]
+    }
+  ]
+}

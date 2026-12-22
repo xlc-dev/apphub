@@ -1,0 +1,81 @@
+{
+  "id": "io.github.skynettx.raptor",
+  "name": "Raptor: Call of the Shadows",
+  "summary": "Reverse-engineered native source port of the classic vertical-scrolling shoot-em-up",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Raptor: Call of the Shadows is an open-source, reverse-engineered native source port of the classic 1994 vertical-scrolling shooter originally developed by Cygnus Studios. Built upon nukeykt's reverse-engineering work and utilizing SDL2, it brings authentic DOS-era gameplay and audio to modern Linux desktops without requiring DOS emulation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "To play, original game asset files (GLB format, version 1.2 or higher) from either the shareware or registered release are required and can be loaded seamlessly from standard user data directories."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Native modern platform execution powered by SDL2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Full compatibility with both shareware and registered full game data files (v1.2+)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic creation and handling of default SETUP.INI configuration files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Standard XDG data directory support for game assets, configurations, and save states"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Faithful recreation of original 1990s vertical-scrolling arcade gameplay mechanics"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Raptor: Call of the Shadows Developers",
+    "url": "https://github.com/skynettx/raptor"
+  },
+  "homepage": "https://github.com/skynettx/raptor",
+  "repository": "https://github.com/pkgforge-dev/Raptor-AppImage",
+  "keywords": [
+    "shmup",
+    "shooter",
+    "arcade",
+    "retro",
+    "dos",
+    "sdl2",
+    "sourceport",
+    "cygnus"
+  ],
+  "categories": [
+    "Game",
+    "2DGraphics"
+  ]
+}

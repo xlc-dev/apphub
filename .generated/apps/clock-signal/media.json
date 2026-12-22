@@ -1,0 +1,35 @@
+{
+  "icon": {
+    "file": "84645539d833dbcfd724e179f6d8f02e4ca819a0279d5fc92e84ea8f08ba42b8.webp",
+    "validator": {
+      "etag": "\"5203c7ae19449f95e86f3ff13786fafa539e87d1cca3480f7f1d4464d11c069a\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/clock-signal.png"
+  },
+  "screenshots": [
+    {
+      "file": "3b5619f843a7b36fe254919adf870d9186c25a464d8fdc976fef0e2f6c6e1e73.webp",
+      "caption": "Multiple emulated retro systems running simultaneously on Ubuntu",
+      "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/MultipleSystems-Ubuntu.png",
+      "validator": {
+        "etag": "\"a6fb6bbb31c5673649d94397e159c6004615bc761b3161a38db4c0548dcd6247\""
+      }
+    },
+    {
+      "file": "73d07a8ac467f6c9d4f5ea8f7e9e41006b7f8a72d840fc05f5fffaf1e078e729.webp",
+      "caption": "Comparison of naive pixel output versus decoded composite video processing",
+      "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/CompositeElectron.png",
+      "validator": {
+        "etag": "\"cba68db4744ffa153fff0d3cd276fb933f30c3c3d4c77d3fe26e061ef150287a\""
+      }
+    },
+    {
+      "file": "2f1e851b679244a44da7966548258ecda4b22d7dc993dc6b49d50f5347bc296b.webp",
+      "caption": "Decoded composite video display rendering in Repton 3",
+      "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/CompositeRepton3.png",
+      "validator": {
+        "etag": "\"4ea723afce930b31235944eac6acb28fbb4684e7d5cf5b7eabf421c50736136c\""
+      }
+    }
+  ]
+}

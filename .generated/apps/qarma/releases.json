@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.luebking.qarma",
+  "releases": [
+    {
+      "version": "r1.374e4f7-1@2026-12-22_1797965930",
+      "publishedAt": "2026-12-22T18:58:51Z",
+      "page": "https://github.com/pkgforge-dev/qarma-AppImage/releases/tag/r1.374e4f7-1%402026-12-22_1797965930",
+      "releaseId": "493369365",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "qarma-r1.374e4f7-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/qarma-AppImage/releases/download/r1.374e4f7-1%402026-12-22_1797965930/qarma-r1.374e4f7-1-anylinux-x86_64.AppImage",
+          "assetId": "923374647",
+          "size": 21803823,
+          "sha256": "c86340f2e99f8b46ebef1c24002fb20864f7d1cd349d939a0b2df17cb8976a0b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 529,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/qarma-AppImage/releases/tag/r1.374e4f7-1%402026-12-22_1797965930"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "qarma-r1.374e4f7-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/qarma-AppImage/releases/download/r1.374e4f7-1%402026-12-22_1797965930/qarma-r1.374e4f7-1-anylinux-aarch64.AppImage",
+          "assetId": "923374649",
+          "size": 21844161,
+          "sha256": "1d4f7689ddf1fa1e7d4f0c1ce6de0d417ef436da07f855dd87186c9123cb8845",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 527,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/qarma-AppImage/releases/tag/r1.374e4f7-1%402026-12-22_1797965930"
+          }
+        }
+      ]
+    }
+  ]
+}

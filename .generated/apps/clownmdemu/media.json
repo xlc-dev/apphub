@@ -1,0 +1,27 @@
+{
+  "icon": {
+    "file": "ae7ea15994c6e982927d1ebc52436b1951061f6545f0d057c29b966fcfebfc9d.webp",
+    "validator": {
+      "etag": "\"86fdd3817a6f9d80b80d26b95c3ec98f6eee26fcd24b4cdb64e1941c9a6ebbef\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/clownmdemu.png"
+  },
+  "screenshots": [
+    {
+      "file": "c1e1e3e263506f9a582aa1b5c38a6c173037e8d0273460d7ed4a19999b6f2219.webp",
+      "caption": "Minimal gameplay display in ClownMDEmu",
+      "source": "https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/master/assets/screenshot-minimal.png",
+      "validator": {
+        "etag": "\"5ac4f90afa746cf285aeb64b03c723d99176ce5bc8b668d5ed7d38542b643196\""
+      }
+    },
+    {
+      "file": "93922a45bbd68f78707689de50185a64df98c200226eea23ebf5fa277ed0a922.webp",
+      "caption": "ClownMDEmu running with ImGui debug windows and memory view",
+      "source": "https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/master/assets/screenshot-debug.png",
+      "validator": {
+        "etag": "\"542310b81b0ca0c58f283493950bee153ce8a89bdbe6fd9dd954107e5bbb6805\""
+      }
+    }
+  ]
+}

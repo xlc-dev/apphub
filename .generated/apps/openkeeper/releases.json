@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.tonihele.openkeeper",
+  "releases": [
+    {
+      "version": "8ace33ded@2026-12-22_1797965855",
+      "publishedAt": "2026-12-22T18:57:37Z",
+      "page": "https://github.com/pkgforge-dev/OpenKeeper-AppImage/releases/tag/8ace33ded%402026-12-22_1797965855",
+      "releaseId": "493367775",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenKeeper-8ace33ded-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenKeeper-AppImage/releases/download/8ace33ded%402026-12-22_1797965855/OpenKeeper-8ace33ded-anylinux-x86_64.AppImage",
+          "assetId": "923369102",
+          "size": 148034083,
+          "sha256": "b3aac7d977d3abd3bb9e3b04858807031034ff4f9a055e613f26f4aab678e587",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 52658,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenKeeper-AppImage/releases/tag/8ace33ded%402026-12-22_1797965855"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenKeeper-8ace33ded-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenKeeper-AppImage/releases/download/8ace33ded%402026-12-22_1797965855/OpenKeeper-8ace33ded-anylinux-aarch64.AppImage",
+          "assetId": "923369095",
+          "size": 147455706,
+          "sha256": "bf6a099b26834ff5577bff7b6017f626910725d434dc408b0e6d4e7ed05ba0a9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 52659,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenKeeper-AppImage/releases/tag/8ace33ded%402026-12-22_1797965855"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.zelda64recomp.zelda64recomp",
+  "releases": [
+    {
+      "version": "1.2.2@2026-12-22_1797964760",
+      "publishedAt": "2026-12-22T18:39:21Z",
+      "page": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage/releases/tag/1.2.2%402026-12-22_1797964760",
+      "releaseId": "493343773",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Zelda64Recompiled-1.2.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage/releases/download/1.2.2%402026-12-22_1797964760/Zelda64Recompiled-1.2.2-anylinux-x86_64.AppImage",
+          "assetId": "923284564",
+          "size": 47939571,
+          "sha256": "5f7e0d0841c6c6b77be7eca98edf88473e100c4bfce7629afa45cf3016b47fef",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 54359,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage/releases/tag/1.2.2%402026-12-22_1797964760"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Zelda64Recompiled-1.2.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage/releases/download/1.2.2%402026-12-22_1797964760/Zelda64Recompiled-1.2.2-anylinux-aarch64.AppImage",
+          "assetId": "923284562",
+          "size": 49527785,
+          "sha256": "b0e9c6307de6d4e8ea1b8f78fba51771c7133ee468dd48c97d000bfce3e9ca59",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 54360,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage/releases/tag/1.2.2%402026-12-22_1797964760"
+          }
+        }
+      ]
+    }
+  ]
+}

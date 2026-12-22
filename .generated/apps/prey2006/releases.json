@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.friskthefallenhuman.prey2006",
+  "releases": [
+    {
+      "version": "983b171cf@2026-12-22_1797959085",
+      "publishedAt": "2026-12-22T17:04:47Z",
+      "page": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085",
+      "releaseId": "493217384",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Prey_2006-983b171cf-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402026-12-22_1797959085/Prey_2006-983b171cf-anylinux-x86_64.AppImage",
+          "assetId": "922834140",
+          "size": 40983078,
+          "sha256": "1ca23d0690457666d0dc54b52867553d956e00a9438137a33ed4022482241e08",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 60598,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Prey_2006-983b171cf-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402026-12-22_1797959085/Prey_2006-983b171cf-anylinux-aarch64.AppImage",
+          "assetId": "922834146",
+          "size": 41215225,
+          "sha256": "c5c48d783c62ab1e772b9f8aab46792a20f34f028dd274764f35ad8ea7d90414",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 60599,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085"
+          }
+        }
+      ]
+    }
+  ]
+}

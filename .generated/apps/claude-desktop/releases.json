@@ -1,0 +1,73 @@
+{
+  "appId": "com.claude.claude_desktop",
+  "releases": [
+    {
+      "version": "19.39161.7@2026-12-22_1797965179",
+      "publishedAt": "2026-12-22T18:46:20Z",
+      "page": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/tag/19.39161.7%402026-12-22_1797965179",
+      "releaseId": "493352618",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Claude-19.39161.7-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/19.39161.7%402026-12-22_1797965179/Claude-19.39161.7-anylinux-x86_64.AppImage",
+          "assetId": "923316457",
+          "size": 263773228,
+          "sha256": "4bc9aebfe1d7000c8314bf6c88e10485690c576437a4f7486fc342fb46d1fb9d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 73963,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/tag/19.39161.7%402026-12-22_1797965179"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Claude-19.39161.7-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/19.39161.7%402026-12-22_1797965179/Claude-19.39161.7-anylinux-aarch64.AppImage",
+          "assetId": "923316465",
+          "size": 263387372,
+          "sha256": "77c785e203a35df38cf366ba92a2e0374bc75475b25f4d554a64a943dad07f69",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 73962,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/tag/19.39161.7%402026-12-22_1797965179"
+          }
+        }
+      ]
+    }
+  ]
+}

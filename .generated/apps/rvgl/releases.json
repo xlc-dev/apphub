@@ -1,0 +1,73 @@
+{
+  "appId": "org.rvgl.rvgl",
+  "releases": [
+    {
+      "version": "0.1.23.1030a3@2026-12-22_1797965708",
+      "publishedAt": "2026-12-22T18:55:10Z",
+      "page": "https://github.com/pkgforge-dev/RVGL-AppImage/releases/tag/0.1.23.1030a3%402026-12-22_1797965708",
+      "releaseId": "493364518",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "RVGL_Launcher-0.1.23.1030a3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/RVGL-AppImage/releases/download/0.1.23.1030a3%402026-12-22_1797965708/RVGL_Launcher-0.1.23.1030a3-anylinux-x86_64.AppImage",
+          "assetId": "923356607",
+          "size": 66599562,
+          "sha256": "207de682cf3a0afd4f84162c48d659ff9737c7f0be32df3d78714e44f3e2d7c5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 60336,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/RVGL-AppImage/releases/tag/0.1.23.1030a3%402026-12-22_1797965708"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "RVGL_Launcher-0.1.23.1030a3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/RVGL-AppImage/releases/download/0.1.23.1030a3%402026-12-22_1797965708/RVGL_Launcher-0.1.23.1030a3-anylinux-aarch64.AppImage",
+          "assetId": "923356608",
+          "size": 66402854,
+          "sha256": "a67a505bedcfe0852e30db2cb17ef14eeae46d774caedaf128d4d0eeeac8aded",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 60337,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/RVGL-AppImage/releases/tag/0.1.23.1030a3%402026-12-22_1797965708"
+          }
+        }
+      ]
+    }
+  ]
+}

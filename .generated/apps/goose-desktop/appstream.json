@@ -1,0 +1,75 @@
+{
+  "id": "ai.aaif.goose",
+  "name": "goose Desktop",
+  "summary": "Open-source extensible AI agent desktop app built on oi-kit",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "goose Desktop is the graphical application for goose, an open-source, extensible AI agent built by the Agentic AI Foundation (AAIF) at the Linux Foundation. It automates coding, shell, research, and tool-driven tasks locally using MCP extensions and multiple LLM providers."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Packaged as a self-contained AppImage, it lets developers run local or cloud-backed agent sessions on any Linux distribution."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Graphical desktop agent supporting multiple LLM providers and local models"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensible tool ecosystem built around Model Context Protocol (MCP) servers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Executes code edits, terminal commands, and multi-step engineering workflows"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Open-source Apache-2.0 agent built with Rust oi-kit components"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "Agentic AI Foundation",
+    "url": "https://aaif.io/"
+  },
+  "homepage": "https://github.com/aaif-goose/goose",
+  "repository": "https://github.com/aaif-goose/goose",
+  "keywords": [
+    "goose",
+    "ai",
+    "agent",
+    "mcp",
+    "llm",
+    "automation",
+    "developer"
+  ],
+  "categories": [
+    "Development",
+    "Utility",
+    "ArtificialIntelligence"
+  ]
+}

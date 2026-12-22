@@ -1,0 +1,41 @@
+{
+  "appId": "io.github.mmtrt.foobar2000_appimage_foobar2000",
+  "releases": [
+    {
+      "version": "2.26.1@2026-10-26_1793031030",
+      "publishedAt": "2026-10-26T16:10:31Z",
+      "page": "https://github.com/pkgforge-dev/foobar2000-AppImage/releases/tag/2.26.1%402026-10-26_1793031030",
+      "releaseId": "424473020",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "foobar2000-2.26.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/foobar2000-AppImage/releases/download/2.26.1%402026-10-26_1793031030/foobar2000-2.26.1-anylinux-x86_64.AppImage",
+          "assetId": "678699597",
+          "size": 12158794,
+          "sha256": "2cfbc5510b24142a844ffa28a888120b5228096a0983887e7f088b6c2aec1f75",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 10651778
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/foobar2000-AppImage/releases/tag/2.26.1%402026-10-26_1793031030"
+          }
+        }
+      ]
+    }
+  ]
+}

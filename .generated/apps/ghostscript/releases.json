@@ -1,0 +1,73 @@
+{
+  "appId": "com.ghostscript.ghostscript",
+  "releases": [
+    {
+      "version": "10.08.1-1@2026-12-22_1797965675",
+      "publishedAt": "2026-12-22T18:54:36Z",
+      "page": "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/tag/10.08.1-1%402026-12-22_1797965675",
+      "releaseId": "493363777",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "gs-10.08.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/download/10.08.1-1%402026-12-22_1797965675/gs-10.08.1-1-anylinux-x86_64.AppImage",
+          "assetId": "923353831",
+          "size": 34931368,
+          "sha256": "0a0a1b974f3e33397a8332b58c843f7d7acb7df78f89b1c5614f78f35b6803c2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 29903,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/tag/10.08.1-1%402026-12-22_1797965675"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "gs-10.08.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/download/10.08.1-1%402026-12-22_1797965675/gs-10.08.1-1-anylinux-aarch64.AppImage",
+          "assetId": "923353837",
+          "size": 33985081,
+          "sha256": "bbb6eaf33f3bdb092093d374b3401dfff722066422a32a4ab8fc954ff0cb17ea",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 29913,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Ghostscript-AppImage/releases/tag/10.08.1-1%402026-12-22_1797965675"
+          }
+        }
+      ]
+    }
+  ]
+}

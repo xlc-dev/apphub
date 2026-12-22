@@ -1,0 +1,69 @@
+{
+  "appId": "br.gov.itr2025",
+  "releases": [
+    {
+      "version": "1.8@2026-09-11_1789094327",
+      "publishedAt": "2026-09-11T02:38:48Z",
+      "page": "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/tag/1.8%402026-09-11_1789094327",
+      "releaseId": "386750673",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ITR_2025-1.8-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/download/1.8%402026-09-11_1789094327/ITR_2025-1.8-anylinux-x86_64.AppImage",
+          "assetId": "556315966",
+          "size": 97683677,
+          "sha256": "4d78497fdec06f06c55ac89ab7986771d51faa00854eb9d2abcca3c46d2d98fa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1469984,
+              "bytesUsed": 96213693
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/tag/1.8%402026-09-11_1789094327"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ITR_2025-1.8-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/download/1.8%402026-09-11_1789094327/ITR_2025-1.8-anylinux-aarch64.AppImage",
+          "assetId": "556315965",
+          "size": 97899433,
+          "sha256": "97c2da8c97bb0bdbc742baac15334edf203b20e43595eaa73f9aef0ab7d7cf22",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1345360,
+              "bytesUsed": 96554073
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ITR2025-AppImage/releases/tag/1.8%402026-09-11_1789094327"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.itsmattkc.isle_isle_portable",
+  "releases": [
+    {
+      "version": "d2ff0522b@2026-12-22_1797964961",
+      "publishedAt": "2026-12-22T18:42:42Z",
+      "page": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/tag/d2ff0522b%402026-12-22_1797964961",
+      "releaseId": "493348068",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Isle_Portable-d2ff0522b-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/download/d2ff0522b%402026-12-22_1797964961/Isle_Portable-d2ff0522b-anylinux-x86_64.AppImage",
+          "assetId": "923301024",
+          "size": 42135812,
+          "sha256": "907a4c8118881e5154dd14f12a6f2951cae14c7aca899cf15c88db1b601cfd5d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2701,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/tag/d2ff0522b%402026-12-22_1797964961"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Isle_Portable-d2ff0522b-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/download/d2ff0522b%402026-12-22_1797964961/Isle_Portable-d2ff0522b-anylinux-aarch64.AppImage",
+          "assetId": "923301019",
+          "size": 42679286,
+          "sha256": "99cfdd491ea24488ebf3d7c9224959d6b540e3ef9b9cae763356a5a90ca900fa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2702,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced/releases/tag/d2ff0522b%402026-12-22_1797964961"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.gnu.gnu_freedink",
+  "releases": [
+    {
+      "version": "109.6@2026-12-07_1796676395",
+      "publishedAt": "2026-12-07T20:46:37Z",
+      "page": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage/releases/tag/109.6%402026-12-07_1796676395",
+      "releaseId": "472868597",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "FreeDink-109.6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage/releases/download/109.6%402026-12-07_1796676395/FreeDink-109.6-anylinux-x86_64.AppImage",
+          "assetId": "847308418",
+          "size": 71378721,
+          "sha256": "36b80ba6c7104e3b7b9abadadfd983ac5af96719b799663f99c337a0c660d2bd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1881,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage/releases/tag/109.6%402026-12-07_1796676395"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "FreeDink-109.6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage/releases/download/109.6%402026-12-07_1796676395/FreeDink-109.6-anylinux-aarch64.AppImage",
+          "assetId": "847308422",
+          "size": 71074957,
+          "sha256": "8062c7bea3eff0734b796a13099e2bdc14c846fa085cde545faaca267a6a49b2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1881,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage/releases/tag/109.6%402026-12-07_1796676395"
+          }
+        }
+      ]
+    }
+  ]
+}

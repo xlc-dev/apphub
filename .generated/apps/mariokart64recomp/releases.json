@@ -1,0 +1,73 @@
+{
+  "appId": "com.gitlab.mariokart64recomp",
+  "releases": [
+    {
+      "version": "0.9.2@2026-12-22_1797951067",
+      "publishedAt": "2026-12-22T14:51:09Z",
+      "page": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/tag/0.9.2%402026-12-22_1797951067",
+      "releaseId": "493017184",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "MarioKart64Recompiled-0.9.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/download/0.9.2%402026-12-22_1797951067/MarioKart64Recompiled-0.9.2-anylinux-x86_64.AppImage",
+          "assetId": "922190200",
+          "size": 44739875,
+          "sha256": "f2c32f3cd95e6ce68960c216f61ff02bf1c81dcbd9505071c3da1ee8158030bc",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 101183,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/tag/0.9.2%402026-12-22_1797951067"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "MarioKart64Recompiled-0.9.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/download/0.9.2%402026-12-22_1797951067/MarioKart64Recompiled-0.9.2-anylinux-aarch64.AppImage",
+          "assetId": "922190202",
+          "size": 45671035,
+          "sha256": "a943e6553ee769d0f4724db562dd5981101af62d5b9e31326fe14ae924e9c340",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 101185,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/tag/0.9.2%402026-12-22_1797951067"
+          }
+        }
+      ]
+    }
+  ]
+}

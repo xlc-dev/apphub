@@ -1,0 +1,27 @@
+{
+  "icon": {
+    "file": "8fda39414a2e27a0087c9d5b8b5655b20274912951f18b4ec1fde241624a7e46.webp",
+    "validator": {
+      "etag": "\"e43b8c2c7c935fd69fec0120a2b095e95579b2ee41e604356609cfd1ffc1aa39\""
+    },
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gram.png"
+  },
+  "screenshots": [
+    {
+      "file": "5b1e4f84f59b43b37efed834bda16746e6fc3ec843ba498ae6a9e1673e9f7e63.webp",
+      "caption": "Gram editor workspace showing Welcome and untitled tabs, line-numbered pane, and status bar",
+      "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/gram/editor.webp",
+      "validator": {
+        "etag": "\"d5a4725a9338a17de0003750ce51fa44d4d14f2c594cb6844f437e32e37f3cae\""
+      }
+    },
+    {
+      "file": "9382e67cb4af3cd3267acb210f62cf545886852bd83ac590f12c978ade96d139.webp",
+      "caption": "Gram onboarding tab showing theme presets, Base Keymap options, Import Settings, and Vim or Helix mode toggles",
+      "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/gram/onboarding.webp",
+      "validator": {
+        "etag": "\"4b8d0fb8c45bc43fd4e22f2246565df94d8cacfd6251bb986eeded2716ea5e1d\""
+      }
+    }
+  ]
+}
