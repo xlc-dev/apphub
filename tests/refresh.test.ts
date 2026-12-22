@@ -76,8 +76,8 @@ describe("refresh state", () => {
   test("classifies connection failures from codes on wrapped errors", () => {
     const aggregate = new AggregateError(
       [
-        Object.assign(new Error("connect ETIMEDOUT 199.232.57.91:443"), { code: "ETIMEDOUT" }),
-        Object.assign(new Error("connect ENETUNREACH 2a04:4e42:4b::347:443"), {
+        Object.assign(new Error("connect ETIMEDOUT 192.0.2.1:443"), { code: "ETIMEDOUT" }),
+        Object.assign(new Error("connect ENETUNREACH 2001:db8::1:443"), {
           code: "ENETUNREACH",
         }),
       ],

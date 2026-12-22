@@ -58,14 +58,18 @@ type ForgeType = "github" | "codeberg";
 
 const releaseRequests = new Map<string, Promise<ForgeResponse[]>>();
 
-const githubHeaders: Record<string, string> = {
-  Accept: "application/vnd.github+json",
-  "User-Agent": "AppHub catalog updater",
-  "X-GitHub-Api-Version": "2022-11-28",
-};
+function githubHeaders() {
+  const headers: Record<string, string> = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "AppHub catalog updater",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
 
-if (process.env.GITHUB_TOKEN) {
-  githubHeaders.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  if (process.env.GITHUB_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
+  return headers;
 }
 
 function repository(app: App) {
@@ -99,7 +103,7 @@ function getForgeReleases(type: ForgeType, repository: string) {
           z.array(releaseSchema),
           (page) => `https://api.github.com/repos/${repository}/releases?per_page=100&page=${page}`,
           100,
-          { headers: githubHeaders, sizeLimit: releaseListJsonSizeLimit },
+          { headers: githubHeaders(), sizeLimit: releaseListJsonSizeLimit },
         )
       : getPages(
           z.array(releaseSchema),
@@ -120,7 +124,7 @@ async function getForgeReleasePage(type: ForgeType, repository: string) {
       ? `https://api.github.com/repos/${repository}/releases?per_page=100&page=1`
       : `https://codeberg.org/api/v1/repos/${repository}/releases?limit=50&page=1`;
 
-  const value = await getJson(url, type === "github" ? githubHeaders : undefined, {
+  const value = await getJson(url, type === "github" ? githubHeaders() : undefined, {
     sizeLimit: releaseListJsonSizeLimit,
   });
 
@@ -133,7 +137,9 @@ async function getForgeRepository(type: ForgeType, repository: string) {
       ? `https://api.github.com/repos/${repository}`
       : `https://codeberg.org/api/v1/repos/${repository}`;
 
-  return repositorySchema.parse(await getJson(url, type === "github" ? githubHeaders : undefined));
+  return repositorySchema.parse(
+    await getJson(url, type === "github" ? githubHeaders() : undefined),
+  );
 }
 
 export function forgeSourceReleases(app: App, lock: ReleaseLock, releases: ForgeRelease[]) {

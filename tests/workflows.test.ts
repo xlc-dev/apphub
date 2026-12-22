@@ -18,6 +18,27 @@ test("production publishes media before building", async () => {
   assert.ok(build > publish);
 });
 
+test("successful deployments clean up unused media", async () => {
+  const pages = await readFile(".github/workflows/pages.yml", "utf8");
+  const deploy = pages.indexOf("- name: Deploy site");
+  const cleanup = pages.indexOf("- name: Clean up unused media");
+
+  assert.ok(deploy !== -1 && cleanup > deploy);
+  assert.ok(
+    pages.indexOf("run: pnpm run cleanup-github-media") >
+      pages.indexOf("uses: actions/deploy-pages"),
+  );
+
+  const refresh = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
+  const cleanupJob = refresh.indexOf("\n  cleanup:\n");
+
+  assert.ok(cleanupJob > refresh.indexOf("\n  deploy:\n"));
+  const cleanupSection = refresh.slice(cleanupJob);
+  assert.match(cleanupSection, /needs: deploy\n/);
+  assert.match(cleanupSection, /if: needs\.deploy\.result == 'success'\n/);
+  assert.match(cleanupSection, /run: pnpm run cleanup-github-media/);
+});
+
 test("media publication does not request repository administration access", async () => {
   for (const file of ["pages.yml", "catalog-refresh.yml"]) {
     const workflow = await readFile(`.github/workflows/${file}`, "utf8");
@@ -34,6 +55,13 @@ test("automation commits generated state but never application manifests", async
     assert.ok(stagedPaths.every((paths) => !/(^|\s)apps(?:\/|\s|$)/.test(paths)));
     assert.ok(stagedPaths.every((paths) => paths.includes(".generated")));
   }
+});
+
+test("AnyLinux import verification keeps dead application deletions", async () => {
+  const workflow = await readFile(".github/workflows/import-anylinux.yml", "utf8");
+
+  assert.match(workflow, /if ! test -e "\$path"; then\n\s+continue\n\s+fi/);
+  assert.match(workflow, /## Removed dead applications/);
 });
 
 test("the AnyLinux importer proposes manifests without generated state", async () => {

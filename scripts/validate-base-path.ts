@@ -36,7 +36,11 @@ function checkJson(value: unknown, source: string) {
   } else if (Array.isArray(value)) {
     value.forEach((child) => checkJson(child, source));
   } else if (value && typeof value === "object") {
-    Object.values(value).forEach((child) => checkJson(child, source));
+    for (const [key, child] of Object.entries(value)) {
+      if (key !== "filesystemLocations" && key !== "location") {
+        checkJson(child, source);
+      }
+    }
   }
 }
 

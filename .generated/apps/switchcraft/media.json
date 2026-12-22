@@ -8,35 +8,43 @@
   },
   "screenshots": [
     {
-      "file": "510176b926bb64695e4abc47d7b136d7ced23679c692495410533aed84081e9f.webp",
-      "caption": "Commands for the light and dark style",
-      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/1-Switchcraft-light.png",
+      "file": "564d769d2ceb636df5e80e842d9d0c7e1ee0ff520a6c9c1ce4227d9f1f68146c.webp",
+      "caption": "Make your whole desktop follow light and dark",
+      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/1_hero.png",
       "validator": {
-        "etag": "\"d8fc4c1e673cf4e13fded265f171200a8ed3f775017ecfdd7df14489ee4c8e4d\""
+        "etag": "\"deb2328817a63cad8c7b3f8e6ffbaa8bcdb5deca4304214891c564bab5aa7546\""
       }
     },
     {
-      "file": "95c46cc259fdbed43383269fbf6fdc8469f53076e61afcd22f69869ea63ac7c3.webp",
-      "caption": "Editing a command and testing it",
-      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/2-Switchcraft-light.png",
+      "file": "7e81d3afe678488df0257bc31b2b90c6a7aae16ee7697e4c6ea3334a6ed31779.webp",
+      "caption": "Switch GNOME themes from a list",
+      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/2_gnome_adwaita.png",
       "validator": {
-        "etag": "\"53ed5927feaabf5db13a7aa11c16e13bc8e5d035fec81921615622006878fc36\""
+        "etag": "\"a7fe3d917ab1c24c6ff25d9593bef4ea6aaf44ba2bcd68125f88514a2f43b32b\""
       }
     },
     {
-      "file": "783d1e6efa35343415fcfce56488e8c2b1fa54437585f7f44dfcaaf284d22abd.webp",
-      "caption": "Adding a command with a duplicate warning",
-      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/3-Switchcraft-dark.png",
+      "file": "b3ff685d557ff0ca11fb1f4989e520c7060c5e7126076ade3887a15249d5039b.webp",
+      "caption": "At home on KDE Plasma",
+      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/3_kde_plasma.png",
       "validator": {
-        "etag": "\"90065a3034821145be41437a8b3239a5c9c02b9a32b0fee278de80dd7b31f1ec\""
+        "etag": "\"8a50b4eb8a8d09be48b7ca0572671573a667eac650f636e6fda9c76054189f31\""
       }
     },
     {
-      "file": "4336fd86fa702049229bf6f28fb113b85a63e25c2bdae850978adfec9c24fd5d.webp",
-      "caption": "Preferences with switching from sunset to sunrise",
-      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/4-Switchcraft-dark.png",
+      "file": "85fa98a6d12146bc736fa0883ef3832da276dc9f31bbce8dda64f4463ab08e61.webp",
+      "caption": "Run any shell command",
+      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/4_custom_commands.png",
       "validator": {
-        "etag": "\"001d375033d9f6fc2aa15bd73d80fbf4704e52484af68c8c8fad242e8065e7a6\""
+        "etag": "\"3a59f1c08a67d1f1bbec655f71ef589e43f16a6485b6765a653cde7fd2f7aad0\""
+      }
+    },
+    {
+      "file": "6358cc984a353c7caee70b265c47a0d6238ff5420b9d7f57adfdf0407d602615.webp",
+      "caption": "Switch at sunset and sunrise",
+      "source": "https://raw.githubusercontent.com/kem-a/switchcraft/main/data/screenshots/5_automatic_switching.png",
+      "validator": {
+        "etag": "\"c8cba8304523db82ea62f2c80e698d78ea9e3852be98561eebcf15c0ec06f02c\""
       }
     }
   ]

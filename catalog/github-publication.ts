@@ -7,7 +7,7 @@ import { catalogSnapshotSchema } from "#catalog/snapshot";
 
 const hashSchema = z.string().regex(/^[a-f0-9]{64}$/);
 const mediaFileSchema = z.string().regex(/^[a-f0-9]{64}\.webp$/);
-const mediaReleaseTag = "media";
+export const mediaTagSchema = z.string().regex(/^(?:media|media-(?:[2-9]|[1-9][0-9]+))$/);
 
 const appMediaReferencesSchema = z.object({
   icon: z.object({ file: mediaFileSchema }),
@@ -16,7 +16,7 @@ const appMediaReferencesSchema = z.object({
 
 const mappedAssetSchema = z
   .object({
-    tag: z.literal(mediaReleaseTag),
+    tag: mediaTagSchema,
     sha256: hashSchema,
     size: z.number().int().positive(),
   })
@@ -44,7 +44,7 @@ const publicationAssetSchema = z
     file: mediaFileSchema,
     sha256: hashSchema,
     size: z.number().int().positive(),
-    url: z.url(),
+    tag: mediaTagSchema.optional(),
   })
   .strict();
 
@@ -56,11 +56,9 @@ export const githubPublicationSchema = z
     generatedAt: z.iso.datetime(),
     media: z
       .object({
-        tag: z.literal(mediaReleaseTag),
         assets: z.array(publicationAssetSchema),
       })
       .strict(),
-    mapping: githubMediaMapSchema,
   })
   .strict();
 
@@ -68,10 +66,6 @@ interface MediaAsset {
   file: string;
   sha256: string;
   size: number;
-}
-
-function releaseUrl(repository: string, tag: string, file: string) {
-  return `https://github.com/${repository}/releases/download/${tag}/${file}`;
 }
 
 function mediaHash(file: string) {
@@ -113,8 +107,7 @@ export function createGitHubPublication(
     }
   }
 
-  const nextAssets: z.infer<typeof githubMediaMapSchema>["assets"] = {};
-  const plannedAssets: MediaAsset[] = [];
+  const plannedAssets: Array<MediaAsset & { tag?: string }> = [];
 
   for (const file of [...active].sort((left, right) => left.localeCompare(right))) {
     const sha256 = mediaHash(file);
@@ -135,8 +128,7 @@ export function createGitHubPublication(
       throw new Error(`${file}: active media has no published mapping or local bytes`);
     }
 
-    plannedAssets.push(source);
-    nextAssets[file] = { tag: mediaReleaseTag, sha256, size: source.size };
+    plannedAssets.push(previous ? { ...source, tag: previous.tag } : source);
   }
 
   return githubPublicationSchema.parse({
@@ -144,14 +136,7 @@ export function createGitHubPublication(
     repository,
     revision: snapshot.revision,
     generatedAt: snapshot.generatedAt,
-    media: {
-      tag: mediaReleaseTag,
-      assets: plannedAssets.map((asset) => ({
-        ...asset,
-        url: releaseUrl(repository, mediaReleaseTag, asset.file),
-      })),
-    },
-    mapping: { version: 1, assets: nextAssets },
+    media: { assets: plannedAssets },
   });
 }
 
