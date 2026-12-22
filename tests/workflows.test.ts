@@ -104,6 +104,18 @@ test("refresh batch artifacts extract into the directory expected by the finaliz
   );
 });
 
+test("changed applications use the public GitHub token", async () => {
+  const workflow = await readFile(".github/workflows/pages.yml", "utf8");
+  const refresh = workflow.indexOf("- name: Refresh changed applications");
+  const validate = workflow.indexOf("- name: Validate generated catalog");
+
+  assert.ok(refresh !== -1 && validate > refresh);
+  assert.match(
+    workflow.slice(refresh, validate),
+    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: sh scripts\/generate-changed-apps\.sh/,
+  );
+});
+
 test("repository statistics use the public GitHub token", async () => {
   const workflow = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
   const token = workflow.indexOf("id: app-token");
