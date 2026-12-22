@@ -61,9 +61,10 @@ CI writes generated app data and media under `.generated/`. Production commits t
 last-known-good JSON state so builds do not need application sources. Generated media is ignored by
 Git and published separately to bounded media GitHub Releases: `media` is the first shard, and
 `media-2`, `media-3`, and so on are added as needed to stay below GitHub's 1,000-asset release
-limit. Contributor pull requests must not change generated state. Preview builds serve media that
-is not published yet from the build output under `/media/<sha256>.webp`, so preview API resources
-keep the same URL lengths as production.
+limit. After a successful production deployment, release assets that are no longer referenced by the
+committed media map and are older than 24 hours are removed. Contributor pull requests must not
+change generated state. Preview builds serve media that is not published yet from the build output
+under `/media/<sha256>.webp`, so preview API resources keep the same URL lengths as production.
 
 ## Stored data
 

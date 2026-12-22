@@ -79,11 +79,17 @@ already present in a shard, otherwise it fills available shard capacity or the n
 created. Active files already present in a shard are reused without local bytes; any other missing
 file fails publication.
 
+After a successful production deployment, cleanup removes media release assets that are not mapped
+to their shard and were created more than 24 hours earlier. The delay keeps in-flight uploads,
+failed-deployment recovery, and cached previous pages working. Cleanup leaves shard releases in
+place for reuse and never deletes mapped assets.
+
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
 resolves media from the committed map and GitHub Release URLs.
 
-The publication GitHub App needs repository `Contents: write` access to upload media.
+The publication GitHub App needs repository `Contents: write` access to upload media and delete
+unreferenced release assets during cleanup.
 
 Production uses `/apphub` as its base path. The deployed site contains only static HTML, JSON,
 JavaScript, styles, and catalog assets. It has no runtime server or database.
