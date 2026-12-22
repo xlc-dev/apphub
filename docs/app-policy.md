@@ -48,11 +48,13 @@ data while retries continue.
 ## Review
 
 New listings are reviewed in their manifest pull request against this policy. Maintainers also
-review the catalog maintenance issue and release ages periodically and open removal pull requests for
-listings that no longer qualify.
+review the catalog maintenance issue and release ages periodically.
 
-Removal is never automatic. A provider outage or a single missed release cycle should not silently
-delete a working listing.
+The AnyLinux sync workflow proposes removal in its rolling pull request when an existing GitHub
+release source is missing, archived, disabled, or has not been pushed to within 12 months, or when
+its latest stable release is older than 12 months. The deletion enters the catalog only after that
+reviewed pull request is merged. Transient API, network, or provider errors never propose removal,
+and a single missed release cycle does not delete a working listing.
 
 ## Removal
 

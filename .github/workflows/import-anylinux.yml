@@ -9,7 +9,7 @@ on:
         description: Maximum number of applications to import
         required: false
         type: string
-        default: "10"
+        default: "20"
 
 permissions: {}
 
@@ -24,7 +24,7 @@ jobs:
     permissions:
       contents: read
     env:
-      IMPORT_LIMIT: ${{ inputs.limit || '10' }}
+      IMPORT_LIMIT: ${{ inputs.limit || '20' }}
       APPHUB_IMPORT_REPORT: /tmp/apphub-anylinux-import.json
       APPHUB_IMPORT_FAILURES: /tmp/apphub-anylinux-failures.txt
       APPHUB_IMPORT_REVERTED: /tmp/apphub-anylinux-reverted.txt
@@ -48,6 +48,8 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Sync candidate manifests
+        env:
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
         run: >-
           pnpm run import-anylinux --write --limit "$IMPORT_LIMIT" --report
           "$APPHUB_IMPORT_REPORT"
@@ -64,6 +66,10 @@ jobs:
           : > "$APPHUB_IMPORT_FAILURE_LOG"
 
           for path in $(git status --porcelain apps | cut -c4-); do
+            if ! test -e "$path"; then
+              continue
+            fi
+
             slug=$(basename "$path" .json)
             log="/tmp/apphub-generate-$slug.log"
 
@@ -169,6 +175,9 @@ jobs:
           const updated = written
             .filter(({ action }) => action === "update")
             .map(({ slug, name }) => `- \`${slug}\` (${name})`);
+          const removed = (report.removed ?? []).map(
+            ({ slug, name, reason }) => `- \`${slug}\` (${name}): ${reason}`,
+          );
           const reasons = Object.entries(report.totals)
             .filter(([reason]) => reason.startsWith("skipped:"))
             .sort((left, right) => right[1] - left[1])
@@ -187,6 +196,9 @@ jobs:
             "",
             ...(updated.length ? updated : ["- none"]),
             "",
+            ...(removed.length
+              ? ["## Removed dead applications", "", ...removed, ""]
+              : []),
             ...(reverted.length
               ? ["## Reverted after generation failed", "", ...reverted.map((slug) => `- \`${slug}\``), ""]
               : []),
