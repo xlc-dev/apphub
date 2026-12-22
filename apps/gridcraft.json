@@ -1,0 +1,116 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.gridcraft",
+      "name": "GridCraft",
+      "summary": "Open-source high-performance spreadsheet application built in pure Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "GridCraft is a fast, open-source spreadsheet application written in pure Rust as part of the ArtCraft office suite. It provides formula evaluation, charting, pivot tables, and clean-room support for standard spreadsheet formats."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Engineered for native speed on Linux, GridCraft handles large workbooks smoothly without Electron or JVM overhead."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Fast multi-sheet calculation engine with comprehensive spreadsheet formulas"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in charts, conditional formatting, data tables, and financial modeling"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Open and save standard XLSX and CSV workbook formats"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Native GPU-accelerated interface built entirely in Rust"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/gridcraft",
+      "repository": "https://github.com/storytold/gridcraft",
+      "keywords": ["spreadsheet", "xlsx", "csv", "formulas", "office", "rust", "artcraft"],
+      "categories": ["Office", "Spreadsheet", "Finance"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gridcraft.png",
+      "screenshots": [
+        {
+          "caption": "GridCraft sales workbook with charts and formulas",
+          "source": "https://raw.githubusercontent.com/storytold/gridcraft/main/docs/images/hero-sales.png"
+        },
+        {
+          "caption": "GridCraft budget analysis spreadsheet",
+          "source": "https://raw.githubusercontent.com/storytold/gridcraft/main/docs/images/budget.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/GridCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Avahi",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

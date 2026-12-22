@@ -1,0 +1,116 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "net.sourceforge.zod_engine",
+      "name": "Zod Engine",
+      "summary": "Open-source multiplayer remake of the classic 1996 real-time tactical strategy game Z",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The Zod Engine is an open-source remake and multiplayer expansion of Z, the classic 1996 real-time tactical strategy game created by The Bitmap Brothers. It faithfully restores the fast-paced territory capture and unit-manufacturing mechanics of the original game while modernizing the engine for contemporary platforms."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Unlike traditional real-time strategy games focused on resource harvesting and base building, gameplay revolves around aggressive territorial conquest where capturing sector flags directly controls production factories and unit reinforcement timers."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Authentic real-time tactical strategy gameplay recreating original unit physics, vehicle driving mechanics, and robot AI behaviors"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Multiplayer network support allowing cooperative and competitive skirmishes with human opponents over LAN or the Internet"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Sector-based territory domination system where holding command flags governs factory production and map control"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Diverse battlefield environments featuring destructible obstacles, artillery, tanks, and infantry robot squads"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Cross-platform game engine optimized for low latency and standalone execution on modern Linux systems"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Zod Engine Developers",
+        "url": "https://sourceforge.net/projects/zod/"
+      },
+      "homepage": "https://sourceforge.net/projects/zod/",
+      "repository": "https://github.com/pkgforge-dev/Zod-Engine-AppImage",
+      "keywords": [
+        "strategy",
+        "rts",
+        "tactical",
+        "multiplayer",
+        "retro",
+        "remake",
+        "bitmap brothers"
+      ],
+      "categories": ["Game"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/zod-engine.png",
+      "screenshots": [
+        {
+          "caption": "Zod Engine launcher window showing Preset Settings, Connection Settings, AI Players checkboxes, Engine Settings, and Launch Game section",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/zod-engine/launcher.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Zod-Engine-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

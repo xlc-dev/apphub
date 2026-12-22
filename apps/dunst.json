@@ -1,0 +1,121 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.samueru_sama.dunst_appimage_dunst",
+      "name": "dunst",
+      "summary": "Lightweight and highly customizable notification daemon for Linux desktops",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "dunst is a lightweight, resource-efficient notification daemon designed for Linux desktop environments and window managers. Acting as a drop-in replacement for default notification systems, it provides full control over how notifications are displayed and interacted with on the desktop."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "It adheres strictly to the Desktop Notifications Specification, enabling seamless integration across window managers and terminal workflows while remaining completely independent of heavy desktop environment toolkits."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Supports the Desktop Notifications Specification via standard D-Bus interfaces"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Highly customizable visual styling, including colors, geometry, borders, and fonts"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Comprehensive rule-based filtering and action routing based on application name or urgency"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Notification history review and pause/resume controls via dunstctl"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Support for embedded icons, clickable actions, and URL handling"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "dunst Developers",
+        "url": "https://github.com/Samueru-sama/dunst-AppImage"
+      },
+      "homepage": "https://github.com/Samueru-sama/dunst-AppImage",
+      "repository": "https://github.com/pkgforge-dev/dunst-AppImage",
+      "keywords": [
+        "notification",
+        "daemon",
+        "desktop",
+        "dbus",
+        "notifications",
+        "popup",
+        "dunstctl"
+      ],
+      "categories": ["System", "Utility", "DesktopSettings"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/dunst.png",
+      "screenshots": [
+        {
+          "caption": "Dunst notification banner displaying the lightbulb icon, title, and daemon summary message",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/dunst/notification.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/dunst-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.opencoduo.coduomp",
+      "name": "Open CoD:UO",
+      "summary": "Reconstructed native multiplayer client and server for CoD: United Offensive",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Open CoD:UO is a reconstructed, native open-source implementation of the Call of Duty: United Offensive multiplayer client and dedicated server. Built natively for Linux with SDL and OpenGL, it runs without Wine or binary translation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Requires game data files from an original copy of Call of Duty and United Offensive, which are not included."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Native Linux multiplayer client and dedicated server in one portable bundle"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Includes demo playback controls, audio/gamma settings, and server configuration"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Runs natively on SDL and OpenGL without Windows compatibility layers"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Maintains multiplayer protocol and asset compatibility with original game data"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "LicenseRef-Proprietary",
+      "developer": {
+        "name": "Open CoD:UO Contributors",
+        "url": "https://github.com/opencoduo"
+      },
+      "homepage": "https://github.com/opencoduo/coduomp",
+      "repository": "https://github.com/opencoduo/coduomp",
+      "keywords": ["cod", "call-of-duty", "united-offensive", "fps", "multiplayer", "shooter"],
+      "categories": ["Game", "Shooter", "ActionGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/open-cod-uo.png",
+      "screenshots": [
+        {
+          "caption": "Open CoD:UO multiplayer interface and gameplay 1",
+          "source": "https://raw.githubusercontent.com/kazam0180/linux-app-shots/main/o/opencoduo/1.avif"
+        },
+        {
+          "caption": "Open CoD:UO multiplayer gameplay 2",
+          "source": "https://raw.githubusercontent.com/kazam0180/linux-app-shots/main/o/opencoduo/2.avif"
+        },
+        {
+          "caption": "Open CoD:UO multiplayer gameplay 3",
+          "source": "https://raw.githubusercontent.com/kazam0180/linux-app-shots/main/o/opencoduo/3.avif"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/opencoduo-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

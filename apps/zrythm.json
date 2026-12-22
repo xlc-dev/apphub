@@ -1,0 +1,107 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.zrythm.Zrythm",
+      "name": "Zrythm",
+      "summary": "Highly automated and intuitive open-source digital audio workstation",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Zrythm is an open-source digital audio workstation (DAW) tailored for both professionals and beginners, written in C++23 with Qt/QML and JUCE. It emphasizes streamlined editing, visual automation, and assistive music composition workflows."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This portable AppImage bundles Qt6, JUCE, PipeWire/JACK audio support, and DSP dependencies for plug-and-play music production on Linux."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Streamlined multi-track timeline with clip looping, cloning, and adaptive snapping"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Piano roll MIDI editor with velocity lanes, chord pads, and chord suggestions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Flexible modulation routing and unlimited parameter automation curves"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports external audio plugins and PipeWire or JACK audio backends"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "AGPL-3.0-or-later",
+      "developer": {
+        "name": "Alexandros Theodotou",
+        "url": "https://www.zrythm.org"
+      },
+      "homepage": "https://www.zrythm.org",
+      "repository": "https://gitlab.zrythm.org/zrythm/zrythm",
+      "keywords": ["daw", "zrythm", "audio", "music", "midi", "qt", "production"],
+      "categories": ["AudioVideo", "Audio", "AudioVideoEditing", "Midi", "Sequencer", "Qt"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/zrythm.png",
+      "screenshots": [
+        {
+          "caption": "Zrythm digital audio workstation timeline and mixer",
+          "source": "https://www.zrythm.org/static/images/screenshots/screenshot-20260729.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Zrythm-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "music",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "usb"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

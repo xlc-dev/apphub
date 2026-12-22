@@ -1,0 +1,136 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.martichou.rquickshare",
+      "name": "rquickshare",
+      "summary": "Transfer files seamlessly between Android and Linux using Quick Share",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "rquickshare is an open-source Rust implementation of Android's Nearby Share and Quick Share protocols designed for Linux desktops. It enables fast and wireless file transfers across devices on your local network without relying on cloud services or external servers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The application runs smoothly in the desktop environment, utilizing local network protocols and optional Bluetooth advertising to ensure discovery and reliable transfers between your phone and PC."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Wirelessly transfer photos, documents, and other files between Android devices and Linux"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Compatible with standard Nearby Share and Quick Share protocols on Android"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Local Wi-Fi LAN transfer ensuring private, high-speed, direct device-to-device communication"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Bluetooth beacon advertising support to trigger Android device visibility and discovery"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Desktop integration with system tray status indicators"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "rquickshare Developers",
+        "url": "https://github.com/Martichou/rquickshare"
+      },
+      "homepage": "https://github.com/Martichou/rquickshare",
+      "repository": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced",
+      "keywords": [
+        "quickshare",
+        "nearbyshare",
+        "filetransfer",
+        "android",
+        "sharing",
+        "wifi",
+        "bluetooth",
+        "mdns"
+      ],
+      "categories": ["Network", "Utility", "FileTransfer", "P2P"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/rquickshare.png",
+      "screenshots": [
+        {
+          "caption": "Main transfer window showing device discovery and file sharing progress",
+          "source": "https://raw.githubusercontent.com/Martichou/rquickshare/master/.github/demo.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/rquickshare-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

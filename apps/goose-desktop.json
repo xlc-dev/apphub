@@ -1,0 +1,133 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.aaif.goose",
+      "name": "goose Desktop",
+      "summary": "Open-source extensible AI agent desktop app built on oi-kit",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "goose Desktop is the graphical application for goose, an open-source, extensible AI agent built by the Agentic AI Foundation (AAIF) at the Linux Foundation. It automates coding, shell, research, and tool-driven tasks locally using MCP extensions and multiple LLM providers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a self-contained AppImage, it lets developers run local or cloud-backed agent sessions on any Linux distribution."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Graphical desktop agent supporting multiple LLM providers and local models"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensible tool ecosystem built around Model Context Protocol (MCP) servers"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Executes code edits, terminal commands, and multi-step engineering workflows"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Open-source Apache-2.0 agent built with Rust oi-kit components"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "Apache-2.0",
+      "developer": {
+        "name": "Agentic AI Foundation",
+        "url": "https://aaif.io/"
+      },
+      "homepage": "https://github.com/aaif-goose/goose",
+      "repository": "https://github.com/aaif-goose/goose",
+      "keywords": ["goose", "ai", "agent", "mcp", "llm", "automation", "developer"],
+      "categories": ["Development", "Utility", "ArtificialIntelligence"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/goose-desktop.png",
+      "screenshots": [
+        {
+          "caption": "Welcome window of goose Desktop showing Use a Local Model and Connect to a Provider options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/goose-desktop/welcome.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/goose-Desktop-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

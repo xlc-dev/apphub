@@ -1,0 +1,117 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "com.bay12games.dwarf_fortress_legacy",
+      "name": "Dwarf Fortress (Legacy)",
+      "summary": "Classic ASCII-based fantasy world simulation and fortress management game",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Dwarf Fortress (Legacy) is the acclaimed, classic fantasy simulation game developed by Bay 12 Games. Players take control of a fledgling colony of dwarves attempting to build a thriving fortress in a richly simulated, procedurally generated fantasy world filled with deep history, geological layers, diverse ecosystems, and legendary beasts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This portable package bundles the original ASCII interface experience along with all necessary runtime dependencies, ensuring high portability across Linux distributions without requiring FUSE."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Procedural generation of entire fantasy worlds complete with continents, historical figures, civil war chronicles, and mythologies"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Detailed fortress management encompassing mining, masonry, agriculture, crafting, military defense, and trade"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Intricate tracking of individual dwarf psychology, physical health, skills, social relationships, and personal preferences"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Classic grid-based ASCII graphics offering the traditional and lightweight Dwarf Fortress visual presentation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "FUSE-less portable execution with an integrated prompt-based update check mechanism"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Dwarf Fortress (Legacy) Developers",
+        "url": "https://bay12games.com/dwarves"
+      },
+      "homepage": "https://bay12games.com/dwarves",
+      "repository": "https://github.com/pkgforge-dev/dwarf-fortress-legacy-appimage",
+      "keywords": [
+        "simulation",
+        "ascii",
+        "roguelike",
+        "fortress",
+        "dwarves",
+        "colony",
+        "procedural",
+        "strategy"
+      ],
+      "categories": ["Game", "Building"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/dwarf-fortress-legacy.png",
+      "screenshots": [
+        {
+          "caption": "Dwarf Fortress Legacy window showing the ASCII fortress gate intro animation",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/dwarf-fortress-legacy/intro-screen.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Dwarf-Fortress-Legacy-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

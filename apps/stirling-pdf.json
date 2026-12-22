@@ -60,7 +60,7 @@
           ]
         }
       ],
-      "projectLicense": "GPL-3.0-or-later",
+      "projectLicense": "MIT AND LicenseRef-Proprietary",
       "developer": {
         "name": "Stirling PDF Developers",
         "url": "https://github.com/Stirling-Tools/Stirling-PDF"
@@ -93,9 +93,18 @@
     "display": "wayland-or-x11",
     "audio": "none",
     "processes": "isolated",
-    "ipc": true,
-    "filesystem": [],
-    "devices": [],
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      },
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
     "sessionBus": {
       "access": "none",
       "rules": []

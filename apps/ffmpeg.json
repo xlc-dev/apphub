@@ -1,0 +1,122 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.ffmpeg.ffmpeg",
+      "name": "ffmpeg",
+      "summary": "Universal multimedia framework to decode, encode, transcode, mux, demux, stream, and filter audio and video",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "FFmpeg is the leading universal, open-source multimedia framework capable of decoding, encoding, transcoding, muxing, demuxing, streaming, filtering, and playing almost anything that humans and machines have created. It supports a vast range of legacy formats as well as the most cutting-edge audio and video standards."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Designed for maximum portability and high performance across platforms, this portable package bundles all necessary libraries and runtime components for dependable command-line processing on any Linux distribution."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Comprehensive decoding and encoding support for virtually all modern and legacy media formats"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "High-efficiency transcoding, multiplexing, and demultiplexing for audio and video streams"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensive library of video and audio filters for rendering, post-processing, and audio enhancement"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Real-time streaming and network broadcasting capabilities via multiple standard protocols"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fully self-contained portable packaging with no external dependencies required"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "ffmpeg Developers",
+        "url": "https://www.ffmpeg.org/"
+      },
+      "homepage": "https://www.ffmpeg.org/",
+      "repository": "https://github.com/pkgforge-dev/FFmpeg-AppImage",
+      "keywords": [
+        "transcoder",
+        "encoder",
+        "decoder",
+        "multimedia",
+        "video",
+        "audio",
+        "muxer",
+        "streamer"
+      ],
+      "categories": ["AudioVideo", "Audio", "Video"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/ffmpeg.png",
+      "screenshots": [
+        {
+          "caption": "ffmpeg n9.1 CLI help output showing build configuration flags, library versions, and usage syntax",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/ffmpeg/help.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/FFmpeg-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "none",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "rs.starship.starship",
+      "name": "starship",
+      "summary": "Minimal, blazing-fast, and infinitely customizable prompt for any shell",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Starship is a fast, highly customizable cross-shell prompt designed to provide essential contextual information concisely while staying out of your way. Built with modern shell workflows in mind, it seamlessly integrates with virtually every shell to display git branch status, runtime environments, package versions, and system details on demand."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This portable package bundles all dependencies to run cleanly across different Linux distributions without requiring system FUSE or complex setup."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Universal compatibility across major shells including Bash, Zsh, Fish, and PowerShell"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Intelligent context awareness displaying Git repository status and programming language environments"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensive customizability through simple configuration files to adjust colors, icons, and modules"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "High-performance architecture optimized for instantaneous prompt rendering without latency"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated update notification support with seamless portable packaging"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "starship Developers",
+        "url": "https://starship.rs/"
+      },
+      "homepage": "https://starship.rs/",
+      "repository": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced",
+      "keywords": ["prompt", "shell", "terminal", "bash", "zsh", "fish", "cli"],
+      "categories": ["Development", "System", "TextTools"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/starship.png",
+      "screenshots": [
+        {
+          "caption": "Starship asset extraction dialog prompting for a Star Fox 64 US 1.0 or 1.1 ROM",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/starship/asset-extraction.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Starship-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "none",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-only"
+      }
+    ],
+    "devices": [],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

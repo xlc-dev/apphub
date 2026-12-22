@@ -1,0 +1,102 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.kainjow.glypha",
+      "name": "Glypha",
+      "summary": "Modern SDL port of the classic Macintosh arcade game Glypha III",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Glypha is an open-source port of John Calhoun's classic 1995 Macintosh arcade game Glypha III to modern operating systems. Set inside an Egyptian temple, players ride a winged steed armed with a lance in fast-paced Joust-style aerial combat."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This portable AnyLinux AppImage preserves the classic artwork, levels, and gameplay in a standalone Linux executable."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Faithful port of the classic 1995 Mac OS Glypha III arcade game"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fast-paced Egyptian temple aerial jousting gameplay and enemy waves"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Preserves original sprites, sound effects, and scoring mechanics"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Runs natively on modern Linux desktops without Mac emulation"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT",
+      "developer": {
+        "name": "Kevin Wojcik (kainjow)",
+        "url": "https://github.com/kainjow"
+      },
+      "homepage": "https://github.com/kainjow/Glypha",
+      "repository": "https://github.com/kainjow/Glypha",
+      "keywords": ["glypha", "arcade", "mac", "retro", "joust", "port"],
+      "categories": ["Game", "ArcadeGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/glypha.png",
+      "screenshots": [
+        {
+          "caption": "Glypha III gameplay inside the Egyptian temple",
+          "source": "https://raw.githubusercontent.com/kainjow/Glypha/master/screenshot_mac.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Glypha-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

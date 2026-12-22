@@ -1,0 +1,126 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.lseurttyuu.gpu_t",
+      "name": "GPU-T",
+      "summary": "View detailed graphics card hardware specifications, capabilities, and real-time telemetry",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "GPU-T is a modern graphics card diagnostic and information utility for Linux built with .NET and Avalonia UI. Inspired by GPU-Z, it interacts directly with the Linux kernel (sysfs), graphics APIs, and hardware databases to deliver an information-dense overview of your video card and GPU."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Designed as a single source of truth for graphics hardware, the utility reports low-level silicon specifications, tracks real-time sensor readings, and inspects graphics capabilities across both AMD and NVIDIA hardware."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Identify GPU model, silicon revision, die size, transistor count, BIOS version, and release date"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Monitor live clock speeds, hotspot and edge temperatures, fan speeds, and board power draw with file logging support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Verify PCIe Resizable BAR status, memory type, bus width, and driver versions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Inspect Vulkan extensions, OpenCL capabilities, and ray tracing support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Examine VA-API video decode and encode profiles on AMD GPUs, as well as CUDA and NVENC/NVDEC on NVIDIA hardware"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "lseurttyuu",
+        "url": "https://github.com/lseurttyuu"
+      },
+      "homepage": "https://github.com/lseurttyuu/GPU-T",
+      "repository": "https://github.com/lseurttyuu/GPU-T",
+      "keywords": [
+        "gpu",
+        "graphics",
+        "telemetry",
+        "hardware",
+        "sensors",
+        "vulkan",
+        "nvidia",
+        "amd",
+        "vram"
+      ],
+      "categories": ["System", "HardwareSettings", "Profiling"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gpu-t.png",
+      "screenshots": [
+        {
+          "caption": "GPU-T main window displaying GPU specifications and telemetry in dark mode",
+          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_dark.png#gh-dark-mode-only"
+        },
+        {
+          "caption": "GPU-T main window displaying GPU specifications and telemetry in light mode",
+          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_light_v2.png#gh-light-mode-only"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/lseurttyuu/GPU-T/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "lseurttyuu/GPU-T"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.filmcraft",
+      "name": "FilmCraft",
+      "summary": "Open-source non-linear video editing, color, and audio suite in Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "FilmCraft is a modern, open-source non-linear video editor (NLE) written in pure Rust as part of the ArtCraft suite. It combines timeline editing, color grading, and audio mixing in a responsive native application."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a portable AnyLinux AppImage, it lets video editors cut, grade, and render projects across Linux distributions."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Multi-track non-linear video and audio timeline with assembly and trim tools"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in color grading scopes, LUT support, and visual adjustments"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated audio mixing, keyframes, and title graphics workflows"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Pure Rust architecture built for responsive native playback and export"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/filmcraft",
+      "repository": "https://github.com/storytold/filmcraft",
+      "keywords": ["video-editor", "nle", "color-grading", "timeline", "rust", "artcraft"],
+      "categories": ["AudioVideo", "Video", "AudioVideoEditing"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/filmcraft.png",
+      "screenshots": [
+        {
+          "caption": "FilmCraft non-linear video editor interface",
+          "source": "https://raw.githubusercontent.com/storytold/filmcraft/main/docs/images/filmcraft-hero.png"
+        },
+        {
+          "caption": "FilmCraft media assembly workspace",
+          "source": "https://raw.githubusercontent.com/storytold/filmcraft/main/docs/images/filmcraft-assembly.png"
+        },
+        {
+          "caption": "FilmCraft multi-track editing timeline",
+          "source": "https://raw.githubusercontent.com/storytold/filmcraft/main/docs/images/filmcraft-timeline.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/FilmCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "videos",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

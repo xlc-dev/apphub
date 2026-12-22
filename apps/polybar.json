@@ -1,0 +1,118 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.samueru_sama.polybar_appimage_polybar",
+      "name": "polybar",
+      "summary": "Fast and easy-to-use status bar tool for desktop environments and window managers",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Polybar is a fast, highly customizable status bar tool designed to help users create beautiful and functional taskbars for lightweight window managers and desktop environments. It provides extensive modularity, allowing users to display workspace indicators, system resource monitors, network statuses, and multimedia controls with minimal overhead."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a standalone portable package bundled with all necessary runtime components, it runs seamlessly across virtually any Linux distribution without requiring external runtime dependencies or FUSE support."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Comprehensive modular architecture supporting workspace switchers, battery, audio, and network indicators"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Highly flexible styling engine with custom colors, fonts, transparency, and formatting tags"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fully bundled portable runtime operating independently without FUSE requirements"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Optional integrated self-updater that checks for updates and notifies on new releases"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Support for clickable areas, interactive actions, and custom external shell scripts"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "polybar Developers",
+        "url": "https://github.com/Samueru-sama/polybar-AppImage"
+      },
+      "homepage": "https://github.com/Samueru-sama/polybar-AppImage",
+      "repository": "https://github.com/pkgforge-dev/polybar-AppImage",
+      "keywords": [
+        "status bar",
+        "panel",
+        "taskbar",
+        "window manager",
+        "desktop environment",
+        "system monitor",
+        "tray",
+        "i3",
+        "bspwm"
+      ],
+      "categories": ["System", "Utility", "DesktopSettings"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/polybar.png",
+      "screenshots": [
+        {
+          "caption": "polybar status bar showing active workspace, disk usage, volume, keyboard layout, RAM, CPU, network interfaces, and clock",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/polybar/status-bar.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/polybar-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

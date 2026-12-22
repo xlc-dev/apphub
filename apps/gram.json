@@ -1,0 +1,117 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.mumu_lhl.gram",
+      "name": "Gram",
+      "summary": "High-performance and lightweight code editor and IDE without telemetry or AI bloat",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Gram is a high-performance, GPU-accelerated code editor and integrated development environment built with Rust. Forked from Zed, it delivers blazing-fast text editing and responsiveness while prioritizing a lean, distraction-free environment free of telemetry, proprietary cloud services, and forced AI features."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Designed with a batteries-included philosophy, Gram offers rich development tooling out of the box so developers can work efficiently without spending time searching for and managing third-party extensions."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "GPU-accelerated text rendering for smooth scrolling and responsive typing"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in debugger support via the Debug Adapter Protocol (DAP)"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated Git version control tooling for tracking changes and commits"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated documentation lookup and comprehensive language support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Zero telemetry, AI integrations, or external proprietary server requirements"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Gram Developers",
+        "url": "https://github.com/mumu-lhl/Gram"
+      },
+      "homepage": "https://github.com/mumu-lhl/Gram",
+      "repository": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced",
+      "keywords": ["editor", "ide", "coding", "development", "zed", "rust", "debugger", "git"],
+      "categories": ["Development", "IDE", "TextTools"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gram.png",
+      "screenshots": [
+        {
+          "caption": "Gram editor workspace showing Welcome and untitled tabs, line-numbered pane, and status bar",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/gram/editor.webp"
+        },
+        {
+          "caption": "Gram onboarding tab showing theme presets, Base Keymap options, Import Settings, and Vim or Helix mode toggles",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/gram/onboarding.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Gram-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

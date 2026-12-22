@@ -1,0 +1,113 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.mesa3d.mesa",
+      "name": "Mesa",
+      "summary": "Run Linux applications using the latest bundled Mesa OpenGL and Vulkan graphics drivers",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Mesa AppImage bundles the latest Mesa graphics drivers, including Vulkan and OpenGL implementations, sourced directly from Arch Linux. It allows users to execute any existing system binary using these modern drivers without altering the host distribution's underlying driver installation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged with sharun and uruntime, this portable package operates seamlessly across diverse Linux environments, providing upgraded graphics support on glibc and musl systems alike."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Bundles up-to-date Mesa release with Vulkan and OpenGL driver libraries"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Wraps and executes any local system application binary with updated graphics drivers"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Runs portably without requiring FUSE kernel modules via uruntime"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Compatible across virtually all Linux distributions, including musl-based systems"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Self-contained driver deployment built without traditional container overhead"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Mesa Developers",
+        "url": "https://www.mesa3d.org/"
+      },
+      "homepage": "https://www.mesa3d.org/",
+      "repository": "https://github.com/pkgforge-dev/mesa-appimage",
+      "keywords": ["opengl", "vulkan", "graphics", "drivers", "gpu", "3d", "hardware acceleration"],
+      "categories": ["System", "Utility", "HardwareSettings", "3DGraphics"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/mesa.png",
+      "screenshots": [
+        {
+          "caption": "Mesa driver wrapper executing a system application with updated graphics support",
+          "source": "https://github.com/user-attachments/assets/da4cbf27-747a-4b60-9572-c18ff4f87f2f"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/MESA-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

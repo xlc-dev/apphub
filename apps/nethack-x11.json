@@ -1,0 +1,102 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.nethack.nethack_x11",
+      "name": "NetHack-X11",
+      "summary": "Classic dungeon exploration roguelike with X11 graphical tiles",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "NetHack is one of the foundational dungeon exploration roguelike games, descended from Rogue and Hack. Players descend into the Mazes of Menace to recover the Amulet of Yendor while managing inventory, spells, pets, and emergent dungeon interactions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This AppImage bundles NetHack compiled with the classic X11 graphical window port and bitmap fonts so it runs cleanly without system Xaw or legacy font configuration."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Classic NetHack dungeon-crawling gameplay with X11 tile and window interface"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Includes bundled X11 bitmap fonts and Lua scripting support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Deep procedural generation, character classes, and turn-based strategy"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Portable standalone package requiring no host Xaw libraries"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "NGPL",
+      "developer": {
+        "name": "NetHack DevTeam",
+        "url": "https://nethack.org"
+      },
+      "homepage": "https://nethack.org",
+      "repository": "https://github.com/pkgforge-dev/NetHack-X11-AppImage",
+      "keywords": ["nethack", "roguelike", "x11", "dungeon", "rpg", "retro"],
+      "categories": ["Game", "RolePlaying", "AdventureGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/nethack-x11.png",
+      "screenshots": [
+        {
+          "caption": "NetHack-X11 window showing the Player Selection dialog with Name, Race, Role, Gender, and Alignment options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/nethack-x11/player-selection.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/NetHack-X11-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": [],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

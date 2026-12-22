@@ -1,0 +1,111 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.kde.partitionmanager",
+      "name": "KDE Partition Manager",
+      "summary": "Manage disk devices, partitions, and file systems on Linux",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "KDE Partition Manager is a disk partitioning and storage management utility from the KDE project. It allows users to create, copy, move, resize, backup, and restore disk partitions across a wide range of file systems."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This AnyLinux AppImage bundles essential filesystem tools including btrfs-progs, dosfstools, exfatprogs, f2fs-tools, ntfsprogs, and xfsprogs alongside Qt6 libraries."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Create, delete, resize, move, check, and copy partitions safely"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports ext2/3/4, Btrfs, XFS, F2FS, FAT, exFAT, NTFS, and Linux swap"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "LUKS disk encryption and LVM volume group management support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Bundled filesystem utilities for standalone portable execution"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "KDE Community",
+        "url": "https://apps.kde.org/partitionmanager/"
+      },
+      "homepage": "https://invent.kde.org/system/partitionmanager",
+      "repository": "https://invent.kde.org/system/partitionmanager",
+      "keywords": ["partition", "disk", "filesystem", "btrfs", "luks", "kde", "storage"],
+      "categories": ["System", "Filesystem", "KDE", "Qt"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/kde-partition-manager.png",
+      "screenshots": [
+        {
+          "caption": "KDE Partition Manager showing disk drives and partition layout",
+          "source": "https://cdn.kde.org/screenshots/partitionmanager/partitionmanager.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/KDE-Partition-Manager-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.partitionmanager",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "full",
+      "rules": []
+    }
+  }
+}

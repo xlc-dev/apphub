@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.soundcraft",
+      "name": "SoundCraft",
+      "summary": "Open-source digital audio workstation for recording and mixing in Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "SoundCraft is a complete, open-source digital audio workstation (DAW) built in pure Rust as part of the ArtCraft suite. It supports multitrack audio recording, MIDI sequencing, mixing, effects processing, and mastering in a clean native interface."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a portable AnyLinux AppImage, it brings low-latency music production workflows across Linux distributions."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Multitrack audio recording, non-destructive editing, and arrangement timeline"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Full MIDI piano roll, virtual instruments, and automation envelopes"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated mixing console with channel strips, sends, and audio effects"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Pure Rust audio engine built for native desktop performance"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/soundcraft",
+      "repository": "https://github.com/storytold/soundcraft",
+      "keywords": ["daw", "audio", "music", "mixing", "midi", "recording", "rust", "artcraft"],
+      "categories": ["AudioVideo", "Audio", "AudioVideoEditing", "Midi", "Sequencer"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/soundcraft.png",
+      "screenshots": [
+        {
+          "caption": "SoundCraft multitrack audio editing view",
+          "source": "https://raw.githubusercontent.com/storytold/soundcraft/main/docs/images/edit.png"
+        },
+        {
+          "caption": "SoundCraft mixing console interface",
+          "source": "https://raw.githubusercontent.com/storytold/soundcraft/main/docs/images/mix.png"
+        },
+        {
+          "caption": "SoundCraft MIDI piano roll editor",
+          "source": "https://raw.githubusercontent.com/storytold/soundcraft/main/docs/images/midi.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/SoundCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "music",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "usb"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

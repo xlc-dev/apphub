@@ -1,0 +1,147 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "net.imput.helium",
+      "name": "Helium Browser",
+      "summary": "Browse the web with a privacy-focused and de-Googled Chromium browser",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Helium is a privacy-centric web browser built upon Chromium, tailored to remove background Google telemetry and integration while keeping modern web compatibility. Originating from ungoogled-chromium foundations, it delivers a clean, track-free browsing environment with the speed and reliability of the Chromium rendering engine."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Optimized specifically for Linux environments, Helium is built with full native sandboxing security and robust multi-architecture support across modern systems."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "De-Googled Chromium codebase stripped of tracking, background services, and telemetry"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Maintains uncompromising, hardened native Chromium sandboxing without weakening isolation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "First-class Linux multi-architecture support across both x86_64 and arm64 systems"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Compatible with standard web extensions and modern web application standards"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "High-performance rendering engine delivering low-latency web navigation"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-only",
+      "developer": {
+        "name": "imputnet",
+        "url": "https://imput.net"
+      },
+      "homepage": "https://github.com/imputnet/helium-linux",
+      "repository": "https://github.com/imputnet/helium-linux",
+      "keywords": ["browser", "web", "chromium", "privacy", "ungoogled", "internet", "navigator"],
+      "categories": ["Network", "WebBrowser"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/helium-browser.png",
+      "screenshots": [
+        {
+          "caption": "Helium Browser dark window showing New Tab page, address bar, extension icons, and Add shortcut tile",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/helium-browser/new-tab.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Helium-Browser-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "usb"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.bluez",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.UPower",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
