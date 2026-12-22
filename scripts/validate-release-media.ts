@@ -1,16 +1,26 @@
 import { readFile } from "node:fs/promises";
 
+import { mediaTagSchema } from "#catalog/github-publication";
+
 const repository = process.env.APPHUB_ASSET_REPOSITORY ?? "xlc-dev/apphub";
 
 if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository)) {
   throw new Error("APPHUB_ASSET_REPOSITORY must be an owner/repository name");
 }
 
+const escapedRepository = repository.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const mediaUrlPattern = new RegExp(
+  `https://github\\.com/${escapedRepository}/releases/download/([^/"]+)/[a-f0-9]{64}\\.webp`,
+  "g",
+);
 const apps = await readFile("dist/api/v1/apps.json", "utf8");
-const expected = `https://github.com/${repository}/releases/download/media/`;
+const tags = [...apps.matchAll(mediaUrlPattern)].map((match) => match[1]!);
 
-if (!apps.includes(expected)) {
+if (!tags.length) {
   throw new Error("API does not reference GitHub Release media");
+}
+if (!tags.every((tag) => mediaTagSchema.safeParse(tag).success)) {
+  throw new Error("API references unsupported GitHub Release media");
 }
 
 console.log("Validated GitHub Release media.");
