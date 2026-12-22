@@ -1,34 +1,21 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 
-import { z } from "zod";
+import type { z } from "zod";
 
-import {
-  githubMediaMapSchema,
-  githubPublicationSchema,
-  mediaTagSchema,
-} from "#catalog/github-publication";
+import { githubMediaMapSchema, githubPublicationSchema } from "#catalog/github-publication";
 import { writeJsonAtomic } from "#scripts/files";
+import {
+  type GitHubClientOptions,
+  githubHeaders,
+  githubRequest,
+  listMediaReleases,
+  type releaseAssetSchema,
+  releaseAssets,
+  releaseSchema,
+} from "#scripts/media/github";
 
-const releaseSchema = z.object({
-  id: z.number().int().positive(),
-  upload_url: z.string(),
-});
-const listedReleaseSchema = releaseSchema.extend({
-  tag_name: z.string(),
-});
-const releaseAssetSchema = z.object({
-  name: z.string(),
-  size: z.number().int().nonnegative(),
-  digest: z.string().nullable().optional(),
-});
 const maxMediaAssetsPerRelease = 1000;
-
-interface GitHubClientOptions {
-  apiUrl: string;
-  repository: string;
-  token: string;
-}
 
 interface MediaShard {
   release?: z.infer<typeof releaseSchema>;
@@ -38,49 +25,9 @@ interface MediaShard {
 
 type PlannedAsset = z.infer<typeof githubPublicationSchema>["media"]["assets"][number];
 
-function headers(token: string, contentType = "application/vnd.github+json") {
-  return new Headers({
-    Accept: "application/vnd.github+json",
-    Authorization: `Bearer ${token}`,
-    "Content-Type": contentType,
-    "X-GitHub-Api-Version": "2026-03-10",
-  });
-}
-
-async function github(
-  options: GitHubClientOptions,
-  path: string,
-  init: RequestInit = {},
-  missing = false,
-) {
-  const requestHeaders = headers(options.token);
-
-  for (const [name, value] of new Headers(init.headers)) {
-    requestHeaders.set(name, value);
-  }
-
-  const response = await fetch(`${options.apiUrl}${path}`, {
-    ...init,
-    headers: requestHeaders,
-  });
-
-  if (missing && response.status === 404) {
-    return;
-  }
-  if (!response.ok) {
-    throw new Error(`GitHub API ${init.method ?? "GET"} ${path}: ${response.status}`);
-  }
-
-  if (response.status === 204) {
-    return;
-  }
-
-  return (await response.json()) as unknown;
-}
-
 async function release(options: GitHubClientOptions, tag: string) {
   const encodedTag = encodeURIComponent(tag);
-  const existing = await github(
+  const existing = await githubRequest(
     options,
     `/repos/${options.repository}/releases/tags/${encodedTag}`,
     {},
@@ -92,7 +39,7 @@ async function release(options: GitHubClientOptions, tag: string) {
   }
 
   return releaseSchema.parse(
-    await github(options, `/repos/${options.repository}/releases`, {
+    await githubRequest(options, `/repos/${options.repository}/releases`, {
       method: "POST",
       body: JSON.stringify({
         tag_name: tag,
@@ -102,48 +49,6 @@ async function release(options: GitHubClientOptions, tag: string) {
       }),
     }),
   );
-}
-
-async function listMediaReleases(options: GitHubClientOptions) {
-  const releases: Array<z.infer<typeof listedReleaseSchema>> = [];
-
-  for (let page = 1; ; page++) {
-    const batch = z
-      .array(listedReleaseSchema)
-      .parse(
-        await github(options, `/repos/${options.repository}/releases?per_page=100&page=${page}`),
-      );
-
-    for (const item of batch) {
-      if (mediaTagSchema.safeParse(item.tag_name).success) {
-        releases.push(item);
-      }
-    }
-
-    if (batch.length < 100) {
-      return releases;
-    }
-  }
-}
-
-async function releaseAssets(options: GitHubClientOptions, releaseId: number) {
-  const assets: Array<z.infer<typeof releaseAssetSchema>> = [];
-
-  for (let page = 1; ; page++) {
-    const batch = z
-      .array(releaseAssetSchema)
-      .parse(
-        await github(
-          options,
-          `/repos/${options.repository}/releases/${releaseId}/assets?per_page=100&page=${page}`,
-        ),
-      );
-    assets.push(...batch);
-
-    if (batch.length < 100) {
-      return assets;
-    }
-  }
 }
 
 function checkExistingMediaAsset(
@@ -386,7 +291,7 @@ export async function publishGitHubMedia(
 
       const response = await fetch(`${uploadUrl}?name=${encodeURIComponent(asset.file)}`, {
         method: "POST",
-        headers: headers(options.token, "image/webp"),
+        headers: githubHeaders(options.token, "image/webp"),
         body: new Uint8Array(data),
       });
 
