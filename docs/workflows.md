@@ -76,9 +76,9 @@ never replaces a published asset. Active media missing locally is downloaded fro
 mapped release tag, including legacy batch and per-asset releases, and an active file with neither
 local bytes nor a published mapping fails publication.
 
-After every successful deployment, the cleanup step deletes legacy media tags and their releases.
-The permanent `media` release is never deleted. Cleanup runs after deployment so the migrated mapping
-and uploaded assets are live before old URLs disappear.
+After every successful deployment, the cleanup step deletes legacy media releases and then their
+tags. The permanent `media` release is never deleted. Cleanup runs after deployment so the migrated
+mapping and uploaded assets are live before old URLs disappear.
 
 Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,

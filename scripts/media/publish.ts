@@ -14,6 +14,10 @@ const releaseSchema = z.object({
   id: z.number().int().positive(),
   upload_url: z.string(),
 });
+const listedReleaseSchema = z.object({
+  id: z.number().int().positive(),
+  tag_name: z.string(),
+});
 const listedTagSchema = z.object({
   name: z.string(),
 });
@@ -260,6 +264,34 @@ export async function publishGitHubMedia(
 }
 
 export async function pruneGitHubMedia(options: GitHubClientOptions) {
+  const releases: Array<z.infer<typeof listedReleaseSchema>> = [];
+
+  for (let page = 1; ; page++) {
+    const batch = z
+      .array(listedReleaseSchema)
+      .parse(
+        await github(options, `/repos/${options.repository}/releases?per_page=100&page=${page}`),
+      );
+    releases.push(...batch);
+
+    if (batch.length < 100) {
+      break;
+    }
+  }
+
+  for (const release of releases) {
+    if (!isLegacyMediaTag(release.tag_name)) {
+      continue;
+    }
+
+    await github(
+      options,
+      `/repos/${options.repository}/releases/${release.id}`,
+      { method: "DELETE" },
+      true,
+    );
+  }
+
   const tags: Array<z.infer<typeof listedTagSchema>> = [];
 
   for (let page = 1; ; page++) {

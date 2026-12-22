@@ -241,13 +241,23 @@ test("legacy media is downloaded and published to the permanent media release", 
   assert.equal(JSON.parse(await readFile(mapPath, "utf8")).assets[file].tag, "media");
 });
 
-test("legacy media cleanup deletes only legacy media tags", async () => {
+test("legacy media cleanup deletes only legacy media releases and tags", async () => {
   const sha256 = "a".repeat(64);
   const perAssetTag = `media-${sha256}-${"1".repeat(16)}`;
   const deleted: string[] = [];
 
   globalThis.fetch = (input, init) => {
     const url = input instanceof Request ? input.url : input.toString();
+    if (url.endsWith("/releases?per_page=100&page=1")) {
+      return Promise.resolve(
+        Response.json([
+          { id: 1, tag_name: "media" },
+          { id: 2, tag_name: "media-0002" },
+          { id: 3, tag_name: "v1.0.0" },
+          { id: 4, tag_name: perAssetTag },
+        ]),
+      );
+    }
     if (url.endsWith("/tags?per_page=100&page=1")) {
       return Promise.resolve(
         Response.json([
@@ -258,8 +268,12 @@ test("legacy media cleanup deletes only legacy media tags", async () => {
         ]),
       );
     }
+    if ((url.endsWith("/releases/2") || url.endsWith("/releases/4")) && init?.method === "DELETE") {
+      deleted.push(`release:${url.split("/").pop()}`);
+      return Promise.resolve(new Response(null, { status: 204 }));
+    }
     if (url.includes("/git/refs/tags/") && init?.method === "DELETE") {
-      deleted.push(decodeURIComponent(url.split("/git/refs/tags/")[1]!));
+      deleted.push(`tag:${decodeURIComponent(url.split("/git/refs/tags/")[1]!)}`);
       return Promise.resolve(new Response(null, { status: 204 }));
     }
     throw new Error(`Unexpected request: ${init?.method ?? "GET"} ${url}`);
@@ -273,5 +287,5 @@ test("legacy media cleanup deletes only legacy media tags", async () => {
     }),
     2,
   );
-  assert.deepEqual(deleted, ["media-0002", perAssetTag]);
+  assert.deepEqual(deleted, ["release:2", "release:4", "tag:media-0002", `tag:${perAssetTag}`]);
 });
