@@ -1,0 +1,107 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.xapp_project.xepub",
+      "name": "Xepub",
+      "summary": "Paginated and security-focused EPUB e-book reader for Linux desktops",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Xepub is an intuitive, paginated EPUB reader created under the Linux Mint X-Apps project for consistent operation across any Linux desktop environment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Built with GTK3 and WebKit2GTK using strict content security isolation, it provides smooth pagination, bookmarks, multi-color highlights, and customizable reader themes."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Clean paginated reading layout with keyboard navigation and fullscreen mode"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Content security isolation and sandboxed EPUB rendering via WebKit2GTK"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Bookmarks, multi-color text highlighting, and reading annotations"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Customizable fonts, line height, margins, and light or dark reader themes"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Linux Mint X-Apps Team",
+        "url": "https://github.com/xapp-project"
+      },
+      "homepage": "https://github.com/xapp-project/xepub",
+      "repository": "https://github.com/xapp-project/xepub",
+      "keywords": ["epub", "ebook", "reader", "xapps", "gtk", "books"],
+      "categories": ["Office", "Viewer", "Literature"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/xepub.png",
+      "screenshots": [
+        {
+          "caption": "Xepub paginated EPUB reader interface",
+          "source": "https://github.com/user-attachments/assets/5c6ef2c5-5152-4359-8a7c-4d00bcf209f7"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Xepub-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

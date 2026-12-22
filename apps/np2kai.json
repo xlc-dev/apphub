@@ -1,0 +1,118 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.azo234.np2kai",
+      "name": "Neko Project II Kai",
+      "summary": "Emulate NEC PC-9801 and PC-9821 series computers with extended architecture support",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Neko Project II Kai is an open-source emulator for the NEC PC-9801 and PC-9821 series of Japanese personal computers. Built on SDL and modern C++, it accurately reproduces legacy x86 architecture alongside sound, display, and peripheral hardware for retrocomputing software and game preservation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The emulator features flexible architecture configurations, extensive media emulation, and support for running as a standalone SDL application or a Libretro core across diverse operating systems."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Configurable processor cores with support for Intel 80286 and IA-32 instruction sets"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Flexible disk emulation handling floppy disk images (FDD) and hard disk images (HDD)"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "In-emulator configuration menu for on-the-fly disk swapping via keyboard, mouse, or gamepad"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Multi-platform audio and visual rendering using SDL2 and SDL2_mixer"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Libretro core integration for compatibility with frontend managers like RetroArch"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "BSD-3-Clause",
+      "developer": {
+        "name": "AZO234",
+        "url": "https://github.com/AZO234"
+      },
+      "homepage": "https://github.com/AZO234/NP2kai",
+      "repository": "https://github.com/AZO234/NP2kai",
+      "keywords": [
+        "emulator",
+        "emulation",
+        "pc98",
+        "pc9801",
+        "pc9821",
+        "nec",
+        "retrocomputing",
+        "libretro",
+        "sdl2"
+      ],
+      "categories": ["System", "Game", "HardwareSettings"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/np2kai.png",
+      "screenshots": [
+        {
+          "caption": "Neko Project II Kai emulator window (wx NP21kai) showing Emulate, FDD, HDD, CD, Display, Input, and Other menus",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/np2kai/main-window.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Neko-Project-II-Kai-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

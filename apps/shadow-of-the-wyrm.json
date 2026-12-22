@@ -1,0 +1,102 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.prolog.shadow_of_the_wyrm",
+      "name": "Shadow of the Wyrm",
+      "summary": "Traditional fantasy roguelike RPG in the spirit of Omega and ADOM",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Shadow of the Wyrm is a traditional turn-based roguelike RPG written in C++ and inspired by classics such as Omega and ADOM. Players explore a large persistent overworld filled with towns, wilderness, dungeons, and caverns."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Featuring rich character customization, deity piety, crafting, and tactical combat, it preserves deep old-school roguelike depth."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Large explorable overworld paired with procedural dungeons and caverns"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Deep character races, classes, skills, magic schools, and religion systems"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Turn-based tactical combat, traps, artifacts, and crafting mechanics"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Open-source MIT-licensed C++ implementation"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT",
+      "developer": {
+        "name": "Julian Day",
+        "url": "https://github.com/prolog"
+      },
+      "homepage": "https://github.com/prolog/shadow-of-the-wyrm",
+      "repository": "https://github.com/prolog/shadow-of-the-wyrm",
+      "keywords": ["roguelike", "rpg", "dungeon", "fantasy", "adom", "turn-based"],
+      "categories": ["Game", "RolePlaying", "AdventureGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/shadow-of-the-wyrm.png",
+      "screenshots": [
+        {
+          "caption": "Shadow of the Wyrm main menu displaying the Emily Dickinson quote and New Game, Load Game, and Help options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/shadow-of-the-wyrm/main-menu.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Shadow-of-the-Wyrm-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

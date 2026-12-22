@@ -1,0 +1,119 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.yt_dlp.yt_dlp",
+      "name": "yt-dlp",
+      "summary": "Download audio and video streams from thousands of websites via the command line",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "yt-dlp is an advanced, feature-rich command-line audio and video downloader written in Python. Originating as an enhanced fork of youtube-dl and youtube-dlc, it aims to deliver active development, bug fixes, and extensive extraction support across thousands of multimedia platforms."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Support for extracting media and metadata from thousands of audio and video websites"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensive format selection, filtering, and sorting to choose optimal resolutions and codecs"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Subtitle download, embedding, and automatic conversion capabilities"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Flexible post-processing, thumbnail embedding, and metadata modification"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Native integration with SponsorBlock to mark or remove sponsored sections"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensible architecture supporting third-party plugins and custom extractor configurations"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "Unlicense",
+      "developer": {
+        "name": "yt-dlp Developers",
+        "url": "https://github.com/yt-dlp/yt-dlp"
+      },
+      "homepage": "https://github.com/yt-dlp/yt-dlp",
+      "repository": "https://github.com/pkgforge-dev/yt-dlp-AppImage",
+      "keywords": [
+        "download",
+        "video",
+        "audio",
+        "streaming",
+        "media",
+        "cli",
+        "extractor",
+        "subtitles"
+      ],
+      "categories": ["AudioVideo", "Network", "FileTransfer"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/yt-dlp.png",
+      "screenshots": [
+        {
+          "caption": "yt-dlp CLI help output showing usage syntax and General Options including version, update, error handling, and extractor listing",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/yt-dlp/help.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/yt-dlp-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "none",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": [],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

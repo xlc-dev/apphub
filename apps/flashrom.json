@@ -1,0 +1,123 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.flashrom.flashrom",
+      "name": "flashrom",
+      "summary": "Identify, read, write, verify, and erase flash memory chips and BIOS/ROM firmware",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "flashrom is a universal utility designed to identify, read, write, verify, and erase flash memory chips. It is widely used for flashing BIOS, coreboot, EFI, and other firmware images across a wide array of motherboards, PCI/PCIe cards, and dedicated external programmer hardware."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as a standalone portable package that does not require FUSE, it operates reliably across diverse Linux distributions and environments."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Supports hundreds of flash memory chips across parallel, LPC, FWH, and SPI interfaces"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Works with numerous internal motherboards, chipsets, and external USB or serial programming devices"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Performs fast, safe chip verification and partial write operations to prevent firmware corruption"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Includes standalone runtime execution requiring no external FUSE dependencies"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in update notification system with automatic detection of package managers"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "flashrom Developers",
+        "url": "https://flashrom.org/index.html"
+      },
+      "homepage": "https://flashrom.org/index.html",
+      "repository": "https://github.com/pkgforge-dev/flashrom-appimage",
+      "keywords": [
+        "firmware",
+        "bios",
+        "coreboot",
+        "rom",
+        "programmer",
+        "spi",
+        "flasher",
+        "hardware",
+        "eeprom"
+      ],
+      "categories": ["System", "HardwareSettings"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/flashrom.png",
+      "screenshots": [
+        {
+          "caption": "flashrom v1.8.0 CLI help output listing read, write, verify, erase, programmer, chip, and ROM layout options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/flashrom/help.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Flashrom-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "none",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["usb", "serial"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

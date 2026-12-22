@@ -1,0 +1,116 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.pdfcraft",
+      "name": "PdfCraft",
+      "summary": "Open-source native PDF viewer, organizer, and editor built in Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "PdfCraft is a fast, modern PDF reader and document workbench written in pure Rust as part of the ArtCraft suite. It provides crisp page rendering alongside tools for organizing, merging, splitting, annotating, and securing PDF documents."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Built for native Linux execution, PdfCraft processes documents locally with strong performance on large PDFs."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Fast multi-page PDF viewing including two-up spreads and smooth zooming"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Merge, split, reorder, extract, and watermark PDF pages locally"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Annotations, form filling, redaction, and document encryption tools"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Pure Rust implementation with zero browser or JVM overhead"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/PdfCraft",
+      "repository": "https://github.com/storytold/PdfCraft",
+      "keywords": ["pdf", "viewer", "editor", "merge", "split", "office", "rust", "artcraft"],
+      "categories": ["Office", "Viewer", "Publishing"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/pdfcraft.png",
+      "screenshots": [
+        {
+          "caption": "PdfCraft document viewer and annotation sidebar",
+          "source": "https://raw.githubusercontent.com/storytold/PdfCraft/main/docs/images/pdfcraft-viewer.png"
+        },
+        {
+          "caption": "PdfCraft complex script and typography PDF rendering",
+          "source": "https://raw.githubusercontent.com/storytold/PdfCraft/main/docs/images/pdfcraft-scripts.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/PdfCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Avahi",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

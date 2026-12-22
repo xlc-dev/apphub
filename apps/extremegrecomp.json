@@ -1,0 +1,102 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.gitlab.sonicdcer.extremegrecomp",
+      "name": "Extreme-G Recompiled",
+      "summary": "Play the statically recompiled native PC port of the classic Extreme-G racing game",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Extreme-G Recompiled is an enhanced native PC port of the high-speed futuristic racing game Extreme-G, achieved through static recompilation of the original binary code to provide optimal modern performance and native compatibility."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This portable package delivers seamless execution on modern Linux distributions without requiring system modifications, external emulators, or elevated runtime dependencies."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Native executable execution via static binary recompilation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "High-speed futuristic motorcycle racing with weapon combat"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "FUSE-independent standalone portability across glibc and musl distributions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in automated update detection and notification system"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "sonicdcer",
+        "url": "https://gitlab.com/sonicdcer"
+      },
+      "homepage": "https://gitlab.com/sonicdcer/ExtremeGRecomp",
+      "repository": "https://gitlab.com/sonicdcer/ExtremeGRecomp",
+      "keywords": ["racing", "recompiled", "port", "combat", "futuristic", "n64", "motorcycle"],
+      "categories": ["Game", "3DGraphics"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/extremegrecomp.png",
+      "screenshots": [
+        {
+          "caption": "Extreme-G Recompiled v1.0.0 title menu showing Load ROM, Controls, Settings, Mods, and Exit options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/extremegrecomp/title-screen.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/ExtremeGRecomp-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

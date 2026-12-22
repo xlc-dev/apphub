@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.deckcraft",
+      "name": "DeckCraft",
+      "summary": "Open-source presentation and slide show designer built in pure Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "DeckCraft is a fast, open-source presentation and slide design application built from the ground up in Rust as part of the ArtCraft creative suite. It delivers native desktop performance with full compatibility for standard presentation workflows."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Users can author rich slide decks with layouts, shapes, charts, transitions, and animations while importing and exporting PPTX files."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Create and edit presentations with master layouts, themes, shapes, tables, and charts"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Native import and export support for PowerPoint PPTX files and PDF output"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in slide transitions, animations, speaker notes, and presenter view"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Hardware-accelerated rendering written in pure Rust without browser bloat"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/deckcraft",
+      "repository": "https://github.com/storytold/deckcraft",
+      "keywords": ["presentation", "slides", "pptx", "office", "rust", "artcraft"],
+      "categories": ["Office", "Presentation"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/deckcraft.png",
+      "screenshots": [
+        {
+          "caption": "DeckCraft slide editor workspace",
+          "source": "https://raw.githubusercontent.com/storytold/deckcraft/main/docs/images/editor.png"
+        },
+        {
+          "caption": "DeckCraft shape formatting controls",
+          "source": "https://raw.githubusercontent.com/storytold/deckcraft/main/docs/images/shape-format.png"
+        },
+        {
+          "caption": "DeckCraft inspector format pane",
+          "source": "https://raw.githubusercontent.com/storytold/deckcraft/main/docs/images/format-pane.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/DeckCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

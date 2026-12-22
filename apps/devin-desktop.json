@@ -1,0 +1,133 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.cognition.devin_desktop",
+      "name": "Devin Desktop",
+      "summary": "Desktop application for Cognition Devin AI software engineering workflows",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Devin Desktop is the standalone desktop client for Cognition's Devin AI engineering environment, built on the Windsurf desktop distribution. It provides an integrated workspace for coding, reviewing patches, and collaborating with autonomous engineering sessions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Packaged as an AnyLinux AppImage, it bundles required runtime libraries for portable execution across Linux systems."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Integrated desktop workspace for AI-assisted coding and project navigation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports managing coding tasks, repository edits, and terminal sessions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in editor integration and real-time diff inspection"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Self-contained portable AppImage distribution"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "LicenseRef-Proprietary",
+      "developer": {
+        "name": "Cognition AI",
+        "url": "https://cognition.ai"
+      },
+      "homepage": "https://cognition.ai",
+      "repository": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage",
+      "keywords": ["devin", "cognition", "ai", "ide", "coding", "agent", "developer"],
+      "categories": ["Development", "IDE"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/devin-desktop.png",
+      "screenshots": [
+        {
+          "caption": "Devin Desktop welcome window showing Sign up and Log in buttons with Cognition branding",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/devin-desktop/welcome.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Devin-Desktop-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "full",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

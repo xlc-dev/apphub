@@ -1,0 +1,126 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.tomharte.clk",
+      "name": "Clock Signal",
+      "summary": "Emulate classic 8-bit and 16-bit computers with automated loading and authentic signal processing",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Clock Signal is an emulator designed to eliminate the learning curves associated with vintage hardware and traditional emulator configurations. Built on modern OpenGL with Qt or SDL backends on Linux, it seeks to be invisible by letting users launch classic games and software directly without manual machine setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Through static and runtime analysis of media images, Clock Signal automatically configures the appropriate platform and executes the necessary startup commands while preserving authentic visual and audio fidelity."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Single-step loading that selects and boots software from disk, tape, or ROM automatically"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Authentic signal processing replicating raw composite video decoding and real-time audio filtering"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensive platform emulation including Acorn Electron, BBC Micro, Apple II, Atari ST, and early Macintosh models"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Support for home computer and console systems such as Commodore Vic-20, MSX, Sega Master System, and ZX Spectrum"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fast accelerated loading and minimal latency response during emulation"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT",
+      "developer": {
+        "name": "Tom Harte",
+        "url": "https://github.com/TomHarte"
+      },
+      "homepage": "https://github.com/TomHarte/CLK",
+      "repository": "https://github.com/TomHarte/CLK",
+      "keywords": [
+        "emulator",
+        "emulation",
+        "retrogaming",
+        "vintage",
+        "arcade",
+        "apple",
+        "atari",
+        "commodore",
+        "sinclair"
+      ],
+      "categories": ["Game", "Emulator"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/clock-signal.png",
+      "screenshots": [
+        {
+          "caption": "Multiple emulated retro systems running simultaneously on Ubuntu",
+          "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/MultipleSystems-Ubuntu.png"
+        },
+        {
+          "caption": "Comparison of naive pixel output versus decoded composite video processing",
+          "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/CompositeElectron.png"
+        },
+        {
+          "caption": "Decoded composite video display rendering in Repton 3",
+          "source": "https://raw.githubusercontent.com/TomHarte/CLK/master/READMEImages/CompositeRepton3.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/CLK-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

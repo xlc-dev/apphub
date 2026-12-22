@@ -1,0 +1,116 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "ai.storyteller.wordcraft",
+      "name": "WordCraft",
+      "summary": "Open-source modern word processor and document designer built in Rust",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "WordCraft is a fast, open-source word processor written in pure Rust as part of the ArtCraft office suite. It pairs a familiar ribbon and styles workflow with tables, track changes, citations, references, and mail merge."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "WordCraft natively reads and writes Microsoft Word DOCX documents while running smoothly as a lightweight native Linux application."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Full DOCX document reading and writing with styles, headers, and tables"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports track changes, comments, footnotes, bibliography, and mail merge"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Clean typographic page rendering with PDF export support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fast native Rust architecture without heavy runtime dependencies"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT OR Apache-2.0",
+      "developer": {
+        "name": "ArtCraft / storytold",
+        "url": "https://github.com/storytold"
+      },
+      "homepage": "https://github.com/storytold/wordcraft",
+      "repository": "https://github.com/storytold/wordcraft",
+      "keywords": ["word-processor", "docx", "writing", "office", "documents", "rust", "artcraft"],
+      "categories": ["Office", "WordProcessor"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/wordcraft.png",
+      "screenshots": [
+        {
+          "caption": "WordCraft document editing workspace",
+          "source": "https://raw.githubusercontent.com/storytold/wordcraft/main/docs/images/hero.png"
+        },
+        {
+          "caption": "WordCraft track changes and review mode",
+          "source": "https://raw.githubusercontent.com/storytold/wordcraft/main/docs/images/review.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/WordCraft-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "documents",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Avahi",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

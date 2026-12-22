@@ -1,0 +1,116 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.try.opengothic",
+      "name": "OpenGothic",
+      "summary": "Open-source game engine reimplementation of Gothic 2: Night of the Raven",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "OpenGothic is an open-source reimplementation of Gothic 2: Night of the Raven designed to run smoothly on modern systems. Utilizing contemporary graphics hardware and APIs like Vulkan, the project provides a feature-complete, faithful game client compatible with original game assets, scripts, and community modifications."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The original game has been thoroughly replicated, allowing players to complete both the main questline and the Night of the Raven expansion. Please note that original Gothic 2: Night of the Raven game data files are required to play."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Complete replication of the original game, including the main quest and expansion addon"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built for modern graphics pipelines with Vulkan support, mesh shaders, and ray tracing"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Compatible with original game data, scripts, and third-party modifications"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Automatic detection of common Gothic II installation directories"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Cross-platform support across modern Linux, Windows, and macOS operating systems"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "OpenGothic Developers",
+        "url": "https://github.com/Try/OpenGothic"
+      },
+      "homepage": "https://github.com/Try/OpenGothic",
+      "repository": "https://github.com/pkgforge-dev/opengothic-appimage",
+      "keywords": [
+        "gothic",
+        "rpg",
+        "engine",
+        "reimplementation",
+        "vulkan",
+        "raytracing",
+        "zenengine"
+      ],
+      "categories": ["Game", "3DGraphics"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/opengothic.png",
+      "screenshots": [
+        {
+          "caption": "In-game rendering in OpenGothic showing modern lighting and scenery",
+          "source": "https://raw.githubusercontent.com/Try/OpenGothic/master/scr0.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenGothic-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

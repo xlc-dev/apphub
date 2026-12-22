@@ -1,0 +1,107 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.tonihele.openkeeper",
+      "name": "OpenKeeper",
+      "summary": "Open-source remake of the Dungeon Keeper II game engine",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "OpenKeeper is an open-source remake of the classic strategy and dungeon management game Dungeon Keeper II. It aims to faithfully reimplement version 1.7 and bonus packs across modern operating systems using the original game assets."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Requires game assets from a legally owned copy of Dungeon Keeper II."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Cross-platform open-source engine reimplementation of Dungeon Keeper II"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Loads original maps, creatures, models, audio, and UI assets"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Modern OpenGL rendering support for Linux desktops"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Licensed under GPL-3.0-or-later"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Toni Helenius",
+        "url": "https://github.com/tonihele"
+      },
+      "homepage": "https://github.com/tonihele/OpenKeeper",
+      "repository": "https://github.com/tonihele/OpenKeeper",
+      "keywords": ["dungeon-keeper-2", "openkeeper", "strategy", "remake", "engine"],
+      "categories": ["Game", "StrategyGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/openkeeper.png",
+      "screenshots": [
+        {
+          "caption": "OpenKeeper setup dialog prompting for the Dungeon Keeper II installation folder and Make HD textures option",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/openkeeper/setup-dialog.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenKeeper-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

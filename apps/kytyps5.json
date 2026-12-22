@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.kytyps5.kytyps5",
+      "name": "KytyPS5",
+      "summary": "Experimental PlayStation 5 translation layer and emulator in C++",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "KytyPS5 is a free and open-source PlayStation 5 translation layer and emulator written in C++ for Linux and Windows, forked and heavily expanded from Kyty."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Intended for homebrew, testing, and compatibility research, it requires legally obtained user software and does not ship system firmware or games."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Experimental PS5 system call and graphics translation layer written in C++"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports Vulkan rendering backend and multi-threaded command processing"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated GUI launcher and debug logging tools"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Active compatibility development for homebrew and commercial software"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-2.0-only",
+      "developer": {
+        "name": "KytyPS5 Developers",
+        "url": "https://github.com/KytyPS5"
+      },
+      "homepage": "https://kytyps5.github.io",
+      "repository": "https://github.com/KytyPS5/KytyPS5",
+      "keywords": ["ps5", "playstation", "emulator", "translation-layer", "vulkan", "gaming"],
+      "categories": ["Game", "Emulator"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/kytyps5.png",
+      "screenshots": [
+        {
+          "caption": "KytyPS5 running PlayStation 5 software showcase 1",
+          "source": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/main/docs/screenshots/ps5-07.png"
+        },
+        {
+          "caption": "KytyPS5 running PlayStation 5 software showcase 2",
+          "source": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/main/docs/screenshots/ps5-08.png"
+        },
+        {
+          "caption": "KytyPS5 rendering test screenshot",
+          "source": "https://raw.githubusercontent.com/KytyPS5/KytyPS5/main/docs/screenshots/ps5-01.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/KytyPS5-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

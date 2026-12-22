@@ -1,0 +1,121 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.clownacy.clownmdemu_frontend_clownmdemu",
+      "name": "ClownMDEmu",
+      "summary": "Sega Mega Drive and Genesis emulator with a standalone frontend",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "ClownMDEmu is a Sega Mega Drive (also known as Sega Genesis) emulator designed for accuracy and portability. Its standalone frontend is built in C++20 and powered by the SDL3 and Dear ImGui libraries, providing a lightweight, customizable interface for running 16-bit Sega titles."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The emulator features flexible input support and debugging capabilities tailored for retro gaming enthusiasts and homebrew developers."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "State management with quick save and load state support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Real-time gameplay rewinding and fast-forward functionality"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Frame-advance mode while paused for precise frame-by-frame analysis"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Configurable input options supporting both keyboard and game controllers"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in debugging and visualization tools powered by Dear ImGui"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "ClownMDEmu Developers",
+        "url": "https://github.com/Clownacy/clownmdemu-frontend"
+      },
+      "homepage": "https://github.com/Clownacy/clownmdemu-frontend",
+      "repository": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced",
+      "keywords": [
+        "sega",
+        "megadrive",
+        "genesis",
+        "emulator",
+        "emulation",
+        "retrogaming",
+        "sdl3",
+        "imgui"
+      ],
+      "categories": ["Game", "Debugger"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/clownmdemu.png",
+      "screenshots": [
+        {
+          "caption": "Minimal gameplay display in ClownMDEmu",
+          "source": "https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/master/assets/screenshot-minimal.png"
+        },
+        {
+          "caption": "ClownMDEmu running with ImGui debug windows and memory view",
+          "source": "https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/master/assets/screenshot-debug.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/ClownMDEmu-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.nab138.iloader",
+      "name": "iloader",
+      "summary": "Sideload iOS apps and configure pairing files with ease",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "iloader is a user-friendly desktop application designed to streamline sideloading iOS applications and pairing configuration for Apple devices. Connecting via usbmuxd and integrating with your Apple ID, it simplifies the setup of alternate app environments and custom IPA installations."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The tool automates certificate management and pairing file setup, providing intelligent troubleshooting suggestions to resolve common device configuration hurdles."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Automate SideStore and LiveContainer installation with automatic certificate and pairing placement"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Import and install custom IPA files to connected iOS devices"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Manage pairing files across compatible apps including StikDebug and SideStore"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Inspect and revoke development certificates and App IDs directly"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Receive intelligent error diagnosis suggestions to quickly fix deployment issues"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT",
+      "developer": {
+        "name": "iloader Developers",
+        "url": "https://github.com/nab138/iloader"
+      },
+      "homepage": "https://github.com/nab138/iloader",
+      "repository": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced",
+      "keywords": [
+        "sideload",
+        "sidestore",
+        "ipa",
+        "ios",
+        "apple",
+        "usbmuxd",
+        "pairing",
+        "installer"
+      ],
+      "categories": ["Utility", "PackageManager"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/iloader.png",
+      "screenshots": [
+        {
+          "caption": "iloader main interface and action selection screen",
+          "source": "https://github.com/user-attachments/assets/93cd135d-6d89-46ee-9b9f-12c596806911"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/iloader-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-only"
+      },
+      {
+        "location": "/run/usbmuxd",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "usb"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

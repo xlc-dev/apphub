@@ -1,0 +1,117 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.openloco.openloco",
+      "name": "OpenLoco",
+      "summary": "Open-source re-implementation of Chris Sawyer's Locomotion transport management simulation",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "OpenLoco is an open-source re-implementation of Chris Sawyer's Locomotion, the construction and transport management simulation video game that served as the spiritual successor to Transport Tycoon. Originally written in x86 assembly, the engine has been fully rewritten in modern C++ to improve portability, stability, and modern system compatibility."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Much like OpenTTD and OpenRCT2, OpenLoco aims to modernize classic simulation gameplay while preserving full fidelity with the original game. Please note that original game asset files (from Steam, GOG, or CD-ROM) are required to play."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Native cross-platform gameplay support on modern Linux systems"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Complete modern C++ re-implementation of the classic Locomotion engine"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Comprehensive transport network construction including railways, roads, trams, and airports"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Compatibility with original Locomotion scenarios and save files"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Ongoing improvements toward robust multiplayer networking and extended map limits"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "OpenLoco Developers",
+        "url": "https://github.com/OpenLoco/OpenLoco"
+      },
+      "homepage": "https://github.com/OpenLoco/OpenLoco",
+      "repository": "https://github.com/pkgforge-dev/OpenLoco-AppImage",
+      "keywords": [
+        "locomotion",
+        "tycoon",
+        "transport",
+        "simulation",
+        "trains",
+        "railroad",
+        "management",
+        "strategy"
+      ],
+      "categories": ["Game", "Building"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/openloco.png",
+      "screenshots": [
+        {
+          "caption": "A bustling railway network and city landscape in OpenLoco",
+          "source": "https://user-images.githubusercontent.com/604665/55420349-1a2aea00-5577-11e9-87da-78fe5cdb09e1.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenLoco-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

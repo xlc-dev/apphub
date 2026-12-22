@@ -1,0 +1,127 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.lbalab.lba2_classic_community",
+      "name": "Little Big Adventure 2 Classic Community",
+      "summary": "Modern community source port of Little Big Adventure 2 (Twinsen's Odyssey)",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Little Big Adventure 2 Classic Community is an open-source modernization and source port of the classic 1997 adventure game Little Big Adventure 2 (Twinsen's Odyssey). Rebuilt using C++ and SDL3, it preserves original game behavior while bringing native 64-bit support, modernized graphics, and improved compatibility to contemporary operating systems."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "This engine reimplementation requires a legitimate copy of original game assets to run and supports loading retail CD rips or digital editions directly without manual file extraction."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Widescreen and high-definition rendering support up to 1080p alongside the classic 640x480 video mode"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Direct asset playback from raw disc images including ISO, BIN, and CUE pairs"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Full controller support featuring customizable mapping, radial deadzones, and D-pad rebinds"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Optional orbitable third-person exterior follow camera controllable with mouse or analog stick"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fixed 60 Hz simulation step ensuring consistent movement physics and jump distances"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Full compatibility with original 1997 retail game save files"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-2.0-or-later",
+      "developer": {
+        "name": "LBALab",
+        "url": "https://github.com/LBALab"
+      },
+      "homepage": "https://github.com/LBALab/lba2-classic-community",
+      "repository": "https://github.com/LBALab/lba2-classic-community",
+      "keywords": [
+        "twinsen",
+        "odyssey",
+        "adventure",
+        "sourceport",
+        "emulator",
+        "classic",
+        "sdl3",
+        "retro"
+      ],
+      "categories": ["Game"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/lba2-classic-community.png",
+      "screenshots": [
+        {
+          "caption": "Little Big Adventure 2: Classic CLI help output listing resolution, language, audio, and game-dir options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/lba2-classic-community/help.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/LBALab/lba2-classic-community/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "LBALab/lba2-classic-community"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

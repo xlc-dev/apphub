@@ -1,0 +1,115 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.corepunch.open_realm",
+      "name": "OpenRealm",
+      "summary": "Open-source engine and compatibility project for Warcraft III game data",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "OpenRealm is an open-source game engine built to load and run classic Blizzard-era game assets natively on modern platforms, with Warcraft III as its primary playable target alongside experimental StarCraft II and World of Warcraft support."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Requires original game data files supplied by the user; no proprietary game assets are distributed."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Runs Warcraft III campaigns, maps, JASS scripts, units, and fog of war natively"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Supports loading StarCraft II and World of Warcraft map and asset formats"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Hardware-accelerated OpenGL renderer built for Linux, macOS, and Windows"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Open-source MIT-licensed engine without Wine or emulation"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "MIT",
+      "developer": {
+        "name": "corepunch",
+        "url": "https://github.com/corepunch"
+      },
+      "homepage": "https://github.com/corepunch/open-realm",
+      "repository": "https://github.com/corepunch/open-realm",
+      "keywords": ["warcraft3", "rts", "engine", "openrealm", "strategy", "jass"],
+      "categories": ["Game", "StrategyGame", "RolePlaying"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/openrealm.png",
+      "screenshots": [
+        {
+          "caption": "OpenRealm Warcraft III 3D terrain and unit rendering",
+          "source": "https://raw.githubusercontent.com/corepunch/open-realm/main/docs/images/screenshot1.jpg"
+        },
+        {
+          "caption": "OpenRealm in-game map and UI rendering",
+          "source": "https://raw.githubusercontent.com/corepunch/open-realm/main/docs/images/screenshot3.jpg"
+        },
+        {
+          "caption": "OpenRealm battle scene showcase",
+          "source": "https://raw.githubusercontent.com/corepunch/open-realm/main/docs/images/screenshot4.jpg"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenRealm-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

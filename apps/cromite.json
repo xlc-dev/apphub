@@ -1,0 +1,156 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.uazo.cromite",
+      "name": "Cromite",
+      "summary": "Privacy-hardened open-source web browser based on Chromium and Bromite with ad blocking",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Cromite is a privacy-focused web browser built as a fork of Chromium, carrying forward the privacy and security enhancements originally introduced by the Bromite project. It aims to minimize telemetry, tracking vectors, and tight browser integration with upstream device or platform services, returning control to the user."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Designed for clean and secure daily browsing, Cromite disables intrusive tracking mechanisms by default and provides powerful tools to customize browsing privacy and behavior."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Built-in ad blocking engines and tracking script mitigation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Continuity of research, patches, and security mitigations from Bromite"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Anti-fingerprinting protections designed to limit habitual tracking"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Disabled telemetry and reduced platform-manufacturer integration"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Granular user toggles for privacy and web platform capabilities"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Cromite Developers",
+        "url": "https://github.com/uazo/cromite"
+      },
+      "homepage": "https://github.com/uazo/cromite",
+      "repository": "https://github.com/pkgforge-dev/Cromite-AppImage",
+      "keywords": [
+        "browser",
+        "chromium",
+        "bromite",
+        "privacy",
+        "adblocker",
+        "security",
+        "antitracking",
+        "web"
+      ],
+      "categories": ["Network", "WebBrowser"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/cromite.png",
+      "screenshots": [
+        {
+          "caption": "Cromite browser main window showing the New Tab page, address bar, and navigation toolbar",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/cromite/new-tab.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Cromite-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "usb"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.bluez",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.UPower",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

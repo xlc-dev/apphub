@@ -1,0 +1,111 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.drhelius.geartowns",
+      "name": "Geartowns",
+      "summary": "Accurate cross-platform Fujitsu FM Towns emulator with MCP debugging",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Geartowns is a cycle-accurate, cross-platform Fujitsu FM Towns personal computer emulator written in C++ by Ignacio Sanchez (drhelius). It focuses on faithful hardware reproduction alongside a responsive user interface and integrated debugging tools."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "In addition to standard desktop gameplay and CD-ROM software preservation, Geartowns embeds a Model Context Protocol (MCP) server for AI-assisted reverse engineering and debugging."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Accurate emulation of Fujitsu FM Towns hardware, audio, and video modes"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Built-in debugger with memory, register, and disassembly inspection"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Embedded MCP server supporting automated debugging workflows"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Cross-platform C++ implementation packaged cleanly as a standalone AppImage"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Ignacio Sanchez (drhelius)",
+        "url": "https://github.com/drhelius"
+      },
+      "homepage": "https://github.com/drhelius/Geartowns",
+      "repository": "https://github.com/drhelius/Geartowns",
+      "keywords": ["fm-towns", "fujitsu", "emulator", "retro", "debugger", "mcp"],
+      "categories": ["Game", "Emulator", "System"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/geartowns.png",
+      "screenshots": [
+        {
+          "caption": "Geartowns FM Towns emulator and debugger interface",
+          "source": "https://github.com/user-attachments/assets/f785ec53-4d6b-4135-890b-4c9abbd8e61d"
+        },
+        {
+          "caption": "Geartowns debug views and system inspection windows",
+          "source": "https://github.com/user-attachments/assets/0e295f32-7df9-4f71-ae65-a69321159bae"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Geartowns-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

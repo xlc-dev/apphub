@@ -1,0 +1,129 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "org.openmoh.openmohaa",
+      "name": "OpenMoHAA",
+      "summary": "Play Medal of Honor: Allied Assault on modern systems with an enhanced open-source engine",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "OpenMoHAA is an open-source game engine reimplementation dedicated to preserving and enhancing Medal of Honor: Allied Assault, along with its Spearhead and Breakthrough expansion packs. Powered by ioquake3 and the F.A.K.K. SDK, it delivers native cross-platform support, enhanced stability, and compatibility across modern computer architectures."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The engine retains full compatibility with original game assets, scripts, and network protocols while providing critical engine bug fixes, upgraded system backends, and modern gameplay improvements."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Full compatibility with original assets, single-player campaigns, and custom scripting"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Complete support for all official multiplayer modes including Free-For-All, Objective, Tug-of-War, and Liberation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Includes all official bug fixes and updates from Spearhead 2.15 and Breakthrough 2.40b"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated multiplayer bots and an administrative ban system"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Support for popular community game modifications such as Freeze-Tag"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-2.0-or-later",
+      "developer": {
+        "name": "OpenMoHAA Developers",
+        "url": "https://github.com/openmoh/openmohaa"
+      },
+      "homepage": "https://github.com/openmoh/openmohaa",
+      "repository": "https://github.com/openmoh/openmohaa",
+      "keywords": [
+        "fps",
+        "shooter",
+        "medal of honor",
+        "allied assault",
+        "ioquake3",
+        "idtech3",
+        "multiplayer",
+        "game engine"
+      ],
+      "categories": ["Game"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/openmohaa.png",
+      "screenshots": [
+        {
+          "caption": "In-game action on the mohdm1 multiplayer map",
+          "source": "https://raw.githubusercontent.com/openmoh/openmohaa/main/docs/assets/images/v0.60.0-x86_64/mohdm1_1.png"
+        },
+        {
+          "caption": "Player navigation during the single-player training mission",
+          "source": "https://raw.githubusercontent.com/openmoh/openmohaa/main/docs/assets/images/v0.60.0-x86_64/training_1.png"
+        },
+        {
+          "caption": "Exploring the airfield environment on the flughafen map",
+          "source": "https://raw.githubusercontent.com/openmoh/openmohaa/main/docs/assets/images/v0.60.0-x86_64/flughafen_1.png"
+        },
+        {
+          "caption": "Hangar and runway structures on the flughafen map",
+          "source": "https://raw.githubusercontent.com/openmoh/openmohaa/main/docs/assets/images/v0.60.0-x86_64/flughafen_2.png"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenMoHAA-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

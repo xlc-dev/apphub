@@ -1,0 +1,128 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.mmtrt.foobar2000_appimage_foobar2000",
+      "name": "foobar2000",
+      "summary": "Advanced audio player featuring seamless playback, high customization, and broad format support",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "foobar2000 is an advanced freeware audio player designed for seamless playback, high customization, and extensive audio format support on the desktop. Packaged for portable deployment on Linux systems using Wine-based compatibility, it brings the classic high-performance audio experience to a wide range of distributions without requiring complex setup."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The portable Linux build bundles all necessary runtime dependencies and incorporates an integrated updater mechanism to ensure seamless maintenance and compatibility across both standard and musl-based environments."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Comprehensive support for a wide variety of audio formats and seamless gapless playback"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fully self-contained runtime environment with no external FUSE or container requirements"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integrated self-updater that alerts users to new releases and coordinates with system package managers"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Broad compatibility across modern, legacy, and musl-based Linux distributions"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Extensive interface customization and advanced tagging capabilities"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "LicenseRef-Proprietary",
+      "developer": {
+        "name": "foobar2000 Developers",
+        "url": "https://github.com/mmtrt/foobar2000_AppImage"
+      },
+      "homepage": "https://github.com/mmtrt/foobar2000_AppImage",
+      "repository": "https://github.com/pkgforge-dev/foobar2000-AppImage",
+      "keywords": [
+        "audio",
+        "player",
+        "music",
+        "playback",
+        "sound",
+        "dsp",
+        "tagging",
+        "flac",
+        "mp3"
+      ],
+      "categories": ["AudioVideo", "Audio", "Midi"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/foobar2000.png",
+      "screenshots": [
+        {
+          "caption": "foobar2000 v2.26.1 audio player window displaying playlist columns and playback controls behind Quick Appearance Setup",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/foobar2000/main-window.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/foobar2000-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "music",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}

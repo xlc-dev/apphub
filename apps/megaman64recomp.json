@@ -1,0 +1,117 @@
+{
+  "appstream": {
+    "type": "manual",
+    "metadata": {
+      "id": "io.github.megaman64recomp.megaman64recompiled_megaman64recomp",
+      "name": "Mega Man 64 Recompiled",
+      "summary": "Native PC port of Mega Man 64 created through static recompilation",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Mega Man 64 Recompiled is an enhanced native PC port of the classic Nintendo 64 action-adventure title Mega Man 64 (Mega Man Legends), built using modern static recompilation technology. It translates original N64 binary code into native instructions to deliver optimized performance without conventional emulation overhead."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "The project enhances the classic 3D exploration and combat gameplay with native desktop integration, higher fidelity rendering, and customizable controls suited for modern systems."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Native x86_64 execution via static binary recompilation"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "High-resolution rendering with modern display aspect ratio support"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Fluid frame rates without standard Nintendo 64 emulation latency"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Modern gamepad support and customizable keyboard controls"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Faithful recreation of the original Kattelox Island adventure"
+              }
+            ]
+          ]
+        }
+      ],
+      "projectLicense": "GPL-3.0-or-later",
+      "developer": {
+        "name": "Mega Man 64 Recompiled Developers",
+        "url": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled"
+      },
+      "homepage": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled",
+      "repository": "https://github.com/pkgforge-dev/megaman64recomp-appimage",
+      "keywords": [
+        "megaman",
+        "rockman",
+        "recompiled",
+        "n64",
+        "port",
+        "static recompilation",
+        "legends",
+        "action"
+      ],
+      "categories": ["Game", "ActionGame"]
+    },
+    "media": {
+      "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/megaman64recomp.png",
+      "screenshots": [
+        {
+          "caption": "Mega Man 64 Recompiled main menu with Select ROM, Setup controls, Settings, Mods, and Exit options",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/megaman64recomp/main-menu.webp"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-22",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/MegaMan64Recomp-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input"],
+    "sessionBus": {
+      "access": "none",
+      "rules": []
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
