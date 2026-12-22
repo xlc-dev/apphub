@@ -56,7 +56,7 @@ jobs:
         if: github.event_name == 'push'
         env:
           BASE_SHA: ${{ github.event.before }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
         run: sh scripts/generate-changed-apps.sh "$BASE_SHA"
 
       - name: Validate generated catalog
