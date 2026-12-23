@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "revision": "4474d620f0bb8c74d91f25da3487d0f140dd227259332c512ba1ef1186bf1e11",
-  "generatedAt": "2026-12-22T22:41:55.512Z",
+  "revision": "410ec6ef148d8281aa836716640fe9c3d7bc57d002af7136c33ac7a5c4454dc1",
+  "generatedAt": "2026-12-23T14:50:33.104Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
       "slug": "12to11",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1129024387\",\"configuredUrl\":\"https://github.com/pkgforge-dev/12to11-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/12to11-AppImage"
@@ -272,7 +272,7 @@
     {
       "id": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
       "slug": "adobe-flash-player",
-      "status": "stale",
+      "status": "current",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1233240588\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage"
@@ -305,14 +305,14 @@
         }
       },
       "release": {
-        "version": "32.0.0.465-1@2026-12-06_1796575383",
-        "publishedAt": "2026-12-06T16:43:05Z",
+        "version": "32.0.0.465-1@2026-12-22_1797955768",
+        "publishedAt": "2026-12-22T16:09:30Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-06_1796575383/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
-            "size": 37742064,
-            "sha256": "3bd4d170e43105a9a0ea2c4cba9da47ad743bce6efd27676fda297ce8dbfb07b",
+            "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-22_1797955768/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
+            "size": 37812230,
+            "sha256": "51a17b3008b4db9c436d34f0e8a472acf717faeed83a06c9b017f0fb855aad90",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -321,7 +321,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 2113,
+                "bytesUsed": 2111,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -396,7 +396,7 @@
     {
       "id": "org.alacritty.alacritty",
       "slug": "alacritty",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"986508161\",\"configuredUrl\":\"https://github.com/pkgforge-dev/alacritty-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/alacritty-AppImage"
@@ -1263,29 +1263,55 @@
         "evidence": "https://github.com/kem-a/AppManager"
       },
       "sandbox": {
-        "sha256": "d6e8598afbd3554da9342b9af3677debba1fe66c03ea26b00c60dedf42914753",
+        "sha256": "968f664c911c02a79a528bf7eeda07e54df878513f25d1841e74a73120c6fb8e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
           "audio": "none",
-          "processes": "isolated",
+          "processes": "full",
           "ipc": false,
           "filesystem": [
-            {
-              "location": "removable-media",
-              "access": "read-write"
-            },
             {
               "location": "home",
               "access": "read-write"
             }
           ],
           "devices": [
-            "gpu"
+            "gpu",
+            "fuse"
           ],
           "sessionBus": {
-            "access": "full",
-            "rules": []
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.AppManager",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.keyring.SystemPrompter",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              }
+            ]
           },
           "systemBus": {
             "access": "filtered",
@@ -1348,7 +1374,7 @@
     {
       "id": "com.belmoussaoui.Authenticator",
       "slug": "authenticator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1093822952\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Authenticator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Authenticator-AppImage"
@@ -1496,7 +1522,7 @@
     {
       "id": "io.github.banjorecomp.banjorecomp",
       "slug": "banjorecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1174072010\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BanjoRecomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage"
@@ -1574,7 +1600,7 @@
     {
       "id": "org.macemu.basiliskii",
       "slug": "basiliskii",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1177549734\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BasiliskII-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BasiliskII-AppImage"
@@ -1830,7 +1856,7 @@
     {
       "id": "com.bitwarden.desktop",
       "slug": "bitwarden",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"15990069\",\"projectId\":\"53538899\",\"configuredUrl\":\"https://github.com/bitwarden/clients\"}",
         "evidence": "https://github.com/bitwarden/clients"
@@ -2037,7 +2063,7 @@
     {
       "id": "io.github.revosucks.bm64recomp",
       "slug": "bm64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226253294\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced"
@@ -2115,7 +2141,7 @@
     {
       "id": "io.github.revosucks.bmherorecomp",
       "slug": "bmherorecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226265823\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced"
@@ -2310,7 +2336,7 @@
     {
       "id": "io.github.linuxmint.bulky",
       "slug": "bulky",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187665947\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Bulky-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Bulky-AppImage"
@@ -2392,7 +2418,7 @@
     {
       "id": "org.gnome.Calculator",
       "slug": "calculator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1035371025\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gnome-Calculator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage"
@@ -2469,7 +2495,7 @@
     {
       "id": "io.github.denvi.candle",
       "slug": "candle",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1443623328\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Candle-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Candle-AppImage"
@@ -2552,7 +2578,7 @@
     {
       "id": "io.github.link4electronics.carpocalypse2",
       "slug": "carpocalypse2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"179417190\",\"projectId\":\"1342143341\",\"configuredUrl\":\"https://github.com/Link4Electronics/Carpocalypse2\"}",
         "evidence": "https://github.com/Link4Electronics/Carpocalypse2"
@@ -3784,7 +3810,7 @@
     {
       "id": "dev.geopjr.Collision",
       "slug": "collision",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1094972250\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Collision-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Collision-AppImage"
@@ -3939,7 +3965,7 @@
     {
       "id": "net.donnybeelo.Convey",
       "slug": "convey",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1434883622\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Convey-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Convey-AppImage"
@@ -5544,7 +5570,7 @@
     {
       "id": "org.DolphinEmu.dolphin-emu",
       "slug": "dolphin-emulator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"707886912\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dolphin-emu-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage"
@@ -6549,7 +6575,7 @@
     {
       "id": "com.github.finefindus.eyedropper",
       "slug": "eyedropper",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1095661487\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Eyedropper-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Eyedropper-AppImage"
@@ -7107,7 +7133,7 @@
     {
       "id": "org.freecad.FreeCAD",
       "slug": "freecad",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"2306237\",\"projectId\":\"5736080\",\"configuredUrl\":\"https://github.com/FreeCAD/FreeCAD\"}",
         "evidence": "https://github.com/FreeCAD/FreeCAD"
@@ -7219,7 +7245,7 @@
     {
       "id": "com.github.neithern.g4music",
       "slug": "g4music",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1093311110\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gapless-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gapless-AppImage"
@@ -7488,7 +7514,7 @@
     {
       "id": "it.mijorus.gearlever",
       "slug": "gear-lever",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1100351342\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gear-Lever-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gear-Lever-AppImage"
@@ -8794,7 +8820,7 @@
     {
       "id": "be.alexandervanhee.gradia",
       "slug": "gradia",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1142026015\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gradia-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gradia-AppImage"
@@ -9289,7 +9315,7 @@
     {
       "id": "io.github.htop_dev.htop",
       "slug": "htop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"789213175\",\"configuredUrl\":\"https://github.com/pkgforge-dev/htop-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/htop-AppImage"
@@ -9364,7 +9390,7 @@
     {
       "id": "org.gnome.gitlab.YaLTeR.Identity",
       "slug": "identity",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1095006621\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Identity-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Identity-AppImage"
@@ -9710,7 +9736,7 @@
     {
       "id": "io.gitlab.adhami3310.Impression",
       "slug": "impression",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1093114533\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Impression-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Impression-AppImage"
@@ -10470,7 +10496,7 @@
     {
       "id": "com.github.KiwiWeather",
       "slug": "kiwi-weather",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"33252703\",\"projectId\":\"1494154936\",\"configuredUrl\":\"https://github.com/kem-a/kiwi-weather\"}",
         "evidence": "https://github.com/kem-a/kiwi-weather"
@@ -10950,7 +10976,7 @@
     {
       "id": "org.librecad.librecad",
       "slug": "librecad",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1120281476\",\"configuredUrl\":\"https://github.com/pkgforge-dev/LibreCAD-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/LibreCAD-AppImage"
@@ -11187,7 +11213,7 @@
     {
       "id": "org.localsend.localsend_app",
       "slug": "localsend",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1120032149\",\"configuredUrl\":\"https://github.com/pkgforge-dev/LocalSend-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/LocalSend-AppImage"
@@ -11715,7 +11741,7 @@
     {
       "id": "io.github.seadve.Mousai",
       "slug": "mousai",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1094834947\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Mousai-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Mousai-AppImage"
@@ -11959,7 +11985,7 @@
     {
       "id": "io.gitlab.news_flash.NewsFlash",
       "slug": "newsflash",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1092768912\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NewsFlash-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/NewsFlash-AppImage"
@@ -12657,7 +12683,7 @@
     {
       "id": "md.obsidian.Obsidian",
       "slug": "obsidian",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"65011256\",\"projectId\":\"262342594\",\"configuredUrl\":\"https://github.com/obsidianmd/obsidian-releases\"}",
         "evidence": "https://github.com/obsidianmd/obsidian-releases"
@@ -12865,7 +12891,7 @@
     {
       "id": "org.onlyoffice.desktopeditors",
       "slug": "onlyoffice-desktop-editors",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"1426033\",\"projectId\":\"69867298\",\"configuredUrl\":\"https://github.com/ONLYOFFICE/DesktopEditors\"}",
         "evidence": "https://github.com/ONLYOFFICE/DesktopEditors"
@@ -15072,7 +15098,7 @@
     {
       "id": "com.github.PintaProject.Pinta",
       "slug": "pinta",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1091654192\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Pinta-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Pinta-AppImage"
@@ -15208,7 +15234,7 @@
     {
       "id": "io.github.alainm23.planify",
       "slug": "planify",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1218506184\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Planify-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Planify-AppImage"
@@ -16616,7 +16642,7 @@
     {
       "id": "com.github.flxzt.rnote",
       "slug": "rnote",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1039614022\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Rnote-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Rnote-AppImage"
@@ -18653,7 +18679,7 @@
     {
       "id": "io.github.stirling_tools.stirling_pdf",
       "slug": "stirling-pdf",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1119768764\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Stirling-PDF-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage"
@@ -19260,7 +19286,7 @@
     {
       "id": "com.github.IsmaelMartinez.teams_for_linux",
       "slug": "teams-for-linux",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"430992\",\"projectId\":\"151476958\",\"configuredUrl\":\"https://github.com/IsmaelMartinez/teams-for-linux\"}",
         "evidence": "https://github.com/IsmaelMartinez/teams-for-linux"
@@ -19406,7 +19432,7 @@
     {
       "id": "org.gnome.TextEditor",
       "slug": "text-editor",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1056494744\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage"
@@ -19998,7 +20024,7 @@
     {
       "id": "org.gnome.gitlab.YaLTeR.VideoTrimmer",
       "slug": "video-trimmer",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1098446813\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Video-Trimmer-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage"
@@ -20135,7 +20161,7 @@
     {
       "id": "app.drey.Warp",
       "slug": "warp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1093509763\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Warp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Warp-AppImage"
@@ -21481,7 +21507,7 @@
     {
       "id": "app.zen_browser.zen",
       "slug": "zen-browser",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"165225155\",\"projectId\":\"778556932\",\"configuredUrl\":\"https://github.com/zen-browser/desktop\"}",
         "evidence": "https://github.com/zen-browser/desktop"

@@ -2,18 +2,18 @@
   "appId": "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player",
   "releases": [
     {
-      "version": "32.0.0.465-1@2026-12-06_1796575383",
-      "publishedAt": "2026-12-06T16:43:05Z",
-      "page": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-06_1796575383",
-      "releaseId": "471355003",
+      "version": "32.0.0.465-1@2026-12-22_1797955768",
+      "publishedAt": "2026-12-22T16:09:30Z",
+      "page": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-22_1797955768",
+      "releaseId": "493138597",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-06_1796575383/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
-          "assetId": "841718938",
-          "size": 37742064,
-          "sha256": "3bd4d170e43105a9a0ea2c4cba9da47ad743bce6efd27676fda297ce8dbfb07b",
+          "url": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/download/32.0.0.465-1%402026-12-22_1797955768/Adobe_Flash_Player_Standalone-32.0.0.465-1-anylinux-x86_64.AppImage",
+          "assetId": "922569030",
+          "size": 37812230,
+          "sha256": "51a17b3008b4db9c436d34f0e8a472acf717faeed83a06c9b017f0fb855aad90",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2113,
+              "bytesUsed": 2111,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-06_1796575383"
+            "sourceUrl": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage/releases/tag/32.0.0.465-1%402026-12-22_1797955768"
           }
         }
       ]

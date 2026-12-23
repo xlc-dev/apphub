@@ -1,18 +1,50 @@
 {
   "icon": {
     "file": "c9c3fa1145f6dc3f746d15a39f692454a3bea0119f983eff7c7ea2c0216d9a6d.webp",
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/quantumlauncher.png",
     "validator": {
       "etag": "\"1c080ee3d84fc97e453cf5914de4046489e77198706a2cf3b7440c07a1920b6c\""
-    },
-    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/quantumlauncher.png"
+    }
   },
   "screenshots": [
     {
-      "file": "259563ad6455be50e5859fda304e4b6c53680975efa1747e5d23d3f4ad6d41fd.webp",
-      "caption": "QuantumLauncher welcome screen displaying the application logo, tagline, and Get Started button",
-      "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/quantumlauncher/welcome.webp",
+      "file": "832bf2337120fa7d2fbf9bed95773e10e4902e4f561b413b8b2f51fc575df7d8.webp",
+      "caption": "QuantumLauncher running the RLCraft modpack",
+      "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/quantum_launcher.png",
       "validator": {
-        "etag": "\"1df07d21048a17b066cd4494cbb6895c4aaca709d9cd05c7172e83b5672f08ad\""
+        "etag": "\"5b2bf6fc2547077986e44a89264bc82344ed1fa620d60e51519696cecfc5efdd\""
+      }
+    },
+    {
+      "file": "39b3b625c5cebdab7bb71443a7c9072daf76bf123a8c5bebe1d0394873fa5f60.webp",
+      "caption": "Lightweight resource usage compared to other Minecraft launchers",
+      "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/lightweight.png",
+      "validator": {
+        "etag": "\"b452e1d5ee8aee786740183cdb6ad93c77a1e6c7fe1a4bdf121a093e5f14f6a7\""
+      }
+    },
+    {
+      "file": "9f82d86423b1c331d4edfdb5b1de149aa00a6f9215e5a368e6ee2995426848cc.webp",
+      "caption": "Built-in mod store for installing mods and mod loaders per instance",
+      "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/mod_store.png",
+      "validator": {
+        "etag": "\"b416430a26e45fc2610b6757b97a9af2a7e19b54a89a0dc163d29673fce96857\""
+      }
+    },
+    {
+      "file": "0152eb173bae1f7ce6cf9982f567c9fc94382152a1ea9c2e7ee73717efaa1b5b.webp",
+      "caption": "Instance creation supporting classic and rare Minecraft versions via Omniarchive",
+      "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/old_mc.png",
+      "validator": {
+        "etag": "\"3ea67ac026bd469bbc8c8bd9a6e9eace7a6ea25cca9f0d8188671d46cc797508\""
+      }
+    },
+    {
+      "file": "a5594277a442c3ee689ca582b0b2cec2c71cca91ac27105c1b7b496c58ebe081.webp",
+      "caption": "Mod management view for organizing, packaging, and sharing installed mods",
+      "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/mod_manage.png",
+      "validator": {
+        "etag": "\"27cf5dc34cb05714b5cd4399d27232eb5bda858874e88106841f8c3ba052fcf9\""
       }
     }
   ]

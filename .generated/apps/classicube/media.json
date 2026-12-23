@@ -1,10 +1,10 @@
 {
   "icon": {
     "file": "48eb9a82c0e0c0094670f44dae91420c1b8a8c299847227c29e25966cc6f069e.webp",
+    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/classicube.png",
     "validator": {
       "etag": "\"9df6cd25801e8acf48ebeb5cbddbfca83a5be521156d5c99b2cc649d96f3cbd2\""
-    },
-    "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/classicube.png"
+    }
   },
   "screenshots": [
     {
@@ -13,6 +13,24 @@
       "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/classicube/choose-mode.webp",
       "validator": {
         "etag": "\"ff31b0d78ca73355090b90356635a0f04fec7b7f9901a4883f275ec45c21f6a6\""
+      }
+    },
+    {
+      "file": "dba260724ff5b5cd0d68bfe130121583aed2a3908129fce58a02a5c32631e94b.webp",
+      "caption": "ClassiCube in Classic mode replicating the 2009 Minecraft Classic look",
+      "source": "https://github.com/ClassiCube/ClassiCube/assets/6509348/eedee53f-f53e-456f-b51c-92c62079eee0",
+      "validator": {
+        "etag": "\"babd82b0b9a44f7be6fb402c37011a90\"",
+        "lastModified": "Mon, 01 Apr 2024 11:11:51 GMT"
+      }
+    },
+    {
+      "file": "78a8a8fe91fce7953246433397e9ee03527aaf369ec5e1d46111194b22f8b7ce.webp",
+      "caption": "ClassiCube in Enhanced mode with custom blocks, models, and environment effects",
+      "source": "https://github.com/ClassiCube/ClassiCube/assets/6509348/b2fe0e2b-5d76-41ab-909f-048d0ad15f37",
+      "validator": {
+        "etag": "\"9398fa7780df015dce3a31f3541891ef\"",
+        "lastModified": "Mon, 01 Apr 2024 11:12:09 GMT"
       }
     }
   ]
