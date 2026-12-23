@@ -111,22 +111,47 @@
     "network": "full",
     "display": "wayland-or-x11",
     "audio": "none",
-    "processes": "isolated",
+    "processes": "full",
     "ipc": false,
     "filesystem": [
-      {
-        "location": "removable-media",
-        "access": "read-write"
-      },
       {
         "location": "home",
         "access": "read-write"
       }
     ],
-    "devices": ["gpu"],
+    "devices": ["gpu", "fuse"],
     "sessionBus": {
-      "access": "full",
-      "rules": []
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.github.AppManager",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.secrets",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.keyring.SystemPrompter",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd5",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kwalletd6",
+          "access": "talk"
+        }
+      ]
     },
     "systemBus": {
       "access": "filtered",

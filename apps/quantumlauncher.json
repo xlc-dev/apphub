@@ -74,8 +74,24 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/quantumlauncher.png",
       "screenshots": [
         {
-          "caption": "QuantumLauncher welcome screen displaying the application logo, tagline, and Get Started button",
-          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/quantumlauncher/welcome.webp"
+          "caption": "QuantumLauncher running the RLCraft modpack",
+          "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/quantum_launcher.png"
+        },
+        {
+          "caption": "Lightweight resource usage compared to other Minecraft launchers",
+          "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/lightweight.png"
+        },
+        {
+          "caption": "Built-in mod store for installing mods and mod loaders per instance",
+          "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/mod_store.png"
+        },
+        {
+          "caption": "Instance creation supporting classic and rare Minecraft versions via Omniarchive",
+          "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/old_mc.png"
+        },
+        {
+          "caption": "Mod management view for organizing, packaging, and sharing installed mods",
+          "source": "https://raw.githubusercontent.com/Mrmayman/quantumlauncher/main/assets/screenshots/mod_manage.png"
         }
       ]
     }
