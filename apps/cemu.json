@@ -1,0 +1,49 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "info.cemu.Cemu"
+  },
+  "addedAt": "2026-12-24",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Cemu-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-only"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "info.cemu.Cemu",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.info.cemu.Cemu",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
