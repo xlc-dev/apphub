@@ -41,7 +41,7 @@ the changed site from its validated finalizer workspace, then deploys it in a de
 refresh does not finish successfully unless its changed catalog is built, validated, uploaded, and
 deployed successfully.
 
-After a source push, Pages refreshes changed apps before deployment; shared generator changes
+After a source push, Pages refreshes changed apps before deployment. Shared generator changes
 refresh the full catalog. Daily refresh jobs update every due resource and statistics. Manual
 refreshes force all application resources through the batch pipeline.
 
@@ -68,7 +68,7 @@ The refresh workflow creates at most one generated-state commit. Generated media
 never added to that commit. Pages uploads production directly as a GitHub Pages artifact.
 
 Generated media is published to bounded permanent GitHub Releases. The `media` release is the first
-shard; `media-2`, `media-3`, and so on are created only when existing shards reach GitHub's
+shard. `media-2`, `media-3`, and so on are created only when existing shards reach GitHub's
 1,000-asset release limit. Media files use content-addressed `<sha256>.webp` names and are appended
 to their assigned shard. Repository release immutability must be disabled so later publications can
 append to releases. Before writing the committed `media-map.json`, the publisher uploads every
@@ -76,7 +76,7 @@ active file missing from its assigned shard using local bytes and verifies GitHu
 and SHA-256 digest. It rechecks local bytes, rejects mapping collisions, and never replaces a
 published asset. Existing mappings keep their shard tag. An unmapped file reuses an identical asset
 already present in a shard, otherwise it fills available shard capacity or the next shard is
-created. Active files already present in a shard are reused without local bytes; any other missing
+created. Active files already present in a shard are reused without local bytes. Any other missing
 file fails publication.
 
 After a successful production deployment, cleanup removes media release assets that are not mapped
@@ -84,7 +84,7 @@ to their shard and were created more than 24 hours earlier. The delay keeps in-f
 failed-deployment recovery, and cached previous pages working. Cleanup leaves shard releases in
 place for reuse and never deletes mapped assets.
 
-Actions artifacts remain temporary worker inputs and audit reports; they are not durable catalog
+Actions artifacts remain temporary worker inputs and audit reports. They are not durable catalog
 storage. Production publishes media before building. Every site build, including a local build,
 resolves media from the committed map and GitHub Release URLs.
 
@@ -115,7 +115,7 @@ listing automatically.
 
 The API exposes app status, refresh records, and summary counts. A source change or removal requires
 a reviewed pull request. Integrity, identity, ownership, source, and removal decisions always need a
-reviewed catalog change; the maintenance workflow never makes those changes itself.
+reviewed catalog change. The maintenance workflow never makes those changes itself.
 
 ## AnyLinux metadata sync
 
@@ -150,7 +150,7 @@ existing listing keeps the date it was originally added. Up-to-date listings are
 remote media and release checks.
 
 The importer checks that each icon and screenshot is live and rejects the AnyLinux placeholder
-banner; an application with unusable media is skipped instead of being edited. It also skips
+banner. An application with unusable media is skipped instead of being edited. It also skips
 applications whose GitHub release repository is missing, archived, disabled, or has not been pushed
 to within 12 months, and applications whose latest stable release is older than 12 months. Duplicate
 AppStream IDs and duplicate release repositories are skipped, including collisions among candidates
@@ -189,8 +189,8 @@ Missing keys or failed validation stop publication, and there is no unsigned mod
 
 The `Revoke AppImage` workflow appends a hash and public reason, signs `trust/revocations.json` with
 the restricted revocation key, and calls the Pages workflow. Clients can poll the raw GitHub copy
-without waiting for deployment; [Catalog signing](signing.md#revocation) lists the locations and
-checks. Application policy covers when to revoke; catalog signing covers the document format,
+without waiting for deployment. [Catalog signing](signing.md#revocation) lists the locations and
+checks. Application policy covers when to revoke. Catalog signing covers the document format,
 expiry, and rotation.
 
 ## Deployment inputs and indexing

@@ -16,7 +16,7 @@
 
 AppHub is a static storefront for AppImages. It brings releases, permissions, source details, and
 download information together without rehosting the apps. The site and unsigned JSON API are
-discovery interfaces; installation authority comes from the signed TUF catalog and revocation
+discovery interfaces. Installation authority comes from the signed TUF catalog and revocation
 document.
 
 ## Features

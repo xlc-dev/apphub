@@ -56,7 +56,7 @@ function supportedBy(label: string, supported: string[]) {
     return label;
   }
 
-  return `${label} — ${supported.join(", ")}`;
+  return `${label}: ${supported.join(", ")}`;
 }
 
 const formats = [1, 2].flatMap((type) => {
@@ -152,7 +152,7 @@ const anylinux = supportedBy(
         {t(app.origin.type === "upstream" ? "origin.upstream" : "origin.thirdParty")}
         {app.origin.type === "upstream" && (
           <>
-            {" · "}
+            {" | "}
             <Link href={app.origin.evidence.url}>{t("app.originEvidence")}</Link>
           </>
         )}
