@@ -1,0 +1,92 @@
+{
+  "id": "info.cemu.Cemu",
+  "name": "Cemu",
+  "summary": "Nintendo Wii U Emulator",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Cemu is a Nintendo Wii U emulator that is able to run most Wii U games and homebrew in a playable state. Created by Exzap, and written in C/C++."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This emulator aims at providing both high-accuracy and performance, and is actively being developed with new features and fixes to increase compatibility, convenience and usability."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It was written from scratch and development on the project began roughly early 2015."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MPL-2.0",
+  "developer": {
+    "name": "Cemu Project",
+    "url": "https://cemu.info"
+  },
+  "homepage": "https://cemu.info",
+  "links": {
+    "bugtracker": "https://github.com/cemu-project/Cemu/issues",
+    "help": "https://wiki.cemu.info",
+    "faq": "https://cemu.info/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "nintendo"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Cemu is een Nintendo Wii U emulator die de meeste Wii U en Homebrew games speelbaar kan runnen. Het project is begonnen door Exzap, en het is geschreven in C/C++."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "De emulator richt zich op integriteit en snelheid, en wordt continu verder ontwikkeld met nieuwe toevoegingen en fixes om de compatibiliteit, het gemak en de gebruiksvriendelijkheid te verbeteren."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Ontwikkeling van Cemu begon ongeveer in het voorjaar van 2015."
+            }
+          ]
+        }
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

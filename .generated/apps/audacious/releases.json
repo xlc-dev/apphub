@@ -1,0 +1,73 @@
+{
+  "appId": "org.atheme.audacious",
+  "releases": [
+    {
+      "version": "4.6.2-1@2026-12-22_1797965773",
+      "publishedAt": "2026-12-22T18:56:15Z",
+      "page": "https://github.com/pkgforge-dev/Audacious-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965773",
+      "releaseId": "493365896",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Audacious-4.6.2-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Audacious-AppImage/releases/download/4.6.2-1%402026-12-22_1797965773/Audacious-4.6.2-1-anylinux-x86_64.AppImage",
+          "assetId": "923361821",
+          "size": 64304152,
+          "sha256": "a0054f88c8ee293511bf5dfac91d74b66ebc24f2520f8c4e3b825544b0e1de2a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3714,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Audacious-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965773"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Audacious-4.6.2-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Audacious-AppImage/releases/download/4.6.2-1%402026-12-22_1797965773/Audacious-4.6.2-1-anylinux-aarch64.AppImage",
+          "assetId": "923361822",
+          "size": 63506958,
+          "sha256": "bdb0818ce669b025262dd44b1d3b47935c48f6c6be83a25eeb35dd37e0d80020",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3711,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Audacious-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965773"
+          }
+        }
+      ]
+    }
+  ]
+}

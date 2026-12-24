@@ -1,0 +1,67 @@
+{
+  "id": "com.blitterstudio.amiberry",
+  "name": "Amiberry",
+  "summary": "Run classic Amiga software",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amiberry lets you experience the Commodore Amiga, a legendary home computer from the late 1980s and 1990s known for its groundbreaking graphics, sound, and gaming library."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Emulate a wide range of Amiga models, from the classic A500 to the powerful A4000. Play thousands of games, run productivity software, or explore the demoscene — all with accurate hardware emulation and modern conveniences like save states, shader effects, and gamepad support."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features include a built-in game launcher for easy one-click play, customizable controls, support for multiple disk image formats, and a full-featured settings interface for fine-tuning every aspect of the emulated hardware."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "BlitterStudio",
+    "url": "https://github.com/BlitterStudio"
+  },
+  "homepage": "https://amiberry.com",
+  "repository": "https://github.com/BlitterStudio/amiberry",
+  "links": {
+    "bugtracker": "https://github.com/BlitterStudio/amiberry/issues",
+    "help": "https://github.com/BlitterStudio/amiberry/wiki",
+    "donation": "https://ko-fi.com/midwan",
+    "faq": "https://github.com/BlitterStudio/amiberry/wiki/FAQ"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "amiga",
+    "emulator",
+    "commodore"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

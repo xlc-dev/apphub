@@ -1,0 +1,293 @@
+{
+  "id": "dev.ares.ares",
+  "name": "ares",
+  "summary": "Multi-system console emulation suite",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation. ares includes the following features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Native multi-platform UI"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Adaptive sync"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Dynamic rate control"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Save states"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Run-ahead"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Rewind and fast-forward"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Pixel shaders"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Color correction"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "6th-order IIR audio filtering"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Input multi-mapping"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built-in games database"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Debugger"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Librashader"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "ares currently emulates the following hardware devices:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Aleck 64"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Arcade"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "ColecoVision"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Famicom + Famicom Disk System"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Super Famicom"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Nintendo 64 + Nintendo 64DD"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Game Boy + Super Game Boy"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Game Boy Color"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Game Boy Advance"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Game Gear"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Master System"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Mega 32X"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Mega Drive"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Mega CD"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "MSX + MSX 2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "My Vision"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Neo Geo AES"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Neo Geo Pocket + Neo Geo Pocket Color"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "PC Engine + PC Engine CD + SuperGrafx"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "PlayStation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Pocket Challenge V2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "SG-1000"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Satellaview"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "SuFami Turbo"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "WonderSwan + WonderSwan Color + Pocket Challenge V2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "ZX Spectrum"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "ISC",
+  "developer": {
+    "name": "ares team",
+    "url": "https://ares-emu.net"
+  },
+  "homepage": "https://ares-emu.net",
+  "links": {
+    "bugtracker": "https://github.com/flathub/dev.ares.ares/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

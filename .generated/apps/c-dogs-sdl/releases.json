@@ -1,0 +1,103 @@
+{
+  "appId": "io.github.cxong.cdogs-sdl",
+  "releases": [
+    {
+      "version": "2.5.0@2026-12-22_1797965890",
+      "publishedAt": "2026-12-22T18:58:12Z",
+      "page": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/tag/2.5.0%402026-12-22_1797965890",
+      "releaseId": "493368529",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "C-Dogs_SDL-2.5.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/download/2.5.0%402026-12-22_1797965890/C-Dogs_SDL-2.5.0-anylinux-x86_64.AppImage",
+          "assetId": "923371773",
+          "size": 45807542,
+          "sha256": "47d34fabbb73258cdcb83e86adaa8da50fe03ac98fe66b32b040ee1dc6ade3db",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2248,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/tag/2.5.0%402026-12-22_1797965890"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "C-Dogs_SDL-2.5.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/download/2.5.0%402026-12-22_1797965890/C-Dogs_SDL-2.5.0-anylinux-aarch64.AppImage",
+          "assetId": "923371782",
+          "size": 45058194,
+          "sha256": "fe7683fd799e27c64038b82e4683bcc65f0cfa947eccc16e91056105de9824a7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2249,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/tag/2.5.0%402026-12-22_1797965890"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "C-Dogs_SDL-2.5.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/download/2.5.0%402026-12-22_1797965890/C-Dogs_SDL-2.5.0-anylinux-riscv64.AppImage",
+          "assetId": "923371774",
+          "size": 43056472,
+          "sha256": "1dfc399306063ab3b986fc3ac1490b5d94841ba3a88cf4cbcfd8aa552860ae7e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 2249,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage/releases/tag/2.5.0%402026-12-22_1797965890"
+          }
+        }
+      ]
+    }
+  ]
+}

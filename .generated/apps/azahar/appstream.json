@@ -1,0 +1,70 @@
+{
+  "id": "org.azahar_emu.Azahar",
+  "name": "Azahar",
+  "summary": "Open-source 3DS emulator project based on Citra.",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Azahar is an open-source 3DS emulator based on Citra."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This project was born as a merge between PabloMK7's Citra fork and Lime3DS."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Our mission is to create the definitive platform for future development of Citra, a discontinued 3DS emulator"
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Azahar Emulator Developers",
+    "url": "https://github.com/azahar-emu"
+  },
+  "homepage": "https://azahar-emu.org/",
+  "repository": "https://github.com/azahar-emu/azahar",
+  "links": {
+    "bugtracker": "https://github.com/azahar-emu/azahar/issues",
+    "contact": "https://discord.com/invite/4ZjMpAp3M6"
+  },
+  "contentRating": {
+    "label": "Everyone 10+",
+    "minimumAge": 10,
+    "warnings": [
+      "Moderated chat functionality between users"
+    ]
+  },
+  "keywords": [
+    "3DS",
+    "Nintendo"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "7",
+        "warnings": [
+          "Gemodereerde chatfunctionaliteit tussen gebruikers"
+        ]
+      }
+    }
+  }
+}

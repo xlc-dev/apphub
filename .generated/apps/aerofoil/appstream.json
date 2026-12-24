@@ -1,0 +1,52 @@
+{
+  "id": "io.github.elasota.aerofoil",
+  "name": "Aerofoil",
+  "summary": "A modern cross-platform port of Glider PRO, the classic Macintosh paper airplane game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Aerofoil is a port of John Calhoun's Glider PRO, the classic paper airplane game for Apple Macintosh computers released in 1994."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The port features a 90's-style GUI, gamepad support, high-quality upscaling and color correction, a full port of the level editor, a set of import tools for unpacking and converting the vast majority of existing community content, and a new touchscreen interface for mobile devices."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-only",
+  "developer": {
+    "name": "John Calhoun, Eric Lasota, Aerofoil Contributors",
+    "url": "https://github.com/elasota"
+  },
+  "homepage": "https://github.com/elasota/Aerofoil/",
+  "repository": "https://github.com/elasota/Aerofoil/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.github.elasota.aerofoil/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "glider"
+  ],
+  "categories": [
+    "Game"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

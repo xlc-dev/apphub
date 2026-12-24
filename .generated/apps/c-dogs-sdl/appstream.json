@@ -1,0 +1,65 @@
+{
+  "id": "io.github.cxong.cdogs-sdl",
+  "name": "C-Dogs SDL",
+  "summary": "Classic overhead run-and-gun game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "C-Dogs SDL is an overhead shoot-em-up which lets players work alone and cooperatively during missions or fight against each other in the “dogfight” deathmatch mode."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Customize your player, choose from many weapons, and blast, slide and slash your way through over 100 user-created campaigns."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "congusbongus",
+    "url": "https://cxong.github.io/cdogs-sdl/"
+  },
+  "homepage": "https://cxong.github.io/cdogs-sdl/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.github.cxong.cdogs-sdl/issues",
+    "help": "https://github.com/cxong/cdogs-sdl/wiki/Walkthrough"
+  },
+  "contentRating": {
+    "label": "Everyone",
+    "minimumAge": 9,
+    "warnings": [
+      "Graphic violence involving cartoon characters • Graphic violence easily distinguishable from reality • Unrealistic bloodshed",
+      "User-to-user interactions without chat functionality",
+      "Slapstick humor"
+    ]
+  },
+  "keywords": [
+    "Game",
+    "Arcade",
+    "Shooter"
+  ],
+  "categories": [
+    "Game",
+    "ActionGame"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "7",
+        "warnings": [
+          "Grafisch geweld met cartoon-personages • Grafisch geweld gemakkelĳk te onderscheiden van de werkelĳkheid • Onrealistisch bloedvergieten",
+          "Interacties tussen gebruikers zonder chatfunctie",
+          "Slapstick-humor"
+        ]
+      }
+    }
+  }
+}

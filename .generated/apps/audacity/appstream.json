@@ -1,0 +1,104 @@
+{
+  "id": "org.audacityteam.Audacity",
+  "name": "Audacity",
+  "summary": "Audacity is the world's most popular audio editing and recording app",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Audacity is the world's most popular audio editing and recording app."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "You can use Audacity to:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Record live audio"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Convert tapes and records into digital recordings or CDs"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Edit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cut, copy, splice or mix sounds together"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Change the speed or pitch of a recording"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Apply a wide range of other effects to audio recordings"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "and much more!"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "Muse Group",
+    "url": "https://www.audacityteam.org/"
+  },
+  "homepage": "https://www.audacityteam.org/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.audacityteam.Audacity/issues",
+    "help": "https://support.audacityteam.org/",
+    "translate": "https://support.audacityteam.org/community/contributing/translating",
+    "faq": "https://manual.audacityteam.org/man/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "sound",
+    "frequency",
+    "modulation"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

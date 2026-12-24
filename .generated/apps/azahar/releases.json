@@ -1,0 +1,73 @@
+{
+  "appId": "org.azahar_emu.Azahar",
+  "releases": [
+    {
+      "version": "2127.1@2026-12-08_1796714890",
+      "publishedAt": "2026-12-08T07:28:12Z",
+      "page": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/tag/2127.1%402026-12-08_1796714890",
+      "releaseId": "473371995",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Azahar-2127.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/download/2127.1%402026-12-08_1796714890/Azahar-2127.1-anylinux-x86_64.AppImage",
+          "assetId": "849295861",
+          "size": 86533242,
+          "sha256": "09bb53bafe1bfd57d559e94c96099f6f14edfe96b5323241cc64b93bb55e9aad",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 62454,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/tag/2127.1%402026-12-08_1796714890"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Azahar-2127.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/download/2127.1%402026-12-08_1796714890/Azahar-2127.1-anylinux-aarch64.AppImage",
+          "assetId": "849295862",
+          "size": 85527523,
+          "sha256": "4d333564d0e442e750d36630e62987d23d457805f5d470fb51716532ad02e5bf",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 62455,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/tag/2127.1%402026-12-08_1796714890"
+          }
+        }
+      ]
+    }
+  ]
+}

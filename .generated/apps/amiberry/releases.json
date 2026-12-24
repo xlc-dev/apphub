@@ -1,0 +1,73 @@
+{
+  "appId": "com.blitterstudio.amiberry",
+  "releases": [
+    {
+      "version": "8.6.0@2026-12-22_1797965117",
+      "publishedAt": "2026-12-22T18:45:18Z",
+      "page": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117",
+      "releaseId": "493351273",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Amiberry-8.6.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-x86_64.AppImage",
+          "assetId": "923311883",
+          "size": 45664324,
+          "sha256": "b61f10768ac595b90574ed5d4ec87d2b387f408fcd0027b9f75b0bf9cb83d165",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 67794,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Amiberry-8.6.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-aarch64.AppImage",
+          "assetId": "923311886",
+          "size": 42946334,
+          "sha256": "6213bb70cf6171f05ef2bbfcbeb0072b2b1a10345add3931bea16ddd238d6f3c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 67794,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117"
+          }
+        }
+      ]
+    }
+  ]
+}

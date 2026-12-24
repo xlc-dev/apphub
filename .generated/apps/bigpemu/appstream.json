@@ -1,0 +1,45 @@
+{
+  "id": "com.richwhitehouse.BigPEmu",
+  "name": "BigPEmu",
+  "summary": "The World's Prefurred Large Pussycat Emulator™",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "An Atari Jaguar emulator, featuring compatibility with every title in the Jaguar's retail library"
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Rich Whitehouse",
+    "url": "https://richwhitehouse.com/jaguar"
+  },
+  "homepage": "https://richwhitehouse.com/jaguar",
+  "links": {
+    "bugtracker": "https://github.com/flathub/com.richwhitehouse.BigPEmu/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "bigpemu",
+    "atari",
+    "jaguar"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "org.chipass.ChiPass",
+  "name": "ChiPass",
+  "summary": "Password manager with desktop and browser integration",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "ChiPass is an application for people with extremely high demands on secure personal data management. It has a light interface, is cross-platform and published under the terms of the GNU General Public License."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0+",
+  "developer": {
+    "name": "ChiPass Team",
+    "url": "https://codeberg.org/ChiPass"
+  },
+  "homepage": "https://chipass.org",
+  "repository": "https://codeberg.org/ChiPass/ChiPass",
+  "links": {
+    "bugtracker": "https://codeberg.org/ChiPass/ChiPass/issues",
+    "contribute": "https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "security",
+    "privacy",
+    "yubikey"
+  ],
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

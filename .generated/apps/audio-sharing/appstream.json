@@ -1,0 +1,80 @@
+{
+  "id": "de.haeckerfelix.AudioSharing",
+  "name": "Audio Sharing",
+  "summary": "Share your computer audio",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "With Audio Sharing you can share your current computer audio playback in the form of an RTSP stream. This stream can then be played back by other devices, for example using VLC."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "By sharing the audio as a network stream, you can also use common devices that are not intended to be used as audio sinks (eg. smartphones) to receive it. For example, there are audio accessories that are not compatible with desktop computers (e.g. because the computer does not have a Bluetooth module installed). With the help of this app, the computer audio can be played back on a smartphone, which is then connected to the Bluetooth accessory."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Felix Häcker",
+    "url": "https://gitlab.gnome.org/World"
+  },
+  "homepage": "https://apps.gnome.org/AudioSharing/",
+  "repository": "https://gitlab.gnome.org/World/AudioSharing",
+  "links": {
+    "bugtracker": "https://gitlab.gnome.org/World/AudioSharing/issues",
+    "contact": "https://matrix.to/#/#audio-sharing:gnome.org",
+    "donation": "https://liberapay.com/haecker-felix",
+    "translate": "https://l10n.gnome.org/module/AudioSharing/",
+    "contribute": "https://welcome.gnome.org/app/AudioSharing/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Gnome",
+    "GTK",
+    "audio"
+  ],
+  "categories": [
+    "Audio",
+    "AudioVideo"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Deel uw computeraudio",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Met Audio Sharing kunt u uw huidige computeraudio delen in de vorm van een RTSP-stream. Deze stream kan dan worden afgespeeld door andere apparaten, bijvoorbeeld met VLC."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Door de audio te delen als een netwerkstream, kunt u ook gewone apparaten gebruiken die niet bedoeld zijn om als audiosink te worden gebruikt (bijv. smartphones) om deze te ontvangen. Er zijn bijvoorbeeld audio-accessoires die niet compatibel zijn met desktopcomputers (bijv. omdat de computer geen Bluetooth-module heeft). Met behulp van deze toepassing kan de computeraudio worden afgespeeld op een smartphone, die vervolgens wordt aangesloten op het Bluetooth-accessoire."
+            }
+          ]
+        }
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

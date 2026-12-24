@@ -1,0 +1,73 @@
+{
+  "appId": "net.ankiweb.Anki",
+  "releases": [
+    {
+      "version": "26.11-2@2026-12-22_1797965572",
+      "publishedAt": "2026-12-22T18:52:53Z",
+      "page": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572",
+      "releaseId": "493361408",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Anki-26.11-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-x86_64.AppImage",
+          "assetId": "923345770",
+          "size": 185352191,
+          "sha256": "2bd3d8f10474d2e38d1216c3e22de42bf9ec03036bf0b6a15c35c06787a1d1c4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 35338,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Anki-26.11-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-aarch64.AppImage",
+          "assetId": "923345768",
+          "size": 179513605,
+          "sha256": "6bead18c5cf8aaec9c93b7fc22cb9444d43de8575a0cbdb869548b75cf19fe09",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 35339,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572"
+          }
+        }
+      ]
+    }
+  ]
+}

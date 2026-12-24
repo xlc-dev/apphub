@@ -1,0 +1,97 @@
+{
+  "appId": "org.kde.amarok",
+  "releases": [
+    {
+      "version": "3.3.3-1@2026-10-22_1792689217",
+      "publishedAt": "2026-10-22T17:13:39Z",
+      "page": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-10-22_1792689217",
+      "releaseId": "420991314",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Amarok-3.3.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-10-22_1792689217/Amarok-3.3.3-1-anylinux-x86_64.AppImage",
+          "assetId": "666525318",
+          "size": 205144875,
+          "sha256": "daaa2eaf177fcbf9309675320af795a93df381dd5a2479ac1e2880bcd7a044c5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 203637859
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-10-22_1792689217"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Amarok-3.3.3-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-10-22_1792689217/Amarok-3.3.3-1-anylinux-aarch64.AppImage",
+          "assetId": "666525328",
+          "size": 198669005,
+          "sha256": "4175046eb5bc206b9e04cdbdd7cb9267805b69f4dcf6a7924e769931f08b3619",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 197290957
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-10-22_1792689217"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "Amarok-3.3.3-1-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-10-22_1792689217/Amarok-3.3.3-1-anylinux-riscv64.AppImage",
+          "assetId": "666525323",
+          "size": 208646623,
+          "sha256": "65bcffe851e610dd8b0109fbba7a5dfef5175536be9f1891fe77e714612be068",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 207115111
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-10-22_1792689217"
+          }
+        }
+      ]
+    }
+  ]
+}

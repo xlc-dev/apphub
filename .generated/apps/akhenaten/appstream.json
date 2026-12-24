@@ -1,0 +1,60 @@
+{
+  "id": "io.github.dalerank.Akhenaten",
+  "name": "Akhenaten",
+  "summary": "Open-source engine for Pharaoh (1999)",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Akhenaten is an open-source reimplementation of the classic city-builder Pharaoh (1999), including Cleopatra expansion support. It aims for compatibility with original savegames and campaign missions on modern systems."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "You need a legal copy of Pharaoh (and Cleopatra, if used). Pass the Pharaoh install directory as the last command-line argument, or grant the Flatpak access to that folder (for example via Flatseal) so the in-app folder picker can see it. Portal-based folder selection is planned."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-only",
+  "developer": {
+    "name": "dalerank",
+    "url": "https://github.com/dalerank"
+  },
+  "homepage": "https://dalerank.itch.io/akhenaten",
+  "repository": "https://github.com/dalerank/Akhenaten",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.github.dalerank.Akhenaten/issues",
+    "donation": "https://www.patreon.com/imspinner",
+    "contribute": "https://github.com/dalerank/Akhenaten"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 13,
+    "warnings": [
+      "Cartoon characters in aggressive conflict • Characters in aggressive conflict easily distinguishable from reality • Depictions of or references to historical slavery",
+      "Checking for the latest application version"
+    ]
+  },
+  "categories": [
+    "Game",
+    "Simulation"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Cartoon-personages in agressief conflict • Personages in agressief conflict, gemakkelĳk te onderscheiden van de werkelijkheid • Afbeeldingen van of verwĳzingen naar historische slavernĳ",
+          "Controleren op de nieuwste app-versie"
+        ]
+      }
+    }
+  }
+}

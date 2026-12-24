@@ -1,0 +1,174 @@
+{
+  "id": "org.kde.amarok",
+  "name": "Amarok",
+  "summary": "Rediscover your music",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amarok is a free, cross-platform, versatile, powerful and feature-rich music player and collection manager."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Dynamic playlists matching different criteria"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Collection managing with rating support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for basic iPod, MTP and UMS music player devices"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated Internet services: last.fm, Magnatune, Ampache and more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Scripting support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cover manager"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Replay gain support"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "The Amarok Development Squad",
+    "url": "https://amarok.kde.org"
+  },
+  "homepage": "https://amarok.kde.org",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=amarok",
+    "help": "https://docs.kde.org/?application=amarok"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "music",
+    "podcast"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Player"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Herontdek uw muziek",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Amarok is een vrije muziekspeler en beheerder van een verzameling, cross-platform, veelzijdig, krachtig en rijk aan functies."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Mogelijkheden:"
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Dynamische afspeellijsten die voldoen aan verschillende criteria"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Beheer van verzamelingen met ondersteuning van waardering"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Ondersteuning voor basis iPod, MTP en UMS muziekspelerapparaten"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Geïntegreerde internetservices: last.fm, Magnatune, Ampache en meer."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Ondersteuning voor scripting"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Hoesbeheerder"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Ondersteuning van Replay gain"
+              }
+            ]
+          ]
+        }
+      ],
+      "keywords": [
+        "muziek",
+        "podcast"
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

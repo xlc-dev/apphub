@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.divverent.aaaaxy",
+  "releases": [
+    {
+      "version": "1.8.34-1@2026-12-22_1797965382",
+      "publishedAt": "2026-12-22T18:49:44Z",
+      "page": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced/releases/tag/1.8.34-1%402026-12-22_1797965382",
+      "releaseId": "493357057",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "AAAAXY-1.8.34-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced/releases/download/1.8.34-1%402026-12-22_1797965382/AAAAXY-1.8.34-1-anylinux-x86_64.AppImage",
+          "assetId": "923331409",
+          "size": 51278724,
+          "sha256": "797b68a13d1ce4e3819a49921e2d7607ee9369cb8c91e9381fd999f753bd5ee5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1742,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced/releases/tag/1.8.34-1%402026-12-22_1797965382"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "AAAAXY-1.8.34-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced/releases/download/1.8.34-1%402026-12-22_1797965382/AAAAXY-1.8.34-1-anylinux-aarch64.AppImage",
+          "assetId": "923331413",
+          "size": 50332897,
+          "sha256": "810e4f53e50213d58c9e13ef823564f855dacecc9794ab360cd7828a486cb829",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1741,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced/releases/tag/1.8.34-1%402026-12-22_1797965382"
+          }
+        }
+      ]
+    }
+  ]
+}

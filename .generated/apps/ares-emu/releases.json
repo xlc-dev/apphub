@@ -1,0 +1,73 @@
+{
+  "appId": "dev.ares.ares",
+  "releases": [
+    {
+      "version": "v148@2026-12-07_1796676123",
+      "publishedAt": "2026-12-07T20:42:05Z",
+      "page": "https://github.com/pkgforge-dev/ares-emu-appimage/releases/tag/v148%402026-12-07_1796676123",
+      "releaseId": "472863864",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ares-v148-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ares-emu-appimage/releases/download/v148%402026-12-07_1796676123/ares-v148-anylinux-x86_64.AppImage",
+          "assetId": "847293791",
+          "size": 83034769,
+          "sha256": "5d99e3f586df38d1b70787509bcaf28271c09f845c8f44dda85edad1ccbccb1f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 11454,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ares-emu-appimage/releases/tag/v148%402026-12-07_1796676123"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ares-v148-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ares-emu-appimage/releases/download/v148%402026-12-07_1796676123/ares-v148-anylinux-aarch64.AppImage",
+          "assetId": "847293787",
+          "size": 81774563,
+          "sha256": "057d22090e5b1ab9f8146b34d8fa0db76f8294eb8f29dc4f6b9e3c874eca7d37",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 11455,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ares-emu-appimage/releases/tag/v148%402026-12-07_1796676123"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "io.github.divverent.aaaaxy",
+  "name": "AAAAXY",
+  "summary": "Impossible spaces puzzle platformer",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Although your general goal is reaching the surprising end of the game, you are encouraged to set your own goals while playing. Exploration will be rewarded, and secrets await you!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "So jump and run around, and enjoy losing your sense of orientation in this World of Wicked Weirdness. Find out what Van Vlijmen will make you do. Pick a path, get inside a Klein Bottle, recognize some memes, and by all means: don't look up."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "divVerent",
+    "url": "https://github.com/divVerent"
+  },
+  "homepage": "https://divverent.github.io/aaaaxy",
+  "repository": "https://github.com/divVerent/aaaaxy",
+  "links": {
+    "bugtracker": "https://github.com/divVerent/aaaaxy/issues",
+    "help": "https://divverent.github.io/aaaaxy/userguide.html",
+    "translate": "https://app.transifex.com/aaaaxy/aaaaxy",
+    "contribute": "https://github.com/divVerent/aaaaxy/blob/main/CONTRIBUTING.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3,
+    "warnings": [
+      "Slapstick humor"
+    ]
+  },
+  "categories": [
+    "Game",
+    "ActionGame"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3",
+        "warnings": [
+          "Slapstick-humor"
+        ]
+      }
+    }
+  }
+}

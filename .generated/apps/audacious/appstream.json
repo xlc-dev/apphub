@@ -1,0 +1,52 @@
+{
+  "id": "org.atheme.audacious",
+  "name": "Audacious",
+  "summary": "Lightweight audio player",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Audacious is an open source audio player. A descendant of XMMS, Audacious plays your music how you want it, without stealing away your computer’s resources from other tasks."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Drag and drop folders and individual song files, search for artists and albums in your entire music library, or create and edit your own custom playlists. Listen to CD’s or stream music from the Internet. Tweak the sound with the graphical equalizer or change the dynamic range with audio effects. Enjoy the modern Qt/GTK themed interface or change things up with Winamp Classic skins. Use the plugins included with Audacious to fetch lyrics for your music, display a VU meter, and more."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "BSD-2-Clause",
+  "developer": {
+    "name": "Audacious developers",
+    "url": "https://audacious-media-player.org"
+  },
+  "homepage": "https://audacious-media-player.org",
+  "repository": "https://github.com/audacious-media-player",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.atheme.audacious/issues",
+    "translate": "https://app.transifex.com/audacious"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Player"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

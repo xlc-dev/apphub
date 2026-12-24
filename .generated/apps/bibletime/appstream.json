@@ -1,0 +1,47 @@
+{
+  "id": "info.bibletime.BibleTime",
+  "name": "BibleTime",
+  "summary": "Bible Study Program",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "BibleTime is a free and open-source desktop program for Bible study. BibleTime may be used to study over 200 free Bible texts, commentaries, dictionaries and books, provided by Crosswire Bible Society via the SWORD library."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "The BibleTime Project",
+    "url": "https://github.com/bibletime"
+  },
+  "homepage": "https://bibletime.info/",
+  "repository": "https://github.com/bibletime/bibletime",
+  "links": {
+    "bugtracker": "https://github.com/bibletime/bibletime/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "bible",
+    "study",
+    "religion"
+  ],
+  "categories": [
+    "Literature",
+    "Education",
+    "Dictionary"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

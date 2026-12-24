@@ -1,0 +1,111 @@
+{
+  "id": "com.abdownloadmanager.abdownloadmanager",
+  "name": "AB Download Manager",
+  "summary": "A Download Manager that speeds up your downloads",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "AB Download Manager is a desktop application that helps you manage and organize your downloads more efficiently than ever before."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Key Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "⚡️ Faster Download Speed"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "⏰ Queues and Schedulers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "🌐 Browser Extensions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "💻 Multiplatform (Windows / Linux / Mac)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "🌙 Multiple Themes (Dark/Light) with modern UI"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "❤️ Free and Open Source"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "⏸️ Pause, resume, and retry downloads"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "📊 Download progress and statistics"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "Amir Hossein Abdolmotallebi",
+    "url": "https://abdownloadmanager.com"
+  },
+  "homepage": "https://abdownloadmanager.com",
+  "links": {
+    "bugtracker": "https://github.com/flathub/com.abdownloadmanager.abdownloadmanager/issues",
+    "donation": "https://github.com/amir1376/ab-download-manager/blob/master/DONATE.md",
+    "translate": "https://crowdin.com/project/ab-download-manager",
+    "contribute": "https://github.com/amir1376/ab-download-manager/blob/master/CONTRIBUTING.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "download",
+    "manager",
+    "downloader"
+  ],
+  "categories": [
+    "Utility",
+    "Network",
+    "FileTransfer"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}
