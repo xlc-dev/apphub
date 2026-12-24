@@ -18,8 +18,8 @@ pnpm run create-tuf-root -- /absolute/offline/private-directory
 
 The command refuses to place private keys inside the checkout. It creates:
 
-- `trust/root.json`, containing the self-signed public root;
-- `trust/revocations.json`, containing the initial empty revocation state;
+- `trust/root.json`, containing the self-signed public root.
+- `trust/revocations.json`, containing the initial empty revocation state.
 - one private PEM for each role in the external directory.
 
 Store the targets, snapshot, and timestamp PEMs as repository Actions secrets named
@@ -30,12 +30,12 @@ fails verification for every build and client. Replace the root well before that
 rotation.
 
 Keep the revocation key in the `catalog-revocation` environment so only that workflow receives it.
-The environment must stay usable by its maintainers; a repository maintained by one person should
+The environment must stay usable by its maintainers. A repository maintained by one person should
 not require an approval count that the maintainer cannot satisfy. Protect `main` by requiring human
 source changes to arrive through pull requests, and allow only the publication GitHub App to bypass
 that rule for its generated-state commits. Configure every
 signing secret before enabling production publication. Production always generates and validates
-signed metadata; there is no unsigned deployment mode. Missing keys, missing trust metadata, or
+signed metadata. There is no unsigned deployment mode. Missing keys, missing trust metadata, or
 invalid signatures fail the workflow.
 
 ## Publication

@@ -14,12 +14,12 @@ After a manifest is merged, refresh workers automatically accept a newer AppImag
 the following remain true:
 
 - the release comes from the configured source and its durable provider owner and project identities
-  have not changed;
-- the asset name matches exactly one architecture declared by the reviewed manifest;
-- the downloaded byte count and any publisher checksum agree;
+  have not changed.
+- the asset name matches exactly one architecture declared by the reviewed manifest.
+- the downloaded byte count and any publisher checksum agree.
 - bounded inspection confirms the expected ELF architecture and a structurally valid AppImage
-  runtime and archive;
-- the SHA-256 and inspection evidence are recorded in the generated release state; and
+  runtime and archive.
+- the SHA-256 and inspection evidence are recorded in the generated release state.
 - the artifact is not revoked.
 
 New AppImages are hashed while streaming and are never executed, mounted, or extracted. The worker
@@ -57,8 +57,8 @@ relationship, not project ownership.
 The pull request records who submitted the listing, and the reviewed manifest can store that person
 as `submittedBy`. That person is not necessarily the app developer.
 
-The app page shows the listing publisher under “Published by”. It uses `submittedBy` when present;
-otherwise it reads the first human GitHub account that added the manifest from repository history.
+The app page shows listing attribution under "Submitted by". It uses `submittedBy` when present.
+Otherwise it reads the first human GitHub account that added the manifest from repository history.
 When neither is available, it falls back to the account or group that owns the release source: the
 first path segment for GitHub and Codeberg, the namespace without the project for GitLab, and the
 host for a release feed. This is attribution, not an endorsement. The signed catalog's publisher

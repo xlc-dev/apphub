@@ -34,14 +34,14 @@ Read-only clients that never install or launch an artifact may use the unsigned 
 should still use its snapshot revision to avoid combining records from different catalog versions.
 
 Revocation is app-wide in the signed catalog. [Catalog signing](signing.md#revocation) defines the
-status and `installable` consequences; the checks above exclude revoked apps.
+status and `installable` consequences. The checks above exclude revoked apps.
 
 ## Web handoff
 
 The website opens `appimg://install?url=<encoded HTTPS URL>&sha256=<encoded lowercase SHA-256>`.
 This handoff is only a selection hint so compatible clients can integrate with a browser. An
 installer must locate the same URL and SHA-256 in the verified signed catalog and apply all checks
-above; the custom URL alone does not authorize an installation. Other clients may discover and
+above. The custom URL alone does not authorize an installation. Other clients may discover and
 select artifacts directly from the API without implementing this URL scheme.
 
 Metadata refresh must never execute, mount, or unsafely extract an AppImage. If a client performs

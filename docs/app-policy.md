@@ -35,11 +35,11 @@ release source. A listing with no stable release in the previous 12 months is co
 
 A listing is also unhealthy when:
 
-- the latest release has no working AppImage for any declared architecture;
+- the latest release has no working AppImage for any declared architecture.
 - the release source, upstream repository, or project is archived, deleted, private, or otherwise
-  unavailable;
-- metadata, media, or release generation fails repeatedly;
-- refresh failures remain unresolved through a review cycle after temporary retries; or
+  unavailable.
+- metadata, media, or release generation fails repeatedly.
+- refresh failures remain unresolved through a review cycle after temporary retries.
 - provenance checks fail because a source or provider identity changed.
 
 Temporary network, rate-limit, and provider errors are not abandonment. They keep the last-known-good
