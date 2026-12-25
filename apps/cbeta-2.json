@@ -1,0 +1,49 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.github.mrmyhuang.cbetar2"
+  },
+  "addedAt": "2026-12-19",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/MrMYHuang/cbetar2/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "MrMYHuang/cbetar2"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": [],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.mrmyhuang.cbetar2",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.github.mrmyhuang.cbetar2",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
