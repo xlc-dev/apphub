@@ -1,0 +1,60 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.discordapp.Discord"
+  },
+  "addedAt": "2026-12-25",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Discord-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "com.canonical.indicator.application",
+          "access": "talk"
+        },
+        {
+          "name": "com.canonical.Unity",
+          "access": "talk"
+        },
+        {
+          "name": "com.discordapp.Discord",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.ScreenSaver",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.discordapp.Discord",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
