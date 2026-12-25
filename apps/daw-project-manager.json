@@ -1,0 +1,44 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.bandpassrecords.dpm"
+  },
+  "addedAt": "2026-12-19",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/bandpassrecords/daw-project-manager/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "bandpassrecords/daw-project-manager"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.bandpassrecords.dpm",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
