@@ -1,0 +1,40 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.dhewm3.Dhewm3"
+  },
+  "addedAt": "2026-12-25",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/dhewm3-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.dhewm3.Dhewm3",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.dhewm3.Dhewm3",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
