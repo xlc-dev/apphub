@@ -94,14 +94,13 @@ test("CI reports required checks for merge queue groups", async () => {
   assert.match(workflow, /cancel-in-progress: \$\{\{ github\.event_name == 'pull_request' \}\}/);
 });
 
-test("refresh batch artifacts extract into the directory expected by the finalizer", async () => {
+test("refresh batch artifacts extract into directories expected by the finalizer", async () => {
   const workflow = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
+  const download = workflow.slice(workflow.indexOf("- name: Download batch results"));
 
   assert.match(workflow, /path: \/tmp\/\$\{\{ matrix\.id \}\}\n/);
-  assert.match(
-    workflow,
-    /pattern: batch-\*\n\s+path: \/tmp\/refresh-results\n\s+merge-multiple: true/,
-  );
+  assert.match(download, /pattern: batch-\*\n\s+path: \/tmp\/refresh-results\n/);
+  assert.doesNotMatch(download, /merge-multiple: true/);
 });
 
 test("changed applications use the public GitHub token", async () => {
