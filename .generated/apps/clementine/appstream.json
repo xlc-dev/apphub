@@ -1,0 +1,172 @@
+{
+  "id": "org.clementine_player.Clementine",
+  "name": "Clementine",
+  "summary": "Plays music files and internet radio",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Clementine is a multiplatform music player focusing on a fast and easy-to-use interface for searching and playing your music."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Summary of included features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Search and play your local music library"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Listen to internet radio from SomaFM, Magnatune, Jamendo, RadioTunes, Digitally Imported, JAZZRADIO.com, Icecast and Subsonic servers."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Search and play songs you've uploaded to Box, Dropbox, Google Drive, and OneDrive"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Create smart playlists and dynamic playlists."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Tabbed playlists, import and export M3U, XSPF, PLS and ASX."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "CUE sheet support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Play audio CDs."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Visualisations from projectM."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Lyrics and artist biographies and photos."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Edit tags on music files, organise your music."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fetch missing tags from MusicBrainz."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Discover and download Podcasts."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Download missing album cover art from Last.fm, MusicBrainz and Discogs."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cross-platform - works on Windows, Mac OS X and Linux."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Native desktop notifications on Linux (libnotify) and macOS (Growl)."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Remote control using an Android device, a Wii Remote, MPRIS or the command-line."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Copy music to your iPod, iPhone, MTP or mass-storage USB player."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Queue manager."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "David Sansome, John Maguire & Arnaud Bienner",
+    "url": "https://github.com/clementine-player"
+  },
+  "homepage": "https://www.clementine-player.org/",
+  "repository": "https://github.com/clementine-player/Clementine",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.clementine_player.Clementine/issues",
+    "translate": "https://www.transifex.com/davidsansome/clementine/",
+    "faq": "https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Player",
+    "Audio"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

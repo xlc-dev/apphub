@@ -1,0 +1,129 @@
+{
+  "id": "org.claws_mail.Claws-Mail",
+  "name": "Claws-Mail",
+  "summary": "Claws Mail is an email client (and news reader), based on GTK+",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Claws Mail is an email client (and news reader), based on GTK+, featuring:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Quick response"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Graceful, and sophisticated interface"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Easy configuration, intuitive operation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Abundant features"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensibility"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Robustness and stability"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The appearance and interface are designed to be familiar to new users coming from other popular email clients, as well as experienced users. Almost all commands are accessible with the keyboard."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The messages are managed in the standard MH format, which features fast access and data security. You'll be able to import your emails from almost any other email client, and export them just as easily."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lots of extra functionality, like an RSS aggregator, calendar, or laptop LED handling, are provided by extra plugins."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This is an unofficial package. (See package metadata for details.)"
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "The Claws Mail Team",
+    "url": "https://claws-mail.org/"
+  },
+  "homepage": "https://claws-mail.org/",
+  "repository": "https://git.claws-mail.org/?p=claws.git;a=summary",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.claws_mail.Claws-Mail/issues"
+  },
+  "contentRating": {
+    "label": "Everyone 10+",
+    "minimumAge": 12,
+    "warnings": [
+      "Sharing social network usernames or email addresses"
+    ]
+  },
+  "keywords": [
+    "fast",
+    "gui",
+    "extensible"
+  ],
+  "categories": [
+    "Network",
+    "Email"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Uitwisseling van gebruikersnamen van sociale netwerken of e-mailadressen"
+        ]
+      }
+    }
+  }
+}

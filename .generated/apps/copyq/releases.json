@@ -1,0 +1,73 @@
+{
+  "appId": "com.github.hluk.copyq",
+  "releases": [
+    {
+      "version": "17.0.0-3@2026-12-22_1797965174",
+      "publishedAt": "2026-12-22T18:46:16Z",
+      "page": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/tag/17.0.0-3%402026-12-22_1797965174",
+      "releaseId": "493352529",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "CopyQ-17.0.0-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/17.0.0-3%402026-12-22_1797965174/CopyQ-17.0.0-3-anylinux-x86_64.AppImage",
+          "assetId": "923316184",
+          "size": 47637659,
+          "sha256": "b200fb2761dacf7094b18ea730cd8cc709d3f5a7b6efc1929aaed783a4b768aa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15128,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/tag/17.0.0-3%402026-12-22_1797965174"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "CopyQ-17.0.0-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/17.0.0-3%402026-12-22_1797965174/CopyQ-17.0.0-3-anylinux-aarch64.AppImage",
+          "assetId": "923316175",
+          "size": 47841634,
+          "sha256": "f1f6a054d180f916210637d5acabb0acdef817d4aa3374dee65dad01ce3f6b39",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 15130,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/tag/17.0.0-3%402026-12-22_1797965174"
+          }
+        }
+      ]
+    }
+  ]
+}

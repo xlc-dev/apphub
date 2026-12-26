@@ -1,0 +1,135 @@
+{
+  "id": "app.drey.Elastic",
+  "name": "Elastic",
+  "summary": "Design spring animations",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Elastic allows to design and export spring physics-based animations to use with libadwaita."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Preview translation, rotation and scaling transformations."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "See the animation curve and duration on a graph."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Drag a handle to see it return back with the spring physics."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Export C, JavaScript, Python, Vala or Rust code."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Alice Mikhaylenko",
+    "url": "https://gitlab.gnome.org/World"
+  },
+  "homepage": "https://gitlab.gnome.org/World/elastic",
+  "repository": "https://gitlab.gnome.org/World/elastic",
+  "links": {
+    "bugtracker": "https://gitlab.gnome.org/World/elastic/-/issues",
+    "donation": "https://www.gnome.org/donate/",
+    "translate": "https://l10n.gnome.org/module/elastic/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "spring",
+    "animation",
+    "animations"
+  ],
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Ontwerp veeranimaties",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Elastic maakt het mogelijk om op veerfysica gebaseerde animaties te ontwerpen en te exporteren voor gebruik met libadwaita."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Functies:"
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Bekijk een voorvertoning van translatie-, rotatie- en schalingstransformaties."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Bekijk de animatiekromme en de duur op een grafiek."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Sleep een object om het terug te zien keren met de veerfysica."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Exporteer naar code in C, JavaScript, Python, Vala of Rust."
+              }
+            ]
+          ]
+        }
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

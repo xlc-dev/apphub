@@ -1,0 +1,138 @@
+{
+  "id": "org.kartkrew.RingRacers",
+  "name": "Dr. Robotnik's Ring Racers",
+  "summary": "Racing at the Next Level",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Hang up your sneakers, because Dr. Robotnik and his ex-enemies are going go-karting! Use the untapped potential of rings to super-charge your vehicle across more than 200 crazy courses. With over 20 unique items and some of the hottest moves on this side of the Floating Island, this is Racing at the Next Level!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ring Racers is packed to the brim with features, building off the success of its predecessor SRB2Kart, including:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "A ludicrously long list of courses and playable characters"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A complete Grand Prix mode with CPU opponents and multiple difficulty levels"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "New and revamped items"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Unique game systems and mechanics"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Local split-screen multiplayer up to 4 players, and online play up to 16"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A comprehensive Time Attack mode with replay support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A wealth of secrets to find"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "In the Flatpak version of Ring Racers, your game data is located in "
+        },
+        {
+          "type": "code",
+          "value": "~/.var/app/org.kartkrew.RingRacers/.ringracers"
+        },
+        {
+          "type": "text",
+          "value": ". In order to load user modifications, please store them in this directory, or override your Flatpak configuration."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kart Krew Dev is not affiliated with SEGA Corporation. Dr. Robotnik's Ring Racers is a work of fan art."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "Kart Krew Dev",
+    "url": "https://gitlab.com/kart-krew-dev"
+  },
+  "homepage": "https://www.kartkrew.org",
+  "repository": "https://gitlab.com/kart-krew-dev/ring-racers",
+  "links": {
+    "bugtracker": "https://gitlab.com/kart-krew-dev/ring-racers/-/issues",
+    "help": "https://www.kartkrew.org/rr-manual/manual/landing/"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 15,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Uncontrolled audio or video chat functionality between users",
+      "Cartoon characters in aggressive conflict",
+      "Slapstick humor"
+    ]
+  },
+  "keywords": [
+    "sonic",
+    "kart"
+  ],
+  "categories": [
+    "Game",
+    "SportsGame"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Ongecontroleerde chatfunctionaliteit tussen gebruikers • Ongecontroleerde audio- of videochatfunctionaliteit tussen gebruikers",
+          "Cartoon-personages in agressief conflict",
+          "Slapstick-humor"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.contourterminal.Contour",
+  "releases": [
+    {
+      "version": "0.8.0.9335-1@2026-12-22_1797965023",
+      "publishedAt": "2026-12-22T18:43:45Z",
+      "page": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023",
+      "releaseId": "493349370",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
+          "assetId": "923305269",
+          "size": 51221984,
+          "sha256": "4d1efc397b53579f98730481e8045a965ce439eab8e660b317d6b88a1f1724a9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 48600,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
+          "assetId": "923305268",
+          "size": 50714726,
+          "sha256": "4edfd98d143635baa4815d13aa7825efec5a1fa7ed0e2cbb4ed35e43f4f2de06",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 48600,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023"
+          }
+        }
+      ]
+    }
+  ]
+}

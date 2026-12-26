@@ -1,0 +1,118 @@
+{
+  "id": "com.discordapp.Discord",
+  "name": "Discord",
+  "summary": "Talk, play, hang out",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Discord is a free all in one messaging, voice, and video client thats available on your computer and phone."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Whether you’re part of a school club, gaming group, worldwide art community, or just a handful of friends that want to spend time together, Discord makes it easy to talk every day and hang out more often."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Talk to your friends with messaging, voice, and video in a \"Direct Message\" (1 other person), group chat (up to 10 people), or a multi-channel server (practically infinite maximum members)."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Discord servers are organized into topic-based channels where you can collaborate, share, and just talk about your day without clogging up a group chat."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Grab a seat in a voice channel when you’re free. Friends in your server can see you’re around and instantly pop in to talk without having to call."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Get a community of any size running with moderation tools and custom member access. Give members special powers, set up private channels, and more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Low-latency voice and video feels like you’re in the same room. Wave hello over video, watch friends stream their games, or gather up and have a drawing session with screen share."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Available on Linux, macOS, Windows, iOS, Android, and your web browser."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Discord is written in Javascript, React, Elixir, and Rust. The desktop application uses the electron framework."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The flatpak version runs in a sandbox to provide better safety and privacy for users. However, this sandboxing prevents the following features from working out of the box: Game Activity, Unrestricted File Access, Rich Presence. Check the README in the Github repo for details."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Discord Inc.",
+    "url": "https://discord.com"
+  },
+  "homepage": "https://discord.com",
+  "links": {
+    "bugtracker": "https://support.discord.com/hc/categories/115000168371",
+    "help": "https://support.discord.com",
+    "contact": "https://discord.com/company-information"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 15,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Sharing information that lets others identify the user • Uncontrolled audio or video chat functionality between users • Sharing social network usernames or email addresses",
+      "Ability to spend real money in-app"
+    ]
+  },
+  "categories": [
+    "InstantMessaging",
+    "Network"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Ongecontroleerde chatfunctionaliteit tussen gebruikers • Uitwisseling van informatie waarmee anderen de gebruiker kunnen identificeren • Ongecontroleerde audio- of videochatfunctionaliteit tussen gebruikers • Uitwisseling van gebruikersnamen van sociale netwerken of e-mailadressen",
+          "Mogelĳkheid om echt geld uit te geven in de app"
+        ]
+      }
+    }
+  }
+}

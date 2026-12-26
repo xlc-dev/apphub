@@ -1,0 +1,67 @@
+{
+  "id": "io.jor.cromagrally",
+  "name": "Cro-Mag Rally",
+  "summary": "The wildest racing game since man invented the wheel!",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "In Cro-Mag Rally you are a speed-hungry caveman named Brog who races through the Stone, Bronze, and Iron Ages in primitive vehicles such as the Geode Cruiser, Bone Buggy, Logmobile, Trojan Horse, and many others. Brog has at his disposal an arsenal of primitive weaponry ranging from Bone Bombs to Chinese Bottle Rockets and Heat Seeking Homing Pigeons."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "In addition to single-player racing where one player races against the computer, there are also several different multi-player modes including Tag, Quest for Fire, and Survival. Up to four players can play on a single computer in split-screen mode."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "About this port: CMR was released in 2000 by Pangea Software. It was a pack-in game on Macs that came out around that time. This is a port of the original OS 9 version of the game, made under permission from Pangea Software, Inc."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "CC-BY-NC-SA-4.0",
+  "developer": {
+    "name": "Pangea Software, Inc., Iliyas Jorio",
+    "url": "https://github.com/jorio"
+  },
+  "homepage": "https://jorio.itch.io/cromagrally",
+  "repository": "https://github.com/jorio/CroMagRally",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.jor.cromagrally/issues",
+    "donation": "https://ko-fi.com/jorio"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3,
+    "warnings": [
+      "Cartoon characters in unsafe situations • Characters in unsafe situations easily distinguishable from reality"
+    ]
+  },
+  "categories": [
+    "Game",
+    "ActionGame",
+    "SportsGame"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3",
+        "warnings": [
+          "Cartoon-personages in onveilige situaties • Personages in onveilige situaties, gemakkelĳk te onderscheiden van de werkelĳkheid"
+        ]
+      }
+    }
+  }
+}

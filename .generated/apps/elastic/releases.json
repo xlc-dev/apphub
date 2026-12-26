@@ -1,0 +1,73 @@
+{
+  "appId": "app.drey.Elastic",
+  "releases": [
+    {
+      "version": "1.0.4-1@2026-12-22_1797956159",
+      "publishedAt": "2026-12-22T16:16:00Z",
+      "page": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/tag/1.0.4-1%402026-12-22_1797956159",
+      "releaseId": "493148224",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Elastic-1.0.4-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/download/1.0.4-1%402026-12-22_1797956159/Elastic-1.0.4-1-anylinux-x86_64.AppImage",
+          "assetId": "922600632",
+          "size": 32226097,
+          "sha256": "4d7228efa520e04ec254fecec0172005f07a5993b4b7a3e37d2ddbcbabdb4288",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8810,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/tag/1.0.4-1%402026-12-22_1797956159"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Elastic-1.0.4-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/download/1.0.4-1%402026-12-22_1797956159/Elastic-1.0.4-1-anylinux-aarch64.AppImage",
+          "assetId": "922600629",
+          "size": 31781680,
+          "sha256": "026cd3a27c61cde1238c8e2783c16f785f04614555654d19a720f473f5d17d70",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8810,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/tag/1.0.4-1%402026-12-22_1797956159"
+          }
+        }
+      ]
+    }
+  ]
+}

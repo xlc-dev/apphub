@@ -1,0 +1,41 @@
+{
+  "appId": "net.clonehero.CloneHero",
+  "releases": [
+    {
+      "version": "v1.1.0.6142-final@2026-11-07_1794058940",
+      "publishedAt": "2026-11-07T13:42:21Z",
+      "page": "https://github.com/pkgforge-dev/CloneHero-AppImage/releases/tag/v1.1.0.6142-final%402026-11-07_1794058940",
+      "releaseId": "437601362",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Clone_Hero-v1.1.0.6142-final-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CloneHero-AppImage/releases/download/v1.1.0.6142-final%402026-11-07_1794058940/Clone_Hero-v1.1.0.6142-final-anylinux-x86_64.AppImage",
+          "assetId": "720819178",
+          "size": 863338375,
+          "sha256": "535cb524e53fcc31702817aab8c69db6100832755ace6ed3939201353f51c67d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 861831359
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/CloneHero-AppImage/releases/tag/v1.1.0.6142-final%402026-11-07_1794058940"
+          }
+        }
+      ]
+    }
+  ]
+}

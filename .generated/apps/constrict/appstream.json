@@ -1,0 +1,102 @@
+{
+  "id": "io.github.wartybix.Constrict",
+  "name": "Constrict",
+  "summary": "Compress videos to target sizes",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Constrict compresses your videos to your chosen file size — useful for uploading to services with specific file size limits. No more relying on online services for video compression, or the manual trial-and-error of re-encoding at various bitrates yourself."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features include:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "An intuitive, easy to use interface."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic calculation of average bitrate (ABR), resolution, framerate, and audio quality each video is re-encoded with to meet the target file size."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Bulk compression of multiple videos to one output directory."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Customization of framerate limits, to ensure a clearer or smoother image."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A choice of codecs to encode output files with, including H.264, HEVC, AV1, and VP9."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The app attempts to retain as much audiovisual quality as possible for the file size given. However, extremely steep reductions in file size can cause significant loss of quality in the output file, and sometimes compression may not be possible at all. All processing is done locally — and as such, compression speeds are only as fast as your hardware allows."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Wartybix",
+    "url": "https://gitlab.gnome.org/World"
+  },
+  "homepage": "https://apps.gnome.org/Constrict",
+  "repository": "https://gitlab.gnome.org/World/Constrict",
+  "links": {
+    "bugtracker": "https://gitlab.gnome.org/World/Constrict/-/issues",
+    "donation": "https://ko-fi.com/wartybix/",
+    "translate": "https://l10n.gnome.org/module/Constrict/",
+    "contribute": "https://welcome.gnome.org/app/Constrict/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Compress",
+    "Video",
+    "Movie"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Video"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

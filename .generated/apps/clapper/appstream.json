@@ -1,0 +1,57 @@
+{
+  "id": "com.github.rafostar.Clapper",
+  "name": "Clapper",
+  "summary": "Lean back and enjoy videos",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Clapper is a modern media player designed for simplicity and ease of use. Powered by GStreamer and built for the GNOME desktop environment using GTK4 toolkit, it has a clean and stylish interface that lets you focus on enjoying your favorite videos."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Clapper uses a playback queue where you can add multiple media files. Think of it like a playlist that you can build. You can easily reorder items or remove them from the queue with a simple drag and drop operation."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Rafał Dzięgiel",
+    "url": "https://github.com/Rafostar"
+  },
+  "homepage": "https://rafostar.github.io/clapper",
+  "repository": "https://github.com/Rafostar/clapper",
+  "links": {
+    "bugtracker": "https://github.com/Rafostar/clapper/issues",
+    "help": "https://github.com/Rafostar/clapper/wiki",
+    "donation": "https://liberapay.com/Clapper"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Video",
+    "Movie",
+    "Film"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Video"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

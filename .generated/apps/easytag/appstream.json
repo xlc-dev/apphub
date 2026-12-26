@@ -1,0 +1,66 @@
+{
+  "id": "org.gnome.EasyTAG",
+  "name": "EasyTAG",
+  "summary": "Edit audio file metadata",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "View and edit tags for MP3, MP2, MP4/AAC, FLAC, Ogg Opus, Ogg Speex, Ogg Vorbis, MusePack, Monkey's Audio and WavPack files."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Look up albums in online databases, bulk edit tags, create playlists and rename a collection of files."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "A simple and nice GTK+ interface makes tagging easier under GNU/Linux and Windows."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "The EasyTAG developers",
+    "url": "https://gitlab.gnome.org/GNOME"
+  },
+  "homepage": "https://wiki.gnome.org/Apps/EasyTAG",
+  "repository": "https://gitlab.gnome.org/GNOME/easytag",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.gnome.EasyTAG/issues",
+    "help": "https://help.gnome.org/users/easytag/stable/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "mp3",
+    "tag",
+    "audio"
+  ],
+  "categories": [
+    "AudioVideo",
+    "AudioVideoEditing",
+    "Audio"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

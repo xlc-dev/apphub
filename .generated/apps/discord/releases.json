@@ -1,0 +1,43 @@
+{
+  "appId": "com.discordapp.Discord",
+  "releases": [
+    {
+      "version": "1.0.176-2@2026-12-22_1797965758",
+      "publishedAt": "2026-12-22T18:56:00Z",
+      "page": "https://github.com/pkgforge-dev/Discord-AppImage/releases/tag/1.0.176-2%402026-12-22_1797965758",
+      "releaseId": "493365587",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Discord-1.0.176-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Discord-AppImage/releases/download/1.0.176-2%402026-12-22_1797965758/Discord-1.0.176-2-anylinux-x86_64.AppImage",
+          "assetId": "923360595",
+          "size": 226924467,
+          "sha256": "59a3fb64e0f10a135f94a982c8d1493827d7d7bf0d6abc47e7179302557e0453",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 7698,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Discord-AppImage/releases/tag/1.0.176-2%402026-12-22_1797965758"
+          }
+        }
+      ]
+    }
+  ]
+}

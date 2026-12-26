@@ -1,0 +1,73 @@
+{
+  "appId": "org.claws_mail.Claws-Mail",
+  "releases": [
+    {
+      "version": "4.4.0-7@2026-12-07_1796674950",
+      "publishedAt": "2026-12-07T20:22:31Z",
+      "page": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/tag/4.4.0-7%402026-12-07_1796674950",
+      "releaseId": "472841554",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Claws_Mail-4.4.0-7-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/download/4.4.0-7%402026-12-07_1796674950/Claws_Mail-4.4.0-7-anylinux-x86_64.AppImage",
+          "assetId": "847226168",
+          "size": 114920728,
+          "sha256": "0f0249f00d8576b535bb460ba00fa3703a6802162b4b3e6c425eb6e1ed4ba0d6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 23541,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/tag/4.4.0-7%402026-12-07_1796674950"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Claws_Mail-4.4.0-7-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/download/4.4.0-7%402026-12-07_1796674950/Claws_Mail-4.4.0-7-anylinux-aarch64.AppImage",
+          "assetId": "847226160",
+          "size": 118732758,
+          "sha256": "0bd13467951f74a37a55060f61f7084899b34d5c55393c5a9606879e2ab9e277",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 23541,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/tag/4.4.0-7%402026-12-07_1796674950"
+          }
+        }
+      ]
+    }
+  ]
+}

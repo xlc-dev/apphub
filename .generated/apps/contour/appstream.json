@@ -1,0 +1,211 @@
+{
+  "id": "org.contourterminal.Contour",
+  "name": "Contour Terminal Emulator",
+  "summary": "Contour is a modern and actually fast, modal, virtual terminal emulator, for everyday use",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Contour is a modern and actually fast, modal, virtual terminal emulator, for everyday use. It is aiming for power users with a modern feature mindset."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Available on all major platforms, Linux, macOS, FreeBSD, OpenBSD, Windows."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "GPU-accelerated rendering."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Font ligatures support (such as in Fira Code)."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Unicode: Emoji support (-: 🌈 💝 😛 👪 - including ZWJ, VS15, VS16 emoji :-)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Unicode: Grapheme cluster support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Bold and italic fonts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "High-DPI support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vertical Line Markers (quickly jump to markers in your history!)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vi-like input modes for improved selection and copy'n'paste experience and Vi-like scrolloff feature."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Blurred behind transparent background when using Windows 10 or KDE window manager on Linux."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Blurrable Background image support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Runtime configuration reload"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "256-color and Truecolor support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Key binding customization"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Color Schemes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Profiles (grouped customization of: color scheme, login shell, and related behaviors)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Synchronized rendering"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Text reflow (configurable via SM ? 2028 / RM ? 2028)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Clickable hyperlinks via OSC 8"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Clipboard setting via OSC 52"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Sixel inline images"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Terminal page buffer capture VT extension"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Builtin Fira Code inspired progress bar support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Read-only mode, protecting against accidental user-input to the running application, such as Ctrl+C."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "VT320 Host-programmable and Indicator status line support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Size indicator on resize."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "and much more ..."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "Christian Parpart",
+    "url": "https://github.com/contour-terminal/contour/"
+  },
+  "homepage": "https://github.com/contour-terminal/contour/",
+  "links": {
+    "bugtracker": "https://github.com/contour-terminal/contour/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "CLI",
+    "shell",
+    "terminal"
+  ],
+  "categories": [
+    "System"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

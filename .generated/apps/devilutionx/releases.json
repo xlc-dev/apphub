@@ -1,0 +1,73 @@
+{
+  "appId": "org.diasurgical.DevilutionX",
+  "releases": [
+    {
+      "version": "1.5.5@2026-12-22_1797965195",
+      "publishedAt": "2026-12-22T18:46:37Z",
+      "page": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195",
+      "releaseId": "493352993",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "DevilutionX-1.5.5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-x86_64.AppImage",
+          "assetId": "923317631",
+          "size": 25002213,
+          "sha256": "52ae5e50582f1b3985333c2b2b99fbef890880a8d46436b637ee1f443b0800e5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 41295,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "DevilutionX-1.5.5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-aarch64.AppImage",
+          "assetId": "923317632",
+          "size": 24133044,
+          "sha256": "4461a0b9b828260238edad8aff692e41a0f543f6b28507fd6d48b417dd263bed",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 41295,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195"
+          }
+        }
+      ]
+    }
+  ]
+}

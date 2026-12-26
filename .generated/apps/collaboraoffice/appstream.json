@@ -1,0 +1,40 @@
+{
+  "id": "com.collaboraoffice.Office",
+  "name": "Collabora Office",
+  "summary": "The Collabora Office productivity suite",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Collabora Office brings the familiar Collabora Online experience to your computer - so you can create, edit, and present with a beautiful, modern UI. It delivers excellent interoperability with ODF and Microsoft Office formats (DOCX/XLSX/PPTX), and exports to PDF with ease. Your documents stay on your device unless you choose to share them - privacy by design."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MPL-2.0",
+  "developer": {
+    "name": "Collabora Productivity Limited",
+    "url": "https://github.com/CollaboraOnline"
+  },
+  "homepage": "https://collaboraoffice.com",
+  "repository": "https://github.com/CollaboraOnline/online",
+  "links": {
+    "bugtracker": "https://github.com/CollaboraOnline/online/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Office"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "com.github.hluk.copyq",
+  "name": "CopyQ",
+  "summary": "Advanced clipboard manager",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "CopyQ is advanced clipboard manager with editing and scripting features."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "CopyQ monitors system clipboard and saves its content in customized tabs. Saved clipboard can be later copied and pasted directly into any application."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0+",
+  "developer": {
+    "name": "Lukas Holecek",
+    "url": "https://github.com/hluk"
+  },
+  "homepage": "https://hluk.github.io/CopyQ/",
+  "repository": "https://github.com/hluk/CopyQ",
+  "links": {
+    "bugtracker": "https://github.com/hluk/CopyQ/issues",
+    "help": "https://copyq.readthedocs.io",
+    "donation": "https://liberapay.com/CopyQ/",
+    "translate": "https://hosted.weblate.org/engage/copyq/",
+    "faq": "https://copyq.readthedocs.io/en/latest/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "clipboard",
+    "notes"
+  ],
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

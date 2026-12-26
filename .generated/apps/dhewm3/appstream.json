@@ -1,0 +1,91 @@
+{
+  "id": "org.dhewm3.Dhewm3",
+  "name": "Dhewm 3",
+  "summary": "Dhewm 3 is a Doom 3 GPL source port",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dhewm 3 is a source port of the original Doom 3 (not Doom 3 BFG, for that you may want to try RBDoom3BFG). It's known to work on Windows, Linux, macOS, FreeBSD, OpenBSD and AROS, but it should work on (or be easily portable to) any system that supports OpenGL 1.4 with ARB shaders, SDL and OpenAL."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Compared to the original version of Doom 3, Dhewm 3 has many bugfixes, supports EAX-like sound effects on all operating systems and hardware (via OpenAL Softs EFX support), has much better support for widescreen resolutions and has 64bit support."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It only supports old Mods if they either don't require their own game DLL or have been ported to Dhewm 3 - see the Mods page for more information."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mod-binaries who are supported, are bundled with Dhewm 3. External data is still required."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Note that while the Doom 3 source code has been released under GPL, you still need to legally own the game and provide Dhewm 3 the game data to play. See the How to Install section for more information."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "Dhewm 3 team",
+    "url": "https://github.com/dhewm"
+  },
+  "homepage": "https://dhewm3.org",
+  "repository": "https://github.com/dhewm/dhewm3",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.dhewm3.Dhewm3/issues",
+    "help": "https://github.com/dhewm/dhewm3/wiki/FAQ"
+  },
+  "contentRating": {
+    "label": "Adults Only",
+    "minimumAge": 18,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Uncontrolled audio or video chat functionality between users",
+      "Graphic violence involving realistic characters • Depictions of bloodshed and the mutilation of body parts • Graphic depictions of desecration of human bodies"
+    ]
+  },
+  "keywords": [
+    "doom",
+    "first",
+    "person"
+  ],
+  "categories": [
+    "Game",
+    "Shooter"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "18",
+        "warnings": [
+          "Ongecontroleerde chatfunctionaliteit tussen gebruikers • Ongecontroleerde audio- of videochatfunctionaliteit tussen gebruikers",
+          "Grafisch geweld met realistische personages • Afbeeldingen van bloedvergieten en verminking van lichaamsdelen • Grafische afbeeldingen van ontheiliging van menselĳke lichamen"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "io.github.revisto.drum-machine",
+  "name": "Drum Machine",
+  "summary": "Create and play drum beats",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Drum Machine is a modern and intuitive application for creating, playing, and managing drum patterns. Perfect for musicians, producers, and anyone interested in rhythm creation, this application provides a simple interface for drum pattern programming. Have fun!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Intuitive grid-based pattern editor with infinite pages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Custom samples: Add your own drum sounds with MIDI note mapping"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Adjustable BPM control"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Volume control for overall mix"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Save and load patterns"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multiple drum sounds including kick, snare, hi-hat, and more"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Audio and MIDI export with support for WAV, FLAC, Ogg, MP3, and MIDI formats"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Metadata support for embedding artist name, song title, and cover art"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Keyboard shortcuts for quick access to all functions"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Revisto",
+    "url": "https://github.com/revisto"
+  },
+  "homepage": "https://github.com/revisto/drum-machine",
+  "repository": "https://github.com/revisto/drum-machine",
+  "links": {
+    "bugtracker": "https://github.com/revisto/drum-machine/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "drum",
+    "drums",
+    "sequencer"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Music"
+  ],
+  "translations": {
+    "nl": {
+      "name": "Drummachine",
+      "summary": "Maak drumbeats en speel ze af",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Drummachine is een moderne en intuïtieve toepassing voor het maken, afspelen en beheren van drumpatronen. Perfect voor musici, producers en iedereen die is geïnteresseerd in het maken van ritmes, verschaft deze toepassing een eenvoudige interface voor het programmeren van drumpatronen. Veel plezier!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Functies:"
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Aanpasbare bpm-besturing"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Volume beheren voor algehele mix"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Meerdere drumgeluiden, inclusief kick, snare, hi-hat en meer"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Metadata-ondersteuning voor inbedden van artiestnamen, tracktitels en albumhoezen"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Sneltoetsen voor snelle toegang tot alle functies"
+              }
+            ]
+          ]
+        }
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

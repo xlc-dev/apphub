@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.wartybix.Constrict",
+  "releases": [
+    {
+      "version": "26.10@2026-12-22_1797964021",
+      "publishedAt": "2026-12-22T18:27:02Z",
+      "page": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/tag/26.10%402026-12-22_1797964021",
+      "releaseId": "493328235",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Constrict-26.10-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/download/26.10%402026-12-22_1797964021/Constrict-26.10-anylinux-x86_64.AppImage",
+          "assetId": "923227759",
+          "size": 94562011,
+          "sha256": "ec3d3c736a5f78fe48f21b0ac342d893d6996152c708c9a23c2a41516d819cc2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 6350,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/tag/26.10%402026-12-22_1797964021"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Constrict-26.10-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/download/26.10%402026-12-22_1797964021/Constrict-26.10-anylinux-aarch64.AppImage",
+          "assetId": "923227755",
+          "size": 87621694,
+          "sha256": "f82da2d05fece7a0bd929097a4c98f9aab56d68130b865b9fe0e4b320ca71312",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 6348,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/tag/26.10%402026-12-22_1797964021"
+          }
+        }
+      ]
+    }
+  ]
+}

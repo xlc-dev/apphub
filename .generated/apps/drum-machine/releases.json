@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.revisto.drum-machine",
+  "releases": [
+    {
+      "version": "2.2.0-1@2026-12-22_1797965359",
+      "publishedAt": "2026-12-22T18:49:21Z",
+      "page": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/tag/2.2.0-1%402026-12-22_1797965359",
+      "releaseId": "493356550",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Drum_Machine-2.2.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-22_1797965359/Drum_Machine-2.2.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923329663",
+          "size": 99416213,
+          "sha256": "d117cdaddd9b1b8cf4b71001ee60264166052b7f1e5a6cde5830b98977a45d61",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3193,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/tag/2.2.0-1%402026-12-22_1797965359"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Drum_Machine-2.2.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-22_1797965359/Drum_Machine-2.2.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923329657",
+          "size": 90712840,
+          "sha256": "2526704faa3c0891e1f2f4d7277bef6fcfa8935b55faf82b5ed3d37b1ae2ba66",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3192,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/tag/2.2.0-1%402026-12-22_1797965359"
+          }
+        }
+      ]
+    }
+  ]
+}

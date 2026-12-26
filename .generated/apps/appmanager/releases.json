@@ -2,19 +2,19 @@
   "appId": "com.github.AppManager",
   "releases": [
     {
-      "version": "v4.0.1",
-      "publishedAt": "2026-12-21T21:49:26Z",
-      "page": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1",
-      "notes": "## What's changed\n\n* fix(grid): show launch spinner instead of icon spin on launch (9de2e2f)\n* fix(ui): align apps title bar across views and reduce side panel counter font size (81beda1)\n* feat(apphub): add tooltips to submission form fields (776f261)\n* feat(sandbox): grant Location portal access when location is enabled (c225bb7)\n* feat(ui): animate grid reflow and sidebar folding on window resize (2d7213b)\n* feat(settings): enable app updates by default for new installations (95015a9)\n* build(appimage): explicitly bundle AppStream metainfo (d35b431)\n\n**Full Changelog**: https://github.com/kem-a/AppManager/compare/v4.0.0...v4.0.1",
-      "releaseId": "491908727",
+      "version": "v4.0.2",
+      "publishedAt": "2026-12-25T18:04:37Z",
+      "page": "https://github.com/kem-a/AppManager/releases/tag/v4.0.2",
+      "notes": "## What's changed\n\n* build(anyimage): use the kem-a uruntime fork with the suspend guard (f08a85d)\n* fix(sandbox): route every launch line of a sandboxed app's desktop files through sandbox-run. Installed apps are fixed at the next start. GHSA-p6wj-57mp-96vc (8f1648b)\n* fix(installer): replace colons in portable app image filenames. Colons in mount paths could break LD_LIBRARY_PATH-style lists. Fixes #272 (a1be629)\n* perf(apphub): resolve sandbox policies from the single catalog file. The policy check now takes about 1 s instead of 50+ s (607e290)\n* feat(sandbox): bind an AppImage read-only where $APPIMAGE names it (332a2ae)\n* fix(sandbox): keep app's own sandbox toggle out of profiles and presets (a5e7af8)\n* feat(sandbox): allow Chromium-based apps to run their own sandbox (842ff0f)\n* fix(sandbox): detect Chromium apps by resource pack when no sandbox helper (9b13e5e)\n* feat(install): add option to keep the original AppImage after installing. Fixes #270 (d9626ad)\n* fix(ui): remove animated grid cell reflow and list view search and sort animations (6511979)\n* fix(ui): improve cell spacing for grid view (d6a745f)\n\n**Full Changelog**: https://github.com/kem-a/AppManager/compare/v4.0.1...v4.0.2",
+      "releaseId": "497586201",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "AppManager-4.0.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-x86_64.AppImage",
-          "assetId": "918066212",
-          "size": 38587095,
-          "sha256": "2b881693aad21347ebed746dd29382bed94a61e5c0ac8b51adecce574c25464b",
+          "name": "AppManager-4.0.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-x86_64.AppImage",
+          "assetId": "942006861",
+          "size": 38941987,
+          "sha256": "ed68af522adbd49a9851313aa85dc2afe79f573a6ec7a172d863a3b5999e2b15",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,23 +28,23 @@
             "elfMachine": 62,
             "archive": {
               "format": "squashfs",
-              "offset": 1500392,
-              "bytesUsed": 4178,
+              "offset": 1540408,
+              "bytesUsed": 4218,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1"
+            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.2"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "AppManager-4.0.1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-aarch64.AppImage",
-          "assetId": "918066210",
-          "size": 37852575,
-          "sha256": "222a5c1dd5f0d2ca62a943bea320461b634b22063dd1e6845cadff9fcf77a69f",
+          "name": "AppManager-4.0.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-aarch64.AppImage",
+          "assetId": "942006856",
+          "size": 38161441,
+          "sha256": "873dcffb0b38a6511d308c2ee29d712f8659203baa0c830609d6850831999b5d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,14 +58,14 @@
             "elfMachine": 183,
             "archive": {
               "format": "squashfs",
-              "offset": 1373592,
-              "bytesUsed": 4178,
+              "offset": 1407320,
+              "bytesUsed": 4218,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.1"
+            "sourceUrl": "https://github.com/kem-a/AppManager/releases/tag/v4.0.2"
           }
         }
       ]

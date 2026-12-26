@@ -1,0 +1,39 @@
+{
+  "id": "net.clonehero.CloneHero",
+  "name": "Clone Hero",
+  "summary": "Classic instrument based rhythm game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Clone Hero is a classic instrument based rhythm game for Windows, Mac, Linux, and Android. It's playable with any 5 or 6 fret guitar controller, any midi drum kit, any game controller and even your keyboard! Jam out with Drums, 5-fret Guitar, or 6-fret Guitar online or local!"
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Clone Hero Development Team",
+    "url": "https://clonehero.net"
+  },
+  "homepage": "https://clonehero.net",
+  "links": {
+    "bugtracker": "https://github.com/flathub/net.clonehero.CloneHero/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

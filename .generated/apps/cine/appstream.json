@@ -1,0 +1,125 @@
+{
+  "id": "io.github.diegopvlk.Cine",
+  "name": "Cine",
+  "summary": "Play your videos",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Cine combines a clean interface with a high-performance engine to deliver a seamless viewing experience."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Simple Design: A refined, distraction-free interface"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "MPV-Based: Leverages the robust power of MPV for great playback and format support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Audio and Subtitles: Control track selection and synchronization for both"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Video Controls: Easily adjust brightness, contrast, zoom, aspect ratio, etc."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Diego Povliuk",
+    "url": "https://github.com/diegopvlk"
+  },
+  "homepage": "https://github.com/diegopvlk/Cine",
+  "repository": "https://github.com/diegopvlk/Cine",
+  "links": {
+    "bugtracker": "https://github.com/diegopvlk/Cine/issues",
+    "donation": "https://www.paypal.com/donate?hosted_button_id=DVL7H35GA66X6",
+    "translate": "https://hosted.weblate.org/projects/cine/app/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Audio",
+    "Video",
+    "Movie"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Video",
+    "Player"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Bekijk video's",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Cine brengt twee concepten samen: goede prestaties en een overzichtelijke vormgeving."
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Eenvoudig ontwerp: geraffineerd en afleidingsvrij"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Gebaseerd op MPV: alle functies van MPV, voor de beste afspeelervaring en ondersteuning van formaten"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Audio en ondertiteling: kies audio- en ondertitelsporen, en stem ze op elkaar af"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Videoregeling: pas de helderheid, het contrast, zoomniveau, de beeldverhouding, etc. aan."
+              }
+            ]
+          ]
+        }
+      ],
+      "keywords": [
+        "Audio",
+        "Video",
+        "Film"
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

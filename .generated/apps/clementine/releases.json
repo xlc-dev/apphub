@@ -1,0 +1,73 @@
+{
+  "appId": "org.clementine_player.Clementine",
+  "releases": [
+    {
+      "version": "1.4.9-1@2026-12-22_1797965599",
+      "publishedAt": "2026-12-22T18:53:21Z",
+      "page": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/tag/1.4.9-1%402026-12-22_1797965599",
+      "releaseId": "493362064",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Clementine-1.4.9-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.9-1%402026-12-22_1797965599/Clementine-1.4.9-1-anylinux-x86_64.AppImage",
+          "assetId": "923347826",
+          "size": 97788698,
+          "sha256": "3d3b4fca080a982385dcfe9ed265f77c9567480886145f30a9172cf1a3af592b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 13784,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/tag/1.4.9-1%402026-12-22_1797965599"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Clementine-1.4.9-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.9-1%402026-12-22_1797965599/Clementine-1.4.9-1-anylinux-aarch64.AppImage",
+          "assetId": "923347824",
+          "size": 93192039,
+          "sha256": "a6cb015f21f9c229ab52f839e3ebc5caa2cb73b3cd41e055e55da05c1a4dc4c2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 13784,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/tag/1.4.9-1%402026-12-22_1797965599"
+          }
+        }
+      ]
+    }
+  ]
+}

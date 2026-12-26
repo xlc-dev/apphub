@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "4d37b10782a3b399b0109d0fd1509e937eb57a94dfc8eb919ab5e3355aedc360",
-  "generatedAt": "2026-12-24T15:54:02.707Z",
+  "revision": "901b2552ac8e8c58d744a6a2003b65b6382c508b43df24ecd692a93b0973fd61",
+  "generatedAt": "2026-12-26T12:04:57.787Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -1976,55 +1976,29 @@
         "evidence": "https://github.com/kem-a/AppManager"
       },
       "sandbox": {
-        "sha256": "968f664c911c02a79a528bf7eeda07e54df878513f25d1841e74a73120c6fb8e",
+        "sha256": "d6e8598afbd3554da9342b9af3677debba1fe66c03ea26b00c60dedf42914753",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
           "audio": "none",
-          "processes": "full",
+          "processes": "isolated",
           "ipc": false,
           "filesystem": [
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            },
             {
               "location": "home",
               "access": "read-write"
             }
           ],
           "devices": [
-            "gpu",
-            "fuse"
+            "gpu"
           ],
           "sessionBus": {
-            "access": "filtered",
-            "rules": [
-              {
-                "name": "com.github.AppManager",
-                "access": "own"
-              },
-              {
-                "name": "org.freedesktop.Notifications",
-                "access": "talk"
-              },
-              {
-                "name": "org.freedesktop.secrets",
-                "access": "talk"
-              },
-              {
-                "name": "org.gnome.keyring.SystemPrompter",
-                "access": "talk"
-              },
-              {
-                "name": "org.kde.StatusNotifierWatcher",
-                "access": "talk"
-              },
-              {
-                "name": "org.kde.kwalletd5",
-                "access": "talk"
-              },
-              {
-                "name": "org.kde.kwalletd6",
-                "access": "talk"
-              }
-            ]
+            "access": "full",
+            "rules": []
           },
           "systemBus": {
             "access": "filtered",
@@ -2038,14 +2012,14 @@
         }
       },
       "release": {
-        "version": "v4.0.1",
-        "publishedAt": "2026-12-21T21:49:26Z",
+        "version": "v4.0.2",
+        "publishedAt": "2026-12-25T18:04:37Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-x86_64.AppImage",
-            "size": 38587095,
-            "sha256": "2b881693aad21347ebed746dd29382bed94a61e5c0ac8b51adecce574c25464b",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-x86_64.AppImage",
+            "size": 38941987,
+            "sha256": "ed68af522adbd49a9851313aa85dc2afe79f573a6ec7a172d863a3b5999e2b15",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2053,8 +2027,8 @@
               "elfMachine": 62,
               "archive": {
                 "format": "squashfs",
-                "offset": 1500392,
-                "bytesUsed": 4178,
+                "offset": 1540408,
+                "bytesUsed": 4218,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -2063,9 +2037,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.1/AppManager-4.0.1-anylinux-aarch64.AppImage",
-            "size": 37852575,
-            "sha256": "222a5c1dd5f0d2ca62a943bea320461b634b22063dd1e6845cadff9fcf77a69f",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-aarch64.AppImage",
+            "size": 38161441,
+            "sha256": "873dcffb0b38a6511d308c2ee29d712f8659203baa0c830609d6850831999b5d",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2073,8 +2047,8 @@
               "elfMachine": 183,
               "archive": {
                 "format": "squashfs",
-                "offset": 1373592,
-                "bytesUsed": 4178,
+                "offset": 1407320,
+                "bytesUsed": 4218,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -3845,7 +3819,7 @@
     {
       "id": "com.brave.Browser.Origin",
       "slug": "brave-origin",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1267489258\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Brave-Origin-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Brave-Origin-AppImage"
@@ -4389,7 +4363,7 @@
     {
       "id": "org.codeberg.cartridges",
       "slug": "cartridges",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1103778591\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cartridges-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Cartridges-AppImage"
@@ -4476,7 +4450,7 @@
     {
       "id": "com.cataclysm_tlg.cataclysm_tlg",
       "slug": "cataclysm-tlg",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1375083257\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage"
@@ -4550,7 +4524,7 @@
     {
       "id": "io.github.arnoansems.catacombgl",
       "slug": "catacombgl",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1168178441\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CatacombGL-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/CatacombGL-AppImage"
@@ -4648,7 +4622,7 @@
     {
       "id": "org.xfce.gitlab.catfish",
       "slug": "catfish",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1242428610\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Catfish-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Catfish-AppImage"
@@ -4839,7 +4813,7 @@
     {
       "id": "com.openai.chatgpt",
       "slug": "chatgpt",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1336220545\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage"
@@ -5075,7 +5049,7 @@
     {
       "id": "io.github.commonloon102.chocolate_stunts",
       "slug": "chocolate-stunts",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1409985406\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage"
@@ -5151,9 +5125,191 @@
       }
     },
     {
+      "id": "io.github.diegopvlk.Cine",
+      "slug": "cine",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1240694680\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cine-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Cine-AppImage"
+      },
+      "sandbox": {
+        "sha256": "87e6ee1d675041d26d733a174dd97f7dbbf38d6f93996ba18245767ae0f4f982",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.diegopvlk.Cine",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.diegopvlk.Cine",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v1.9.4@2026-12-22_1797965152",
+        "publishedAt": "2026-12-22T18:45:54Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Cine-AppImage/releases/download/v1.9.4%402026-12-22_1797965152/Cine-v1.9.4-anylinux-x86_64.AppImage",
+            "size": 84701012,
+            "sha256": "1f444babb91875fe740c998ba9c9df06e59d12780845f1fea02ef90698798f0e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 4424,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Cine-AppImage/releases/download/v1.9.4%402026-12-22_1797965152/Cine-v1.9.4-anylinux-aarch64.AppImage",
+            "size": 81412472,
+            "sha256": "c5ef62683216359885f6aa620a9990fca3852aceadcc6722836d5a238dbb7432",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 4419,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.github.rafostar.Clapper",
+      "slug": "clapper",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"991157296\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Clapper-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Clapper-AppImage"
+      },
+      "sandbox": {
+        "sha256": "1f05078409ce531e91afb4e85267cdf401f955a1dee19f0b52342acdf0caeb67",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "videos",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.github.rafostar.Clapper",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.github.rafostar.Clapper",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.10.0@2026-12-22_1797965087",
+        "publishedAt": "2026-12-22T18:44:49Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Clapper-AppImage/releases/download/0.10.0%402026-12-22_1797965087/Clapper-0.10.0-anylinux-x86_64.AppImage",
+            "size": 99704365,
+            "sha256": "7ccb55f080b7c58bc9f413f975f2a84227627c32f87ed82fd2698599dea7b161",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3875,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Clapper-AppImage/releases/download/0.10.0%402026-12-22_1797965087/Clapper-0.10.0-anylinux-aarch64.AppImage",
+            "size": 93391512,
+            "sha256": "ba7918de10e6b476caab42a6810314d58a61f79399d020de5d3949ccedcfd260",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3874,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.classicimageviewer.classicimageviewer",
       "slug": "classicimageviewer",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1247848891\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced"
@@ -5341,7 +5497,7 @@
     {
       "id": "io.github.anthropics.claude_code",
       "slug": "claude-code",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1234424637\",\"configuredUrl\":\"https://github.com/pkgforge-dev/claude-code-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/claude-code-AppImage"
@@ -5421,7 +5577,7 @@
     {
       "id": "com.claude.claude_desktop",
       "slug": "claude-desktop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1296704896\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Claude-Desktop-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage"
@@ -5536,9 +5692,229 @@
       }
     },
     {
+      "id": "org.claws_mail.Claws-Mail",
+      "slug": "claws-mail",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1258773128\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Claws-Mail-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Claws-Mail-AppImage"
+      },
+      "sandbox": {
+        "sha256": "8d9c5de0fe4453616ca9db2d8035e935a42aee6e1009acf7b9f7bdd8db890620",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.claws_mail.Claws-Mail",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "4.4.0-7@2026-12-07_1796674950",
+        "publishedAt": "2026-12-07T20:22:31Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/download/4.4.0-7%402026-12-07_1796674950/Claws_Mail-4.4.0-7-anylinux-x86_64.AppImage",
+            "size": 114920728,
+            "sha256": "0f0249f00d8576b535bb460ba00fa3703a6802162b4b3e6c425eb6e1ed4ba0d6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 23541,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Claws-Mail-AppImage/releases/download/4.4.0-7%402026-12-07_1796674950/Claws_Mail-4.4.0-7-anylinux-aarch64.AppImage",
+            "size": 118732758,
+            "sha256": "0bd13467951f74a37a55060f61f7084899b34d5c55393c5a9606879e2ab9e277",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 23541,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.clementine_player.Clementine",
+      "slug": "clementine",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1056500555\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Clementine-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Clementine-AppImage"
+      },
+      "sandbox": {
+        "sha256": "3e568fd54018986c5dead53e337991a33ff5253381aadc8bb10a414855421d49",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            },
+            {
+              "location": "music",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.clementine_player.Clementine",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierItem-2-2",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.clementine",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.clementine_player.Clementine",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.Player",
+                "access": "talk"
+              },
+              {
+                "name": "org.wiimotedev.deviceEvents",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.4.9-1@2026-12-22_1797965599",
+        "publishedAt": "2026-12-22T18:53:21Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.9-1%402026-12-22_1797965599/Clementine-1.4.9-1-anylinux-x86_64.AppImage",
+            "size": 97788698,
+            "sha256": "3d3b4fca080a982385dcfe9ed265f77c9567480886145f30a9172cf1a3af592b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 13784,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Clementine-AppImage/releases/download/1.4.9-1%402026-12-22_1797965599/Clementine-1.4.9-1-anylinux-aarch64.AppImage",
+            "size": 93192039,
+            "sha256": "a6cb015f21f9c229ab52f839e3ebc5caa2cb73b3cd41e055e55da05c1a4dc4c2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 13784,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.trevorbayless.cli_chess",
       "slug": "cli-chess",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"3620552\",\"projectId\":\"332327422\",\"configuredUrl\":\"https://github.com/trevorbayless/cli-chess\"}",
         "evidence": "https://github.com/trb346/cli-chess"
@@ -5609,7 +5985,7 @@
     {
       "id": "io.github.tomharte.clk",
       "slug": "clock-signal",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1168246252\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CLK-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/CLK-AppImage"
@@ -5681,9 +6057,78 @@
       }
     },
     {
+      "id": "net.clonehero.CloneHero",
+      "slug": "clonehero",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1290427643\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CloneHero-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/CloneHero-AppImage"
+      },
+      "sandbox": {
+        "sha256": "478e8bf8e07e925525687cf17426dc2e122c07f165c6a5de80b920f347a46a70",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "net.clonehero.CloneHero",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.clonehero.CloneHero",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v1.1.0.6142-final@2026-11-07_1794058940",
+        "publishedAt": "2026-11-07T13:42:21Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/CloneHero-AppImage/releases/download/v1.1.0.6142-final%402026-11-07_1794058940/Clone_Hero-v1.1.0.6142-final-anylinux-x86_64.AppImage",
+            "size": 863338375,
+            "sha256": "535cb524e53fcc31702817aab8c69db6100832755ace6ed3939201353f51c67d",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 861831359
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.clownacy.clownmdemu_frontend_clownmdemu",
       "slug": "clownmdemu",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1135970190\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced"
@@ -5751,6 +6196,100 @@
                 "bytesUsed": 2370,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.collaboraoffice.Office",
+      "slug": "collaboraoffice",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1106212084\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CollaboraOffice-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/CollaboraOffice-AppImage"
+      },
+      "sandbox": {
+        "sha256": "21ce1d23666ffb771e80854f19dcd97f7cc96f883ea22805cbe4fdbd73e4fc51",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "com.collaboraoffice.Office",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.collaboraoffice.Office",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.04.2.4-1@2026-11-01_1793557791",
+        "publishedAt": "2026-11-01T18:29:52Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/CollaboraOffice-AppImage/releases/download/26.04.2.4-1%402026-11-01_1793557791/Collabora_Office-26.04.2.4-1-anylinux-x86_64.AppImage",
+            "size": 317526910,
+            "sha256": "456d1fa3457295ee474a66b36bc2c853311bf765b2c4508c6bc6a17992b7db93",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 316019894
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/CollaboraOffice-AppImage/releases/download/26.04.2.4-1%402026-11-01_1793557791/Collabora_Office-26.04.2.4-1-anylinux-aarch64.AppImage",
+            "size": 313454351,
+            "sha256": "28622ecfed160c558c3859cdd9343485b6ade03c9f07b1ebd1879c7a88b2feda",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 312076303
               }
             },
             "installable": true
@@ -5838,7 +6377,7 @@
     {
       "id": "io.github.pkgforge_dev.commander_genius_appimage_commander_genius",
       "slug": "commander-genius",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1178730048\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Commander-Genius-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Commander-Genius-AppImage"
@@ -5904,6 +6443,194 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 9155,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.wartybix.Constrict",
+      "slug": "constrict",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1240695280\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Constrict-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Constrict-AppImage"
+      },
+      "sandbox": {
+        "sha256": "06795e1a5ba2677cc6ff0109f4eacb6bb2a495b3606f45627bc21914ff38e231",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.wartybix.Constrict",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.10@2026-12-22_1797964021",
+        "publishedAt": "2026-12-22T18:27:02Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/download/26.10%402026-12-22_1797964021/Constrict-26.10-anylinux-x86_64.AppImage",
+            "size": 94562011,
+            "sha256": "ec3d3c736a5f78fe48f21b0ac342d893d6996152c708c9a23c2a41516d819cc2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 6350,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Constrict-AppImage/releases/download/26.10%402026-12-22_1797964021/Constrict-26.10-anylinux-aarch64.AppImage",
+            "size": 87621694,
+            "sha256": "f82da2d05fece7a0bd929097a4c98f9aab56d68130b865b9fe0e4b320ca71312",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 6348,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.contourterminal.Contour",
+      "slug": "contour",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1215234703\",\"configuredUrl\":\"https://github.com/pkgforge-dev/contour-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/contour-AppImage"
+      },
+      "sandbox": {
+        "sha256": "fbee9024d27c1c993e0f44d29da2f568049007be60630cd9242d6ec5801b80a3",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.a11y.Bus",
+                "access": "talk"
+              },
+              {
+                "name": "org.contourterminal.Contour",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.contourterminal.Contour",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.8.0.9335-1@2026-12-22_1797965023",
+        "publishedAt": "2026-12-22T18:43:45Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
+            "size": 51221984,
+            "sha256": "4d1efc397b53579f98730481e8045a965ce439eab8e660b317d6b88a1f1724a9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 48600,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
+            "size": 50714726,
+            "sha256": "4edfd98d143635baa4815d13aa7825efec5a1fa7ed0e2cbb4ed35e43f4f2de06",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 48600,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -6050,9 +6777,220 @@
       }
     },
     {
+      "id": "com.github.hluk.copyq",
+      "slug": "copyq",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1199100446\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CopyQ-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/CopyQ-AppImage"
+      },
+      "sandbox": {
+        "sha256": "2c87cd2a20fb567c48a12722463694f1ed831039e6792420400acd12d0013f89",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "com.github.hluk.copyq",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.github.hluk.copyq",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "17.0.0-3@2026-12-22_1797965174",
+        "publishedAt": "2026-12-22T18:46:16Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/17.0.0-3%402026-12-22_1797965174/CopyQ-17.0.0-3-anylinux-x86_64.AppImage",
+            "size": 47637659,
+            "sha256": "b200fb2761dacf7094b18ea730cd8cc709d3f5a7b6efc1929aaed783a4b768aa",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 15128,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/CopyQ-AppImage/releases/download/17.0.0-3%402026-12-22_1797965174/CopyQ-17.0.0-3-anylinux-aarch64.AppImage",
+            "size": 47841634,
+            "sha256": "f1f6a054d180f916210637d5acabb0acdef817d4aa3374dee65dad01ce3f6b39",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 15130,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.jor.cromagrally",
+      "slug": "cromagrally",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1140452986\",\"configuredUrl\":\"https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "d7245de8e41f0e129691464c8ba601c6e1715002ceffc97b41c0dfc7e5051016",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.jor.cromagrally",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.jor.cromagrally",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "3.0.1@2026-10-22_1792688524",
+        "publishedAt": "2026-10-22T17:02:07Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-x86_64.AppImage",
+            "size": 143650387,
+            "sha256": "55a4d7d23b35758795b884b489d2a8c0dc7d55b8ec43f109a8accce0b3276366",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 142143371
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-aarch64.AppImage",
+            "size": 142865754,
+            "sha256": "29b00b0013b332aaf0aa55c7b92f941b9c0b0bf78e67060d19de7a659b66d005",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 141487706
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-riscv64.AppImage",
+            "size": 140738947,
+            "sha256": "f6772dda45b2b07335d6242ebd5591a3e808f08618d7ec121599736ab0842934",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 139207435
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.uazo.cromite",
       "slug": "cromite",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"893852969\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cromite-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Cromite-AppImage"
@@ -6149,7 +7087,7 @@
     {
       "id": "io.github.cuberite.cuberite",
       "slug": "cuberite",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1154467739\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cuberite-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Cuberite-AppImage"
@@ -6224,7 +7162,7 @@
     {
       "id": "io.github.pixelguys.cubyz",
       "slug": "cubyz",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1219784745\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cubyz-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Cubyz-AppImage"
@@ -6302,7 +7240,7 @@
     {
       "id": "com.cursor.cursor_cli",
       "slug": "cursor-cli",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1110946237\",\"configuredUrl\":\"https://github.com/pkgforge-dev/cursor-cli-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/cursor-cli-AppImage"
@@ -6378,7 +7316,7 @@
     {
       "id": "com.cursor.cursor",
       "slug": "cursor",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1088433436\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Cursor-AppImage-enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced"
@@ -6482,7 +7420,7 @@
     {
       "id": "io.github.interkarma.daggerfall_unity",
       "slug": "daggerfall-unity",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1185627994\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage"
@@ -6540,7 +7478,7 @@
     {
       "id": "io.github.deadbeef_player.deadbeef",
       "slug": "deadbeef",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"783977797\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DeaDBeeF-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage"
@@ -6641,7 +7579,7 @@
     {
       "id": "ai.storyteller.deckcraft",
       "slug": "deckcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408483412\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DeckCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DeckCraft-AppImage"
@@ -6723,7 +7661,7 @@
     {
       "id": "org.deepin.calculator",
       "slug": "deepin-calculator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1316885361\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Deepin-Calculator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage"
@@ -6789,7 +7727,7 @@
     {
       "id": "io.github.defold.defold",
       "slug": "defold",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139423967\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Defold-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Defold-AppImage"
@@ -6849,7 +7787,7 @@
     {
       "id": "net.sourceforge.denise",
       "slug": "denise",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1239124564\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Denise-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Denise-AppImage"
@@ -6927,7 +7865,7 @@
     {
       "id": "ai.storyteller.designcraft",
       "slug": "designcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408351115\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DesignCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DesignCraft-AppImage"
@@ -7012,9 +7950,100 @@
       }
     },
     {
+      "id": "org.diasurgical.DevilutionX",
+      "slug": "devilutionx",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1138986887\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "333f90a4a300df9945898672490a7081a04ec2bc3da4f304276c61d7b324db5d",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.diasurgical.DevilutionX",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.diasurgical.DevilutionX",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.5.5@2026-12-22_1797965195",
+        "publishedAt": "2026-12-22T18:46:37Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-x86_64.AppImage",
+            "size": 25002213,
+            "sha256": "52ae5e50582f1b3985333c2b2b99fbef890880a8d46436b637ee1f443b0800e5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 41295,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-aarch64.AppImage",
+            "size": 24133044,
+            "sha256": "4461a0b9b828260238edad8aff692e41a0f543f6b28507fd6d48b417dd263bed",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 41295,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "ai.cognition.devin_desktop",
       "slug": "devin-desktop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1447301671\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Devin-Desktop-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage"
@@ -7100,9 +8129,114 @@
       }
     },
     {
+      "id": "org.dhewm3.Dhewm3",
+      "slug": "dhewm3",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1141120194\",\"configuredUrl\":\"https://github.com/pkgforge-dev/dhewm3-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/dhewm3-AppImage"
+      },
+      "sandbox": {
+        "sha256": "6bb2ac088e0dd606ea9689ca6b2b07929f29878881a3d0ece1edfae09e6881be",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.dhewm3.Dhewm3",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.dhewm3.Dhewm3",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "455b88e8d@2026-10-24_1792811656",
+        "publishedAt": "2026-10-24T03:14:17Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-x86_64.AppImage",
+            "size": 28384590,
+            "sha256": "d0f49dd7a7c94ce87df1e90de45577b6b6f16dbb4d6d8ccdeb3003e1f099c23b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 26877574
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-aarch64.AppImage",
+            "size": 27719846,
+            "sha256": "ce8f8ad962c5f1fbb878e45c160fd746e324a10b13a8c574df8c86cdee8991c2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 26341798
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-riscv64.AppImage",
+            "size": 26448635,
+            "sha256": "1a7279eb11b35f9e4abb6c86f342f6f87edd875651ac8804c19b46cbe2047cd2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 24917123
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.gitlab.diffpdf",
       "slug": "diffpdf",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1247842002\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DiffPDF-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DiffPDF-AppImage"
@@ -7202,7 +8336,7 @@
     {
       "id": "io.github.dillo_browser.dillo",
       "slug": "dillo",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1259780538\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dillo-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Dillo-AppImage"
@@ -7289,7 +8423,7 @@
     {
       "id": "io.github.dingusdev.dingusppc",
       "slug": "dingusppc",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1337379512\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DingusPPC-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DingusPPC-AppImage"
@@ -7365,9 +8499,100 @@
       }
     },
     {
+      "id": "com.discordapp.Discord",
+      "slug": "discord",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1116871486\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Discord-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Discord-AppImage"
+      },
+      "sandbox": {
+        "sha256": "fa2528fb1a58d3df6ca2208cdf4e4a104b8604fbeb87be9761b2e5b8799bbadf",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "com.canonical.indicator.application",
+                "access": "talk"
+              },
+              {
+                "name": "com.canonical.Unity",
+                "access": "talk"
+              },
+              {
+                "name": "com.discordapp.Discord",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.discordapp.Discord",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.176-2@2026-12-22_1797965758",
+        "publishedAt": "2026-12-22T18:56:00Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Discord-AppImage/releases/download/1.0.176-2%402026-12-22_1797965758/Discord-1.0.176-2-anylinux-x86_64.AppImage",
+            "size": 226924467,
+            "sha256": "59a3fb64e0f10a135f94a982c8d1493827d7d7bf0d6abc47e7179302557e0453",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 7698,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.89luca89.distrobox",
       "slug": "distrobox",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1127023308\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Distrobox-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/distrobox-AppImage"
@@ -7443,7 +8668,7 @@
     {
       "id": "com.gitlab.dnzhrecomp",
       "slug": "dnzhrecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1176388163\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DNZHRecomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage"
@@ -7605,7 +8830,7 @@
     {
       "id": "io.github.rainchus.donkeykong64recomp",
       "slug": "donkeykong64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1351769197\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage"
@@ -7683,7 +8908,7 @@
     {
       "id": "io.github.spikehd.dorion",
       "slug": "dorion",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1246108514\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced"
@@ -7780,7 +9005,7 @@
     {
       "id": "io.github.schellingb.dosbox_pure_dosbox_pure_unleashed",
       "slug": "dosbox-pure-unleashed",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1227898103\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage"
@@ -7856,9 +9081,210 @@
       }
     },
     {
+      "id": "com.dosbox_x.DOSBox-X",
+      "slug": "dosbox-x",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1142004220\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DOSBox-X-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/DOSBox-X-AppImage"
+      },
+      "sandbox": {
+        "sha256": "88db134241e737ed4700fac759d495dac52fed7457a5c35ea0344ae381cb0015",
+        "policy": {
+          "network": "full",
+          "display": "x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.dosbox_x.DOSBox-X",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.dosbox_x.DOSBox-X",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2026.12.01@2026-12-22_1797965708",
+        "publishedAt": "2026-12-22T18:55:10Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-22_1797965708/DOSBox-X-2026.12.01-anylinux-x86_64.AppImage",
+            "size": 75691458,
+            "sha256": "00a4500c0b0da5fbd768ccd81bd3e43d6c78be186dbe874fa2aceabff231f602",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 4351,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-22_1797965708/DOSBox-X-2026.12.01-anylinux-aarch64.AppImage",
+            "size": 72673504,
+            "sha256": "9ecf878739ad79ef748a923b0e0fac853f96bf5930349e91fade47896dd9f0f3",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 4352,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kartkrew.RingRacers",
+      "slug": "dr-robotnik-s-ring-racers",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1154124706\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage"
+      },
+      "sandbox": {
+        "sha256": "4f8799750d822f4e47a0a89d6d04eedd350c7381304904247481bff652f093c4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.kartkrew.RingRacers",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kartkrew.RingRacers",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.4@2026-10-24_1792826191",
+        "publishedAt": "2026-10-24T07:16:32Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage/releases/download/2.4%402026-10-24_1792826191/Dr._Robotnik.s_Ring_Racers-2.4-anylinux-x86_64.AppImage",
+            "size": 751171508,
+            "sha256": "188f9562597872c3727a339a4d0f4cf7a2d9fd6068da47c1985a5cabdae640d6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 749664492
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage/releases/download/2.4%402026-10-24_1792826191/Dr._Robotnik.s_Ring_Racers-2.4-anylinux-aarch64.AppImage",
+            "size": 750617287,
+            "sha256": "e46363529a139fe69f6d412f6f3a7d32daf54602f07104a3587c82b8d6766b12",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 749239239
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage/releases/download/2.4%402026-10-24_1792826191/Dr._Robotnik.s_Ring_Racers-2.4-anylinux-riscv64.AppImage",
+            "size": 748100799,
+            "sha256": "862fc73005b7748bb55772eeaca54a0a661d461cabe1ff2d5c1934dfeffbb056",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 746569287
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.aarongiles.dreamm.dreamm",
       "slug": "dreamm",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1170264616\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DREAMM-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/DREAMM-AppImage"
@@ -7930,9 +9356,95 @@
       }
     },
     {
+      "id": "io.github.revisto.drum-machine",
+      "slug": "drum-machine",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139844751\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Drum-Machine-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Drum-Machine-AppImage"
+      },
+      "sandbox": {
+        "sha256": "ded90b8a9090ea58afe0845a66c4094c18e4e46724d56fc323b136518c089203",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.revisto.drum-machine",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.revisto.drum-machine",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.2.0-1@2026-12-22_1797965359",
+        "publishedAt": "2026-12-22T18:49:21Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-22_1797965359/Drum_Machine-2.2.0-1-anylinux-x86_64.AppImage",
+            "size": 99416213,
+            "sha256": "d117cdaddd9b1b8cf4b71001ee60264166052b7f1e5a6cde5830b98977a45d61",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3193,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Drum-Machine-AppImage/releases/download/2.2.0-1%402026-12-22_1797965359/Drum_Machine-2.2.0-1-anylinux-aarch64.AppImage",
+            "size": 90712840,
+            "sha256": "2526704faa3c0891e1f2f4d7277bef6fcfa8935b55faf82b5ed3d37b1ae2ba66",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3192,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.duckstation.duckstation",
       "slug": "duckstation-gpl",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187034058\",\"configuredUrl\":\"https://github.com/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced"
@@ -8006,7 +9518,7 @@
     {
       "id": "io.github.samueru_sama.dunst_appimage_dunst",
       "slug": "dunst",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"804783544\",\"configuredUrl\":\"https://github.com/pkgforge-dev/dunst-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/dunst-AppImage"
@@ -8088,7 +9600,7 @@
     {
       "id": "com.bay12games.dwarf_fortress_legacy",
       "slug": "dwarf-fortress-legacy",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1218215200\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage"
@@ -8144,7 +9656,7 @@
     {
       "id": "io.github.mcarcady.lnp_forge_dwarf_fortress",
       "slug": "dwarf-fortress",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1214664726\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage"
@@ -8216,9 +9728,200 @@
       }
     },
     {
+      "id": "com.github.wwmm.easyeffects",
+      "slug": "easyeffects",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1259467867\",\"configuredUrl\":\"https://github.com/pkgforge-dev/EasyEffects-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/EasyEffects-AppImage"
+      },
+      "sandbox": {
+        "sha256": "06926505547661e2188f55c5c3b1d48802de07ef9a443e47612997c572ca8b3c",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "com.github.wwmm.easyeffects",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "8.3.3@2026-12-22_1797965240",
+        "publishedAt": "2026-12-22T18:47:22Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.3.3%402026-12-22_1797965240/Easy_Effects-8.3.3-anylinux-x86_64.AppImage",
+            "size": 139715649,
+            "sha256": "a804170aaa9ccb7f81590adab26161d146ab54772a6d39325f1bee154df4a330",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1235,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.3.3%402026-12-22_1797965240/Easy_Effects-8.3.3-anylinux-aarch64.AppImage",
+            "size": 137368744,
+            "sha256": "e02413af3e09f91591de8b1d332a2e94d7ad7c5629f169384d8b2812a5e9ea00",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1235,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.gnome.EasyTAG",
+      "slug": "easytag",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"988718918\",\"configuredUrl\":\"https://github.com/pkgforge-dev/EasyTAG-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/EasyTAG-AppImage"
+      },
+      "sandbox": {
+        "sha256": "c4ebd5aa90bf8ffe307b3b59e7d1355984b0d034a039d84b30b95b17da4e5d17",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            },
+            {
+              "location": "music",
+              "access": "read-write"
+            }
+          ],
+          "devices": [],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.gnome.EasyTAG",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.4.3-19@2026-12-02_1796196558",
+        "publishedAt": "2026-12-02T07:29:20Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
+            "size": 19803833,
+            "sha256": "3766f2495c5e332d0fb8714708b52796b367ccb74a7c9dcdefebe130bca40e82",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 18505,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
+            "size": 19166178,
+            "sha256": "493def959876f53245fec7454a17d86ade6fd143f84bdc6cb514cf529ee70efb",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 18507,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.bitbucket.ecwolf",
       "slug": "ecwolf",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1141127811\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ECWolf-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ECWolf-AppImage"
@@ -8310,7 +10013,7 @@
     {
       "id": "ai.storyteller.effectcraft",
       "slug": "effectcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408350491\",\"configuredUrl\":\"https://github.com/pkgforge-dev/EffectCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/EffectCraft-AppImage"
@@ -8390,9 +10093,91 @@
       }
     },
     {
+      "id": "app.drey.Elastic",
+      "slug": "elastic",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1095646138\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Elastic-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Elastic-AppImage"
+      },
+      "sandbox": {
+        "sha256": "e8f748a1f2ecaa1b1a5a6cbaf662778ff8e8e2e6eef64a43d9160e91ea6d83e7",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "app.drey.Elastic",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.0.4-1@2026-12-22_1797956159",
+        "publishedAt": "2026-12-22T16:16:00Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/download/1.0.4-1%402026-12-22_1797956159/Elastic-1.0.4-1-anylinux-x86_64.AppImage",
+            "size": 32226097,
+            "sha256": "4d7228efa520e04ec254fecec0172005f07a5993b4b7a3e37d2ddbcbabdb4288",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8810,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Elastic-AppImage/releases/download/1.0.4-1%402026-12-22_1797956159/Elastic-1.0.4-1-anylinux-aarch64.AppImage",
+            "size": 31781680,
+            "sha256": "026cd3a27c61cde1238c8e2783c16f785f04614555654d19a720f473f5d17d70",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8810,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.epsxe.epsxe",
       "slug": "epsxe",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1106289908\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ePSXe-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ePSXe-AppImage"
@@ -8448,7 +10233,7 @@
     {
       "id": "io.gitlab.sonicdcer.extremegrecomp",
       "slug": "extremegrecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1343604836\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage"
@@ -8603,7 +10388,7 @@
     {
       "id": "io.github.fabiensanglard.another_world_bytecode_interpreter_fabother_world",
       "slug": "fabother-world",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1141184781\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Fabother-World-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Fabother-World-AppImage"
@@ -8681,7 +10466,7 @@
     {
       "id": "io.github.tsujan.featherpad",
       "slug": "featherpad",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1167886672\",\"configuredUrl\":\"https://github.com/pkgforge-dev/FeatherPad-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/FeatherPad-AppImage"
@@ -8772,7 +10557,7 @@
     {
       "id": "org.ffmpeg.ffmpeg",
       "slug": "ffmpeg",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1146163439\",\"configuredUrl\":\"https://github.com/pkgforge-dev/FFmpeg-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ffmpeg-AppImage"
@@ -8854,7 +10639,7 @@
     {
       "id": "ai.storyteller.filmcraft",
       "slug": "filmcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408292864\",\"configuredUrl\":\"https://github.com/pkgforge-dev/FilmCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/FilmCraft-AppImage"
@@ -8936,7 +10721,7 @@
     {
       "id": "org.flashrom.flashrom",
       "slug": "flashrom",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1248471273\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Flashrom-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Flashrom-AppImage"
@@ -9019,7 +10804,7 @@
     {
       "id": "io.github.mmtrt.foobar2000_appimage_foobar2000",
       "slug": "foobar2000",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1357070489\",\"configuredUrl\":\"https://github.com/pkgforge-dev/foobar2000-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/foobar2000-AppImage"
@@ -9278,7 +11063,7 @@
     {
       "id": "io.github.galculator.galculator",
       "slug": "galculator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1197388659\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Galculator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Galculator-AppImage"
@@ -9387,7 +11172,7 @@
     {
       "id": "io.github.valvesoftware.gamescope",
       "slug": "gamescope",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226637817\",\"configuredUrl\":\"https://github.com/pkgforge-dev/gamescope-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/gamescope-AppImage"
@@ -9548,7 +11333,7 @@
     {
       "id": "io.github.drhelius.gearboy",
       "slug": "gearboy",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1194342301\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gearboy-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gearboy-AppImage"
@@ -9626,7 +11411,7 @@
     {
       "id": "io.github.drhelius.gearcoleco",
       "slug": "gearcoleco",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187642142\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gearcoleco-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gearcoleco-AppImage"
@@ -9704,7 +11489,7 @@
     {
       "id": "io.github.drhelius.geargrafx",
       "slug": "geargrafx",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187593187\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Geargrafx-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Geargrafx-AppImage"
@@ -9782,7 +11567,7 @@
     {
       "id": "io.github.drhelius.gearlynx",
       "slug": "gearlynx",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187142470\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gearlynx-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gearlynx-AppImage"
@@ -9860,7 +11645,7 @@
     {
       "id": "io.github.drhelius.gearsystem",
       "slug": "gearsystem",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187579524\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gearsystem-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gearsystem-AppImage"
@@ -9938,7 +11723,7 @@
     {
       "id": "io.github.drhelius.geartowns",
       "slug": "geartowns",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1432771884\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Geartowns-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Geartowns-AppImage"
@@ -10021,7 +11806,7 @@
     {
       "id": "com.ghostscript.ghostscript",
       "slug": "ghostscript",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1308884013\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Ghostscript-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Ghostscript-AppImage"
@@ -10101,7 +11886,7 @@
     {
       "id": "io.github.ghostty_org.ghostty",
       "slug": "ghostty",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"912943674\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ghostty-appimage\"}",
         "evidence": "https://github.com/pkgforge-dev/ghostty-appimage"
@@ -10179,7 +11964,7 @@
     {
       "id": "io.github.diolinux.photogimp",
       "slug": "gimp-and-photogimp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"886379602\",\"configuredUrl\":\"https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage"
@@ -10266,7 +12051,7 @@
     {
       "id": "io.github.pol_rivero.github_desktop_plus",
       "slug": "github-desktop-plus",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1167423388\",\"configuredUrl\":\"https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced"
@@ -10370,7 +12155,7 @@
     {
       "id": "io.github.kainjow.glypha",
       "slug": "glypha",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1206876285\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Glypha-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Glypha-AppImage"
@@ -10448,7 +12233,7 @@
     {
       "id": "org.gnome.gitlab.gnome_system_monitor",
       "slug": "gnome-system-monitor",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1094324824\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage"
@@ -10530,7 +12315,7 @@
     {
       "id": "org.gnu.gnu_freedink",
       "slug": "gnu-freedink",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1162307350\",\"configuredUrl\":\"https://github.com/pkgforge-dev/GNU-FreeDink-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage"
@@ -10608,7 +12393,7 @@
     {
       "id": "ai.aaif.goose",
       "slug": "goose-desktop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1447130024\",\"configuredUrl\":\"https://github.com/pkgforge-dev/goose-Desktop-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/goose-Desktop-AppImage"
@@ -10716,7 +12501,7 @@
     {
       "id": "io.github.lseurttyuu.gpu_t",
       "slug": "gpu-t",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"56368375\",\"projectId\":\"1131361873\",\"configuredUrl\":\"https://github.com/lseurttyuu/GPU-T\"}",
         "evidence": "https://github.com/lseurttyuu/GPU-T"
@@ -10891,7 +12676,7 @@
     {
       "id": "io.github.mumu_lhl.gram",
       "slug": "gram",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1207887969\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gram-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced"
@@ -10973,7 +12758,7 @@
     {
       "id": "ai.storyteller.gridcraft",
       "slug": "gridcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1412996470\",\"configuredUrl\":\"https://github.com/pkgforge-dev/GridCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/GridCraft-AppImage"
@@ -11060,7 +12845,7 @@
     {
       "id": "net.imput.helium",
       "slug": "helium-browser",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1190966480\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced"
@@ -11177,7 +12962,7 @@
     {
       "id": "de.hp_15c_simulator.hp15c",
       "slug": "hp-15c",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1197343899\",\"configuredUrl\":\"https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage"
@@ -11418,7 +13203,7 @@
     {
       "id": "io.github.nab138.iloader",
       "slug": "iloader",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1245428530\",\"configuredUrl\":\"https://github.com/pkgforge-dev/iloader-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced"
@@ -11527,7 +13312,7 @@
     {
       "id": "org.imagemagick.ImageMagick",
       "slug": "imagemagick",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1146601787\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ImageMagick-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ImageMagick-AppImage"
@@ -11607,7 +13392,7 @@
     {
       "id": "de.mister_muffin.img2pdf",
       "slug": "img2pdf",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1304471279\",\"configuredUrl\":\"https://github.com/pkgforge-dev/img2pdf-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/img2pdf-AppImage"
@@ -11779,7 +13564,7 @@
     {
       "id": "io.github.dscharrer.innoextract",
       "slug": "innoextract",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1196275630\",\"configuredUrl\":\"https://github.com/pkgforge-dev/innoextract-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/innoextract-AppImage"
@@ -11873,7 +13658,7 @@
     {
       "id": "io.github.itsmattkc.isle_isle_portable",
       "slug": "isle-portable",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143828172\",\"configuredUrl\":\"https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced"
@@ -11951,7 +13736,7 @@
     {
       "id": "io.github.itgmania.itgmania",
       "slug": "itgmania",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1175687757\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ITGmania-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ITGmania-AppImage"
@@ -12030,7 +13815,7 @@
     {
       "id": "br.gov.itr2025",
       "slug": "itr2025",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1205661192\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ITR2025-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ITR2025-AppImage"
@@ -12108,7 +13893,7 @@
     {
       "id": "br.gov.receitafederal.itr2026",
       "slug": "itr2026",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1335988011\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ITR2026-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ITR2026-AppImage"
@@ -12186,7 +13971,7 @@
     {
       "id": "org.kde.partitionmanager",
       "slug": "kde-partition-manager",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1245448008\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KDE-Partition-Manager-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/KDE-Partition-Manager-AppImage"
@@ -12272,7 +14057,7 @@
     {
       "id": "org.kde.invent.kdeconnect",
       "slug": "kdeconnect",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"938936560\",\"configuredUrl\":\"https://github.com/pkgforge-dev/kdeconnect-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/kdeconnect-AppImage"
@@ -12384,7 +14169,7 @@
     {
       "id": "net.keeperfx.keeperfx",
       "slug": "keeperfx",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1199019510\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KeeperFX-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/KeeperFX-AppImage"
@@ -12554,7 +14339,7 @@
     {
       "id": "io.github.fcare.kronos",
       "slug": "kronos",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1107134582\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Kronos-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Kronos-AppImage"
@@ -12632,7 +14417,7 @@
     {
       "id": "io.github.kytyps5.kytyps5",
       "slug": "kytyps5",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1398832374\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KytyPS5-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/KytyPS5-AppImage"
@@ -12695,7 +14480,7 @@
     {
       "id": "org.ladybird.ladybird",
       "slug": "ladybird",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1056591425\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ladybird-appimage\"}",
         "evidence": "https://github.com/pkgforge-dev/ladybird-appimage"
@@ -12791,7 +14576,7 @@
     {
       "id": "io.github.lbalab.lba2_classic_community",
       "slug": "lba2-classic-community",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"98108546\",\"projectId\":\"421054355\",\"configuredUrl\":\"https://github.com/LBALab/lba2-classic-community\"}",
         "evidence": "https://github.com/LBALab/lba2-classic-community"
@@ -12865,7 +14650,7 @@
     {
       "id": "io.github.rmcrackan.libation",
       "slug": "libation",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139263464\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Libation-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Libation-AppImage"
@@ -13004,7 +14789,7 @@
     {
       "id": "ai.storyteller.lightcraft",
       "slug": "lightcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408348356\",\"configuredUrl\":\"https://github.com/pkgforge-dev/LightCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/LightCraft-AppImage"
@@ -13086,7 +14871,7 @@
     {
       "id": "io.github.psygreg.linuxtoys",
       "slug": "linuxtoys",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1174386043\",\"configuredUrl\":\"https://github.com/pkgforge-dev/LinuxToys-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/LinuxToys-AppImage"
@@ -13246,7 +15031,7 @@
     {
       "id": "net.launchpad.maniadrive",
       "slug": "maniadrive",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1190597339\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ManiaDrive-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ManiaDrive-AppImage"
@@ -13302,7 +15087,7 @@
     {
       "id": "com.gitlab.mariokart64recomp",
       "slug": "mariokart64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1176374644\",\"configuredUrl\":\"https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage"
@@ -13380,7 +15165,7 @@
     {
       "id": "org.mate.calc",
       "slug": "mate-calculator",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1301013893\",\"configuredUrl\":\"https://github.com/pkgforge-dev/MATE-Calculator-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage"
@@ -13458,7 +15243,7 @@
     {
       "id": "io.github.mednafen.mednafen",
       "slug": "mednafen",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1052594487\",\"configuredUrl\":\"https://github.com/pkgforge-dev/mednafen-appimage\"}",
         "evidence": "https://github.com/pkgforge-dev/mednafen-AppImage"
@@ -13532,7 +15317,7 @@
     {
       "id": "io.github.megaman64recomp.megaman64recompiled_megaman64recomp",
       "slug": "megaman64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226236196\",\"configuredUrl\":\"https://github.com/pkgforge-dev/MegaMan64Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/MegaMan64Recomp-AppImage"
@@ -13610,7 +15395,7 @@
     {
       "id": "org.mesa3d.mesa",
       "slug": "mesa",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1112132419\",\"configuredUrl\":\"https://github.com/pkgforge-dev/MESA-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/MESA-AppImage"
@@ -13769,7 +15554,7 @@
     {
       "id": "io.github.nukeykt.nblood",
       "slug": "nblood",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1138795847\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NBlood-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/NBlood-AppImage"
@@ -13861,7 +15646,7 @@
     {
       "id": "org.nethack.nethack_x11",
       "slug": "nethack-x11",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1162228585\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NetHack-X11-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/NetHack-X11-AppImage"
@@ -14013,7 +15798,7 @@
     {
       "id": "io.github.zaps166.nfsiise",
       "slug": "nfsiise",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1152530488\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NFSIISE-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/NFSIISE-AppImage"
@@ -14087,7 +15872,7 @@
     {
       "id": "io.github.l3ib.nitrogen",
       "slug": "nitrogen",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1251861565\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Nitrogen-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Nitrogen-AppImage"
@@ -14165,7 +15950,7 @@
     {
       "id": "io.github.nota_daw.nota",
       "slug": "nota-daw",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1425357526\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced"
@@ -14228,7 +16013,7 @@
     {
       "id": "io.github.azo234.np2kai",
       "slug": "np2kai",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1203227196\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage"
@@ -14306,7 +16091,7 @@
     {
       "id": "io.github.cxfcxf.nscb_desktop",
       "slug": "nscb-desktop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1422529822\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced"
@@ -14384,7 +16169,7 @@
     {
       "id": "io.github.nicoboss.nsz",
       "slug": "nsz",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1031094786\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NSZ-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/NSZ-AppImage"
@@ -14464,7 +16249,7 @@
     {
       "id": "io.github.mralaux.nugget_doom",
       "slug": "nugget-doom",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1157966260\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced"
@@ -14556,7 +16341,7 @@
     {
       "id": "io.github.nxengine.nxengine_evo",
       "slug": "nxengine-evo",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1138876687\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced"
@@ -14762,7 +16547,7 @@
     {
       "id": "io.github.ocrmypdf.ocrmypdf",
       "slug": "ocrmypdf",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1258879045\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OCRmyPDF-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage"
@@ -14946,7 +16731,7 @@
     {
       "id": "io.github.opencoduo.coduomp",
       "slug": "open-cod-uo",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1396882820\",\"configuredUrl\":\"https://github.com/pkgforge-dev/opencoduo-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/opencoduo-AppImage"
@@ -15009,7 +16794,7 @@
     {
       "id": "io.github.openboardview.openboardview",
       "slug": "openboardview",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1225829833\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenBoardView-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenBoardView-AppImage"
@@ -15124,7 +16909,7 @@
     {
       "id": "io.github.pjasicek.openclaw",
       "slug": "openclaw",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1157238333\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenClaw-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenClaw-AppImage"
@@ -15198,7 +16983,7 @@
     {
       "id": "io.github.pablocpas.opencmr2",
       "slug": "opencmr2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1425011567\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenCMR2-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenCMR2-AppImage"
@@ -15281,7 +17066,7 @@
     {
       "id": "io.github.try.opengothic",
       "slug": "opengothic",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1226424041\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenGothic-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenGothic-AppImage"
@@ -15359,7 +17144,7 @@
     {
       "id": "io.github.alistert.openjazz",
       "slug": "openjazz",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1141766204\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenJazz-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenJazz-AppImage"
@@ -15451,7 +17236,7 @@
     {
       "id": "io.github.tonihele.openkeeper",
       "slug": "openkeeper",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1209300843\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenKeeper-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenKeeper-AppImage"
@@ -15534,7 +17319,7 @@
     {
       "id": "io.github.xproger.openlara",
       "slug": "openlara",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143952984\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenLara-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenLara-AppImage"
@@ -15626,7 +17411,7 @@
     {
       "id": "io.github.openloco.openloco",
       "slug": "openloco",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1195468188\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenLoco-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenLoco-AppImage"
@@ -15724,7 +17509,7 @@
     {
       "id": "org.openmoh.openmohaa",
       "slug": "openmohaa",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1366804617\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenMoHAA-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage"
@@ -15816,7 +17601,7 @@
     {
       "id": "io.github.corepunch.open_realm",
       "slug": "openrealm",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1409992480\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenRealm-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenRealm-AppImage"
@@ -15899,7 +17684,7 @@
     {
       "id": "io.github.evilsocket.opensnitch",
       "slug": "opensnitch",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1358045767\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenSnitch-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenSnitch-AppImage"
@@ -15994,7 +17779,7 @@
     {
       "id": "io.github.openswe1r.openswe1r",
       "slug": "openswe1r",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1169056524\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenSWE1R-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage"
@@ -16068,7 +17853,7 @@
     {
       "id": "io.github.afritz1.opentesarena",
       "slug": "opentesarena",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1171358656\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenTESArena-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenTESArena-AppImage"
@@ -16166,7 +17951,7 @@
     {
       "id": "io.github.opentubex.opentubex",
       "slug": "opentubex",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"256300908\",\"projectId\":\"1124960339\",\"configuredUrl\":\"https://github.com/OpenTubeX/OpenTubeX\"}",
         "evidence": "https://github.com/OpenTubeX/OpenTubeX"
@@ -16286,7 +18071,7 @@
     {
       "id": "io.github.kscl.opentyrian2000",
       "slug": "opentyrian2000",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1142097193\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenTyrian2000-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage"
@@ -16378,7 +18163,7 @@
     {
       "id": "io.github.oxicord.oxicord",
       "slug": "oxicord",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1246545747\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Oxicord-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Oxicord-AppImage"
@@ -16449,7 +18234,7 @@
     {
       "id": "io.github.sethrobinson.patchy",
       "slug": "patchy",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1443847619\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Patchy-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Patchy-AppImage"
@@ -16531,7 +18316,7 @@
     {
       "id": "io.github.yarl.pattypan",
       "slug": "pattypan",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1238197043\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Pattypan-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Pattypan-AppImage"
@@ -16591,7 +18376,7 @@
     {
       "id": "io.github.nblood.nblood_pcexhumed",
       "slug": "pcexhumed",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1146638109\",\"configuredUrl\":\"https://github.com/pkgforge-dev/PCExhumed-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/PCExhumed-AppImage"
@@ -16683,7 +18468,7 @@
     {
       "id": "io.github.grumpycoders.pcsx_redux",
       "slug": "pcsx-redux",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1186727282\",\"configuredUrl\":\"https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced"
@@ -16761,7 +18546,7 @@
     {
       "id": "ai.storyteller.pdfcraft",
       "slug": "pdfcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408349410\",\"configuredUrl\":\"https://github.com/pkgforge-dev/PdfCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/PdfCraft-AppImage"
@@ -16848,7 +18633,7 @@
     {
       "id": "ai.storyteller.photocraft",
       "slug": "photocraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408160762\",\"configuredUrl\":\"https://github.com/pkgforge-dev/PhotoCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/PhotoCraft-AppImage"
@@ -16935,7 +18720,7 @@
     {
       "id": "org.freedesktop.gitlab.piglit",
       "slug": "piglit",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1198022830\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Piglit-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Piglit-AppImage"
@@ -17106,7 +18891,7 @@
     {
       "id": "io.github.analogdevicesinc.pixelpulse2",
       "slug": "pixelpulse2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"901711020\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Pixelpulse2-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Pixelpulse2-AppImage"
@@ -17304,7 +19089,7 @@
     {
       "id": "io.github.samueru_sama.playerctl_appimage_playerctl",
       "slug": "playerctl",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"802331806\",\"configuredUrl\":\"https://github.com/pkgforge-dev/playerctl-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/playerctl-AppImage"
@@ -17375,7 +19160,7 @@
     {
       "id": "com.thomasokken.plus42",
       "slug": "plus42",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1201025464\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Plus42-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Plus42-AppImage"
@@ -17452,7 +19237,7 @@
     {
       "id": "io.github.samueru_sama.polybar_appimage_polybar",
       "slug": "polybar",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"802209456\",\"configuredUrl\":\"https://github.com/pkgforge-dev/polybar-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Polybar-AppImage"
@@ -17525,7 +19310,7 @@
     {
       "id": "io.github.brunonymous.powermanga",
       "slug": "powermanga",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1163749149\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Powermanga-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Powermanga-AppImage"
@@ -17603,7 +19388,7 @@
     {
       "id": "io.github.friskthefallenhuman.prey2006",
       "slug": "prey2006",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1201718095\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Prey2006-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Prey2006-AppImage"
@@ -17681,7 +19466,7 @@
     {
       "id": "io.github.luebking.qarma",
       "slug": "qarma",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1134534160\",\"configuredUrl\":\"https://github.com/pkgforge-dev/qarma-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/qarma-AppImage"
@@ -17763,7 +19548,7 @@
     {
       "id": "org.qemu.qemu",
       "slug": "qemu",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1191585558\",\"configuredUrl\":\"https://github.com/pkgforge-dev/QEMU-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/QEMU-AppImage"
@@ -17843,7 +19628,7 @@
     {
       "id": "io.github.easymodo.qimgv",
       "slug": "qimgv",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1108052871\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Qimgv-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Qimgv-AppImage"
@@ -17925,7 +19710,7 @@
     {
       "id": "io.github.lxqt.qterminal",
       "slug": "qterminal",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1167844090\",\"configuredUrl\":\"https://github.com/pkgforge-dev/QTerminal-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/QTerminal-AppImage"
@@ -18099,7 +19884,7 @@
     {
       "id": "io.github.outfoxxed.quickshell",
       "slug": "quickshell",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1193237797\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Quickshell-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Quickshell-AppImage"
@@ -18198,7 +19983,7 @@
     {
       "id": "io.github.skynettx.raptor",
       "slug": "raptor",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1203653957\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Raptor-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Raptor-AppImage"
@@ -18290,7 +20075,7 @@
     {
       "id": "io.github.nukeykt.rednukem",
       "slug": "rednukem",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1138838399\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Rednukem-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Rednukem-AppImage"
@@ -18382,7 +20167,7 @@
     {
       "id": "io.github.opendriver2.redriver2",
       "slug": "redriver2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1162045306\",\"configuredUrl\":\"https://github.com/pkgforge-dev/REDRIVER2-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/REDRIVER2-AppImage"
@@ -18440,7 +20225,7 @@
     {
       "id": "io.github.rigsofrods.rigs_of_rods",
       "slug": "rigs-of-rods",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1196721572\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage"
@@ -18498,7 +20283,7 @@
     {
       "id": "net.riseup.riseup_vpn",
       "slug": "riseup-vpn",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1154787267\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Riseup-VPN-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage"
@@ -18671,7 +20456,7 @@
     {
       "id": "io.github.samueru_sama.rofi_appimage_rofi",
       "slug": "rofi",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"789428801\",\"configuredUrl\":\"https://github.com/pkgforge-dev/rofi-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/rofi-AppImage"
@@ -18748,7 +20533,7 @@
     {
       "id": "io.github.fataldecomp.roller",
       "slug": "roller",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143934084\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ROLLER-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/ROLLER-AppImage"
@@ -18840,7 +20625,7 @@
     {
       "id": "io.github.martichou.rquickshare",
       "slug": "rquickshare",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1194300103\",\"configuredUrl\":\"https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced"
@@ -18916,7 +20701,7 @@
     {
       "id": "io.github.rubberduckycooly.sonic_cd_11_decompilation_rsdkv3",
       "slug": "rsdkv3",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139766679\",\"configuredUrl\":\"https://github.com/pkgforge-dev/RSDKv3-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/RSDKv3-AppImage"
@@ -18994,7 +20779,7 @@
     {
       "id": "io.github.rubberduckycooly.sonic_1_2_2013_decompilation_rsdkv4",
       "slug": "rsdkv4",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139781802\",\"configuredUrl\":\"https://github.com/pkgforge-dev/RSDKv4-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/RSDKv4-AppImage"
@@ -19072,7 +20857,7 @@
     {
       "id": "org.rvgl.rvgl",
       "slug": "rvgl",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1182635760\",\"configuredUrl\":\"https://github.com/pkgforge-dev/RVGL-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/RVGL-AppImage"
@@ -19150,7 +20935,7 @@
     {
       "id": "io.github.pickrecalled.sacdextractgui",
       "slug": "sacdextractgui",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1227228048\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SACDExtractGUI-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage"
@@ -19232,7 +21017,7 @@
     {
       "id": "io.github.bk_tn.sanicball",
       "slug": "sanicball",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1152478831\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Sanicball-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Sanicball-AppImage"
@@ -19288,7 +21073,7 @@
     {
       "id": "io.github.satty_org.satty",
       "slug": "satty",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1200402795\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Satty-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Satty-AppImage"
@@ -19370,7 +21155,7 @@
     {
       "id": "io.github.genymobile.scrcpy",
       "slug": "scrcpy",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1030444229\",\"configuredUrl\":\"https://github.com/pkgforge-dev/scrcpy-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/scrcpy-AppImage"
@@ -19450,7 +21235,7 @@
     {
       "id": "io.github.gnacho.Scribe",
       "slug": "scribe",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"10582292\",\"projectId\":\"90312040\",\"configuredUrl\":\"https://github.com/gnacho/scribe\"}",
         "evidence": "https://github.com/gnacho/scribe"
@@ -19538,7 +21323,7 @@
     {
       "id": "io.github.nagyd.sdlpop",
       "slug": "sdlpop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143251200\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SDLPoP-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SDLPoP-AppImage"
@@ -19616,7 +21401,7 @@
     {
       "id": "io.github.servo.servo",
       "slug": "servo",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1080299073\",\"configuredUrl\":\"https://github.com/pkgforge-dev/servo-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/servo-AppImage"
@@ -19688,7 +21473,7 @@
     {
       "id": "io.github.prolog.shadow_of_the_wyrm",
       "slug": "shadow-of-the-wyrm",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1439527476\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage"
@@ -19765,7 +21550,7 @@
     {
       "id": "io.github.korkman.macemu_appimage_builder_sheepshaver",
       "slug": "sheepshaver",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1338087564\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SheepShaver-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SheepShaver-AppImage"
@@ -19842,7 +21627,7 @@
     {
       "id": "io.github.rockinchaos.shiru",
       "slug": "shiru",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1268636615\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Shiru-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Shiru-AppImage"
@@ -19907,7 +21692,7 @@
     {
       "id": "io.github.rhy3756547.simitone",
       "slug": "simitone",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1161500376\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Simitone-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Simitone-AppImage"
@@ -19963,7 +21748,7 @@
     {
       "id": "io.github.skylersaleh.skyemu",
       "slug": "skyemu",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1228714379\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SkyEmu-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SkyEmu-AppImage"
@@ -20041,7 +21826,7 @@
     {
       "id": "io.github.cdlewis.snowboardkids2recomp",
       "slug": "snowboardkids2recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1288892955\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage"
@@ -20119,7 +21904,7 @@
     {
       "id": "io.github.rubberduckycooly.sonic_mania_decompilation",
       "slug": "sonic-mania-decompilation",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1139661975\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage"
@@ -20197,7 +21982,7 @@
     {
       "id": "org.srb2.sonic_robo_blast_2",
       "slug": "sonic-robo-blast-2",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1154087751\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SRB2-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SRB2-AppImage"
@@ -20275,7 +22060,7 @@
     {
       "id": "io.github.david20122.sound_space_plus",
       "slug": "sound-space-plus",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1084645090\",\"configuredUrl\":\"https://github.com/pkgforge-dev/sound-space-plus-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/sound-space-plus-AppImage"
@@ -20331,7 +22116,7 @@
     {
       "id": "ai.storyteller.soundcraft",
       "slug": "soundcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1424135398\",\"configuredUrl\":\"https://github.com/pkgforge-dev/SoundCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/SoundCraft-AppImage"
@@ -20414,7 +22199,7 @@
     {
       "id": "org.suckless.st.st",
       "slug": "st",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"946594673\",\"configuredUrl\":\"https://github.com/pkgforge-dev/st-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/st-AppImage"
@@ -20472,7 +22257,7 @@
     {
       "id": "com.gitlab.starfox64recomp",
       "slug": "starfox64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1176394549\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Starfox64Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage"
@@ -20550,7 +22335,7 @@
     {
       "id": "rs.starship.starship",
       "slug": "starship",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143035392\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Starship-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced"
@@ -20696,7 +22481,7 @@
     {
       "id": "chat.stoat.StoatDesktop",
       "slug": "stoat",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"234249415\",\"projectId\":\"1063499049\",\"configuredUrl\":\"https://github.com/stoatchat/for-desktop\"}",
         "evidence": "https://github.com/stoatchat/for-desktop"
@@ -20809,7 +22594,7 @@
     {
       "id": "com.github.streamlink",
       "slug": "streamlink",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1223918442\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Streamlink-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Streamlink-AppImage"
@@ -20893,7 +22678,7 @@
     {
       "id": "io.github.mmatyas.supermariowar_super_mario_war",
       "slug": "super-mario-war",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1188132018\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Supermariowar-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Supermariowar-AppImage"
@@ -20967,7 +22752,7 @@
     {
       "id": "com.github.Switchcraft",
       "slug": "switchcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"33252703\",\"projectId\":\"1083194630\",\"configuredUrl\":\"https://github.com/kem-a/switchcraft\"}",
         "evidence": "https://github.com/kem-a/switchcraft"
@@ -21066,7 +22851,7 @@
     {
       "id": "net.syncthing.syncthing",
       "slug": "syncthing",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1401435431\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Syncthing-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Syncthing-AppImage"
@@ -21151,7 +22936,7 @@
     {
       "id": "io.github.traconiq.tachoparser",
       "slug": "tachoparser",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1161755687\",\"configuredUrl\":\"https://github.com/pkgforge-dev/tachoparser-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/tachoparser-AppImage"
@@ -21460,7 +23245,7 @@
     {
       "id": "com.github.themix_project.Oomox",
       "slug": "themix",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1305470517\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Themix-GUI-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Themix-GUI-AppImage"
@@ -21542,7 +23327,7 @@
     {
       "id": "io.github.touchhle.touchhle",
       "slug": "touchhle",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1090515464\",\"configuredUrl\":\"https://github.com/pkgforge-dev/TouchHLE-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/TouchHLE-AppImage"
@@ -21620,7 +23405,7 @@
     {
       "id": "io.github.universal_debloater_alliance.universal_android_debloater_next_generation_uad_ng",
       "slug": "uad-ng",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1079286910\",\"configuredUrl\":\"https://github.com/pkgforge-dev/uad-ng-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/uad-ng-AppImage"
@@ -21678,7 +23463,7 @@
     {
       "id": "io.github.hedge_dev.unleashedrecomp",
       "slug": "unleashedrecomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"972291366\",\"configuredUrl\":\"https://github.com/pkgforge-dev/UnleashedRecomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage"
@@ -21734,7 +23519,7 @@
     {
       "id": "ai.storyteller.vectorcraft",
       "slug": "vectorcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1408275549\",\"configuredUrl\":\"https://github.com/pkgforge-dev/VectorCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/VectorCraft-AppImage"
@@ -21821,7 +23606,7 @@
     {
       "id": "io.veracrypt.veracrypt",
       "slug": "veracrypt",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1096185904\",\"configuredUrl\":\"https://github.com/pkgforge-dev/VeraCrypt-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/VeraCrypt-AppImage"
@@ -21893,7 +23678,7 @@
     {
       "id": "io.github.crenedecotret.vibeprint_vibeprint_studio",
       "slug": "vibeprint-studio",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1247861646\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage"
@@ -22052,7 +23837,7 @@
     {
       "id": "com.vyapin.vypresschat",
       "slug": "vypresschat",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1354011476\",\"configuredUrl\":\"https://github.com/pkgforge-dev/VypressChat-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/VypressChat-AppImage"
@@ -22189,7 +23974,7 @@
     {
       "id": "io.github.durasj.webamp_desktop",
       "slug": "webamp-desktop",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1197655396\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced\"}",
         "evidence": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced"
@@ -22276,7 +24061,7 @@
     {
       "id": "io.gitlab.zerkc.whatsdesk",
       "slug": "whatsdesk",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1160805538\",\"configuredUrl\":\"https://github.com/pkgforge-dev/WhatsDesk-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/WhatsDesk-AppImage"
@@ -22389,7 +24174,7 @@
     {
       "id": "io.github.phoboslab.wipeout_rewrite",
       "slug": "wipeout-rewrite",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1156966523\",\"configuredUrl\":\"https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage"
@@ -22467,7 +24252,7 @@
     {
       "id": "ai.storyteller.wordcraft",
       "slug": "wordcraft",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1409477620\",\"configuredUrl\":\"https://github.com/pkgforge-dev/WordCraft-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/WordCraft-AppImage"
@@ -22550,7 +24335,7 @@
     {
       "id": "org.freedesktop.gitlab.xclock",
       "slug": "xclock",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1245256727\",\"configuredUrl\":\"https://github.com/pkgforge-dev/xclock-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/xclock-AppImage"
@@ -22625,7 +24410,7 @@
     {
       "id": "org.x.editor",
       "slug": "xed",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1389955040\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Xed-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Xed-AppImage"
@@ -22707,7 +24492,7 @@
     {
       "id": "io.github.xenia_canary.xenia_canary",
       "slug": "xenia-canary",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1046600556\",\"configuredUrl\":\"https://github.com/pkgforge-dev/xenia-canary-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/xenia-canary-AppImage"
@@ -22765,7 +24550,7 @@
     {
       "id": "io.github.xapp_project.xepub",
       "slug": "xepub",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1441412753\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Xepub-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Xepub-AppImage"
@@ -22847,7 +24632,7 @@
     {
       "id": "org.freedesktop.gitlab.xeyes",
       "slug": "xeyes",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1191055165\",\"configuredUrl\":\"https://github.com/pkgforge-dev/xeyes-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/xeyes-AppImage"
@@ -22918,7 +24703,7 @@
     {
       "id": "io.github.xoreos.xoreos",
       "slug": "xoreos",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1143915809\",\"configuredUrl\":\"https://github.com/pkgforge-dev/xoreos-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/xoreos-AppImage"
@@ -22996,7 +24781,7 @@
     {
       "id": "org.x.reader",
       "slug": "xreader",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1376704373\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Xreader-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Xreader-AppImage"
@@ -23107,7 +24892,7 @@
     {
       "id": "net.sourceforge.xsnow",
       "slug": "xsnow",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187887094\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Xsnow-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Xsnow-AppImage"
@@ -23182,7 +24967,7 @@
     {
       "id": "io.github.pkgforge_dev.yamagi_quake_ii_appimage_yamagi_quake_ii",
       "slug": "yamagi-quake-ii",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1162264936\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage"
@@ -23300,7 +25085,7 @@
     {
       "id": "io.github.yt_dlp.yt_dlp",
       "slug": "yt-dlp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1200338095\",\"configuredUrl\":\"https://github.com/pkgforge-dev/yt-dlp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/yt-dlp-AppImage"
@@ -23380,7 +25165,7 @@
     {
       "id": "io.github.zelda64recomp.zelda64recomp",
       "slug": "zelda64recomp",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1176358627\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Zelda64Recomp-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage"
@@ -23558,7 +25343,7 @@
     {
       "id": "io.github.samueru_sama.zenity_gtk3_appimage_zenity",
       "slug": "zenity",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"789187664\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Zenity-GTK3-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage"
@@ -23631,7 +25416,7 @@
     {
       "id": "net.sourceforge.zod_engine",
       "slug": "zod-engine",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1182656753\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Zod-Engine-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Zod-Engine-AppImage"
@@ -23705,7 +25490,7 @@
     {
       "id": "org.zrythm.Zrythm",
       "slug": "zrythm",
-      "status": "current",
+      "status": "stale",
       "publisher": {
         "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1216777360\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Zrythm-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/Zrythm-AppImage"
