@@ -29,14 +29,16 @@ test("successful deployments clean up unused media", async () => {
       pages.indexOf("uses: actions/deploy-pages"),
   );
 
-  const refresh = await readFile(".github/workflows/catalog-refresh.yml", "utf8");
-  const cleanupJob = refresh.indexOf("\n  cleanup:\n");
+  for (const file of ["pages.yml", "catalog-refresh.yml"]) {
+    const workflow = await readFile(`.github/workflows/${file}`, "utf8");
+    const cleanupJob = workflow.indexOf("\n  cleanup:\n");
 
-  assert.ok(cleanupJob > refresh.indexOf("\n  deploy:\n"));
-  const cleanupSection = refresh.slice(cleanupJob);
-  assert.match(cleanupSection, /needs: deploy\n/);
-  assert.match(cleanupSection, /if: needs\.deploy\.result == 'success'\n/);
-  assert.match(cleanupSection, /run: pnpm run cleanup-github-media/);
+    assert.ok(cleanupJob > workflow.indexOf("\n  deploy:\n"));
+    const cleanupSection = workflow.slice(cleanupJob);
+    assert.match(cleanupSection, /needs: deploy\n/);
+    assert.match(cleanupSection, /if: needs\.deploy\.result == 'success'\n/);
+    assert.match(cleanupSection, /run: pnpm run cleanup-github-media/);
+  }
 });
 
 test("media publication does not request repository administration access", async () => {
