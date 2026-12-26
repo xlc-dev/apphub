@@ -154,7 +154,6 @@ jobs:
         with:
           pattern: batch-*
           path: /tmp/refresh-results
-          merge-multiple: true
 
       - name: Finalize every batch
         env:
