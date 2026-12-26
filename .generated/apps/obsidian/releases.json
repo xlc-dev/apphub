@@ -2,19 +2,19 @@
   "appId": "md.obsidian.Obsidian",
   "releases": [
     {
-      "version": "v1.15.1",
-      "publishedAt": "2026-11-12T15:43:18Z",
-      "page": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
-      "notes": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
-      "releaseId": "443083180",
+      "version": "v1.16.2",
+      "publishedAt": "2026-12-22T21:52:36Z",
+      "page": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
+      "notes": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/\nhttps://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
+      "releaseId": "493143955",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Obsidian-1.15.1.AppImage",
-          "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.AppImage",
-          "assetId": "739932991",
-          "size": 138240796,
-          "sha256": "515ff49bb263d08841069adc46002dae94562e5041fb7762b3a1dcb7be10a51a",
+          "name": "Obsidian-1.16.2.AppImage",
+          "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.AppImage",
+          "assetId": "922586607",
+          "size": 134831776,
+          "sha256": "f864abc0c82497b1487ba764f1b5332beb1673cd37ceb76c948f4d71fc73b8b5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": true,
@@ -29,22 +29,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 188392,
-              "bytesUsed": 137905381,
-              "inodes": 131,
+              "bytesUsed": 134496514,
+              "inodes": 129,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1"
+            "sourceUrl": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Obsidian-1.15.1-arm64.AppImage",
-          "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1-arm64.AppImage",
-          "assetId": "739936719",
-          "size": 139388112,
-          "sha256": "2a0c0cae8329c708035c8aff905ba6bdec4153be300657cccb5a94ff0bbba898",
+          "name": "Obsidian-1.16.2-arm64.AppImage",
+          "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2-arm64.AppImage",
+          "assetId": "922588251",
+          "size": 136086813,
+          "sha256": "c51b0cc379c66987be663c8fd0e6bb6a7555cabe9051f290dc7a6b2e2cf5975d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": true,
@@ -59,13 +59,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 197808,
-              "bytesUsed": 139040447,
-              "inodes": 124,
+              "bytesUsed": 135745138,
+              "inodes": 122,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1"
+            "sourceUrl": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2"
           }
         }
       ]

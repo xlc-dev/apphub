@@ -2,18 +2,18 @@
   "appId": "io.github.anthropics.claude_code",
   "releases": [
     {
-      "version": "2.1.346@2026-12-12_1797115854",
-      "publishedAt": "2026-12-12T22:50:56Z",
-      "page": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.346%402026-12-12_1797115854",
-      "releaseId": "479903903",
+      "version": "2.1.357@2026-12-23_1798036315",
+      "publishedAt": "2026-12-23T14:31:57Z",
+      "page": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.357%402026-12-23_1798036315",
+      "releaseId": "494719918",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "claude-2.1.346-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.346%402026-12-12_1797115854/claude-2.1.346-anylinux-x86_64.AppImage",
-          "assetId": "872099060",
-          "size": 128314475,
-          "sha256": "c4d56f504e252ca0393361554931bbf913eb433f76177dd05a1669418b574b6b",
+          "name": "claude-2.1.357-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.357%402026-12-23_1798036315/claude-2.1.357-anylinux-x86_64.AppImage",
+          "assetId": "928519318",
+          "size": 136895832,
+          "sha256": "820e12724ca59cef1fd2f6a59796c87cddb057d37c78ba5601c063607ec88a34",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 68701,
+              "bytesUsed": 68741,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.346%402026-12-12_1797115854"
+            "sourceUrl": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.357%402026-12-23_1798036315"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "claude-2.1.346-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.346%402026-12-12_1797115854/claude-2.1.346-anylinux-aarch64.AppImage",
-          "assetId": "872099059",
-          "size": 126797199,
-          "sha256": "b13cdbccf8b110f042cf0cffb44a1f4d5ee00c40e9a02e2362d71d7e8a4dbf29",
+          "name": "claude-2.1.357-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/download/2.1.357%402026-12-23_1798036315/claude-2.1.357-anylinux-aarch64.AppImage",
+          "assetId": "928519327",
+          "size": 135046243,
+          "sha256": "88f6f9117e150f31e9eb31649d53b6cd100241bb1e7b602f542ce2d58de8f358",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 68702,
+              "bytesUsed": 68742,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.346%402026-12-12_1797115854"
+            "sourceUrl": "https://github.com/pkgforge-dev/claude-code-AppImage/releases/tag/2.1.357%402026-12-23_1798036315"
           }
         }
       ]

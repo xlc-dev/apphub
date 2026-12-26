@@ -2,18 +2,18 @@
   "appId": "io.github.revosucks.bm64recomp",
   "releases": [
     {
-      "version": "1.0.0@2026-12-02_1796196858",
-      "publishedAt": "2026-12-02T07:34:19Z",
-      "page": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858",
-      "releaseId": "465956006",
+      "version": "1.0.0@2026-12-22_1797965039",
+      "publishedAt": "2026-12-22T18:44:01Z",
+      "page": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-22_1797965039",
+      "releaseId": "493349666",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
-          "assetId": "821145875",
-          "size": 45967871,
-          "sha256": "f92fa1ca7fd3ff3a9b4763e92453b8e8deb18de6886c9596c3761bc30443ff81",
+          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-22_1797965039/BM64Recompiled-1.0.0-anylinux-x86_64.AppImage",
+          "assetId": "923306218",
+          "size": 46440391,
+          "sha256": "a531ed20ccb4ef525ca59bdbe2dd217f25725a5202030e315163f3ad716dbd6c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858"
+            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-22_1797965039"
           }
         },
         {
           "architecture": "aarch64",
           "name": "BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-02_1796196858/BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
-          "assetId": "821145876",
-          "size": 46962103,
-          "sha256": "a3fa7f8e2b47058af89d20fbb47d6bb26a0ad258f964b853d8361b9a548cd2a4",
+          "url": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/download/1.0.0%402026-12-22_1797965039/BM64Recompiled-1.0.0-anylinux-aarch64.AppImage",
+          "assetId": "923306226",
+          "size": 47335347,
+          "sha256": "83c5e0be67b391a19ed00b2c3de83fec273b32e667cfeee0d1ea260af029edc5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-02_1796196858"
+            "sourceUrl": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced/releases/tag/1.0.0%402026-12-22_1797965039"
           }
         }
       ]

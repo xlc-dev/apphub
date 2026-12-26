@@ -2,18 +2,18 @@
   "appId": "dev.geopjr.Collision",
   "releases": [
     {
-      "version": "3.14.1-3@2026-12-06_1796575157",
-      "publishedAt": "2026-12-06T16:39:19Z",
-      "page": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-06_1796575157",
-      "releaseId": "471352278",
+      "version": "3.14.1-3@2026-12-22_1797965799",
+      "publishedAt": "2026-12-22T18:56:40Z",
+      "page": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-22_1797965799",
+      "releaseId": "493366474",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Collision-3.14.1-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-06_1796575157/Collision-3.14.1-3-anylinux-x86_64.AppImage",
-          "assetId": "841706361",
-          "size": 26091752,
-          "sha256": "1eed61508a31579a6fc3f9c5fbadb028900e2eba40f680dacb36159455733037",
+          "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-22_1797965799/Collision-3.14.1-3-anylinux-x86_64.AppImage",
+          "assetId": "923364140",
+          "size": 26111498,
+          "sha256": "cee71afed3d943a10d33707f3c66001f792f5fcead5c9de5318c205a4ad086f2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-06_1796575157"
+            "sourceUrl": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-22_1797965799"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Collision-3.14.1-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-06_1796575157/Collision-3.14.1-3-anylinux-aarch64.AppImage",
-          "assetId": "841706363",
-          "size": 25108494,
-          "sha256": "3d89225a14da7b3972efab6cbb4d23386dc7680f3a48364034b79245d68b15c2",
+          "url": "https://github.com/pkgforge-dev/Collision-AppImage/releases/download/3.14.1-3%402026-12-22_1797965799/Collision-3.14.1-3-anylinux-aarch64.AppImage",
+          "assetId": "923364139",
+          "size": 26018168,
+          "sha256": "32650377bb6cad395f649f9f87ee4ad69b71c7139bca4e81e06043c3e22f49bf",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-06_1796575157"
+            "sourceUrl": "https://github.com/pkgforge-dev/Collision-AppImage/releases/tag/3.14.1-3%402026-12-22_1797965799"
           }
         }
       ]

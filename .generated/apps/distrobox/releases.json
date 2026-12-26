@@ -2,18 +2,18 @@
   "appId": "io.github.89luca89.distrobox",
   "releases": [
     {
-      "version": "1.8.2.5@2026-11-06_1794007539",
-      "publishedAt": "2026-11-06T23:25:41Z",
-      "page": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/1.8.2.5%402026-11-06_1794007539",
-      "releaseId": "437172299",
+      "version": "2.0.0@2026-12-25_1798194395",
+      "publishedAt": "2026-12-25T10:26:37Z",
+      "page": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/2.0.0%402026-12-25_1798194395",
+      "releaseId": "497204663",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "distrobox-1.8.2.5-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/download/1.8.2.5%402026-11-06_1794007539/distrobox-1.8.2.5-anylinux-x86_64.AppImage",
-          "assetId": "718923289",
-          "size": 27069056,
-          "sha256": "ba6e99a9d0ce925c05584fcf952ccd584dcaa0762f3fe42231e049e3df3b1b0b",
+          "name": "distrobox-2.0.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/download/2.0.0%402026-12-25_1798194395/distrobox-2.0.0-anylinux-x86_64.AppImage",
+          "assetId": "939987845",
+          "size": 33851783,
+          "sha256": "fcff76e57b4b28f46f6c9eaedb23b4e26aca87c59788a95b83f1739a9ba3e3e4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 25562040
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 24448,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/1.8.2.5%402026-11-06_1794007539"
+            "sourceUrl": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/2.0.0%402026-12-25_1798194395"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "distrobox-1.8.2.5-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/download/1.8.2.5%402026-11-06_1794007539/distrobox-1.8.2.5-anylinux-aarch64.AppImage",
-          "assetId": "718923291",
-          "size": 24700585,
-          "sha256": "799fd1aa492c07ab4cf3ba1c14565ba7ead2a5f8a629612dbd97ab498a3fc16a",
+          "name": "distrobox-2.0.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/download/2.0.0%402026-12-25_1798194395/distrobox-2.0.0-anylinux-aarch64.AppImage",
+          "assetId": "939987849",
+          "size": 31035499,
+          "sha256": "3d0d255d6ae66b9a926a9587aa6b9ad82b3c92c9ed5a8f26a01d2c4c2b6105ea",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 23322537
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 24449,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/1.8.2.5%402026-11-06_1794007539"
+            "sourceUrl": "https://github.com/pkgforge-dev/distrobox-AppImage/releases/tag/2.0.0%402026-12-25_1798194395"
           }
         }
       ]

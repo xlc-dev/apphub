@@ -2,19 +2,19 @@
   "appId": "io.github.OrangeDrangon.android-messages-desktop",
   "releases": [
     {
-      "version": "v7.2.0",
-      "publishedAt": "2026-12-08T01:02:57Z",
-      "page": "https://github.com/OrangeDrangon/android-messages-desktop/releases/tag/v7.2.0",
-      "notes": "## [7.2.0](https://github.com/OrangeDrangon/android-messages-desktop/compare/v7.1.1...v7.2.0) (2026-12-07)\n\n\n### Features\n\n* add option to hide window from taskbar on Windows ([#688](https://github.com/OrangeDrangon/android-messages-desktop/issues/688)) ([868c1e6](https://github.com/OrangeDrangon/android-messages-desktop/commit/868c1e6e4041acbfee4f4294905c022c104cadb6))\n\n\n### Bug Fixes\n\n* keep full macOS titlebar draggable and add subtle visual boundary ([#686](https://github.com/OrangeDrangon/android-messages-desktop/issues/686)) ([65c66e9](https://github.com/OrangeDrangon/android-messages-desktop/commit/65c66e96db9535ff6997ca9b477983630aec0b9a))",
-      "releaseId": "473089616",
+      "version": "v7.3.0",
+      "publishedAt": "2026-12-22T15:45:42Z",
+      "page": "https://github.com/OrangeDrangon/android-messages-desktop/releases/tag/v7.3.0",
+      "notes": "## [7.3.0](https://github.com/OrangeDrangon/android-messages-desktop/compare/v7.2.0...v7.3.0) (2026-12-21)\n\n\n### Features\n\n* publish arm64 Linux builds ([#703](https://github.com/OrangeDrangon/android-messages-desktop/issues/703)) ([79b246a](https://github.com/OrangeDrangon/android-messages-desktop/commit/79b246a3c009d5f364eb86b3bda48388a62ca9eb))",
+      "releaseId": "493056654",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Android-Messages-v7.2.0-linux-x86_64.AppImage",
-          "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.2.0/Android-Messages-v7.2.0-linux-x86_64.AppImage",
-          "assetId": "848095491",
-          "size": 118473179,
-          "sha256": "4bfe7c69c1dcca87b14b37a80ab9abffe75ec10ca2dcd29da9b6e74d6f3762d9",
+          "name": "Android-Messages-v7.3.0-linux-x86_64.AppImage",
+          "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.3.0/Android-Messages-v7.3.0-linux-x86_64.AppImage",
+          "assetId": "922321480",
+          "size": 118220290,
+          "sha256": "9df2f9bd0feec259a9306d984b1f7a9bb664ced9e58430cbeb1655fab64a6e64",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,13 +29,43 @@
             "archive": {
               "format": "squashfs",
               "offset": 944632,
-              "bytesUsed": 117400672,
+              "bytesUsed": 117149112,
               "inodes": 123,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/OrangeDrangon/android-messages-desktop/releases/tag/v7.2.0"
+            "sourceUrl": "https://github.com/OrangeDrangon/android-messages-desktop/releases/tag/v7.3.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Android-Messages-v7.3.0-linux-arm64.AppImage",
+          "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.3.0/Android-Messages-v7.3.0-linux-arm64.AppImage",
+          "assetId": "922321708",
+          "size": 118231479,
+          "sha256": "2d39dbbf8dfc4e1d94d8f804a2db45c2ca65f6871ff0857f74255bffff0319f1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": false,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 936456,
+              "bytesUsed": 117168990,
+              "inodes": 123,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/OrangeDrangon/android-messages-desktop/releases/tag/v7.3.0"
           }
         }
       ]

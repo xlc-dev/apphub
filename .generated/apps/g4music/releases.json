@@ -2,18 +2,18 @@
   "appId": "com.github.neithern.g4music",
   "releases": [
     {
-      "version": "4.6.2-1@2026-12-06_1796575548",
-      "publishedAt": "2026-12-06T16:45:50Z",
-      "page": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-06_1796575548",
-      "releaseId": "471357023",
+      "version": "4.6.2-1@2026-12-22_1797965460",
+      "publishedAt": "2026-12-22T18:51:02Z",
+      "page": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965460",
+      "releaseId": "493358803",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Gapless-4.6.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-06_1796575548/Gapless-4.6.2-1-anylinux-x86_64.AppImage",
-          "assetId": "841730412",
-          "size": 66567701,
-          "sha256": "715a23b580b953a8f02b5ee6491de229331d131d686b7263c3c7ef654058e1a8",
+          "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-22_1797965460/Gapless-4.6.2-1-anylinux-x86_64.AppImage",
+          "assetId": "923337592",
+          "size": 66616054,
+          "sha256": "94c06f0e9d57e41259de4fcd6142fba667efb04d0fdd9e0872f2f736b68917e1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-06_1796575548"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965460"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Gapless-4.6.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-06_1796575548/Gapless-4.6.2-1-anylinux-aarch64.AppImage",
-          "assetId": "841730418",
-          "size": 62175292,
-          "sha256": "6d07fb75a871e55de33726e223982f81282f0d9317b1f886fc825fad09023724",
+          "url": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/download/4.6.2-1%402026-12-22_1797965460/Gapless-4.6.2-1-anylinux-aarch64.AppImage",
+          "assetId": "923337593",
+          "size": 62264557,
+          "sha256": "ff3c67e6be3689f92ef1fdb5838f28922db2787d467a5e06a81bf7e28ccd7f99",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-06_1796575548"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gapless-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965460"
           }
         }
       ]

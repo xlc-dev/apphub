@@ -2,18 +2,18 @@
   "appId": "io.github.banjorecomp.banjorecomp",
   "releases": [
     {
-      "version": "1.0.1@2026-12-02_1796197501",
-      "publishedAt": "2026-12-02T07:45:02Z",
-      "page": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501",
-      "releaseId": "465965302",
+      "version": "1.0.1@2026-12-22_1797965438",
+      "publishedAt": "2026-12-22T18:50:40Z",
+      "page": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-22_1797965438",
+      "releaseId": "493358324",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
-          "assetId": "821182230",
-          "size": 40155390,
-          "sha256": "b4cc429a81adea4b6166b0731f646ba92e454040cf5cbd5d02d222012c058c4f",
+          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-22_1797965438/BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage",
+          "assetId": "923335912",
+          "size": 40515760,
+          "sha256": "c84bc9b04ee1a415c739d09f0cea451cd787bd97a2d94a1c9faa7fcd3950fb29",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501"
+            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-22_1797965438"
           }
         },
         {
           "architecture": "aarch64",
           "name": "BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-02_1796197501/BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
-          "assetId": "821182231",
-          "size": 41424869,
-          "sha256": "6c163c60541ff3ffcbb3e57499520ee19853cd20b640951ed36f36e58cb1db36",
+          "url": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/download/1.0.1%402026-12-22_1797965438/BanjoRecompiled-1.0.1-anylinux-aarch64.AppImage",
+          "assetId": "923335915",
+          "size": 41764908,
+          "sha256": "3df2ca2b2ffd1fdec3d5ff145798ea0962f20c390b75a34b24d1f4f20b2665a1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-02_1796197501"
+            "sourceUrl": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage/releases/tag/1.0.1%402026-12-22_1797965438"
           }
         }
       ]

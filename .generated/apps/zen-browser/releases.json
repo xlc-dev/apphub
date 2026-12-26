@@ -2,19 +2,19 @@
   "appId": "app.zen_browser.zen",
   "releases": [
     {
-      "version": "1.27.1b",
-      "publishedAt": "2026-12-19T12:27:28Z",
-      "page": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b",
-      "notes": "# Zen Stable Release\n\n\n## New Features\n- Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.\n\n## Fixes\n- Fixed several theme issues introduced in 1.27b. ([#17409](https://github.com/zen-browser/desktop/issues/17409))\n- Fixed Little Zen not closing when opening a shared item. ([#17421](https://github.com/zen-browser/desktop/issues/17421))\n- Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. ([#17394](https://github.com/zen-browser/desktop/issues/17394))\n- More bug fixes and improvements.",
-      "releaseId": "489068004",
+      "version": "1.28b",
+      "publishedAt": "2026-12-23T22:45:41Z",
+      "page": "https://github.com/zen-browser/desktop/releases/tag/1.28b",
+      "notes": "# Zen Stable Release\nThis release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.\n\nMaking this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider <a href=\"https://zen-browser.app/donate\" class=\"zen-link\">supporting us with a donation</a>. Thank you!\n\n## Security\n\n## New Features\n- Updated to Firefox 162.0.2\n- Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For your security, Boosts with JavaScript can't be shared, imported or exported.\n\n## Fixes\n- Fixed DRM-protected content, such as videos or songs on some streaming services, not playing. ([#17511](https://github.com/zen-browser/desktop/issues/17511))\n- Fixed Ctrl+L (Cmd+L on macOS) followed by Enter opening a top site instead of reloading the current page. ([#17495](https://github.com/zen-browser/desktop/issues/17495))\n- Selecting part of the address in the developer toolbar now opens the address bar with the same part selected. ([#17489](https://github.com/zen-browser/desktop/issues/17489))\n- Improved startup and address bar performance and memory usage when having many tabs open.\n- Fixed right-to-left text, such as Hebrew and Arabic, appearing with its letters reversed on sites like X and YouTube.\n- Fixed incoming WebRTC calls failing to connect in some web-based phone systems.\n- Fixed tabs crashing on some websites that use certain SVG text effects.\n- Fixed a crash when deleting a large number of history entries in the Library window.\n- Fixed some websites showing a blank page after following a link.\n- More bug fixes and improvements.\n\n## Changes\n- Copying the current URL now copies it as plain text again, which pastes better in apps like Slack.",
+      "releaseId": "495334508",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "zen-x86_64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage",
-          "assetId": "905887710",
-          "size": 151656576,
-          "sha256": "88fdf879f7c1e2c144a54e96bdeabd05fa1885700122bfe89abd84337fe283b9",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-x86_64.AppImage",
+          "assetId": "930903155",
+          "size": 151627904,
+          "sha256": "086eb590a4baac086b65cf93e572acccfc877fc3eec4ecc9255bff5458a01f33",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,22 +29,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1218688,
-              "bytesUsed": 150433853,
+              "bytesUsed": 150405690,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.28b"
           }
         },
         {
           "architecture": "aarch64",
           "name": "zen-aarch64.AppImage",
-          "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage",
-          "assetId": "905887727",
+          "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-aarch64.AppImage",
+          "assetId": "930903138",
           "size": 139252672,
-          "sha256": "08c5b8a2744cb11c6c3579849a2375d7f185adb7677c05c7f1b47a3513bf686e",
+          "sha256": "e944137a1bde821b73866f1cf818c4b79c571926de6ecdf6337f2568168fa629",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -59,13 +59,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1164224,
-              "bytesUsed": 138087892,
+              "bytesUsed": 138086468,
               "inodes": 69,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.27.1b"
+            "sourceUrl": "https://github.com/zen-browser/desktop/releases/tag/1.28b"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.seadve.Mousai",
   "releases": [
     {
-      "version": "0.7.10-1@2026-12-06_1796575635",
-      "publishedAt": "2026-12-06T16:47:17Z",
-      "page": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-06_1796575635",
-      "releaseId": "471358076",
+      "version": "0.7.10-1@2026-12-22_1797966012",
+      "publishedAt": "2026-12-22T19:00:14Z",
+      "page": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-22_1797966012",
+      "releaseId": "493371188",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Mousai-0.7.10-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-06_1796575635/Mousai-0.7.10-1-anylinux-x86_64.AppImage",
-          "assetId": "841735868",
-          "size": 55314009,
-          "sha256": "2a7ea8255eedc16fe4ad8d3a0f86756fc9cbac3f95f8ed95cc3731d821454b8f",
+          "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-22_1797966012/Mousai-0.7.10-1-anylinux-x86_64.AppImage",
+          "assetId": "923380575",
+          "size": 55301903,
+          "sha256": "9c2216a04a32f4187ff77ac0adbd2e7c11ec32e7e36ca35fc1b56a64c300b0dc",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-06_1796575635"
+            "sourceUrl": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-22_1797966012"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Mousai-0.7.10-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-06_1796575635/Mousai-0.7.10-1-anylinux-aarch64.AppImage",
-          "assetId": "841735869",
-          "size": 54259807,
-          "sha256": "c2e1228c9812ad8a35fddd4ab0d08374c7a3a8cdf6ed940d2ac3acea2e0e6002",
+          "url": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/download/0.7.10-1%402026-12-22_1797966012/Mousai-0.7.10-1-anylinux-aarch64.AppImage",
+          "assetId": "923380577",
+          "size": 54329147,
+          "sha256": "2311f61e14c92cd3773334292645106c61d349d2a501c9c668a467b98ab24f49",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-06_1796575635"
+            "sourceUrl": "https://github.com/pkgforge-dev/Mousai-AppImage/releases/tag/0.7.10-1%402026-12-22_1797966012"
           }
         }
       ]

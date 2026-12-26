@@ -1,32 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-11-03",
-      "apps": {
-        "app.drey.Warp": 1118,
-        "com.belmoussaoui.Authenticator": 2177,
-        "com.brave.Browser.Origin": 2099,
-        "com.github.finefindus.eyedropper": 1020,
-        "com.github.flxzt.rnote": 1563,
-        "com.github.neithern.g4music": 1398,
-        "com.github.PintaProject.Pinta": 5513,
-        "dev.geopjr.Collision": 1146,
-        "io.github.htop_dev.htop": 1650,
-        "io.github.seadve.Mousai": 1064,
-        "io.github.stirling_tools.stirling_pdf": 1810,
-        "io.gitlab.adhami3310.Impression": 1724,
-        "io.gitlab.news_flash.NewsFlash": 1424,
-        "it.mijorus.gearlever": 3052,
-        "org.DolphinEmu.dolphin-emu": 33306,
-        "org.gnome.Calculator": 1830,
-        "org.gnome.gitlab.YaLTeR.Identity": 1027,
-        "org.gnome.gitlab.YaLTeR.VideoTrimmer": 1348,
-        "org.gnome.TextEditor": 1210,
-        "org.librecad.librecad": 851,
-        "org.localsend.localsend_app": 894
-      }
-    },
-    {
       "date": "2026-11-04",
       "apps": {
         "app.drey.Warp": 1124,
@@ -1379,256 +1353,1518 @@
         "org.onlyoffice.desktopeditors": 38716,
         "win.linuxping.git.12to11": 1371
       }
+    },
+    {
+      "date": "2026-12-26",
+      "apps": {
+        "ai.aaif.goose": 76,
+        "ai.cognition.devin_desktop": 42,
+        "ai.storyteller.deckcraft": 103,
+        "ai.storyteller.designcraft": 106,
+        "ai.storyteller.effectcraft": 112,
+        "ai.storyteller.filmcraft": 133,
+        "ai.storyteller.gridcraft": 167,
+        "ai.storyteller.lightcraft": 90,
+        "ai.storyteller.pdfcraft": 180,
+        "ai.storyteller.photocraft": 325,
+        "ai.storyteller.soundcraft": 102,
+        "ai.storyteller.vectorcraft": 83,
+        "ai.storyteller.wordcraft": 164,
+        "app.drey.Elastic": 1187,
+        "app.drey.Warp": 1438,
+        "app.zen_browser.zen": 324650,
+        "bd.com.zihad.BengalDownloadManager": 1228,
+        "be.alexandervanhee.gradia": 1284,
+        "br.gov.itr2025": 321,
+        "br.gov.receitafederal.itr2026": 82,
+        "chat.stoat.StoatDesktop": 20177,
+        "com.aarongiles.dreamm.dreamm": 458,
+        "com.abdownloadmanager.abdownloadmanager": 159,
+        "com.actualbudget.actual": 34493,
+        "com.bay12games.dwarf_fortress_legacy": 239,
+        "com.belmoussaoui.Authenticator": 2551,
+        "com.bitwarden.desktop": 690409,
+        "com.blitterstudio.amiberry": 1389,
+        "com.brave.Browser.Origin": 3203,
+        "com.cataclysm_tlg.cataclysm_tlg": 146,
+        "com.claude.claude_desktop": 1147,
+        "com.collaboraoffice.Office": 1588,
+        "com.cursor.cursor": 861,
+        "com.cursor.cursor_cli": 801,
+        "com.discordapp.Discord": 3200,
+        "com.dosbox_x.DOSBox-X": 2978,
+        "com.epsxe.epsxe": 1104,
+        "com.ghostscript.ghostscript": 482,
+        "com.github.AppManager": 46920,
+        "com.github.finefindus.eyedropper": 1244,
+        "com.github.flxzt.rnote": 2020,
+        "com.github.hluk.copyq": 1035,
+        "com.github.IsmaelMartinez.teams_for_linux": 128088,
+        "com.github.keriew.augustus": 6519,
+        "com.github.KiwiWeather": 307,
+        "com.github.neithern.g4music": 1722,
+        "com.github.PintaProject.Pinta": 6557,
+        "com.github.rafostar.Clapper": 1741,
+        "com.github.streamlink": 549,
+        "com.github.Switchcraft": 636,
+        "com.github.themix_project.Oomox": 459,
+        "com.github.wwmm.easyeffects": 602,
+        "com.gitlab.diffpdf": 644,
+        "com.gitlab.dnzhrecomp": 831,
+        "com.gitlab.mariokart64recomp": 1042,
+        "com.gitlab.starfox64recomp": 1158,
+        "com.openai.chatgpt": 609,
+        "com.richwhitehouse.BigPEmu": 537,
+        "com.thomasokken.plus42": 496,
+        "com.vyapin.vypresschat": 171,
+        "de.haeckerfelix.AudioSharing": 2266,
+        "de.hp_15c_simulator.hp15c": 711,
+        "de.mister_muffin.img2pdf": 447,
+        "dev.ares.ares": 7725,
+        "dev.geopjr.Collision": 1458,
+        "fr.morfredus.AntRenamerQt": 285,
+        "google.antigravity.antigravity": 1722,
+        "google.antigravity.antigravity_ide": 1581,
+        "info.bibletime.BibleTime": 1070,
+        "info.cemu.Cemu": 2370,
+        "io.anytype.anytype": 84160,
+        "io.github.89luca89.distrobox": 409,
+        "io.github.afritz1.opentesarena": 480,
+        "io.github.alainm23.planify": 852,
+        "io.github.alistert.openjazz": 903,
+        "io.github.analogdevicesinc.pixelpulse2": 525,
+        "io.github.anthropics.claude_code": 1054,
+        "io.github.arnoansems.catacombgl": 782,
+        "io.github.azo234.np2kai": 637,
+        "io.github.banjorecomp.banjorecomp": 1313,
+        "io.github.bk_tn.sanicball": 539,
+        "io.github.brunonymous.powermanga": 436,
+        "io.github.cdlewis.snowboardkids2recomp": 271,
+        "io.github.classicimageviewer.classicimageviewer": 576,
+        "io.github.classicube.classicube": 1025,
+        "io.github.clownacy.clownmdemu_frontend_clownmdemu": 1064,
+        "io.github.commonloon102.chocolate_stunts": 67,
+        "io.github.corepunch.open_realm": 46,
+        "io.github.crenedecotret.vibeprint_vibeprint_studio": 759,
+        "io.github.cuberite.cuberite": 754,
+        "io.github.cxfcxf.nscb_desktop": 54,
+        "io.github.cxong.cdogs-sdl": 1058,
+        "io.github.dalerank.Akhenaten": 1261,
+        "io.github.david20122.sound_space_plus": 696,
+        "io.github.deadbeef_player.deadbeef": 3350,
+        "io.github.defold.defold": 497,
+        "io.github.denvi.candle": 70,
+        "io.github.diegopvlk.Cine": 835,
+        "io.github.dillo_browser.dillo": 2365,
+        "io.github.dingusdev.dingusppc": 162,
+        "io.github.diolinux.photogimp": 4829,
+        "io.github.divverent.aaaaxy": 704,
+        "io.github.drhelius.gearboy": 863,
+        "io.github.drhelius.gearcoleco": 790,
+        "io.github.drhelius.geargrafx": 926,
+        "io.github.drhelius.gearlynx": 810,
+        "io.github.drhelius.gearsystem": 867,
+        "io.github.drhelius.geartowns": 50,
+        "io.github.dscharrer.innoextract": 1281,
+        "io.github.durasj.webamp_desktop": 470,
+        "io.github.dvershinin.bettermediainfo": 531,
+        "io.github.easymodo.qimgv": 1209,
+        "io.github.elasota.aerofoil": 1607,
+        "io.github.evilsocket.opensnitch": 584,
+        "io.github.fabiensanglard.another_world_bytecode_interpreter_fabother_world": 814,
+        "io.github.fataldecomp.roller": 659,
+        "io.github.fcare.kronos": 1342,
+        "io.github.friskthefallenhuman.prey2006": 667,
+        "io.github.galculator.galculator": 996,
+        "io.github.genymobile.scrcpy": 4824,
+        "io.github.ghostty_org.ghostty": 67561,
+        "io.github.gnacho.Scribe": 197,
+        "io.github.grumpycoders.pcsx_redux": 1332,
+        "io.github.hedge_dev.unleashedrecomp": 1206,
+        "io.github.htop_dev.htop": 2062,
+        "io.github.interkarma.daggerfall_unity": 635,
+        "io.github.itgmania.itgmania": 749,
+        "io.github.itsmattkc.isle_isle_portable": 1101,
+        "io.github.kainjow.glypha": 39,
+        "io.github.korkman.macemu_appimage_builder_sheepshaver": 509,
+        "io.github.kscl.opentyrian2000": 1048,
+        "io.github.kytyps5.kytyps5": 269,
+        "io.github.l3ib.nitrogen": 363,
+        "io.github.lbalab.lba2_classic_community": 413,
+        "io.github.link4electronics.carpocalypse2": 320,
+        "io.github.linuxmint.bulky": 1024,
+        "io.github.lseurttyuu.gpu_t": 8544,
+        "io.github.luebking.qarma": 852,
+        "io.github.lxqt.qterminal": 834,
+        "io.github.martichou.rquickshare": 352,
+        "io.github.mcarcady.lnp_forge_dwarf_fortress": 457,
+        "io.github.mednafen.mednafen": 2267,
+        "io.github.megaman64recomp.megaman64recompiled_megaman64recomp": 719,
+        "io.github.meypod.al-quran": 181,
+        "io.github.mmatyas.supermariowar_super_mario_war": 798,
+        "io.github.mmtrt.foobar2000_appimage_foobar2000": 180,
+        "io.github.mralaux.nugget_doom": 862,
+        "io.github.mrmaydie.quantumlauncher": 819,
+        "io.github.mumu_lhl.gram": 726,
+        "io.github.nab138.iloader": 682,
+        "io.github.nagyd.sdlpop": 939,
+        "io.github.nblood.nblood_pcexhumed": 563,
+        "io.github.nicoboss.nsz": 1694,
+        "io.github.nota_daw.nota": 61,
+        "io.github.nukeykt.nblood": 986,
+        "io.github.nukeykt.rednukem": 982,
+        "io.github.nxengine.nxengine_evo": 811,
+        "io.github.ocrmypdf.ocrmypdf": 831,
+        "io.github.openboardview.openboardview": 793,
+        "io.github.opencoduo.coduomp": 64,
+        "io.github.opendriver2.redriver2": 494,
+        "io.github.openloco.openloco": 778,
+        "io.github.openswe1r.openswe1r": 522,
+        "io.github.opentubex.opentubex": 8479,
+        "io.github.OrangeDrangon.android-messages-desktop": 2453,
+        "io.github.outfoxxed.quickshell": 1225,
+        "io.github.oxicord.oxicord": 580,
+        "io.github.pablocpas.opencmr2": 81,
+        "io.github.phoboslab.wipeout_rewrite": 1030,
+        "io.github.pickrecalled.sacdextractgui": 508,
+        "io.github.pixelguys.cubyz": 634,
+        "io.github.pjasicek.openclaw": 966,
+        "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player": 1332,
+        "io.github.pkgforge_dev.android_translation_layer_appimage": 4247,
+        "io.github.pkgforge_dev.commander_genius_appimage_commander_genius": 929,
+        "io.github.pkgforge_dev.yamagi_quake_ii_appimage_yamagi_quake_ii": 1003,
+        "io.github.pol_rivero.github_desktop_plus": 698,
+        "io.github.prolog.shadow_of_the_wyrm": 53,
+        "io.github.psygreg.linuxtoys": 1938,
+        "io.github.rainchus.donkeykong64recomp": 479,
+        "io.github.revisto.drum-machine": 952,
+        "io.github.revosucks.bm64recomp": 769,
+        "io.github.revosucks.bmherorecomp": 730,
+        "io.github.rhy3756547.simitone": 550,
+        "io.github.rigsofrods.rigs_of_rods": 679,
+        "io.github.rmcrackan.libation": 2849,
+        "io.github.rockinchaos.shiru": 296,
+        "io.github.rubberduckycooly.sonic_1_2_2013_decompilation_rsdkv4": 859,
+        "io.github.rubberduckycooly.sonic_cd_11_decompilation_rsdkv3": 790,
+        "io.github.rubberduckycooly.sonic_mania_decompilation": 669,
+        "io.github.samueru_sama.android_tools_appimage": 4739,
+        "io.github.samueru_sama.dunst_appimage_dunst": 2151,
+        "io.github.samueru_sama.playerctl_appimage_playerctl": 922,
+        "io.github.samueru_sama.polybar_appimage_polybar": 1272,
+        "io.github.samueru_sama.rofi_appimage_rofi": 3007,
+        "io.github.samueru_sama.zenity_gtk3_appimage_zenity": 1547,
+        "io.github.satty_org.satty": 970,
+        "io.github.schellingb.dosbox_pure_dosbox_pure_unleashed": 1105,
+        "io.github.seadve.Mousai": 1366,
+        "io.github.servo.servo": 1173,
+        "io.github.sethrobinson.patchy": 41,
+        "io.github.shikakiben.am_gui": 3156,
+        "io.github.skylersaleh.skyemu": 472,
+        "io.github.skynettx.raptor": 652,
+        "io.github.snosme.awakened_poe_trade": 771,
+        "io.github.spikehd.dorion": 607,
+        "io.github.stirling_tools.stirling_pdf": 2226,
+        "io.github.tomharte.clk": 432,
+        "io.github.tonihele.openkeeper": 55,
+        "io.github.touchhle.touchhle": 1541,
+        "io.github.traconiq.tachoparser": 716,
+        "io.github.trevorbayless.cli_chess": 209,
+        "io.github.try.opengothic": 615,
+        "io.github.tsujan.featherpad": 1088,
+        "io.github.uazo.cromite": 5108,
+        "io.github.universal_debloater_alliance.universal_android_debloater_next_generation_uad_ng": 1056,
+        "io.github.uowuo.abaddon": 1380,
+        "io.github.valvesoftware.gamescope": 1105,
+        "io.github.wartybix.Constrict": 501,
+        "io.github.xapp_project.xepub": 83,
+        "io.github.xenia_canary.xenia_canary": 4968,
+        "io.github.xoreos.xoreos": 772,
+        "io.github.xproger.openlara": 905,
+        "io.github.yarl.pattypan": 201,
+        "io.github.yt_dlp.yt_dlp": 2295,
+        "io.github.zaps166.nfsiise": 692,
+        "io.github.zelda64recomp.zelda64recomp": 1206,
+        "io.gitlab.adhami3310.Impression": 2230,
+        "io.gitlab.news_flash.NewsFlash": 1852,
+        "io.gitlab.sonicdcer.extremegrecomp": 169,
+        "io.gitlab.zerkc.whatsdesk": 924,
+        "io.jor.cromagrally": 805,
+        "io.veracrypt.veracrypt": 756,
+        "it.mijorus.gearlever": 3946,
+        "md.obsidian.Obsidian": 3574734,
+        "net.ankiweb.Anki": 1763,
+        "net.blockbench.Blockbench": 169087,
+        "net.clonehero.CloneHero": 333,
+        "net.donnybeelo.Convey": 81,
+        "net.imput.helium": 2805,
+        "net.keeperfx.keeperfx": 58,
+        "net.launchpad.maniadrive": 435,
+        "net.riseup.riseup_vpn": 1863,
+        "net.sourceforge.denise": 693,
+        "net.sourceforge.xsnow": 713,
+        "net.sourceforge.zod_engine": 496,
+        "net.syncthing.syncthing": 125,
+        "org.alacritty.alacritty": 5145,
+        "org.altaqwaa.Altaqwaa": 1274,
+        "org.atheme.audacious": 1723,
+        "org.audacityteam.Audacity": 2073,
+        "org.azahar_emu.Azahar": 5628,
+        "org.bitbucket.ecwolf": 1026,
+        "org.blender.Blender": 2032,
+        "org.chipass.ChiPass": 475,
+        "org.claws_mail.Claws-Mail": 473,
+        "org.clementine_player.Clementine": 2083,
+        "org.codeberg.cartridges": 1413,
+        "org.contourterminal.Contour": 563,
+        "org.deepin.calculator": 312,
+        "org.dhewm3.Dhewm3": 883,
+        "org.diasurgical.DevilutionX": 825,
+        "org.DolphinEmu.dolphin-emu": 40387,
+        "org.duckstation.duckstation": 649,
+        "org.ffmpeg.ffmpeg": 2001,
+        "org.flashrom.flashrom": 624,
+        "org.freecad.FreeCAD": 2591538,
+        "org.freedesktop.gitlab.piglit": 664,
+        "org.freedesktop.gitlab.xclock": 653,
+        "org.freedesktop.gitlab.xeyes": 886,
+        "org.gnome.Calculator": 2193,
+        "org.gnome.EasyTAG": 2006,
+        "org.gnome.gitlab.gnome_system_monitor": 1299,
+        "org.gnome.gitlab.YaLTeR.Identity": 1330,
+        "org.gnome.gitlab.YaLTeR.VideoTrimmer": 1720,
+        "org.gnome.TextEditor": 1461,
+        "org.gnu.gnu_freedink": 771,
+        "org.imagemagick.ImageMagick": 158406,
+        "org.kartkrew.RingRacers": 1039,
+        "org.kde.amarok": 1543,
+        "org.kde.invent.kdeconnect": 3810,
+        "org.kde.partitionmanager": 145,
+        "org.ladybird.ladybird": 2420,
+        "org.librecad.librecad": 1148,
+        "org.localsend.localsend_app": 1351,
+        "org.macemu.basiliskii": 1020,
+        "org.mate.calc": 336,
+        "org.mesa3d.mesa": 1051,
+        "org.nethack.nethack_x11": 190,
+        "org.onlyoffice.desktopeditors": 39389,
+        "org.openmoh.openmohaa": 405,
+        "org.qemu.qemu": 3192,
+        "org.rvgl.rvgl": 783,
+        "org.srb2.sonic_robo_blast_2": 1325,
+        "org.suckless.st.st": 448,
+        "org.x.editor": 236,
+        "org.x.reader": 241,
+        "org.xfce.gitlab.catfish": 769,
+        "org.zrythm.Zrythm": 115,
+        "rs.starship.starship": 107,
+        "win.linuxping.git.12to11": 1423
+      }
     }
   ],
   "refresh": {
+    "ai.aaif.goose": {
+      "lastAttemptAt": "2026-12-26T12:20:00.665Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.665Z"
+    },
+    "ai.cognition.devin_desktop": {
+      "lastAttemptAt": "2026-12-26T12:19:50.558Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.558Z"
+    },
+    "ai.storyteller.deckcraft": {
+      "lastAttemptAt": "2026-12-26T12:19:49.722Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.722Z"
+    },
+    "ai.storyteller.designcraft": {
+      "lastAttemptAt": "2026-12-26T12:19:50.301Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.301Z"
+    },
+    "ai.storyteller.effectcraft": {
+      "lastAttemptAt": "2026-12-26T12:19:54.824Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.824Z"
+    },
+    "ai.storyteller.filmcraft": {
+      "lastAttemptAt": "2026-12-26T12:19:56.215Z",
+      "lastSuccessAt": "2026-12-26T12:19:56.215Z"
+    },
+    "ai.storyteller.gridcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:01.278Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.278Z"
+    },
+    "ai.storyteller.lightcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:05.244Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.244Z"
+    },
+    "ai.storyteller.pdfcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:13.631Z",
+      "lastSuccessAt": "2026-12-26T12:20:13.631Z"
+    },
+    "ai.storyteller.photocraft": {
+      "lastAttemptAt": "2026-12-26T12:20:14.001Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.001Z"
+    },
+    "ai.storyteller.soundcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:21.651Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.651Z"
+    },
+    "ai.storyteller.vectorcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:25.115Z",
+      "lastSuccessAt": "2026-12-26T12:20:25.115Z"
+    },
+    "ai.storyteller.wordcraft": {
+      "lastAttemptAt": "2026-12-26T12:20:27.863Z",
+      "lastSuccessAt": "2026-12-26T12:20:27.863Z"
+    },
+    "app.drey.Elastic": {
+      "lastAttemptAt": "2026-12-26T12:19:55.211Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.211Z"
+    },
     "app.drey.Warp": {
-      "lastAttemptAt": "2026-12-20T10:01:48.125Z",
-      "lastSuccessAt": "2026-12-20T10:01:48.125Z"
+      "lastAttemptAt": "2026-12-26T12:20:26.857Z",
+      "lastSuccessAt": "2026-12-26T12:20:26.857Z"
     },
     "app.zen_browser.zen": {
-      "lastAttemptAt": "2026-12-20T10:01:50.961Z",
-      "lastSuccessAt": "2026-12-20T10:01:50.961Z"
+      "lastAttemptAt": "2026-12-26T12:20:32.912Z",
+      "lastSuccessAt": "2026-12-26T12:20:32.912Z"
     },
     "bd.com.zihad.BengalDownloadManager": {
-      "lastAttemptAt": "2026-12-20T10:01:39.355Z",
-      "lastSuccessAt": "2026-12-20T10:01:39.355Z"
+      "lastAttemptAt": "2026-12-26T12:19:43.832Z",
+      "lastSuccessAt": "2026-12-26T12:19:43.832Z"
     },
     "be.alexandervanhee.gradia": {
-      "lastAttemptAt": "2026-12-20T10:01:42.036Z",
-      "lastSuccessAt": "2026-12-20T10:01:42.036Z"
+      "lastAttemptAt": "2026-12-26T12:20:01.104Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.104Z"
+    },
+    "br.gov.itr2025": {
+      "lastAttemptAt": "2026-12-26T12:20:03.372Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.372Z"
+    },
+    "br.gov.receitafederal.itr2026": {
+      "lastAttemptAt": "2026-12-26T12:20:03.421Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.421Z"
+    },
+    "chat.stoat.StoatDesktop": {
+      "lastAttemptAt": "2026-12-26T12:20:22.662Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.662Z"
+    },
+    "com.aarongiles.dreamm.dreamm": {
+      "lastAttemptAt": "2026-12-26T12:19:53.231Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.231Z"
+    },
+    "com.abdownloadmanager.abdownloadmanager": {
+      "lastAttemptAt": "2026-12-26T12:19:28.219Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.219Z"
     },
     "com.actualbudget.actual": {
-      "lastAttemptAt": "2026-12-20T10:01:24.635Z",
-      "lastSuccessAt": "2026-12-20T10:01:24.635Z"
+      "lastAttemptAt": "2026-12-26T12:19:28.927Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.927Z"
+    },
+    "com.bay12games.dwarf_fortress_legacy": {
+      "lastAttemptAt": "2026-12-26T12:19:53.838Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.838Z"
     },
     "com.belmoussaoui.Authenticator": {
-      "lastAttemptAt": "2026-12-20T10:01:28.450Z",
-      "lastSuccessAt": "2026-12-20T10:01:28.450Z"
+      "lastAttemptAt": "2026-12-26T12:19:33.876Z",
+      "lastSuccessAt": "2026-12-26T12:19:33.876Z"
     },
     "com.bitwarden.desktop": {
-      "lastAttemptAt": "2026-12-20T10:01:41.512Z",
-      "lastSuccessAt": "2026-12-20T10:01:41.512Z"
+      "lastAttemptAt": "2026-12-26T12:19:44.156Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.156Z"
+    },
+    "com.blitterstudio.amiberry": {
+      "lastAttemptAt": "2026-12-26T12:19:30.161Z",
+      "lastSuccessAt": "2026-12-26T12:19:30.161Z"
     },
     "com.brave.Browser.Origin": {
-      "lastAttemptAt": "2026-12-20T10:01:36.084Z",
-      "lastSuccessAt": "2026-12-20T10:01:36.084Z"
+      "lastAttemptAt": "2026-12-26T12:19:40.482Z",
+      "lastSuccessAt": "2026-12-26T12:19:40.482Z"
+    },
+    "com.cataclysm_tlg.cataclysm_tlg": {
+      "lastAttemptAt": "2026-12-26T12:19:42.993Z",
+      "lastSuccessAt": "2026-12-26T12:19:42.993Z"
+    },
+    "com.claude.claude_desktop": {
+      "lastAttemptAt": "2026-12-26T12:19:45.720Z",
+      "lastSuccessAt": "2026-12-26T12:19:45.720Z"
+    },
+    "com.collaboraoffice.Office": {
+      "lastAttemptAt": "2026-12-26T12:19:46.788Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.788Z"
+    },
+    "com.cursor.cursor": {
+      "lastAttemptAt": "2026-12-26T12:19:49.162Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.162Z"
+    },
+    "com.cursor.cursor_cli": {
+      "lastAttemptAt": "2026-12-26T12:19:48.794Z",
+      "lastSuccessAt": "2026-12-26T12:19:48.794Z"
+    },
+    "com.discordapp.Discord": {
+      "lastAttemptAt": "2026-12-26T12:19:51.538Z",
+      "lastSuccessAt": "2026-12-26T12:19:51.538Z"
+    },
+    "com.dosbox_x.DOSBox-X": {
+      "lastAttemptAt": "2026-12-26T12:19:53.001Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.001Z"
+    },
+    "com.epsxe.epsxe": {
+      "lastAttemptAt": "2026-12-26T12:19:55.142Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.142Z"
+    },
+    "com.ghostscript.ghostscript": {
+      "lastAttemptAt": "2026-12-26T12:19:59.208Z",
+      "lastSuccessAt": "2026-12-26T12:19:59.208Z"
     },
     "com.github.AppManager": {
-      "lastAttemptAt": "2026-12-20T10:01:28.015Z",
-      "lastSuccessAt": "2026-12-20T10:01:28.015Z"
+      "lastAttemptAt": "2026-12-26T12:19:32.297Z",
+      "lastSuccessAt": "2026-12-26T12:19:32.297Z"
     },
     "com.github.finefindus.eyedropper": {
-      "lastAttemptAt": "2026-12-20T10:01:40.174Z",
-      "lastSuccessAt": "2026-12-20T10:01:40.174Z"
+      "lastAttemptAt": "2026-12-26T12:19:55.664Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.664Z"
     },
     "com.github.flxzt.rnote": {
-      "lastAttemptAt": "2026-12-20T10:01:45.949Z",
-      "lastSuccessAt": "2026-12-20T10:01:45.949Z"
+      "lastAttemptAt": "2026-12-26T12:20:17.834Z",
+      "lastSuccessAt": "2026-12-26T12:20:17.834Z"
+    },
+    "com.github.hluk.copyq": {
+      "lastAttemptAt": "2026-12-26T12:19:47.830Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.830Z"
     },
     "com.github.IsmaelMartinez.teams_for_linux": {
-      "lastAttemptAt": "2026-12-20T10:01:53.198Z",
-      "lastSuccessAt": "2026-12-20T10:01:53.198Z"
+      "lastAttemptAt": "2026-12-26T12:20:30.081Z",
+      "lastSuccessAt": "2026-12-26T12:20:30.081Z"
     },
     "com.github.keriew.augustus": {
-      "lastAttemptAt": "2026-12-20T10:01:28.222Z",
-      "lastSuccessAt": "2026-12-20T10:01:28.222Z"
+      "lastAttemptAt": "2026-12-26T12:19:33.776Z",
+      "lastSuccessAt": "2026-12-26T12:19:33.776Z"
     },
     "com.github.KiwiWeather": {
-      "lastAttemptAt": "2026-12-20T10:01:43.065Z",
-      "lastSuccessAt": "2026-12-20T10:01:43.065Z"
+      "lastAttemptAt": "2026-12-26T12:20:04.126Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.126Z"
     },
     "com.github.neithern.g4music": {
-      "lastAttemptAt": "2026-12-20T10:01:41.160Z",
-      "lastSuccessAt": "2026-12-20T10:01:41.160Z"
+      "lastAttemptAt": "2026-12-26T12:19:56.928Z",
+      "lastSuccessAt": "2026-12-26T12:19:56.928Z"
     },
     "com.github.PintaProject.Pinta": {
-      "lastAttemptAt": "2026-12-20T10:01:45.206Z",
-      "lastSuccessAt": "2026-12-20T10:01:45.206Z"
+      "lastAttemptAt": "2026-12-26T12:20:14.302Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.302Z"
+    },
+    "com.github.rafostar.Clapper": {
+      "lastAttemptAt": "2026-12-26T12:19:44.976Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.976Z"
+    },
+    "com.github.streamlink": {
+      "lastAttemptAt": "2026-12-26T12:20:22.718Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.718Z"
     },
     "com.github.Switchcraft": {
-      "lastAttemptAt": "2026-12-20T10:01:46.464Z",
-      "lastSuccessAt": "2026-12-20T10:01:46.464Z"
+      "lastAttemptAt": "2026-12-26T12:20:22.970Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.970Z"
+    },
+    "com.github.themix_project.Oomox": {
+      "lastAttemptAt": "2026-12-26T12:20:24.008Z",
+      "lastSuccessAt": "2026-12-26T12:20:24.008Z"
+    },
+    "com.github.wwmm.easyeffects": {
+      "lastAttemptAt": "2026-12-26T12:19:54.514Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.514Z"
+    },
+    "com.gitlab.diffpdf": {
+      "lastAttemptAt": "2026-12-26T12:19:50.887Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.887Z"
+    },
+    "com.gitlab.dnzhrecomp": {
+      "lastAttemptAt": "2026-12-26T12:19:51.863Z",
+      "lastSuccessAt": "2026-12-26T12:19:51.863Z"
+    },
+    "com.gitlab.mariokart64recomp": {
+      "lastAttemptAt": "2026-12-26T12:20:05.971Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.971Z"
+    },
+    "com.gitlab.starfox64recomp": {
+      "lastAttemptAt": "2026-12-26T12:20:22.014Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.014Z"
+    },
+    "com.openai.chatgpt": {
+      "lastAttemptAt": "2026-12-26T12:19:44.281Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.281Z"
+    },
+    "com.richwhitehouse.BigPEmu": {
+      "lastAttemptAt": "2026-12-26T12:19:36.327Z",
+      "lastSuccessAt": "2026-12-26T12:19:36.327Z"
+    },
+    "com.thomasokken.plus42": {
+      "lastAttemptAt": "2026-12-26T12:20:14.927Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.927Z"
+    },
+    "com.vyapin.vypresschat": {
+      "lastAttemptAt": "2026-12-26T12:20:26.451Z",
+      "lastSuccessAt": "2026-12-26T12:20:26.451Z"
+    },
+    "de.haeckerfelix.AudioSharing": {
+      "lastAttemptAt": "2026-12-26T12:19:33.460Z",
+      "lastSuccessAt": "2026-12-26T12:19:33.460Z"
+    },
+    "de.hp_15c_simulator.hp15c": {
+      "lastAttemptAt": "2026-12-26T12:20:01.636Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.636Z"
+    },
+    "de.mister_muffin.img2pdf": {
+      "lastAttemptAt": "2026-12-26T12:20:02.546Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.546Z"
+    },
+    "dev.ares.ares": {
+      "lastAttemptAt": "2026-12-26T12:19:32.726Z",
+      "lastSuccessAt": "2026-12-26T12:19:32.726Z"
     },
     "dev.geopjr.Collision": {
-      "lastAttemptAt": "2026-12-20T10:01:38.575Z",
-      "lastSuccessAt": "2026-12-20T10:01:38.575Z"
+      "lastAttemptAt": "2026-12-26T12:19:47.202Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.202Z"
     },
     "fr.morfredus.AntRenamerQt": {
-      "lastAttemptAt": "2026-12-20T10:01:27.179Z",
-      "lastSuccessAt": "2026-12-20T10:01:27.179Z"
+      "lastAttemptAt": "2026-12-26T12:19:31.593Z",
+      "lastSuccessAt": "2026-12-26T12:19:31.593Z"
     },
     "google.antigravity.antigravity": {
-      "lastAttemptAt": "2026-12-20T10:01:27.452Z",
-      "lastSuccessAt": "2026-12-20T10:01:27.452Z"
+      "lastAttemptAt": "2026-12-26T12:19:31.871Z",
+      "lastSuccessAt": "2026-12-26T12:19:31.871Z"
     },
     "google.antigravity.antigravity_ide": {
-      "lastAttemptAt": "2026-12-20T10:01:26.972Z",
-      "lastSuccessAt": "2026-12-20T10:01:26.972Z"
+      "lastAttemptAt": "2026-12-26T12:19:31.579Z",
+      "lastSuccessAt": "2026-12-26T12:19:31.579Z"
+    },
+    "info.bibletime.BibleTime": {
+      "lastAttemptAt": "2026-12-26T12:19:36.054Z",
+      "lastSuccessAt": "2026-12-26T12:19:36.054Z"
+    },
+    "info.cemu.Cemu": {
+      "lastAttemptAt": "2026-12-26T12:19:44.035Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.035Z"
     },
     "io.anytype.anytype": {
-      "lastAttemptAt": "2026-12-20T10:01:31.489Z",
-      "lastSuccessAt": "2026-12-20T10:01:31.489Z"
+      "lastAttemptAt": "2026-12-26T12:19:35.062Z",
+      "lastSuccessAt": "2026-12-26T12:19:35.062Z"
+    },
+    "io.github.89luca89.distrobox": {
+      "lastAttemptAt": "2026-12-26T12:19:51.604Z",
+      "lastSuccessAt": "2026-12-26T12:19:51.604Z"
+    },
+    "io.github.afritz1.opentesarena": {
+      "lastAttemptAt": "2026-12-26T12:20:11.784Z",
+      "lastSuccessAt": "2026-12-26T12:20:11.784Z"
     },
     "io.github.alainm23.planify": {
-      "lastAttemptAt": "2026-12-20T10:01:45.334Z",
-      "lastSuccessAt": "2026-12-20T10:01:45.334Z"
+      "lastAttemptAt": "2026-12-26T12:20:14.631Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.631Z"
+    },
+    "io.github.alistert.openjazz": {
+      "lastAttemptAt": "2026-12-26T12:20:10.574Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.574Z"
+    },
+    "io.github.analogdevicesinc.pixelpulse2": {
+      "lastAttemptAt": "2026-12-26T12:20:14.434Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.434Z"
+    },
+    "io.github.anthropics.claude_code": {
+      "lastAttemptAt": "2026-12-26T12:19:45.377Z",
+      "lastSuccessAt": "2026-12-26T12:19:45.377Z"
+    },
+    "io.github.arnoansems.catacombgl": {
+      "lastAttemptAt": "2026-12-26T12:19:43.405Z",
+      "lastSuccessAt": "2026-12-26T12:19:43.405Z"
+    },
+    "io.github.azo234.np2kai": {
+      "lastAttemptAt": "2026-12-26T12:20:07.906Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.906Z"
     },
     "io.github.banjorecomp.banjorecomp": {
-      "lastAttemptAt": "2026-12-20T10:01:29.119Z",
-      "lastSuccessAt": "2026-12-20T10:01:29.119Z"
+      "lastAttemptAt": "2026-12-26T12:19:34.770Z",
+      "lastSuccessAt": "2026-12-26T12:19:34.770Z"
+    },
+    "io.github.bk_tn.sanicball": {
+      "lastAttemptAt": "2026-12-26T12:20:19.243Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.243Z"
+    },
+    "io.github.brunonymous.powermanga": {
+      "lastAttemptAt": "2026-12-26T12:20:15.244Z",
+      "lastSuccessAt": "2026-12-26T12:20:15.244Z"
+    },
+    "io.github.cdlewis.snowboardkids2recomp": {
+      "lastAttemptAt": "2026-12-26T12:20:21.046Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.046Z"
+    },
+    "io.github.classicimageviewer.classicimageviewer": {
+      "lastAttemptAt": "2026-12-26T12:19:45.074Z",
+      "lastSuccessAt": "2026-12-26T12:19:45.074Z"
+    },
+    "io.github.classicube.classicube": {
+      "lastAttemptAt": "2026-12-26T12:19:45.332Z",
+      "lastSuccessAt": "2026-12-26T12:19:45.332Z"
+    },
+    "io.github.clownacy.clownmdemu_frontend_clownmdemu": {
+      "lastAttemptAt": "2026-12-26T12:19:46.793Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.793Z"
+    },
+    "io.github.commonloon102.chocolate_stunts": {
+      "lastAttemptAt": "2026-12-26T12:19:44.515Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.515Z"
+    },
+    "io.github.corepunch.open_realm": {
+      "lastAttemptAt": "2026-12-26T12:20:11.203Z",
+      "lastSuccessAt": "2026-12-26T12:20:11.203Z"
+    },
+    "io.github.crenedecotret.vibeprint_vibeprint_studio": {
+      "lastAttemptAt": "2026-12-26T12:20:25.801Z",
+      "lastSuccessAt": "2026-12-26T12:20:25.801Z"
+    },
+    "io.github.cuberite.cuberite": {
+      "lastAttemptAt": "2026-12-26T12:19:48.409Z",
+      "lastSuccessAt": "2026-12-26T12:19:48.409Z"
+    },
+    "io.github.cxfcxf.nscb_desktop": {
+      "lastAttemptAt": "2026-12-26T12:20:07.959Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.959Z"
+    },
+    "io.github.cxong.cdogs-sdl": {
+      "lastAttemptAt": "2026-12-26T12:19:41.150Z",
+      "lastSuccessAt": "2026-12-26T12:19:41.150Z"
+    },
+    "io.github.dalerank.Akhenaten": {
+      "lastAttemptAt": "2026-12-26T12:19:29.102Z",
+      "lastSuccessAt": "2026-12-26T12:19:29.102Z"
+    },
+    "io.github.david20122.sound_space_plus": {
+      "lastAttemptAt": "2026-12-26T12:20:21.553Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.553Z"
+    },
+    "io.github.deadbeef_player.deadbeef": {
+      "lastAttemptAt": "2026-12-26T12:19:49.795Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.795Z"
+    },
+    "io.github.defold.defold": {
+      "lastAttemptAt": "2026-12-26T12:19:50.031Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.031Z"
     },
     "io.github.denvi.candle": {
-      "lastAttemptAt": "2026-12-20T10:01:37.323Z",
-      "lastSuccessAt": "2026-12-20T10:01:37.323Z"
+      "lastAttemptAt": "2026-12-26T12:19:42.020Z",
+      "lastSuccessAt": "2026-12-26T12:19:42.020Z"
+    },
+    "io.github.diegopvlk.Cine": {
+      "lastAttemptAt": "2026-12-26T12:19:44.765Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.765Z"
+    },
+    "io.github.dillo_browser.dillo": {
+      "lastAttemptAt": "2026-12-26T12:19:51.351Z",
+      "lastSuccessAt": "2026-12-26T12:19:51.351Z"
+    },
+    "io.github.dingusdev.dingusppc": {
+      "lastAttemptAt": "2026-12-26T12:19:51.174Z",
+      "lastSuccessAt": "2026-12-26T12:19:51.174Z"
+    },
+    "io.github.diolinux.photogimp": {
+      "lastAttemptAt": "2026-12-26T12:19:59.911Z",
+      "lastSuccessAt": "2026-12-26T12:19:59.911Z"
+    },
+    "io.github.divverent.aaaaxy": {
+      "lastAttemptAt": "2026-12-26T12:19:28.073Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.073Z"
+    },
+    "io.github.drhelius.gearboy": {
+      "lastAttemptAt": "2026-12-26T12:19:57.965Z",
+      "lastSuccessAt": "2026-12-26T12:19:57.965Z"
+    },
+    "io.github.drhelius.gearcoleco": {
+      "lastAttemptAt": "2026-12-26T12:19:58.304Z",
+      "lastSuccessAt": "2026-12-26T12:19:58.304Z"
+    },
+    "io.github.drhelius.geargrafx": {
+      "lastAttemptAt": "2026-12-26T12:19:58.643Z",
+      "lastSuccessAt": "2026-12-26T12:19:58.643Z"
+    },
+    "io.github.drhelius.gearlynx": {
+      "lastAttemptAt": "2026-12-26T12:19:59.035Z",
+      "lastSuccessAt": "2026-12-26T12:19:59.035Z"
+    },
+    "io.github.drhelius.gearsystem": {
+      "lastAttemptAt": "2026-12-26T12:19:58.962Z",
+      "lastSuccessAt": "2026-12-26T12:19:58.962Z"
+    },
+    "io.github.drhelius.geartowns": {
+      "lastAttemptAt": "2026-12-26T12:19:59.230Z",
+      "lastSuccessAt": "2026-12-26T12:19:59.230Z"
+    },
+    "io.github.dscharrer.innoextract": {
+      "lastAttemptAt": "2026-12-26T12:20:02.853Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.853Z"
+    },
+    "io.github.durasj.webamp_desktop": {
+      "lastAttemptAt": "2026-12-26T12:20:27.162Z",
+      "lastSuccessAt": "2026-12-26T12:20:27.162Z"
     },
     "io.github.dvershinin.bettermediainfo": {
-      "lastAttemptAt": "2026-12-20T10:01:29.813Z",
-      "lastSuccessAt": "2026-12-20T10:01:29.813Z"
+      "lastAttemptAt": "2026-12-26T12:19:35.303Z",
+      "lastSuccessAt": "2026-12-26T12:19:35.303Z"
     },
-    "io.github.gerryferdinandus.bittorrent-tracker-editor": {
-      "lastAttemptAt": "2026-12-20T10:01:31.063Z",
-      "lastSuccessAt": "2026-12-20T10:01:31.063Z"
+    "io.github.easymodo.qimgv": {
+      "lastAttemptAt": "2026-12-26T12:20:16.006Z",
+      "lastSuccessAt": "2026-12-26T12:20:16.006Z"
+    },
+    "io.github.elasota.aerofoil": {
+      "lastAttemptAt": "2026-12-26T12:19:28.930Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.930Z"
+    },
+    "io.github.evilsocket.opensnitch": {
+      "lastAttemptAt": "2026-12-26T12:20:11.440Z",
+      "lastSuccessAt": "2026-12-26T12:20:11.440Z"
+    },
+    "io.github.fabiensanglard.another_world_bytecode_interpreter_fabother_world": {
+      "lastAttemptAt": "2026-12-26T12:19:55.769Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.769Z"
+    },
+    "io.github.fataldecomp.roller": {
+      "lastAttemptAt": "2026-12-26T12:20:18.017Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.017Z"
+    },
+    "io.github.fcare.kronos": {
+      "lastAttemptAt": "2026-12-26T12:20:04.330Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.330Z"
+    },
+    "io.github.friskthefallenhuman.prey2006": {
+      "lastAttemptAt": "2026-12-26T12:20:15.415Z",
+      "lastSuccessAt": "2026-12-26T12:20:15.415Z"
+    },
+    "io.github.galculator.galculator": {
+      "lastAttemptAt": "2026-12-26T12:19:57.200Z",
+      "lastSuccessAt": "2026-12-26T12:19:57.200Z"
+    },
+    "io.github.genymobile.scrcpy": {
+      "lastAttemptAt": "2026-12-26T12:20:19.734Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.734Z"
+    },
+    "io.github.ghostty_org.ghostty": {
+      "lastAttemptAt": "2026-12-26T12:19:59.743Z",
+      "lastSuccessAt": "2026-12-26T12:19:59.743Z"
     },
     "io.github.gnacho.Scribe": {
-      "lastAttemptAt": "2026-12-20T10:01:46.154Z",
-      "lastSuccessAt": "2026-12-20T10:01:46.154Z"
+      "lastAttemptAt": "2026-12-26T12:20:19.611Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.611Z"
+    },
+    "io.github.grumpycoders.pcsx_redux": {
+      "lastAttemptAt": "2026-12-26T12:20:13.637Z",
+      "lastSuccessAt": "2026-12-26T12:20:13.637Z"
+    },
+    "io.github.hedge_dev.unleashedrecomp": {
+      "lastAttemptAt": "2026-12-26T12:20:25.144Z",
+      "lastSuccessAt": "2026-12-26T12:20:25.144Z"
     },
     "io.github.htop_dev.htop": {
-      "lastAttemptAt": "2026-12-20T10:01:42.404Z",
-      "lastSuccessAt": "2026-12-20T10:01:42.404Z"
+      "lastAttemptAt": "2026-12-26T12:20:01.860Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.860Z"
+    },
+    "io.github.interkarma.daggerfall_unity": {
+      "lastAttemptAt": "2026-12-26T12:19:49.477Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.477Z"
+    },
+    "io.github.itgmania.itgmania": {
+      "lastAttemptAt": "2026-12-26T12:20:03.159Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.159Z"
+    },
+    "io.github.itsmattkc.isle_isle_portable": {
+      "lastAttemptAt": "2026-12-26T12:20:03.158Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.158Z"
+    },
+    "io.github.kainjow.glypha": {
+      "lastAttemptAt": "2026-12-26T12:20:00.085Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.085Z"
+    },
+    "io.github.korkman.macemu_appimage_builder_sheepshaver": {
+      "lastAttemptAt": "2026-12-26T12:20:20.376Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.376Z"
+    },
+    "io.github.kscl.opentyrian2000": {
+      "lastAttemptAt": "2026-12-26T12:20:12.185Z",
+      "lastSuccessAt": "2026-12-26T12:20:12.185Z"
+    },
+    "io.github.kytyps5.kytyps5": {
+      "lastAttemptAt": "2026-12-26T12:20:04.392Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.392Z"
+    },
+    "io.github.l3ib.nitrogen": {
+      "lastAttemptAt": "2026-12-26T12:20:07.561Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.561Z"
+    },
+    "io.github.lbalab.lba2_classic_community": {
+      "lastAttemptAt": "2026-12-26T12:20:04.762Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.762Z"
     },
     "io.github.link4electronics.carpocalypse2": {
-      "lastAttemptAt": "2026-12-20T10:01:37.725Z",
-      "lastSuccessAt": "2026-12-20T10:01:37.725Z"
+      "lastAttemptAt": "2026-12-26T12:19:42.352Z",
+      "lastSuccessAt": "2026-12-26T12:19:42.352Z"
     },
     "io.github.linuxmint.bulky": {
-      "lastAttemptAt": "2026-12-20T10:01:36.488Z",
-      "lastSuccessAt": "2026-12-20T10:01:36.488Z"
+      "lastAttemptAt": "2026-12-26T12:19:40.820Z",
+      "lastSuccessAt": "2026-12-26T12:19:40.820Z"
+    },
+    "io.github.lseurttyuu.gpu_t": {
+      "lastAttemptAt": "2026-12-26T12:20:00.685Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.685Z"
+    },
+    "io.github.luebking.qarma": {
+      "lastAttemptAt": "2026-12-26T12:20:15.635Z",
+      "lastSuccessAt": "2026-12-26T12:20:15.635Z"
+    },
+    "io.github.lxqt.qterminal": {
+      "lastAttemptAt": "2026-12-26T12:20:16.258Z",
+      "lastSuccessAt": "2026-12-26T12:20:16.258Z"
+    },
+    "io.github.martichou.rquickshare": {
+      "lastAttemptAt": "2026-12-26T12:20:18.332Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.332Z"
+    },
+    "io.github.mcarcady.lnp_forge_dwarf_fortress": {
+      "lastAttemptAt": "2026-12-26T12:19:54.198Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.198Z"
+    },
+    "io.github.mednafen.mednafen": {
+      "lastAttemptAt": "2026-12-26T12:20:06.311Z",
+      "lastSuccessAt": "2026-12-26T12:20:06.311Z"
+    },
+    "io.github.megaman64recomp.megaman64recompiled_megaman64recomp": {
+      "lastAttemptAt": "2026-12-26T12:20:06.325Z",
+      "lastSuccessAt": "2026-12-26T12:20:06.325Z"
     },
     "io.github.meypod.al-quran": {
-      "lastAttemptAt": "2026-12-20T10:01:24.637Z",
-      "lastSuccessAt": "2026-12-20T10:01:24.637Z"
+      "lastAttemptAt": "2026-12-26T12:19:29.153Z",
+      "lastSuccessAt": "2026-12-26T12:19:29.153Z"
+    },
+    "io.github.mmatyas.supermariowar_super_mario_war": {
+      "lastAttemptAt": "2026-12-26T12:20:22.964Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.964Z"
+    },
+    "io.github.mmtrt.foobar2000_appimage_foobar2000": {
+      "lastAttemptAt": "2026-12-26T12:19:56.469Z",
+      "lastSuccessAt": "2026-12-26T12:19:56.469Z"
+    },
+    "io.github.mralaux.nugget_doom": {
+      "lastAttemptAt": "2026-12-26T12:20:08.396Z",
+      "lastSuccessAt": "2026-12-26T12:20:08.396Z"
+    },
+    "io.github.mrmaydie.quantumlauncher": {
+      "lastAttemptAt": "2026-12-26T12:20:16.377Z",
+      "lastSuccessAt": "2026-12-26T12:20:16.377Z"
+    },
+    "io.github.mumu_lhl.gram": {
+      "lastAttemptAt": "2026-12-26T12:20:01.004Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.004Z"
+    },
+    "io.github.nab138.iloader": {
+      "lastAttemptAt": "2026-12-26T12:20:02.183Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.183Z"
+    },
+    "io.github.nagyd.sdlpop": {
+      "lastAttemptAt": "2026-12-26T12:20:19.991Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.991Z"
+    },
+    "io.github.nblood.nblood_pcexhumed": {
+      "lastAttemptAt": "2026-12-26T12:20:13.301Z",
+      "lastSuccessAt": "2026-12-26T12:20:13.301Z"
+    },
+    "io.github.nicoboss.nsz": {
+      "lastAttemptAt": "2026-12-26T12:20:08.278Z",
+      "lastSuccessAt": "2026-12-26T12:20:08.278Z"
+    },
+    "io.github.nota_daw.nota": {
+      "lastAttemptAt": "2026-12-26T12:20:07.663Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.663Z"
+    },
+    "io.github.nukeykt.nblood": {
+      "lastAttemptAt": "2026-12-26T12:20:07.024Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.024Z"
+    },
+    "io.github.nukeykt.rednukem": {
+      "lastAttemptAt": "2026-12-26T12:20:17.024Z",
+      "lastSuccessAt": "2026-12-26T12:20:17.024Z"
+    },
+    "io.github.nxengine.nxengine_evo": {
+      "lastAttemptAt": "2026-12-26T12:20:08.606Z",
+      "lastSuccessAt": "2026-12-26T12:20:08.606Z"
+    },
+    "io.github.ocrmypdf.ocrmypdf": {
+      "lastAttemptAt": "2026-12-26T12:20:08.914Z",
+      "lastSuccessAt": "2026-12-26T12:20:08.914Z"
+    },
+    "io.github.openboardview.openboardview": {
+      "lastAttemptAt": "2026-12-26T12:20:09.600Z",
+      "lastSuccessAt": "2026-12-26T12:20:09.600Z"
+    },
+    "io.github.opencoduo.coduomp": {
+      "lastAttemptAt": "2026-12-26T12:20:09.150Z",
+      "lastSuccessAt": "2026-12-26T12:20:09.150Z"
+    },
+    "io.github.opendriver2.redriver2": {
+      "lastAttemptAt": "2026-12-26T12:20:17.035Z",
+      "lastSuccessAt": "2026-12-26T12:20:17.035Z"
+    },
+    "io.github.openloco.openloco": {
+      "lastAttemptAt": "2026-12-26T12:20:10.918Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.918Z"
+    },
+    "io.github.openswe1r.openswe1r": {
+      "lastAttemptAt": "2026-12-26T12:20:11.517Z",
+      "lastSuccessAt": "2026-12-26T12:20:11.517Z"
+    },
+    "io.github.opentubex.opentubex": {
+      "lastAttemptAt": "2026-12-26T12:20:13.453Z",
+      "lastSuccessAt": "2026-12-26T12:20:13.453Z"
     },
     "io.github.OrangeDrangon.android-messages-desktop": {
-      "lastAttemptAt": "2026-12-20T10:01:26.080Z",
-      "lastSuccessAt": "2026-12-20T10:01:26.080Z"
+      "lastAttemptAt": "2026-12-26T12:19:30.867Z",
+      "lastSuccessAt": "2026-12-26T12:19:30.867Z"
+    },
+    "io.github.outfoxxed.quickshell": {
+      "lastAttemptAt": "2026-12-26T12:20:16.604Z",
+      "lastSuccessAt": "2026-12-26T12:20:16.604Z"
+    },
+    "io.github.oxicord.oxicord": {
+      "lastAttemptAt": "2026-12-26T12:20:12.460Z",
+      "lastSuccessAt": "2026-12-26T12:20:12.460Z"
+    },
+    "io.github.pablocpas.opencmr2": {
+      "lastAttemptAt": "2026-12-26T12:20:10.170Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.170Z"
+    },
+    "io.github.phoboslab.wipeout_rewrite": {
+      "lastAttemptAt": "2026-12-26T12:20:27.617Z",
+      "lastSuccessAt": "2026-12-26T12:20:27.617Z"
+    },
+    "io.github.pickrecalled.sacdextractgui": {
+      "lastAttemptAt": "2026-12-26T12:20:18.926Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.926Z"
+    },
+    "io.github.pixelguys.cubyz": {
+      "lastAttemptAt": "2026-12-26T12:19:48.721Z",
+      "lastSuccessAt": "2026-12-26T12:19:48.721Z"
+    },
+    "io.github.pjasicek.openclaw": {
+      "lastAttemptAt": "2026-12-26T12:20:09.936Z",
+      "lastSuccessAt": "2026-12-26T12:20:09.936Z"
     },
     "io.github.pkgforge_dev.adobe_flash_player_appimage_adobe_flash_player": {
-      "lastAttemptAt": "2026-12-20T10:01:24.313Z",
-      "lastSuccessAt": "2026-12-20T10:01:24.313Z"
+      "lastAttemptAt": "2026-12-26T12:19:28.545Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.545Z"
     },
     "io.github.pkgforge_dev.android_translation_layer_appimage": {
-      "lastAttemptAt": "2026-12-20T10:01:26.483Z",
-      "lastSuccessAt": "2026-12-20T10:01:26.483Z"
+      "lastAttemptAt": "2026-12-26T12:19:31.035Z",
+      "lastSuccessAt": "2026-12-26T12:19:31.035Z"
+    },
+    "io.github.pkgforge_dev.commander_genius_appimage_commander_genius": {
+      "lastAttemptAt": "2026-12-26T12:19:47.193Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.193Z"
+    },
+    "io.github.pkgforge_dev.yamagi_quake_ii_appimage_yamagi_quake_ii": {
+      "lastAttemptAt": "2026-12-26T12:20:30.390Z",
+      "lastSuccessAt": "2026-12-26T12:20:30.390Z"
+    },
+    "io.github.pol_rivero.github_desktop_plus": {
+      "lastAttemptAt": "2026-12-26T12:20:00.122Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.122Z"
+    },
+    "io.github.prolog.shadow_of_the_wyrm": {
+      "lastAttemptAt": "2026-12-26T12:20:20.269Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.269Z"
+    },
+    "io.github.psygreg.linuxtoys": {
+      "lastAttemptAt": "2026-12-26T12:20:05.491Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.491Z"
+    },
+    "io.github.rainchus.donkeykong64recomp": {
+      "lastAttemptAt": "2026-12-26T12:19:52.112Z",
+      "lastSuccessAt": "2026-12-26T12:19:52.112Z"
+    },
+    "io.github.revisto.drum-machine": {
+      "lastAttemptAt": "2026-12-26T12:19:53.653Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.653Z"
     },
     "io.github.revosucks.bm64recomp": {
-      "lastAttemptAt": "2026-12-20T10:01:33.170Z",
-      "lastSuccessAt": "2026-12-20T10:01:33.170Z"
+      "lastAttemptAt": "2026-12-26T12:19:37.980Z",
+      "lastSuccessAt": "2026-12-26T12:19:37.980Z"
     },
     "io.github.revosucks.bmherorecomp": {
-      "lastAttemptAt": "2026-12-20T10:01:34.975Z",
-      "lastSuccessAt": "2026-12-20T10:01:34.975Z"
+      "lastAttemptAt": "2026-12-26T12:19:39.352Z",
+      "lastSuccessAt": "2026-12-26T12:19:39.352Z"
+    },
+    "io.github.rhy3756547.simitone": {
+      "lastAttemptAt": "2026-12-26T12:20:20.786Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.786Z"
+    },
+    "io.github.rigsofrods.rigs_of_rods": {
+      "lastAttemptAt": "2026-12-26T12:20:17.286Z",
+      "lastSuccessAt": "2026-12-26T12:20:17.286Z"
+    },
+    "io.github.rmcrackan.libation": {
+      "lastAttemptAt": "2026-12-26T12:20:04.972Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.972Z"
+    },
+    "io.github.rockinchaos.shiru": {
+      "lastAttemptAt": "2026-12-26T12:20:20.529Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.529Z"
+    },
+    "io.github.rubberduckycooly.sonic_1_2_2013_decompilation_rsdkv4": {
+      "lastAttemptAt": "2026-12-26T12:20:18.688Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.688Z"
+    },
+    "io.github.rubberduckycooly.sonic_cd_11_decompilation_rsdkv3": {
+      "lastAttemptAt": "2026-12-26T12:20:18.386Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.386Z"
+    },
+    "io.github.rubberduckycooly.sonic_mania_decompilation": {
+      "lastAttemptAt": "2026-12-26T12:20:21.264Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.264Z"
     },
     "io.github.samueru_sama.android_tools_appimage": {
-      "lastAttemptAt": "2026-12-20T10:01:26.305Z",
-      "lastSuccessAt": "2026-12-20T10:01:26.305Z"
+      "lastAttemptAt": "2026-12-26T12:19:30.693Z",
+      "lastSuccessAt": "2026-12-26T12:19:30.693Z"
+    },
+    "io.github.samueru_sama.dunst_appimage_dunst": {
+      "lastAttemptAt": "2026-12-26T12:19:54.092Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.092Z"
+    },
+    "io.github.samueru_sama.playerctl_appimage_playerctl": {
+      "lastAttemptAt": "2026-12-26T12:20:14.693Z",
+      "lastSuccessAt": "2026-12-26T12:20:14.693Z"
+    },
+    "io.github.samueru_sama.polybar_appimage_polybar": {
+      "lastAttemptAt": "2026-12-26T12:20:15.110Z",
+      "lastSuccessAt": "2026-12-26T12:20:15.110Z"
+    },
+    "io.github.samueru_sama.rofi_appimage_rofi": {
+      "lastAttemptAt": "2026-12-26T12:20:18.681Z",
+      "lastSuccessAt": "2026-12-26T12:20:18.681Z"
+    },
+    "io.github.samueru_sama.zenity_gtk3_appimage_zenity": {
+      "lastAttemptAt": "2026-12-26T12:20:31.077Z",
+      "lastSuccessAt": "2026-12-26T12:20:31.077Z"
+    },
+    "io.github.satty_org.satty": {
+      "lastAttemptAt": "2026-12-26T12:20:19.332Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.332Z"
+    },
+    "io.github.schellingb.dosbox_pure_dosbox_pure_unleashed": {
+      "lastAttemptAt": "2026-12-26T12:19:52.640Z",
+      "lastSuccessAt": "2026-12-26T12:19:52.640Z"
     },
     "io.github.seadve.Mousai": {
-      "lastAttemptAt": "2026-12-20T10:01:44.062Z",
-      "lastSuccessAt": "2026-12-20T10:01:44.062Z"
+      "lastAttemptAt": "2026-12-26T12:20:06.812Z",
+      "lastSuccessAt": "2026-12-26T12:20:06.812Z"
+    },
+    "io.github.servo.servo": {
+      "lastAttemptAt": "2026-12-26T12:20:20.075Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.075Z"
+    },
+    "io.github.sethrobinson.patchy": {
+      "lastAttemptAt": "2026-12-26T12:20:12.714Z",
+      "lastSuccessAt": "2026-12-26T12:20:12.714Z"
     },
     "io.github.shikakiben.am_gui": {
-      "lastAttemptAt": "2026-12-20T10:01:25.579Z",
-      "lastSuccessAt": "2026-12-20T10:01:25.579Z"
+      "lastAttemptAt": "2026-12-26T12:19:29.869Z",
+      "lastSuccessAt": "2026-12-26T12:19:29.869Z"
+    },
+    "io.github.skylersaleh.skyemu": {
+      "lastAttemptAt": "2026-12-26T12:20:20.862Z",
+      "lastSuccessAt": "2026-12-26T12:20:20.862Z"
+    },
+    "io.github.skynettx.raptor": {
+      "lastAttemptAt": "2026-12-26T12:20:16.704Z",
+      "lastSuccessAt": "2026-12-26T12:20:16.704Z"
     },
     "io.github.snosme.awakened_poe_trade": {
-      "lastAttemptAt": "2026-12-20T10:01:28.728Z",
-      "lastSuccessAt": "2026-12-20T10:01:28.728Z"
+      "lastAttemptAt": "2026-12-26T12:19:34.243Z",
+      "lastSuccessAt": "2026-12-26T12:19:34.243Z"
+    },
+    "io.github.spikehd.dorion": {
+      "lastAttemptAt": "2026-12-26T12:19:52.543Z",
+      "lastSuccessAt": "2026-12-26T12:19:52.543Z"
     },
     "io.github.stirling_tools.stirling_pdf": {
-      "lastAttemptAt": "2026-12-20T10:01:46.294Z",
-      "lastSuccessAt": "2026-12-20T10:01:46.294Z"
+      "lastAttemptAt": "2026-12-26T12:20:22.392Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.392Z"
+    },
+    "io.github.tomharte.clk": {
+      "lastAttemptAt": "2026-12-26T12:19:46.193Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.193Z"
+    },
+    "io.github.tonihele.openkeeper": {
+      "lastAttemptAt": "2026-12-26T12:20:10.507Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.507Z"
+    },
+    "io.github.touchhle.touchhle": {
+      "lastAttemptAt": "2026-12-26T12:20:24.431Z",
+      "lastSuccessAt": "2026-12-26T12:20:24.431Z"
+    },
+    "io.github.traconiq.tachoparser": {
+      "lastAttemptAt": "2026-12-26T12:20:23.306Z",
+      "lastSuccessAt": "2026-12-26T12:20:23.306Z"
+    },
+    "io.github.trevorbayless.cli_chess": {
+      "lastAttemptAt": "2026-12-26T12:19:46.440Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.440Z"
+    },
+    "io.github.try.opengothic": {
+      "lastAttemptAt": "2026-12-26T12:20:10.234Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.234Z"
+    },
+    "io.github.tsujan.featherpad": {
+      "lastAttemptAt": "2026-12-26T12:19:55.948Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.948Z"
+    },
+    "io.github.uazo.cromite": {
+      "lastAttemptAt": "2026-12-26T12:19:49.281Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.281Z"
+    },
+    "io.github.universal_debloater_alliance.universal_android_debloater_next_generation_uad_ng": {
+      "lastAttemptAt": "2026-12-26T12:20:24.822Z",
+      "lastSuccessAt": "2026-12-26T12:20:24.822Z"
     },
     "io.github.uowuo.abaddon": {
-      "lastAttemptAt": "2026-12-20T10:01:23.958Z",
-      "lastSuccessAt": "2026-12-20T10:01:23.958Z"
+      "lastAttemptAt": "2026-12-26T12:19:28.202Z",
+      "lastSuccessAt": "2026-12-26T12:19:28.202Z"
+    },
+    "io.github.valvesoftware.gamescope": {
+      "lastAttemptAt": "2026-12-26T12:19:57.502Z",
+      "lastSuccessAt": "2026-12-26T12:19:57.502Z"
+    },
+    "io.github.wartybix.Constrict": {
+      "lastAttemptAt": "2026-12-26T12:19:47.426Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.426Z"
+    },
+    "io.github.xapp_project.xepub": {
+      "lastAttemptAt": "2026-12-26T12:20:29.095Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.095Z"
+    },
+    "io.github.xenia_canary.xenia_canary": {
+      "lastAttemptAt": "2026-12-26T12:20:29.005Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.005Z"
+    },
+    "io.github.xoreos.xoreos": {
+      "lastAttemptAt": "2026-12-26T12:20:29.415Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.415Z"
+    },
+    "io.github.xproger.openlara": {
+      "lastAttemptAt": "2026-12-26T12:20:10.897Z",
+      "lastSuccessAt": "2026-12-26T12:20:10.897Z"
+    },
+    "io.github.yarl.pattypan": {
+      "lastAttemptAt": "2026-12-26T12:20:12.969Z",
+      "lastSuccessAt": "2026-12-26T12:20:12.969Z"
+    },
+    "io.github.yt_dlp.yt_dlp": {
+      "lastAttemptAt": "2026-12-26T12:20:30.302Z",
+      "lastSuccessAt": "2026-12-26T12:20:30.302Z"
+    },
+    "io.github.zaps166.nfsiise": {
+      "lastAttemptAt": "2026-12-26T12:20:07.328Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.328Z"
+    },
+    "io.github.zelda64recomp.zelda64recomp": {
+      "lastAttemptAt": "2026-12-26T12:20:30.611Z",
+      "lastSuccessAt": "2026-12-26T12:20:30.611Z"
     },
     "io.gitlab.adhami3310.Impression": {
-      "lastAttemptAt": "2026-12-20T10:01:43.084Z",
-      "lastSuccessAt": "2026-12-20T10:01:43.084Z"
+      "lastAttemptAt": "2026-12-26T12:20:02.815Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.815Z"
     },
     "io.gitlab.news_flash.NewsFlash": {
-      "lastAttemptAt": "2026-12-20T10:01:44.129Z",
-      "lastSuccessAt": "2026-12-20T10:01:44.129Z"
+      "lastAttemptAt": "2026-12-26T12:20:07.431Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.431Z"
+    },
+    "io.gitlab.sonicdcer.extremegrecomp": {
+      "lastAttemptAt": "2026-12-26T12:19:55.394Z",
+      "lastSuccessAt": "2026-12-26T12:19:55.394Z"
+    },
+    "io.gitlab.zerkc.whatsdesk": {
+      "lastAttemptAt": "2026-12-26T12:20:27.315Z",
+      "lastSuccessAt": "2026-12-26T12:20:27.315Z"
+    },
+    "io.jor.cromagrally": {
+      "lastAttemptAt": "2026-12-26T12:19:48.096Z",
+      "lastSuccessAt": "2026-12-26T12:19:48.096Z"
+    },
+    "io.veracrypt.veracrypt": {
+      "lastAttemptAt": "2026-12-26T12:20:25.475Z",
+      "lastSuccessAt": "2026-12-26T12:20:25.475Z"
     },
     "it.mijorus.gearlever": {
-      "lastAttemptAt": "2026-12-20T10:01:41.976Z",
-      "lastSuccessAt": "2026-12-20T10:01:41.976Z"
+      "lastAttemptAt": "2026-12-26T12:19:58.057Z",
+      "lastSuccessAt": "2026-12-26T12:19:58.057Z"
     },
     "md.obsidian.Obsidian": {
-      "lastAttemptAt": "2026-12-20T10:01:45.830Z",
-      "lastSuccessAt": "2026-12-20T10:01:45.830Z"
+      "lastAttemptAt": "2026-12-26T12:20:09.967Z",
+      "lastSuccessAt": "2026-12-26T12:20:09.967Z"
+    },
+    "net.ankiweb.Anki": {
+      "lastAttemptAt": "2026-12-26T12:19:31.238Z",
+      "lastSuccessAt": "2026-12-26T12:19:31.238Z"
     },
     "net.blockbench.Blockbench": {
-      "lastAttemptAt": "2026-12-20T10:01:35.857Z",
-      "lastSuccessAt": "2026-12-20T10:01:35.857Z"
+      "lastAttemptAt": "2026-12-26T12:19:40.212Z",
+      "lastSuccessAt": "2026-12-26T12:19:40.212Z"
+    },
+    "net.clonehero.CloneHero": {
+      "lastAttemptAt": "2026-12-26T12:19:46.342Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.342Z"
     },
     "net.donnybeelo.Convey": {
-      "lastAttemptAt": "2026-12-20T10:01:38.839Z",
-      "lastSuccessAt": "2026-12-20T10:01:38.839Z"
+      "lastAttemptAt": "2026-12-26T12:19:47.714Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.714Z"
+    },
+    "net.imput.helium": {
+      "lastAttemptAt": "2026-12-26T12:20:01.466Z",
+      "lastSuccessAt": "2026-12-26T12:20:01.466Z"
+    },
+    "net.keeperfx.keeperfx": {
+      "lastAttemptAt": "2026-12-26T12:20:03.970Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.970Z"
+    },
+    "net.launchpad.maniadrive": {
+      "lastAttemptAt": "2026-12-26T12:20:05.715Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.715Z"
+    },
+    "net.riseup.riseup_vpn": {
+      "lastAttemptAt": "2026-12-26T12:20:17.377Z",
+      "lastSuccessAt": "2026-12-26T12:20:17.377Z"
+    },
+    "net.sourceforge.denise": {
+      "lastAttemptAt": "2026-12-26T12:19:50.217Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.217Z"
+    },
+    "net.sourceforge.xsnow": {
+      "lastAttemptAt": "2026-12-26T12:20:29.998Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.998Z"
+    },
+    "net.sourceforge.zod_engine": {
+      "lastAttemptAt": "2026-12-26T12:20:31.286Z",
+      "lastSuccessAt": "2026-12-26T12:20:31.286Z"
+    },
+    "net.syncthing.syncthing": {
+      "lastAttemptAt": "2026-12-26T12:20:23.227Z",
+      "lastSuccessAt": "2026-12-26T12:20:23.227Z"
     },
     "org.alacritty.alacritty": {
-      "lastAttemptAt": "2026-12-20T10:01:25.382Z",
-      "lastSuccessAt": "2026-12-20T10:01:25.382Z"
+      "lastAttemptAt": "2026-12-26T12:19:29.876Z",
+      "lastSuccessAt": "2026-12-26T12:19:29.876Z"
     },
     "org.altaqwaa.Altaqwaa": {
-      "lastAttemptAt": "2026-12-20T10:01:25.235Z",
-      "lastSuccessAt": "2026-12-20T10:01:25.235Z"
+      "lastAttemptAt": "2026-12-26T12:19:29.570Z",
+      "lastSuccessAt": "2026-12-26T12:19:29.570Z"
+    },
+    "org.atheme.audacious": {
+      "lastAttemptAt": "2026-12-26T12:19:32.689Z",
+      "lastSuccessAt": "2026-12-26T12:19:32.689Z"
+    },
+    "org.audacityteam.Audacity": {
+      "lastAttemptAt": "2026-12-26T12:19:33.078Z",
+      "lastSuccessAt": "2026-12-26T12:19:33.078Z"
+    },
+    "org.azahar_emu.Azahar": {
+      "lastAttemptAt": "2026-12-26T12:19:34.753Z",
+      "lastSuccessAt": "2026-12-26T12:19:34.753Z"
+    },
+    "org.bitbucket.ecwolf": {
+      "lastAttemptAt": "2026-12-26T12:19:54.759Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.759Z"
+    },
+    "org.blender.Blender": {
+      "lastAttemptAt": "2026-12-26T12:19:36.716Z",
+      "lastSuccessAt": "2026-12-26T12:19:36.716Z"
+    },
+    "org.chipass.ChiPass": {
+      "lastAttemptAt": "2026-12-26T12:19:44.442Z",
+      "lastSuccessAt": "2026-12-26T12:19:44.442Z"
+    },
+    "org.claws_mail.Claws-Mail": {
+      "lastAttemptAt": "2026-12-26T12:19:45.708Z",
+      "lastSuccessAt": "2026-12-26T12:19:45.708Z"
+    },
+    "org.clementine_player.Clementine": {
+      "lastAttemptAt": "2026-12-26T12:19:46.055Z",
+      "lastSuccessAt": "2026-12-26T12:19:46.055Z"
+    },
+    "org.codeberg.cartridges": {
+      "lastAttemptAt": "2026-12-26T12:19:42.747Z",
+      "lastSuccessAt": "2026-12-26T12:19:42.747Z"
+    },
+    "org.contourterminal.Contour": {
+      "lastAttemptAt": "2026-12-26T12:19:47.496Z",
+      "lastSuccessAt": "2026-12-26T12:19:47.496Z"
+    },
+    "org.deepin.calculator": {
+      "lastAttemptAt": "2026-12-26T12:19:49.922Z",
+      "lastSuccessAt": "2026-12-26T12:19:49.922Z"
+    },
+    "org.dhewm3.Dhewm3": {
+      "lastAttemptAt": "2026-12-26T12:19:50.924Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.924Z"
+    },
+    "org.diasurgical.DevilutionX": {
+      "lastAttemptAt": "2026-12-26T12:19:50.590Z",
+      "lastSuccessAt": "2026-12-26T12:19:50.590Z"
     },
     "org.DolphinEmu.dolphin-emu": {
-      "lastAttemptAt": "2026-12-20T10:01:40.542Z",
-      "lastSuccessAt": "2026-12-20T10:01:40.542Z"
+      "lastAttemptAt": "2026-12-26T12:19:52.968Z",
+      "lastSuccessAt": "2026-12-26T12:19:52.968Z"
+    },
+    "org.duckstation.duckstation": {
+      "lastAttemptAt": "2026-12-26T12:19:53.558Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.558Z"
+    },
+    "org.ffmpeg.ffmpeg": {
+      "lastAttemptAt": "2026-12-26T12:19:56.179Z",
+      "lastSuccessAt": "2026-12-26T12:19:56.179Z"
+    },
+    "org.flashrom.flashrom": {
+      "lastAttemptAt": "2026-12-26T12:19:56.461Z",
+      "lastSuccessAt": "2026-12-26T12:19:56.461Z"
     },
     "org.freecad.FreeCAD": {
-      "lastAttemptAt": "2026-12-20T10:01:42.645Z",
-      "lastSuccessAt": "2026-12-20T10:01:42.645Z"
+      "lastAttemptAt": "2026-12-26T12:19:58.641Z",
+      "lastSuccessAt": "2026-12-26T12:19:58.641Z"
+    },
+    "org.freedesktop.gitlab.piglit": {
+      "lastAttemptAt": "2026-12-26T12:20:13.975Z",
+      "lastSuccessAt": "2026-12-26T12:20:13.975Z"
+    },
+    "org.freedesktop.gitlab.xclock": {
+      "lastAttemptAt": "2026-12-26T12:20:28.175Z",
+      "lastSuccessAt": "2026-12-26T12:20:28.175Z"
+    },
+    "org.freedesktop.gitlab.xeyes": {
+      "lastAttemptAt": "2026-12-26T12:20:29.264Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.264Z"
     },
     "org.gnome.Calculator": {
-      "lastAttemptAt": "2026-12-20T10:01:37.109Z",
-      "lastSuccessAt": "2026-12-20T10:01:37.109Z"
+      "lastAttemptAt": "2026-12-26T12:19:41.879Z",
+      "lastSuccessAt": "2026-12-26T12:19:41.879Z"
+    },
+    "org.gnome.EasyTAG": {
+      "lastAttemptAt": "2026-12-26T12:19:54.603Z",
+      "lastSuccessAt": "2026-12-26T12:19:54.603Z"
+    },
+    "org.gnome.gitlab.gnome_system_monitor": {
+      "lastAttemptAt": "2026-12-26T12:20:00.426Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.426Z"
     },
     "org.gnome.gitlab.YaLTeR.Identity": {
-      "lastAttemptAt": "2026-12-20T10:01:42.859Z",
-      "lastSuccessAt": "2026-12-20T10:01:42.859Z"
+      "lastAttemptAt": "2026-12-26T12:20:02.024Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.024Z"
     },
     "org.gnome.gitlab.YaLTeR.VideoTrimmer": {
-      "lastAttemptAt": "2026-12-20T10:01:47.624Z",
-      "lastSuccessAt": "2026-12-20T10:01:47.624Z"
+      "lastAttemptAt": "2026-12-26T12:20:26.226Z",
+      "lastSuccessAt": "2026-12-26T12:20:26.226Z"
     },
     "org.gnome.TextEditor": {
-      "lastAttemptAt": "2026-12-20T10:01:47.091Z",
-      "lastSuccessAt": "2026-12-20T10:01:47.091Z"
+      "lastAttemptAt": "2026-12-26T12:20:23.715Z",
+      "lastSuccessAt": "2026-12-26T12:20:23.715Z"
+    },
+    "org.gnu.gnu_freedink": {
+      "lastAttemptAt": "2026-12-26T12:20:00.434Z",
+      "lastSuccessAt": "2026-12-26T12:20:00.434Z"
+    },
+    "org.imagemagick.ImageMagick": {
+      "lastAttemptAt": "2026-12-26T12:20:02.367Z",
+      "lastSuccessAt": "2026-12-26T12:20:02.367Z"
+    },
+    "org.kartkrew.RingRacers": {
+      "lastAttemptAt": "2026-12-26T12:19:53.351Z",
+      "lastSuccessAt": "2026-12-26T12:19:53.351Z"
+    },
+    "org.kde.amarok": {
+      "lastAttemptAt": "2026-12-26T12:19:30.131Z",
+      "lastSuccessAt": "2026-12-26T12:19:30.131Z"
+    },
+    "org.kde.invent.kdeconnect": {
+      "lastAttemptAt": "2026-12-26T12:20:03.899Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.899Z"
+    },
+    "org.kde.partitionmanager": {
+      "lastAttemptAt": "2026-12-26T12:20:03.700Z",
+      "lastSuccessAt": "2026-12-26T12:20:03.700Z"
+    },
+    "org.ladybird.ladybird": {
+      "lastAttemptAt": "2026-12-26T12:20:04.615Z",
+      "lastSuccessAt": "2026-12-26T12:20:04.615Z"
     },
     "org.librecad.librecad": {
-      "lastAttemptAt": "2026-12-20T10:01:43.541Z",
-      "lastSuccessAt": "2026-12-20T10:01:43.541Z"
+      "lastAttemptAt": "2026-12-26T12:20:05.143Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.143Z"
     },
     "org.localsend.localsend_app": {
-      "lastAttemptAt": "2026-12-20T10:01:43.581Z",
-      "lastSuccessAt": "2026-12-20T10:01:43.581Z"
+      "lastAttemptAt": "2026-12-26T12:20:05.607Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.607Z"
     },
     "org.macemu.basiliskii": {
-      "lastAttemptAt": "2026-12-20T10:01:30.880Z",
-      "lastSuccessAt": "2026-12-20T10:01:30.880Z"
+      "lastAttemptAt": "2026-12-26T12:19:35.648Z",
+      "lastSuccessAt": "2026-12-26T12:19:35.648Z"
+    },
+    "org.mate.calc": {
+      "lastAttemptAt": "2026-12-26T12:20:05.966Z",
+      "lastSuccessAt": "2026-12-26T12:20:05.966Z"
+    },
+    "org.mesa3d.mesa": {
+      "lastAttemptAt": "2026-12-26T12:20:06.669Z",
+      "lastSuccessAt": "2026-12-26T12:20:06.669Z"
+    },
+    "org.nethack.nethack_x11": {
+      "lastAttemptAt": "2026-12-26T12:20:07.005Z",
+      "lastSuccessAt": "2026-12-26T12:20:07.005Z"
     },
     "org.onlyoffice.desktopeditors": {
-      "lastAttemptAt": "2026-12-20T10:01:45.083Z",
-      "lastSuccessAt": "2026-12-20T10:01:45.083Z"
+      "lastAttemptAt": "2026-12-26T12:20:09.547Z",
+      "lastSuccessAt": "2026-12-26T12:20:09.547Z"
+    },
+    "org.openmoh.openmohaa": {
+      "lastAttemptAt": "2026-12-26T12:20:11.163Z",
+      "lastSuccessAt": "2026-12-26T12:20:11.163Z"
+    },
+    "org.qemu.qemu": {
+      "lastAttemptAt": "2026-12-26T12:20:15.870Z",
+      "lastSuccessAt": "2026-12-26T12:20:15.870Z"
+    },
+    "org.rvgl.rvgl": {
+      "lastAttemptAt": "2026-12-26T12:20:19.015Z",
+      "lastSuccessAt": "2026-12-26T12:20:19.015Z"
+    },
+    "org.srb2.sonic_robo_blast_2": {
+      "lastAttemptAt": "2026-12-26T12:20:21.389Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.389Z"
+    },
+    "org.suckless.st.st": {
+      "lastAttemptAt": "2026-12-26T12:20:21.950Z",
+      "lastSuccessAt": "2026-12-26T12:20:21.950Z"
+    },
+    "org.x.editor": {
+      "lastAttemptAt": "2026-12-26T12:20:28.455Z",
+      "lastSuccessAt": "2026-12-26T12:20:28.455Z"
+    },
+    "org.x.reader": {
+      "lastAttemptAt": "2026-12-26T12:20:29.664Z",
+      "lastSuccessAt": "2026-12-26T12:20:29.664Z"
+    },
+    "org.xfce.gitlab.catfish": {
+      "lastAttemptAt": "2026-12-26T12:19:43.723Z",
+      "lastSuccessAt": "2026-12-26T12:19:43.723Z"
+    },
+    "org.zrythm.Zrythm": {
+      "lastAttemptAt": "2026-12-26T12:20:31.475Z",
+      "lastSuccessAt": "2026-12-26T12:20:31.475Z"
+    },
+    "rs.starship.starship": {
+      "lastAttemptAt": "2026-12-26T12:20:22.275Z",
+      "lastSuccessAt": "2026-12-26T12:20:22.275Z"
     },
     "win.linuxping.git.12to11": {
-      "lastAttemptAt": "2026-12-20T10:01:23.916Z",
-      "lastSuccessAt": "2026-12-20T10:01:23.916Z"
+      "lastAttemptAt": "2026-12-26T12:19:27.830Z",
+      "lastSuccessAt": "2026-12-26T12:19:27.830Z"
     }
   }
 }

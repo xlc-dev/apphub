@@ -2,19 +2,19 @@
   "appId": "io.github.opentubex.opentubex",
   "releases": [
     {
-      "version": "v0.39.0-beta",
-      "publishedAt": "2026-12-17T23:31:48Z",
-      "page": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta",
-      "notes": "## Highlights\n\n- Comments, descriptions, posts, captions, and live chat can now be translated on your device with Mozilla's language models, so no text leaves it. Live chat messages get a Translate button and can translate automatically, and your own Twitch messages can be sent in the stream's language. (#4063, #4406)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/b5033924-3df7-4b12-a310-0755fcc8bd1e\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/d2ce4eed-b227-4e36-8bda-29b5731170a3\">\n    <img src=\"https://github.com/user-attachments/assets/b5033924-3df7-4b12-a310-0755fcc8bd1e\" alt=\"Live chat with German and Japanese messages translated into English below them\" width=\"378\">\n  </picture>\n\n## New features\n\n- Up Next can leave out videos saved in your playlists. A menu beside its title switches this and hiding subscribed channels. (#4377, #4379)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/fcee0e37-5e90-4a81-8cc2-2b11e350b349\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/f5664364-2ab9-4985-ba84-9d1fb07a4919\">\n    <img src=\"https://github.com/user-attachments/assets/fcee0e37-5e90-4a81-8cc2-2b11e350b349\" alt=\"Up Next menu with the Hide saved videos choices and the Hide subscribed channels switch\" width=\"376\">\n  </picture>\n- Twitch streams that several channels stream together name all of them, with each one's viewers, and their chat explains refused messages in the app's language. (#4390)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/cdec3829-68b6-41fe-8760-afa5332e60f0\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/98208215-9232-4eca-83cf-e59803c543e6\">\n    <img src=\"https://github.com/user-attachments/assets/cdec3829-68b6-41fe-8760-afa5332e60f0\" alt=\"Twitch stream with two other channels, a Stream Together label and the total viewer count\">\n  </picture>\n- When you paste several video links into the search bar, even mixed with other text, you can add them all to the queue or a playlist, or open each in a new tab. (#4372, #4399)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/c1cc9475-7af5-47dc-9303-fcf071e6177a\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/8f4ed8c7-6202-410c-9920-da347048c0c4\">\n    <img src=\"https://github.com/user-attachments/assets/c1cc9475-7af5-47dc-9303-fcf071e6177a\" alt=\"Search dropdown with three pasted video links and actions to add them to the queue or a playlist, or open them in new tabs\">\n  </picture>\n- The Channels page can list channels with their groups and last upload, and add several to groups, change their subscription settings or unsubscribe from them at once. Groups get an Ungrouped tab and channels a Recently Added sort. Its search also subscribes to pasted YouTube channel addresses. (#2491, #4401, #4412)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/d4505bfa-68e3-452d-8e15-601bb075afab\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/ab4ba151-6a38-4620-8303-14efc917118a\">\n    <img src=\"https://github.com/user-attachments/assets/d4505bfa-68e3-452d-8e15-601bb075afab\" alt=\"Channels list view with groups, activity and two selected channels\" width=\"642\">\n  </picture>\n- Encrypted sync can now keep your pinned comments, and your search history once you turn it on, the same on all your devices. Backups now include pinned comments too. (#3445, #2048)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/fdc4abab-bfd1-46a9-ba6d-be286c194437\">\n    <...",
-      "releaseId": "487149550",
+      "version": "v0.39.1-beta",
+      "publishedAt": "2026-12-23T03:20:25Z",
+      "page": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.1-beta",
+      "notes": "## New features\n\n- Translating on the device now downloads missing language models only for translations you start, while downloaded ones keep updating. Under \"Download language models\" in the translation settings, you can download them automatically again, or be asked before each download. (#4517, #4546, #4608)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/821de4cf-9af5-4f94-bd43-146902027bcf\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/99d29702-92cb-4b8e-9532-e44b2c28c0d8\">\n    <img src=\"https://github.com/user-attachments/assets/821de4cf-9af5-4f94-bd43-146902027bcf\" alt=\"Translation settings with the Download language models select\" width=\"535\">\n  </picture>\n- **Android, iOS, Desktop:** Video and audio downloads, including those from other sites, can now be removed once you have watched them: turn on \"Remove downloads after watching\" in the download settings. (#4551, #4575)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/529c93b5-b8ef-4054-8e90-a769aebf3dd0\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/51f8822f-8cfc-4108-a6be-46e9be05add4\">\n    <img src=\"https://github.com/user-attachments/assets/529c93b5-b8ef-4054-8e90-a769aebf3dd0\" alt=\"Download settings with the Remove downloads after watching switch\">\n  </picture>\n- Swiping left or right in fullscreen no longer seeks unless you turn it on in the player settings, and a new setting turns off double-tapping the sides of the video to skip. In the web app on phones and tablets, double taps no longer toggle fullscreen. (#4534, #4553)\n- Ambient Mode has a strength slider, and the new Expanded Ambient Mode spreads the glow across the whole window, where it shows through the navigation and the cards around the player. (#4451, #4563)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/cbb655a3-0af8-4f5a-8b01-eb4ce3def5f0\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/5087cf32-6b84-4752-9b44-9ae1f0874f64\">\n    <img src=\"https://github.com/user-attachments/assets/cbb655a3-0af8-4f5a-8b01-eb4ce3def5f0\" alt=\"Watch page with the video's glow showing through the navigation and the cards\" width=\"518\">\n  </picture>\n- GIFs in comments and replies can now play on their own, without hovering over them. Turn on Autoplay GIFs in comments in the General settings. (#4453, #4561)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/bef6f6f5-5107-4bef-8f97-c817a257b079\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/82850eb3-d62e-41dd-ab40-fb313a7a89f6\">\n    <img src=\"https://github.com/user-attachments/assets/bef6f6f5-5107-4bef-8f97-c817a257b079\" alt=\"The Autoplay GIFs in comments switch below Auto load comments in the General settings\">\n  </picture>\n- **Android, iOS:** Rotate Wide Videos to Landscape in Fullscreen has a new Fullscreen button only choice. With it, swiping up opens fullscreen in portrait, and the fullscreen button there rotates it to landscape. (#4558, #4566)\n- With automatic sync off, quick settings has a Sync now button that shows when you last synced, and you can move it to the app header. (#4565)\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/user-attachments/assets/8e096867-d8cd-4aef-878d-59603f849593\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/user-attachments/assets/99059dbe-696e-4c41-8c22-2aad7326292d\">\n    <img src=\"https://github.com/user-attachments/assets/8e096867-d8cd-4aef-878d-59603f849593\" alt=\"Quick settings with the Sync now button\">\n  </picture>\n- **Android:** A new setting limits the video quality while roaming, separa...",
+      "releaseId": "493930660",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "opentubex-0.39.0-beta-amd64.AppImage",
-          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.0-beta/opentubex-0.39.0-beta-amd64.AppImage",
-          "assetId": "898351535",
-          "size": 151329231,
-          "sha256": "5b656f84b980344693f6f983ed5ecf4c892aab001c1bd25ca1425c612a12d5fc",
+          "name": "opentubex-0.39.1-beta-amd64.AppImage",
+          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.1-beta/opentubex-0.39.1-beta-amd64.AppImage",
+          "assetId": "925413401",
+          "size": 151471514,
+          "sha256": "7cb492eb0a2248deaa4213a8addee6b3104c75add932742820456611c928b934",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -35,16 +35,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta"
+            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.1-beta"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "opentubex-0.39.0-beta-arm64.AppImage",
-          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.0-beta/opentubex-0.39.0-beta-arm64.AppImage",
-          "assetId": "898343967",
-          "size": 148289789,
-          "sha256": "f0cc8a22137777679f8e0204e2d06f3f9f48802c95fc9b16e29b91f9a33f91da",
+          "name": "opentubex-0.39.1-beta-arm64.AppImage",
+          "url": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.1-beta/opentubex-0.39.1-beta-arm64.AppImage",
+          "assetId": "925428385",
+          "size": 148901937,
+          "sha256": "7d1a7029d6217d880365f0c4620426a0d5d68bff2911f76383ade6f5ebc92f88",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -65,7 +65,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.0-beta"
+            "sourceUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/tag/v0.39.1-beta"
           }
         }
       ]

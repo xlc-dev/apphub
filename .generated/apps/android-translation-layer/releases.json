@@ -2,18 +2,18 @@
   "appId": "io.github.pkgforge_dev.android_translation_layer_appimage",
   "releases": [
     {
-      "version": "b87f0455@2026-12-07_1796660343",
-      "publishedAt": "2026-12-07T16:19:05Z",
-      "page": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343",
-      "releaseId": "472569955",
+      "version": "2db81583@2026-12-22_1797965912",
+      "publishedAt": "2026-12-22T18:58:34Z",
+      "page": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/2db81583%402026-12-22_1797965912",
+      "releaseId": "493368993",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Android_Translation_Layer-b87f0455-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-x86_64.AppImage",
-          "assetId": "846374347",
-          "size": 140632459,
-          "sha256": "624bd43114d7d0c78073ff7b3c4c3bfd74b94a62880ff8ba5503c7aa161921d4",
+          "name": "Android_Translation_Layer-2db81583-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/2db81583%402026-12-22_1797965912/Android_Translation_Layer-2db81583-anylinux-x86_64.AppImage",
+          "assetId": "923373280",
+          "size": 142303189,
+          "sha256": "4ef4c068d1767c4e5f6f3fc4ae4d67f838a11eda6c602970b728cd9ea6feca8b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343"
+            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/2db81583%402026-12-22_1797965912"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Android_Translation_Layer-b87f0455-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/b87f0455%402026-12-07_1796660343/Android_Translation_Layer-b87f0455-anylinux-aarch64.AppImage",
-          "assetId": "846374349",
-          "size": 143871239,
-          "sha256": "c80f6bd7aaec84fb1d36feb6e113bfad33e1f53ab8c9c38959b709b25fd15f6f",
+          "name": "Android_Translation_Layer-2db81583-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/download/2db81583%402026-12-22_1797965912/Android_Translation_Layer-2db81583-anylinux-aarch64.AppImage",
+          "assetId": "923373279",
+          "size": 145550038,
+          "sha256": "10245fa15831a4fe79c5f31b49ae9252104b7253075ae3809c65828a26c64495",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2475,
+              "bytesUsed": 2473,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/b87f0455%402026-12-07_1796660343"
+            "sourceUrl": "https://github.com/pkgforge-dev/android_translation_layer-AppImage/releases/tag/2db81583%402026-12-22_1797965912"
           }
         }
       ]

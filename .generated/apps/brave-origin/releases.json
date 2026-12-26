@@ -2,18 +2,18 @@
   "appId": "com.brave.Browser.Origin",
   "releases": [
     {
-      "version": "1.101.63-1@2026-12-12_1797116388",
-      "publishedAt": "2026-12-12T22:59:50Z",
-      "page": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.63-1%402026-12-12_1797116388",
-      "releaseId": "479909221",
+      "version": "1.101.68-1@2026-12-23_1798037045",
+      "publishedAt": "2026-12-23T14:44:06Z",
+      "page": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.68-1%402026-12-23_1798037045",
+      "releaseId": "494738011",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Brave_Origin-1.101.63-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.63-1%402026-12-12_1797116388/Brave_Origin-1.101.63-1-anylinux-x86_64.AppImage",
-          "assetId": "872122528",
-          "size": 211714762,
-          "sha256": "980247917f873638e1331fe1f52880b9ec7662ac58fe9d691bef07e9b5553609",
+          "name": "Brave_Origin-1.101.68-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.68-1%402026-12-23_1798037045/Brave_Origin-1.101.68-1-anylinux-x86_64.AppImage",
+          "assetId": "928580893",
+          "size": 211444340,
+          "sha256": "91be586fe3dd68baac85ee75c71bab231604161344031981d7422cddc440f645",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 34280,
+              "bytesUsed": 34317,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.63-1%402026-12-12_1797116388"
+            "sourceUrl": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.68-1%402026-12-23_1798037045"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Brave_Origin-1.101.63-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.63-1%402026-12-12_1797116388/Brave_Origin-1.101.63-1-anylinux-aarch64.AppImage",
-          "assetId": "872122533",
-          "size": 204181034,
-          "sha256": "2b8fc994406f2bebed9534bd727ac438358932bca5fad3838a2bbb69bf678096",
+          "name": "Brave_Origin-1.101.68-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/download/1.101.68-1%402026-12-23_1798037045/Brave_Origin-1.101.68-1-anylinux-aarch64.AppImage",
+          "assetId": "928580890",
+          "size": 204234273,
+          "sha256": "3eac83583ecd0c098adf97709365983e9a5d6cf1caffb0296295d9ed37c98c77",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 34280,
+              "bytesUsed": 34317,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.63-1%402026-12-12_1797116388"
+            "sourceUrl": "https://github.com/pkgforge-dev/Brave-Origin-AppImage/releases/tag/1.101.68-1%402026-12-23_1798037045"
           }
         }
       ]

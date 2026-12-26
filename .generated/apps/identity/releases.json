@@ -2,18 +2,18 @@
   "appId": "org.gnome.gitlab.YaLTeR.Identity",
   "releases": [
     {
-      "version": "26.03-3@2026-12-06_1796575138",
-      "publishedAt": "2026-12-06T16:38:59Z",
-      "page": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-06_1796575138",
-      "releaseId": "471352038",
+      "version": "26.03-3@2026-12-22_1797965255",
+      "publishedAt": "2026-12-22T18:47:36Z",
+      "page": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-22_1797965255",
+      "releaseId": "493354292",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Identity-26.03-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-06_1796575138/Identity-26.03-3-anylinux-x86_64.AppImage",
-          "assetId": "841705134",
-          "size": 99958250,
-          "sha256": "25f93777be37e2202c89564601aa318c0dab48851a4525c2fb06ad9b47c0c9fe",
+          "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-22_1797965255/Identity-26.03-3-anylinux-x86_64.AppImage",
+          "assetId": "923322153",
+          "size": 100210869,
+          "sha256": "7da96362a6a5831e645111b177e55668be49bcc9e61dcf16dc1b268c9220de45",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-06_1796575138"
+            "sourceUrl": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-22_1797965255"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Identity-26.03-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-06_1796575138/Identity-26.03-3-anylinux-aarch64.AppImage",
-          "assetId": "841705133",
-          "size": 93283133,
-          "sha256": "cdb8adb8309d5811c2909642bfbe45f122dc67353255bf49b68531bf38b3c119",
+          "url": "https://github.com/pkgforge-dev/Identity-AppImage/releases/download/26.03-3%402026-12-22_1797965255/Identity-26.03-3-anylinux-aarch64.AppImage",
+          "assetId": "923322154",
+          "size": 93456699,
+          "sha256": "e12ce0781f2cd514ef7135f7caab4c57b129ce4809f3c158f4bf94f5abeaeadb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-06_1796575138"
+            "sourceUrl": "https://github.com/pkgforge-dev/Identity-AppImage/releases/tag/26.03-3%402026-12-22_1797965255"
           }
         }
       ]

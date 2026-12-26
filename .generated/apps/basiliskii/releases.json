@@ -2,18 +2,18 @@
   "appId": "org.macemu.basiliskii",
   "releases": [
     {
-      "version": "639a8dfb4@2026-12-02_1796197520",
-      "publishedAt": "2026-12-02T07:45:22Z",
-      "page": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520",
-      "releaseId": "465965569",
+      "version": "983210661@2026-12-22_1797965809",
+      "publishedAt": "2026-12-22T18:56:50Z",
+      "page": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/983210661%402026-12-22_1797965809",
+      "releaseId": "493366709",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "BasiliskII-639a8dfb4-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-x86_64.AppImage",
-          "assetId": "821183176",
-          "size": 29339212,
-          "sha256": "4889f03694c195fa1c4bd35b1961cf0dd6cc227b02ac52b4d638a594b8f65b4b",
+          "name": "BasiliskII-983210661-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/983210661%402026-12-22_1797965809/BasiliskII-983210661-anylinux-x86_64.AppImage",
+          "assetId": "923365071",
+          "size": 29697585,
+          "sha256": "c7baddb379c2a0ef8ad2883815655e7951fdcac94b30fdbe32c684d24952083d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 55033,
+              "bytesUsed": 55032,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520"
+            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/983210661%402026-12-22_1797965809"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "BasiliskII-639a8dfb4-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/639a8dfb4%402026-12-02_1796197520/BasiliskII-639a8dfb4-anylinux-aarch64.AppImage",
-          "assetId": "821183177",
-          "size": 28801894,
-          "sha256": "e649f6702a66562d5de01e0d23aa8202098d0d0fb6e4a639e7e09283003290cd",
+          "name": "BasiliskII-983210661-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/download/983210661%402026-12-22_1797965809/BasiliskII-983210661-anylinux-aarch64.AppImage",
+          "assetId": "923365068",
+          "size": 29211625,
+          "sha256": "6747d28abc7725115e66659839c33b5b155fc5ebffa1190f170b5d0e210997ac",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/639a8dfb4%402026-12-02_1796197520"
+            "sourceUrl": "https://github.com/pkgforge-dev/BasiliskII-AppImage/releases/tag/983210661%402026-12-22_1797965809"
           }
         }
       ]

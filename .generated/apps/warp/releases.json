@@ -2,18 +2,18 @@
   "appId": "app.drey.Warp",
   "releases": [
     {
-      "version": "1.0.0-2@2026-12-06_1796575368",
-      "publishedAt": "2026-12-06T16:42:50Z",
-      "page": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-06_1796575368",
-      "releaseId": "471354805",
+      "version": "1.0.0-2@2026-12-22_1797961454",
+      "publishedAt": "2026-12-22T17:44:16Z",
+      "page": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-22_1797961454",
+      "releaseId": "493271690",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Warp-1.0.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-06_1796575368/Warp-1.0.0-2-anylinux-x86_64.AppImage",
-          "assetId": "841718046",
-          "size": 77689897,
-          "sha256": "ae3ec78f1a78501add22c665264ca2d75518bdae22ab63ca1944478773e7cc2f",
+          "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-22_1797961454/Warp-1.0.0-2-anylinux-x86_64.AppImage",
+          "assetId": "923026688",
+          "size": 77795016,
+          "sha256": "7578970dd37f9d7e21f9ee38c22f58460a40e889f4d2d99723d27d7c04ba24c0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-06_1796575368"
+            "sourceUrl": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-22_1797961454"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Warp-1.0.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-06_1796575368/Warp-1.0.0-2-anylinux-aarch64.AppImage",
-          "assetId": "841718039",
-          "size": 73481429,
-          "sha256": "67e99ab8ef9c09af894e0d154e2d178d3a63753baa542878ca280a8e646b1e96",
+          "url": "https://github.com/pkgforge-dev/Warp-AppImage/releases/download/1.0.0-2%402026-12-22_1797961454/Warp-1.0.0-2-anylinux-aarch64.AppImage",
+          "assetId": "923026654",
+          "size": 73598717,
+          "sha256": "95403f9bbdff9e7f442c423cc476d777962bf283cae821351991544b7215b2f9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-06_1796575368"
+            "sourceUrl": "https://github.com/pkgforge-dev/Warp-AppImage/releases/tag/1.0.0-2%402026-12-22_1797961454"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "org.librecad.librecad",
   "releases": [
     {
-      "version": "2.2.1.6-1@2026-12-02_1796197010",
-      "publishedAt": "2026-12-02T07:36:51Z",
-      "page": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-02_1796197010",
-      "releaseId": "465958205",
+      "version": "2.2.1.6-1@2026-12-22_1797965208",
+      "publishedAt": "2026-12-22T18:46:50Z",
+      "page": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-22_1797965208",
+      "releaseId": "493353296",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "LibreCAD-2.2.1.6-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-02_1796197010/LibreCAD-2.2.1.6-1-anylinux-x86_64.AppImage",
-          "assetId": "821155034",
-          "size": 83705970,
-          "sha256": "f7fd6dcd186e646c150fa1d8019ebfce28c74470638b47dff360bf4d76a3c622",
+          "url": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-22_1797965208/LibreCAD-2.2.1.6-1-anylinux-x86_64.AppImage",
+          "assetId": "923318679",
+          "size": 83776897,
+          "sha256": "8dd728e640bc4bbf3d4e63438012fe675b89af7399c29205075db7fbdcc2977f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-02_1796197010"
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-22_1797965208"
           }
         },
         {
           "architecture": "aarch64",
           "name": "LibreCAD-2.2.1.6-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-02_1796197010/LibreCAD-2.2.1.6-1-anylinux-aarch64.AppImage",
-          "assetId": "821155036",
-          "size": 79560137,
-          "sha256": "d22c34f1641a2045c95b9ed5afeb80265167dbfbc917b093f85f1dd0341fcd4f",
+          "url": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/download/2.2.1.6-1%402026-12-22_1797965208/LibreCAD-2.2.1.6-1-anylinux-aarch64.AppImage",
+          "assetId": "923318707",
+          "size": 79579112,
+          "sha256": "e64a80adeb46e286566c10c4125688515616a50c715297f23eac9962b1662d80",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-02_1796197010"
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreCAD-AppImage/releases/tag/2.2.1.6-1%402026-12-22_1797965208"
           }
         }
       ]
