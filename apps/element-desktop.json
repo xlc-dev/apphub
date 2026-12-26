@@ -1,0 +1,52 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "im.riot.Riot"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Element-Desktop-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.Unity",
+          "access": "talk"
+        },
+        {
+          "name": "im.riot.Riot",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.ScreenSaver",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.im.riot.Riot",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

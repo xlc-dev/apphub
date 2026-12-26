@@ -1,0 +1,40 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "net.sourceforge.ExtremeTuxRacer"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/ExtremeTuxRacer-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "net.sourceforge.ExtremeTuxRacer",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.net.sourceforge.ExtremeTuxRacer",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.flycast.Flycast"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Flycast-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-only"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.flycast.Flycast",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.flycast.Flycast",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
