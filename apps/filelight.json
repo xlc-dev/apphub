@@ -1,0 +1,48 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.kde.filelight"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Filelight-AppImage"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.filelight",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.kconfig.notify",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KGlobalSettings",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

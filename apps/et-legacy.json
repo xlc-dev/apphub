@@ -1,0 +1,40 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.etlegacy.ETLegacy"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/ETLegacy-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.etlegacy.ETLegacy",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.etlegacy.ETLegacy",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

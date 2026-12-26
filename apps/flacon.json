@@ -1,0 +1,53 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.github.Flacon"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Flacon-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "com.github.Flacon",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.kconfig.notify",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KGlobalSettings",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

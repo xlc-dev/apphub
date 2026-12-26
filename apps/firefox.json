@@ -1,0 +1,57 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.mozilla.firefox"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Firefox-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.a11y.Bus",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.FileManager1",
+          "access": "talk"
+        },
+        {
+          "name": "org.mozilla.firefox",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.mozilla.firefox",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  },
+  "assets": {
+    "aarch64": "Firefox-*-anylinux-aarch64.AppImage",
+    "x86_64": "Firefox-*-anylinux-x86_64.AppImage"
+  }
+}

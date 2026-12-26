@@ -1,0 +1,57 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.github.Faugus.faugus-launcher"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "upstream",
+    "evidence": {
+      "method": "upstream-repository",
+      "url": "https://github.com/Faugus/faugus-launcher/releases"
+    }
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "Faugus/faugus-launcher"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.Faugus.faugus-launcher",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.github.Faugus.faugus-launcher",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

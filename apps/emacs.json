@@ -1,0 +1,53 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.gnu.emacs"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Emacs-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-write"
+      }
+    ],
+    "devices": [],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Flatpak",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnu.emacs",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.gnu.emacs",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

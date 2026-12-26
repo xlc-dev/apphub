@@ -1,0 +1,44 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.mattjakeman.ExtensionManager"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Extension-Manager-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.mattjakeman.ExtensionManager",
+          "access": "own"
+        },
+        {
+          "name": "org.gnome.SessionManager",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.Shell.Extensions",
+          "access": "talk"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

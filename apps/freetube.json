@@ -1,0 +1,60 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.freetubeapp.FreeTube"
+  },
+  "addedAt": "2026-12-26",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/FreeTube-Appimage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.freetubeapp.FreeTube",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.PowerManagement",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.ScreenSaver",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.SessionManager",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.SettingsDaemon",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.freetube",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.freetubeapp.FreeTube",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
