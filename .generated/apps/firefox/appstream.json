@@ -1,0 +1,74 @@
+{
+  "id": "org.mozilla.firefox",
+  "name": "Firefox",
+  "summary": "Fast, Private & Safe Web Browser",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "When it comes to your life online, you have a choice: accept the factory settings or put your privacy first. When you choose Firefox as your default browser, you’re choosing to protect your data while supporting an independent tech company. Firefox is also the only major browser backed by a non-profit fighting to give you more openness, transparency and control of your life online. Join hundreds of millions of people who choose to protect what's important by choosing Firefox - a web browser designed to be fast, easy to use, customizable and private."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MPL-2.0",
+  "developer": {
+    "name": "Mozilla",
+    "url": "https://www.mozilla.org/firefox/"
+  },
+  "homepage": "https://www.mozilla.org/firefox/",
+  "links": {
+    "bugtracker": "https://bugzilla.mozilla.org/",
+    "help": "https://support.mozilla.org/",
+    "donation": "https://donate.mozilla.org/",
+    "translate": "https://wiki.mozilla.org/L10n:Starting_a_localization"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Browser",
+    "Explorer",
+    "Internet"
+  ],
+  "categories": [
+    "Network",
+    "WebBrowser"
+  ],
+  "mimeTypes": [
+    "application/json",
+    "application/pdf",
+    "application/rdf+xml",
+    "application/rss+xml",
+    "application/x-xpinstall",
+    "application/xhtml+xml",
+    "application/xml",
+    "audio/flac",
+    "audio/ogg",
+    "audio/webm",
+    "image/avif",
+    "image/gif",
+    "image/jpeg",
+    "image/png",
+    "image/svg+xml",
+    "image/webp",
+    "text/html",
+    "text/xml",
+    "video/ogg",
+    "video/webm",
+    "x-scheme-handler/chrome",
+    "x-scheme-handler/http",
+    "x-scheme-handler/https",
+    "x-scheme-handler/mailto"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

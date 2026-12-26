@@ -1,0 +1,44 @@
+{
+  "appId": "io.github.Faugus.faugus-launcher",
+  "releases": [
+    {
+      "version": "2.7.2",
+      "publishedAt": "2026-12-24T21:28:19Z",
+      "page": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.2",
+      "notes": "### Additions / Changes\n\n- Added a default Runtime option and a per-game Specific Runtime.\n- Redesigned the app icon.\n- Steam (Aurelia) games now run on the host from Flatpak.\n\n### Fixes\n\n- Fixed .lnk target paths being truncated with some non-Latin characters. Thanks @baimo\n- Fixed missing Pillow dependencies in the AppImage.\n- Fixed Steam not being detected when `which` is not installed.\n- Fixed the settings page resizing the window in a loop across monitors.\n- Fixed the missing gap below the top bar in Covers mode.\n- Fixed GOG games that need prerequisites.\n  The GOG setup and its dependencies are now installed before the first launch.\n- Restored the `UMU_USE_STEAM` environment variable. This fixes Zenless Zone Zero.\n\n### Translations\n\n- Bulgarian. Thanks @Любомир Василев\n- Chinese (Traditional). Thanks @orange-seele\n- Danish. Thanks @Jakob2803\n- German. Thanks @Michael Stahl\n- Indonesian. Thanks @Gilang Pradana @gilpra\n- Italian. Thanks @cas9 @nixxo\n- Japanese. Thanks @skyhighcaterpie\n- Portuguese (Brazil)\n- Spanish. Thanks @grego9\n- Swedish. Thanks @bittin1ddc447d824349b2\n- Ukrainian. Thanks @Михайло Щетінін\n\n---\n\nThis will probably be the last build of the year, barring any unexpected issues.\n\nI'd like to thank everyone who uses Faugus and has supported it in some way, whether by reporting bugs, suggesting improvements, translating, donating, or recommending Faugus to others ❤️\n\nHave a great end of the year, everyone, and enjoy your holidays.\n\n2027 will finally be the year of Linux 😂",
+      "releaseId": "496627058",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Faugus-2.7.2-1-x86_64.AppImage",
+          "url": "https://github.com/Faugus/faugus-launcher/releases/download/2.7.2/Faugus-2.7.2-1-x86_64.AppImage",
+          "assetId": "936870170",
+          "size": 123721047,
+          "sha256": "35c8a70c78954aee21124dfe89fb27ce634d92b89d4baf591ac8a172fddb8826",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1059,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.2"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "org.kde.filelight",
+  "name": "Filelight",
+  "summary": "Show disk usage and delete unused files",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Filelight is an application to visualize the disk usage on your computer by showing folders using an easy-to-understand view of concentric rings. Filelight makes it simple to free up space!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Scan local, remote, or removable disks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "View detailed information about files and folders"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Delete files or folders that are taking up too much space"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integration into the Dolphin, Konqueror, and Krusader file managers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Configurable color schemes"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/filelight"
+  },
+  "homepage": "https://apps.kde.org/filelight",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=filelight",
+    "help": "https://docs.kde.org/?application=filelight",
+    "donation": "https://www.kde.org/community/donations/?app=filelight&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "disk",
+    "drive",
+    "space"
+  ],
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Schijfgebruik tonen en ongebruikte bestanden verwijderen",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Filelight is een toepassing om het schijfgebruik op uw computer te visualiseren door mappen te tonen met een gemakkelijk te begrijpen beeld met concentrische ringen. Filelight maakt het gemakkelijk om ruimte vrij te maken!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Kenmerken:"
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Lokale, op afstand of verwijderbare schijven scannen"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Gedetailleerde informatie over bestanden en mappen bekijken"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Bestanden of mappen verwijderen die te veel ruimte innemen"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Integratie in bestandsbeheerders Dolphin, Konqueror en Krusader"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Te configureren kleurenschema's"
+              }
+            ]
+          ]
+        }
+      ],
+      "keywords": [
+        "schijf",
+        "schijfstation",
+        "ruimte"
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

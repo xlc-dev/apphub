@@ -1,0 +1,69 @@
+{
+  "appId": "com.github.Flacon",
+  "releases": [
+    {
+      "version": "13.0.2@2026-10-22_1792688953",
+      "publishedAt": "2026-10-22T17:09:15Z",
+      "page": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-10-22_1792688953",
+      "releaseId": "420987543",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Flacon-13.0.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-10-22_1792688953/Flacon-13.0.2-anylinux-x86_64.AppImage",
+          "assetId": "666514174",
+          "size": 42883740,
+          "sha256": "34c23a5a7648b13df03f39e6425d32058b6803608e24f2e2dbe4e87d4532f480",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 41376724
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-10-22_1792688953"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Flacon-13.0.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-10-22_1792688953/Flacon-13.0.2-anylinux-aarch64.AppImage",
+          "assetId": "666514169",
+          "size": 42310858,
+          "sha256": "ac811deb174bb2b3d33ba13ffedc028fc7cd4723f221f8f18c0bf364927b1bdd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 40932810
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-10-22_1792688953"
+          }
+        }
+      ]
+    }
+  ]
+}

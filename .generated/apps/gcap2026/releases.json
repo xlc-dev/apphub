@@ -1,0 +1,69 @@
+{
+  "appId": "br.gov.fazenda.receita.gcap2026",
+  "releases": [
+    {
+      "version": "1.2@2026-07-27_1785182338",
+      "publishedAt": "2026-07-27T19:58:59Z",
+      "page": "https://github.com/pkgforge-dev/GCAP2026-AppImage/releases/tag/1.2%402026-07-27_1785182338",
+      "releaseId": "360675216",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GCAP_2026-1.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GCAP2026-AppImage/releases/download/1.2%402026-07-27_1785182338/GCAP_2026-1.2-anylinux-x86_64.AppImage",
+          "assetId": "491866448",
+          "size": 71917779,
+          "sha256": "7e4ebd6415a04d7f7efcd57fcaab824c19591ff59711ed32e6d25f4c09a76488",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1454544,
+              "bytesUsed": 70463235
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GCAP2026-AppImage/releases/tag/1.2%402026-07-27_1785182338"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "GCAP_2026-1.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GCAP2026-AppImage/releases/download/1.2%402026-07-27_1785182338/GCAP_2026-1.2-anylinux-aarch64.AppImage",
+          "assetId": "491866451",
+          "size": 72198039,
+          "sha256": "4beb7b4cb6ddeb49d01fe77f8413441ee4605296c864ea3b233a1a81dd8e6b6e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1327144,
+              "bytesUsed": 70870895
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GCAP2026-AppImage/releases/tag/1.2%402026-07-27_1785182338"
+          }
+        }
+      ]
+    }
+  ]
+}

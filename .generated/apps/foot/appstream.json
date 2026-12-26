@@ -1,0 +1,145 @@
+{
+  "id": "page.codeberg.dnkl.foot",
+  "name": "foot",
+  "summary": "The fast, lightweight and minimalistic Wayland terminal emulator",
+  "description": [
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Fast"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Lightweight, in dependencies, on-disk and in-memory"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Wayland native"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "DE agnostic"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Server/daemon mode"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "User configurable font fallback"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "On-the-fly font resize"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "On-the-fly DPI font size adjustment"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Scrollback search"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Keyboard driven URL detection"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Color emoji support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "IME (via text-input-v3)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multi-seat"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "True Color (24bpp)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Styled and colored underlines"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Synchronized Updates support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Sixel image support"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "dnkl",
+    "url": "https://codeberg.org/dnkl"
+  },
+  "homepage": "https://codeberg.org/dnkl/foot",
+  "repository": "https://codeberg.org/dnkl/foot",
+  "links": {
+    "bugtracker": "https://github.com/flathub/page.codeberg.dnkl.foot/issues",
+    "help": "https://codeberg.org/dnkl/foot/wiki"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "shell",
+    "prompt",
+    "command"
+  ],
+  "categories": [
+    "System",
+    "TerminalEmulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "im.riot.Riot",
+  "name": "Element",
+  "summary": "Secure communications platform built around you",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "More than group chat: communication"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Communicate with your team and out of network colleagues more efficiently: use dedicated rooms which persist information from their creation and forever."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Forget group emails: join or create rooms per topic, per team, per event… Decide the level of transparency you want to provide across the organisation or project."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cut through the noise by creating notifications that are customised by you and for you."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Grab the attention of your colleague by calling out their name and don’t miss a thing with keyword alerts."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Deploy bots for fun or practical use with our integrations store."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Preliminary Wayland support since 1.7.25."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "To try running Element natively under Wayland, run:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "flatpak run im.riot.Riot --enable-features=UseOzonePlatform,WebRTCPipeWireCapturer --ozone-platform=wayland"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "For GNOME, window decorations are currently missing and you'll have to use keyboard shortcuts instead to resize the window."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-only OR GPL-3.0-only",
+  "developer": {
+    "name": "Element Creations Ltd",
+    "url": "https://github.com/element-hq"
+  },
+  "homepage": "https://element.io/",
+  "repository": "https://github.com/element-hq/element-web",
+  "links": {
+    "bugtracker": "https://github.com/flathub/im.riot.Riot/issues",
+    "help": "https://element.io/help",
+    "translate": "https://translate.element.io/"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 15,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Uncontrolled audio or video chat functionality between users • Sharing social network usernames or email addresses"
+    ]
+  },
+  "keywords": [
+    "Matrix",
+    "chat",
+    "irc"
+  ],
+  "categories": [
+    "Network",
+    "InstantMessaging",
+    "Chat",
+    "VideoConference"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Ongecontroleerde chatfunctionaliteit tussen gebruikers • Ongecontroleerde audio- of videochatfunctionaliteit tussen gebruikers • Uitwisseling van gebruikersnamen van sociale netwerken of e-mailadressen"
+        ]
+      }
+    }
+  }
+}

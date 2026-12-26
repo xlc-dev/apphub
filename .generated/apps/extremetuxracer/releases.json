@@ -1,0 +1,69 @@
+{
+  "appId": "net.sourceforge.ExtremeTuxRacer",
+  "releases": [
+    {
+      "version": "0.8.4-3@2026-11-01_1793557758",
+      "publishedAt": "2026-11-01T18:29:20Z",
+      "page": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758",
+      "releaseId": "430773302",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Extreme_Tux_Racer-0.8.4-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402026-11-01_1793557758/Extreme_Tux_Racer-0.8.4-3-anylinux-x86_64.AppImage",
+          "assetId": "699155272",
+          "size": 61364995,
+          "sha256": "e4c509a207fc5e5cc6e64d1712d6b34fa6fbd980f1f234b5a848d1560a5c68f6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 59857979
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Extreme_Tux_Racer-0.8.4-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402026-11-01_1793557758/Extreme_Tux_Racer-0.8.4-3-anylinux-aarch64.AppImage",
+          "assetId": "699155271",
+          "size": 60712374,
+          "sha256": "0627e8c71419bd3ec9c212ff7b3074108863a080e1c2e897f5b0a2e9bb45be45",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 59334326
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "org.freac.freac",
+  "name": "fre:ac",
+  "summary": "Audio converter and CD ripper",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "fre:ac is a free and open source audio converter that comes with an integrated tag editor and supports various audio file formats."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features include:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Support for MP3, MP4/AAC, Opus, FLAC and other formats"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated CD ripper with AccurateRip support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated player and tag editor"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for playlists, cue sheets and chapters"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast, multi-threaded conversion engine"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Ability to convert to multiple formats at once"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Can verify lossless input and output files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for freedb/CDDB queries and submits"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for using command line codecs"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "User interface available in 40+ languages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Optional command line interface"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0",
+  "developer": {
+    "name": "enzo1982",
+    "url": "https://www.freac.org"
+  },
+  "homepage": "https://www.freac.org",
+  "links": {
+    "bugtracker": "https://github.com/enzo1982/freac/issues",
+    "donation": "https://www.freac.org/donating.php"
+  },
+  "contentRating": {
+    "label": "Everyone 10+",
+    "minimumAge": 12,
+    "warnings": [
+      "Users are encouraged to donate real money"
+    ]
+  },
+  "keywords": [
+    "freac"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "12",
+        "warnings": [
+          "Gebruikers worden aangemoedigd om echt geld te doneren"
+        ]
+      }
+    }
+  }
+}

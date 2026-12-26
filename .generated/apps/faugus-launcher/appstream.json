@@ -1,0 +1,179 @@
+{
+  "id": "io.github.Faugus.faugus-launcher",
+  "name": "Faugus",
+  "summary": "A lightweight and minimalist game launcher",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Faugus is a lightweight and minimalist game launcher."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Main Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Play Windows games using Proton"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Play Linux native games"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Run Windows games directly from the .exe file"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Prefix management"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Shortcut and Steam shortcut management"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Integrated tools:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Winetricks: A helper tool to easily install dependencies, fonts, DLLs, and tweaks for Wine."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Winecfg: Wine's graphical interface to configure Windows versions, libraries, drivers, and integrations."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "MangoHud: Shows an overlay for monitoring FPS, temperatures, CPU/GPU load and more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Feral GameMode: Tweaks your system to improve performance."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Prefer SDL: May fix controller issues in some games."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Additional Application: An additional application to run with the game, like Cheat Engine, Trainers, Mods..."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Lossless Scaling Frame Generation: Create fake frames to increase the framerate."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Proton Manager: Download/Remove popular Proton builds."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Wine Wayland Driver support (Experimental)."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "HDR Support (Experimental)."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Flatpak known issue:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Gamescope doesn't work."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "Faugus",
+    "url": "https://github.com/Faugus"
+  },
+  "homepage": "https://github.com/Faugus/faugus-launcher",
+  "repository": "https://github.com/Faugus/faugus-launcher",
+  "links": {
+    "bugtracker": "https://github.com/Faugus/faugus-launcher/issues",
+    "donation": "https://ko-fi.com/faugus"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "com.mattjakeman.ExtensionManager",
+  "releases": [
+    {
+      "version": "0.7.0-1@2026-12-22_1797965733",
+      "publishedAt": "2026-12-22T18:55:34Z",
+      "page": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733",
+      "releaseId": "493365028",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Extension_Manager-0.7.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402026-12-22_1797965733/Extension_Manager-0.7.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923358422",
+          "size": 44583347,
+          "sha256": "bbd45bfd9e4e1f1c8c5007ea7f582d3a3cfc837d5108532636656e7384407b9e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3991,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Extension_Manager-0.7.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402026-12-22_1797965733/Extension_Manager-0.7.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923358420",
+          "size": 45743289,
+          "sha256": "fcc2f1f97ab5d72e1d81a16e368531f09ec2d08114f4dcb6f7fec6379f444e42",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3991,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733"
+          }
+        }
+      ]
+    }
+  ]
+}

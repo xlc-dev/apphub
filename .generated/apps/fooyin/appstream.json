@@ -1,0 +1,61 @@
+{
+  "id": "org.fooyin.fooyin",
+  "name": "fooyin",
+  "summary": "Play your music your way",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "fooyin is a music player built around customisation. Arrange its interface from a blank canvas, start with a preset layout, and tailor its widgets and shortcuts to suit you."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Browse and filter your library, edit tags and artwork, and organise tracks into playlists or autoplaylists. Play local music, archives, Audio CDs, and internet radio with gapless playback. Shape the sound with ReplayGain, fading, and DSP chains, or convert audio between formats."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Extend the player with plugins providing additional audio formats, widgets, visualisations, and scrobbling services. FooScript enables advanced display formatting, library queries, autoplaylists, and custom widget behaviour."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Luke Taylor",
+    "url": "https://github.com/fooyin"
+  },
+  "homepage": "https://fooyin.org",
+  "repository": "https://github.com/fooyin/fooyin",
+  "links": {
+    "bugtracker": "https://github.com/fooyin/fooyin/issues",
+    "donation": "https://fooyin.org/donate"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Player",
+    "Audio"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

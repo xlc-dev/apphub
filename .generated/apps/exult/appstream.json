@@ -1,0 +1,88 @@
+{
+  "id": "info.exult.exult",
+  "name": "Exult Ultima VII Engine",
+  "summary": "Cross-platform engine for the Ultima VII games",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Exult is a project to recreate Ultima VII for modern operating systems, using the game's original plot, data, and graphics files."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ultima VII, an RPG from the early 1990's, still has a huge following. But, being a DOS game with a very nonstandard memory manager, it is difficult to run it on the latest computers. Exult is a project to create an Ultima VII game engine that runs on modern operating systems, capable of using the data and graphics files that come with the original game."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Exult is written in C++ and runs on, at least, Linux, macOS and Windows using the SDL library to make porting to other platforms relatively easy. The current version supports all of \"Ultima VII: The Black Gate\" and \"Ultima VII Part 2: Serpent Isle\", allowing you to finish both games. This is only possible due to the work done by other fans who have decoded the various Ultima VII data files, especially Gary Thompson, Maxim Shatskih, Jakob Schonberg, and Wouter Dijkslag."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Exult aims to let those people who own Ultima VII (copyright 1993) play the game on modern hardware, in as close to (or perhaps even surpassing) its original splendor as is possible. You need to own \"Ultima VII: The Black Gate\" and/or \"Ultima VII Part 2: Serpent Isle\" and optionally the add-ons (not required to run) in order to use Exult, and we encourage you to buy a legal copy. The game data from at least one of these games must be installed in a specific directory to play; please refer to the Exult documentation for more information."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-only",
+  "developer": {
+    "name": "Exult Contributors",
+    "url": "https://github.com/exult"
+  },
+  "homepage": "https://exult.info/",
+  "repository": "https://github.com/exult/exult",
+  "links": {
+    "bugtracker": "https://github.com/exult/exult/issues",
+    "help": "https://exult.info/docs.php"
+  },
+  "contentRating": {
+    "label": "Adults Only",
+    "minimumAge": 18,
+    "warnings": [
+      "Mild or infrequent use of profanity • Mature or sexual humor • Explicit discrimination based on gender, sexuality, race or religion",
+      "Graphic violence easily distinguishable from reality • Depictions of bloodshed and the mutilation of body parts • Dead human remains that are exposed to the elements • Depictions of or references to historical slavery",
+      "Use of alcoholic beverages • Use of illicit drugs",
+      "Gambling using “play” money",
+      "Brief artistic nudity • Sexual references or depictions"
+    ]
+  },
+  "keywords": [
+    "Ultima",
+    "avatar",
+    "fantasy"
+  ],
+  "categories": [
+    "Game",
+    "RolePlaying"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "18",
+        "warnings": [
+          "Mild of onregelmatig gebruik van godslastering • Volwassen of seksuele humor • Expliciete discriminatie op grond van geslacht, seksualiteit, ras of godsdienst",
+          "Grafisch geweld gemakkelĳk te onderscheiden van de werkelĳkheid • Afbeeldingen van bloedvergieten en verminking van lichaamsdelen • Dode menselijke resten die zijn blootgesteld aan de elementen • Afbeeldingen van of verwĳzingen naar historische slavernĳ",
+          "Gebruik van alcoholische dranken • Gebruik van illegale drugs",
+          "Gokken met speelgeld",
+          "Korte artistieke naaktheid • Seksuele verwĳzingen of afbeeldingen"
+        ]
+      }
+    }
+  }
+}

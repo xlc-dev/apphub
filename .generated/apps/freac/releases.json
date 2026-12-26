@@ -1,0 +1,69 @@
+{
+  "appId": "org.freac.freac",
+  "releases": [
+    {
+      "version": "4b47105c2@2026-11-01_1793557716",
+      "publishedAt": "2026-11-01T18:28:37Z",
+      "page": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced/releases/tag/4b47105c2%402026-11-01_1793557716",
+      "releaseId": "430772882",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "fre_ac-4b47105c2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced/releases/download/4b47105c2%402026-11-01_1793557716/fre_ac-4b47105c2-anylinux-x86_64.AppImage",
+          "assetId": "699153565",
+          "size": 28787206,
+          "sha256": "1179c0e3c1b51e2f389e6d42e7c95727e2694bf84df6151bab93354ac4bb1a11",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 27280190
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced/releases/tag/4b47105c2%402026-11-01_1793557716"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "fre_ac-4b47105c2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced/releases/download/4b47105c2%402026-11-01_1793557716/fre_ac-4b47105c2-anylinux-aarch64.AppImage",
+          "assetId": "699153568",
+          "size": 28474249,
+          "sha256": "656301404f5e72ecbcf24a550f321588541ef6b88a608cd5a5c49d6c2ae2482a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 27096201
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced/releases/tag/4b47105c2%402026-11-01_1793557716"
+          }
+        }
+      ]
+    }
+  ]
+}

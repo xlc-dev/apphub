@@ -1,0 +1,42 @@
+{
+  "id": "org.flycast.Flycast",
+  "name": "Flycast",
+  "summary": "Sega Dreamcast, Naomi and Atomiswave emulator",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Flycast is a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from reicast."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0",
+  "developer": {
+    "name": "Flyinghead",
+    "url": "https://github.com/flyinghead/flycast#readme"
+  },
+  "homepage": "https://github.com/flyinghead/flycast#readme",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.flycast.Flycast/issues",
+    "help": "https://github.com/TheArcadeStriker/flycast-wiki/wiki",
+    "faq": "https://github.com/TheArcadeStriker/flycast-wiki/wiki/Frequently-Asked-Questions-(F.A.Q.)"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game",
+    "Emulator"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

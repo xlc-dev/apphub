@@ -1,0 +1,73 @@
+{
+  "appId": "com.etlegacy.ETLegacy",
+  "releases": [
+    {
+      "version": "5ad5dd2a6@2026-12-22_1797964991",
+      "publishedAt": "2026-12-22T18:43:13Z",
+      "page": "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/tag/5ad5dd2a6%402026-12-22_1797964991",
+      "releaseId": "493348686",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "ET_Legacy-5ad5dd2a6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/download/5ad5dd2a6%402026-12-22_1797964991/ET_Legacy-5ad5dd2a6-anylinux-x86_64.AppImage",
+          "assetId": "923303166",
+          "size": 269108069,
+          "sha256": "0897c48682731378eba76908f3bac689a55bbb1fa015882c2134fd6e5770ea61",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1846,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/tag/5ad5dd2a6%402026-12-22_1797964991"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "ET_Legacy-5ad5dd2a6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/download/5ad5dd2a6%402026-12-22_1797964991/ET_Legacy-5ad5dd2a6-anylinux-aarch64.AppImage",
+          "assetId": "923303168",
+          "size": 268717915,
+          "sha256": "635fbb017c14fc341cd6694a45e37c8973520fa3165485ff588d4438415c661b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1845,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ETLegacy-AppImage/releases/tag/5ad5dd2a6%402026-12-22_1797964991"
+          }
+        }
+      ]
+    }
+  ]
+}

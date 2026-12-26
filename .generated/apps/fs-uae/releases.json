@@ -1,0 +1,73 @@
+{
+  "appId": "net.fsuae.FS-UAE",
+  "releases": [
+    {
+      "version": "3.2.35-2@2026-12-22_1797965698",
+      "publishedAt": "2026-12-22T18:54:59Z",
+      "page": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698",
+      "releaseId": "493364305",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "FS-UAE_Launcher-3.2.35-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402026-12-22_1797965698/FS-UAE_Launcher-3.2.35-2-anylinux-x86_64.AppImage",
+          "assetId": "923355754",
+          "size": 64365070,
+          "sha256": "3aaa7a5426761662ca2afdfdd58cd7981ff66faf58a1d8d53e62e0e8fe695cd9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 14492,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "FS-UAE_Launcher-3.2.35-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402026-12-22_1797965698/FS-UAE_Launcher-3.2.35-2-anylinux-aarch64.AppImage",
+          "assetId": "923355755",
+          "size": 64338799,
+          "sha256": "243a930288f2e236ac1b352ea5f0c34c3cdebf68223b631716cb0d9f4e63ffa8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 14494,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698"
+          }
+        }
+      ]
+    }
+  ]
+}

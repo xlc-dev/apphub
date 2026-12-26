@@ -1,0 +1,70 @@
+{
+  "appId": "org.fooyin.fooyin",
+  "releases": [
+    {
+      "version": "v0.16.2",
+      "publishedAt": "2026-12-14T01:12:33Z",
+      "page": "https://github.com/fooyin/fooyin/releases/tag/v0.16.2",
+      "notes": "## Improvements\n\n- **Interface**\n  - Support palette roles and gradients in Lyrics, and inherit line colours and fonts unless explicitly overridden\n  - Make disc gloss intensity configurable and reset the disc’s rotation when spinning is disabled\n  - Align colour inheritance indicators in the Theme Editor\n  - Add Reset to default actions in Advanced settings\n  - Support scanning individual library folders for changes from the Library menu\n- **Playback & Playlists**\n  - Add options to remember playback progress for each playlist ([#1951](https://github.com/fooyin/fooyin/issues/1951))\n  - Add configurable destinations and actions for opening files, including CLI enqueue ([#1932](https://github.com/fooyin/fooyin/issues/1932))\n  - Add an optional Replace Queue action to track context menus ([#1983](https://github.com/fooyin/fooyin/issues/1983))\n- **Scripting:** Support palette roles in colour formatting ([#1973](https://github.com/fooyin/fooyin/issues/1973))\n\n## Fixes\n\n- **Interface**\n  - Fix a crash when toggling Playlist Tabs corner buttons\n  - Fix a crash involving Command Button during shutdown\n  - Keep inline track expansion interactive in Library Filter during library scans\n  - Avoid refreshing pending Library Tree rows during updates\n  - Fix an invalid cast when closing standalone widget windows\n- **Scripting:** Fix a buffer overrun when skipping trailing whitespace\n\n**Full Changelog**: https://github.com/fooyin/fooyin/compare/v0.16.1...v0.16.2",
+      "releaseId": "480975687",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "fooyin-0.16.2-x86_64.AppImage",
+          "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-x86_64.AppImage",
+          "assetId": "877262028",
+          "size": 90185515,
+          "sha256": "6827f99cf4543ffb1cec4aebeeec3fe1efbccf22244d8831f737e353a2cd94fe",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 88678499
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/fooyin/fooyin/releases/tag/v0.16.2"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "fooyin-0.16.2-aarch64.AppImage",
+          "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-aarch64.AppImage",
+          "assetId": "877262945",
+          "size": 87555974,
+          "sha256": "d7931bfe43fe9f49c7a3ee72c5eb8dcbe9e5bb4b0e82e5df36de5f3c33b42ecd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 86177926
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/fooyin/fooyin/releases/tag/v0.16.2"
+          }
+        }
+      ]
+    }
+  ]
+}

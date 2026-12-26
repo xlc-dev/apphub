@@ -1,0 +1,114 @@
+{
+  "id": "com.mattjakeman.ExtensionManager",
+  "name": "Extension Manager",
+  "summary": "Install GNOME Extensions",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Browse and install GNOME Shell extensions to customise your desktop."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Browse extensions.gnome.org right inside the app"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Manage the extensions you already have installed"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Matthew Jakeman",
+    "url": "https://github.com/mjakeman"
+  },
+  "homepage": "https://mattjakeman.com/apps/extension-manager",
+  "repository": "https://github.com/mjakeman/extension-manager",
+  "links": {
+    "bugtracker": "https://github.com/mjakeman/extension-manager/issues",
+    "help": "https://github.com/mjakeman/extension-manager/discussions",
+    "contact": "https://matrix.to/#/#extension-manager:matrix.org",
+    "donation": "https://ko-fi.com/mjakeman",
+    "translate": "https://github.com/mjakeman/extension-manager/blob/master/po/README.md"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "extension",
+    "manager",
+    "shell"
+  ],
+  "categories": [
+    "Utility"
+  ],
+  "translations": {
+    "nl": {
+      "name": "Uitbreidings­beheer",
+      "summary": "Installeer GNOME-uitbreidingen",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Ontdek en installeer GNOME Shell-uitbreidingen om uw bureaublad aan te passen."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Functies:"
+            }
+          ]
+        },
+        {
+          "type": "unordered-list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "value": "Blader door uitbreidingen van extensions.gnome.org recht­streeks in de app"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "value": "Beheer de reeds geïnstalleerde uitbreidingen"
+              }
+            ]
+          ]
+        }
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

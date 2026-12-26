@@ -1,0 +1,45 @@
+{
+  "id": "br.gov.fazenda.receita.gcap2025",
+  "name": "GCAP 2025",
+  "summary": "Do your capital gains taxes in Brazil (Calendar year of 2025)",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "GCAP is an app officially distributed by the Special Department of Federal Revenue of Brazil, to help Brazilian citizens do their capital gains taxes."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Special Department of Federal Revenue of Brazil",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/gcap"
+  },
+  "homepage": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/gcap",
+  "links": {
+    "bugtracker": "https://github.com/flathub/br.gov.fazenda.receita.gcap2025/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "dirpf",
+    "imposto",
+    "gcap"
+  ],
+  "categories": [
+    "Office",
+    "Network"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

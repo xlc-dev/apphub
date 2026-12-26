@@ -1,0 +1,73 @@
+{
+  "appId": "org.gnu.emacs",
+  "releases": [
+    {
+      "version": "31.1-2@2026-12-22_1797965093",
+      "publishedAt": "2026-12-22T18:44:54Z",
+      "page": "https://github.com/pkgforge-dev/Emacs-AppImage/releases/tag/31.1-2%402026-12-22_1797965093",
+      "releaseId": "493350756",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Emacs-31.1-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Emacs-AppImage/releases/download/31.1-2%402026-12-22_1797965093/Emacs-31.1-2-anylinux-x86_64.AppImage",
+          "assetId": "923310100",
+          "size": 126734607,
+          "sha256": "1e21ce3cfba0189389dd7950f5110bc391a2e9d43f9f832b2960368841ea9096",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 14169,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Emacs-AppImage/releases/tag/31.1-2%402026-12-22_1797965093"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Emacs-31.1-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Emacs-AppImage/releases/download/31.1-2%402026-12-22_1797965093/Emacs-31.1-2-anylinux-aarch64.AppImage",
+          "assetId": "923310097",
+          "size": 123200139,
+          "sha256": "6b8895470fc4ec587032591a3103d37d22d28a7b4c0a5973e22cb97a93f871b2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 14170,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Emacs-AppImage/releases/tag/31.1-2%402026-12-22_1797965093"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.flycast.Flycast",
+  "releases": [
+    {
+      "version": "2.7@2026-12-02_1796196824",
+      "publishedAt": "2026-12-02T07:33:45Z",
+      "page": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/tag/2.7%402026-12-02_1796196824",
+      "releaseId": "465955420",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Flycast-2.7-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/download/2.7%402026-12-02_1796196824/Flycast-2.7-anylinux-x86_64.AppImage",
+          "assetId": "821144036",
+          "size": 37490298,
+          "sha256": "d79827b809040acc583c476538659833024bf8605df02dc1cb7329c98b980af3",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 99755,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/tag/2.7%402026-12-02_1796196824"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Flycast-2.7-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/download/2.7%402026-12-02_1796196824/Flycast-2.7-anylinux-aarch64.AppImage",
+          "assetId": "821144039",
+          "size": 38777645,
+          "sha256": "6b0cafc1f5dee3a34988d55a7320ef7e37ccc33fae938516e1672c3cd23b1c82",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 99756,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/tag/2.7%402026-12-02_1796196824"
+          }
+        }
+      ]
+    }
+  ]
+}

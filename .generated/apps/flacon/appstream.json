@@ -1,0 +1,90 @@
+{
+  "id": "com.github.Flacon",
+  "name": "Flacon",
+  "summary": "Flacon extracts individual tracks from one big audio file containing the entire album of music and saves them as separate audio files",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Flacon extracts individual tracks from one big audio file containing the entire album of music and saves them as separate audio files. To do this, it uses information from the appropriate CUE file. Besides, Flacon makes it possible to conveniently revise or specify tags both for all tracks at once or for each tag separately."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Supported input formats: WAV, FLAC, APE, WavPack, True Audio (TTA)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supported output formats: FLAC, WAV, WavPack, AAC, OGG or MP3"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support of profiles, you can have different encoding options for different cases, such as maximum quality for your computer, and CD quality for your phone"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Replay Gain analysis (album-gain and track-gain modes)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multi-threaded conversion process"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic character set detection for CUE files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Generation of the pertrack CUE file in the output dir"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LGPL-3.0",
+  "developer": {
+    "name": "Flacon team",
+    "url": "https://flacon.github.io/"
+  },
+  "homepage": "https://flacon.github.io/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/com.github.Flacon/issues",
+    "help": "https://github.com/flacon/flacon/wiki",
+    "donation": "https://flacon.github.io/donate/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "AudioVideoEditing"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

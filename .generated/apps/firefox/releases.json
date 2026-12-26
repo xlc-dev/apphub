@@ -1,0 +1,73 @@
+{
+  "appId": "org.mozilla.firefox",
+  "releases": [
+    {
+      "version": "162.0.2@2026-12-23_1798037306",
+      "publishedAt": "2026-12-23T14:48:27Z",
+      "page": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306",
+      "releaseId": "494744217",
+      "artifacts": [
+        {
+          "architecture": "aarch64",
+          "name": "Firefox-162.0.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-aarch64.AppImage",
+          "assetId": "928601062",
+          "size": 192806228,
+          "sha256": "70482f361400f88a9cf6fdb7eca4659c4297005d91f198e0786acd28890df01a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 23139,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306"
+          }
+        },
+        {
+          "architecture": "x86_64",
+          "name": "Firefox-162.0.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-x86_64.AppImage",
+          "assetId": "928601073",
+          "size": 207956194,
+          "sha256": "eb20112d8c7ed05d326d0a5f87b58fab3980ed1f1eb3978db95858ff732714d2",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 23141,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306"
+          }
+        }
+      ]
+    }
+  ]
+}

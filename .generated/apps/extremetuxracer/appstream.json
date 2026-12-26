@@ -1,0 +1,51 @@
+{
+  "id": "net.sourceforge.ExtremeTuxRacer",
+  "name": "Extreme Tux Racer",
+  "summary": "High speed arctic racing game based on Tux Racer",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Extreme Tux Racer is a downhill racing game starring Tux, the Linux penguin."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tux must slide on his belly down snow and ice covered hills, collecting herring, and making it to the finish line before the time is up."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "Extreme Tux Racer team",
+    "url": "https://extremetuxracer.sourceforge.net/"
+  },
+  "homepage": "https://extremetuxracer.sourceforge.net/",
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "game",
+    "tux",
+    "3D"
+  ],
+  "categories": [
+    "Game",
+    "ArcadeGame"
+  ],
+  "translations": {
+    "nl": {
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

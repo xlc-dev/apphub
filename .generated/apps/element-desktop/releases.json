@@ -1,0 +1,73 @@
+{
+  "appId": "im.riot.Riot",
+  "releases": [
+    {
+      "version": "1.12.38@2026-12-22_1797965885",
+      "publishedAt": "2026-12-22T18:58:07Z",
+      "page": "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/tag/1.12.38%402026-12-22_1797965885",
+      "releaseId": "493368436",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Element-1.12.38-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/download/1.12.38%402026-12-22_1797965885/Element-1.12.38-anylinux-x86_64.AppImage",
+          "assetId": "923371379",
+          "size": 173518342,
+          "sha256": "15a1ff0703a3af1c11428d0202bca4bf6c47e7b12a37abebd593ca995c4b0e61",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 35570,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/tag/1.12.38%402026-12-22_1797965885"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Element-1.12.38-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/download/1.12.38%402026-12-22_1797965885/Element-1.12.38-anylinux-aarch64.AppImage",
+          "assetId": "923371381",
+          "size": 174190385,
+          "sha256": "5215af495f80b03bc9ff933adae324a41ec6917e50ec90fab0d8f9d49bbe5322",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 35571,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Element-Desktop-AppImage/releases/tag/1.12.38%402026-12-22_1797965885"
+          }
+        }
+      ]
+    }
+  ]
+}

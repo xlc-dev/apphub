@@ -1,0 +1,82 @@
+{
+  "id": "dev.bragefuglseth.Fretboard",
+  "name": "Fretboard",
+  "summary": "Look up guitar chords",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "How was that chord played, again? Fretboard lets you find guitar chords by typing their names or plotting them on an interactive guitar neck. When you have identified a chord, you can experiment with changing it, see more ways to play it, or bookmark it to save it for later. No matter if you are a beginner or an advanced guitarist, you can use Fretboard to practice, learn, and master your favorite songs!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Fretboard is proudly part of GNOME Circle, an initiative that champions the great software that is available for the GNOME platform. For more information, visit the GNOME Circle website."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Brage Fuglseth",
+    "url": "https://github.com/bragefuglseth"
+  },
+  "homepage": "https://apps.gnome.org/Fretboard",
+  "repository": "https://github.com/bragefuglseth/fretboard",
+  "links": {
+    "bugtracker": "https://github.com/bragefuglseth/fretboard/issues",
+    "contact": "https://matrix.to/#/@bragefuglseth:matrix.org",
+    "translate": "https://l10n.gnome.org/module/Fretboard",
+    "contribute": "https://welcome.gnome.org/app/Fretboard"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "guitar",
+    "chords"
+  ],
+  "categories": [
+    "Education"
+  ],
+  "translations": {
+    "nl": {
+      "summary": "Zoek gitaar­akkoorden op",
+      "description": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Hoe werd dat akkoord ook alweer gespeeld? Fretboard laat je gitaar­akkoorden terug­vinden via hun naam of ze op een inter­actieve gitaar­nek te plaatsen. Zodra je een akkoord geïdentificeerd hebt, kan je ermee experimenteren door het te veranderen, andere manieren zien om het te spelen, of een blad­wijzer maken om het op te slaan voor later. Het maakt niet uit of je een beginnende of geavanceerde gitarist bent, Freboard helpt je met oefenen, bijleren en het beheersen van je favoriete nummers!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "value": "Fretboard maakt met trots deel uit van GNOME Circle, een initiatief dat pleit voor de geweldige software die beschik­baar is voor het GNOME-platform. Bezoek de GNOME Circle-website voor meer informatie."
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "guitar",
+        "chords",
+        "gitaar"
+      ],
+      "contentRating": {
+        "label": "3"
+      }
+    }
+  }
+}

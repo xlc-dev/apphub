@@ -1,0 +1,69 @@
+{
+  "appId": "io.gitlab.GCstar.GCstar",
+  "releases": [
+    {
+      "version": "1.8.0-3@2026-11-01_1793557653",
+      "publishedAt": "2026-11-01T18:27:34Z",
+      "page": "https://github.com/pkgforge-dev/GCstar-AppImage/releases/tag/1.8.0-3%402026-11-01_1793557653",
+      "releaseId": "430772269",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GCstar-1.8.0-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GCstar-AppImage/releases/download/1.8.0-3%402026-11-01_1793557653/GCstar-1.8.0-3-anylinux-x86_64.AppImage",
+          "assetId": "699151277",
+          "size": 58645226,
+          "sha256": "18ee3578435fcf46d297918f8c891229bc006fd5d2ba164a9d7e1e35b4798840",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 57138210
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GCstar-AppImage/releases/tag/1.8.0-3%402026-11-01_1793557653"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "GCstar-1.8.0-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GCstar-AppImage/releases/download/1.8.0-3%402026-11-01_1793557653/GCstar-1.8.0-3-anylinux-aarch64.AppImage",
+          "assetId": "699151275",
+          "size": 55415970,
+          "sha256": "ee86ef31240629db7a9c7aa145ce88fa76e16a849edcabfacdfa1894d63626e5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 54037922
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GCstar-AppImage/releases/tag/1.8.0-3%402026-11-01_1793557653"
+          }
+        }
+      ]
+    }
+  ]
+}
