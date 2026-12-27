@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "e0da7a8eb730b9b3612cd4d1b04655416f84373ec46805990aa71a6443ff14b6",
-  "generatedAt": "2026-12-26T13:51:58.880Z",
+  "revision": "9320c02d27cd8bf890241c3eee2a1d4943a1bcdb890f51cefd47c5afbc4a15f3",
+  "generatedAt": "2026-12-27T11:06:33.957Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -1671,14 +1671,14 @@
         }
       },
       "release": {
-        "version": "v3.5.0",
-        "publishedAt": "2026-12-14T08:50:33Z",
+        "version": "v3.6.0",
+        "publishedAt": "2026-12-26T17:03:37Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/morfredus/ant-renamer-qt/releases/download/v3.5.0/AntRenamerQt-3.5.0-x86_64.AppImage",
-            "size": 29600248,
-            "sha256": "82e3ed40777f8b9439206905d3e6ea2a7f7c0b2cc15cac4224149945cf6c5bab",
+            "url": "https://github.com/morfredus/ant-renamer-qt/releases/download/v3.6.0/AntRenamerQt-3.6.0-x86_64.AppImage",
+            "size": 30333432,
+            "sha256": "9f2869f2fd58890654d1f91c2f85f41cf14b81b661d87aff6b6e0f3a88b25f5b",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1687,8 +1687,8 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 944632,
-                "bytesUsed": 28655578,
-                "inodes": 334,
+                "bytesUsed": 29385203,
+                "inodes": 335,
                 "blockSize": 131072
               }
             },
@@ -7632,14 +7632,14 @@
         }
       },
       "release": {
-        "version": "0.20.0@2026-12-22_1797965360",
-        "publishedAt": "2026-12-22T18:49:22Z",
+        "version": "0.21.0@2026-12-27_1798356680",
+        "publishedAt": "2026-12-27T07:31:22Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-x86_64.AppImage",
-            "size": 43832390,
-            "sha256": "45509c175a2a09f41fe5c40c42cd094469269627c3ae3754a0eb72cf82b20236",
+            "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.21.0%402026-12-27_1798356680/DeckCraft-0.21.0-anylinux-x86_64.AppImage",
+            "size": 57020699,
+            "sha256": "2c999fc5249778badad7703a12e464521c1c9040557a9f8f558f9611f54e3d1a",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -7648,7 +7648,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 9793,
+                "bytesUsed": 9832,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -7657,9 +7657,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-aarch64.AppImage",
-            "size": 40892731,
-            "sha256": "838ecd47fe4e4dc63330bd89a67ff131eed2e12c1160a847526d112b65f3538c",
+            "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.21.0%402026-12-27_1798356680/DeckCraft-0.21.0-anylinux-aarch64.AppImage",
+            "size": 53447932,
+            "sha256": "aa57d9773e9281949ebb1740dcc7d88ad6457b71aed7ae2b5a50d48a79f2b1a9",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -7668,7 +7668,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 9794,
+                "bytesUsed": 9833,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -16719,14 +16719,14 @@
         }
       },
       "release": {
-        "version": "0.23.0@2026-12-22_1797965963",
-        "publishedAt": "2026-12-22T18:59:25Z",
+        "version": "0.24.0@2026-12-27_1798357751",
+        "publishedAt": "2026-12-27T07:49:12Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.23.0%402026-12-22_1797965963/LightCraft-0.23.0-anylinux-x86_64.AppImage",
-            "size": 77959863,
-            "sha256": "ab0e4b2bd815944f6570cf047eee63a89b99880389b8172dfc021f14da2cae8b",
+            "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.24.0%402026-12-27_1798357751/LightCraft-0.24.0-anylinux-x86_64.AppImage",
+            "size": 85094345,
+            "sha256": "6fb09121df697f3a1ff79742e6fdd28472f0f68c7cce58c071811aeedb2752f9",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -16735,7 +16735,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 56431,
+                "bytesUsed": 56272,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -16744,9 +16744,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.23.0%402026-12-22_1797965963/LightCraft-0.23.0-anylinux-aarch64.AppImage",
-            "size": 72716128,
-            "sha256": "b215aa620161004b6599a69219648b3275a816f6aeda7d5d7c225e5ec6437c85",
+            "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.24.0%402026-12-27_1798357751/LightCraft-0.24.0-anylinux-aarch64.AppImage",
+            "size": 81226101,
+            "sha256": "a07b4f2c7ec508924d727884c83c167e6ad34c4a6812582d945139bb8b12d64f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -16755,7 +16755,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 56432,
+                "bytesUsed": 56273,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -25454,14 +25454,14 @@
         }
       },
       "release": {
-        "version": "0.27.0@2026-12-22_1797965425",
-        "publishedAt": "2026-12-22T18:50:27Z",
+        "version": "0.27.0@2026-12-27_1798358427",
+        "publishedAt": "2026-12-27T08:00:29Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-22_1797965425/VectorCraft-0.27.0-anylinux-x86_64.AppImage",
-            "size": 146198685,
-            "sha256": "09c9cbca011a0cd08ba995e7fd023935e92249ec95f11f71256784bcf7adb51a",
+            "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-27_1798358427/VectorCraft-0.27.0-anylinux-x86_64.AppImage",
+            "size": 146080089,
+            "sha256": "fb2eea6d3318fc1c4bf5e3ab1f9473601a45aeffd07655e0fc233fde28cb883c",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -25470,7 +25470,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 58150,
+                "bytesUsed": 58192,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -25479,9 +25479,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-22_1797965425/VectorCraft-0.27.0-anylinux-aarch64.AppImage",
-            "size": 136776303,
-            "sha256": "e90dec2410f70ceb9a8816a80c0f57abf4e25a3f95f02eb6ea9ee16c102485e2",
+            "url": "https://github.com/pkgforge-dev/VectorCraft-AppImage/releases/download/0.27.0%402026-12-27_1798358427/VectorCraft-0.27.0-anylinux-aarch64.AppImage",
+            "size": 136870740,
+            "sha256": "912bce60768afbb85e036f2b84519b936ae255ac6ab1834b89594fcfd542ad28",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -25490,7 +25490,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 58151,
+                "bytesUsed": 58193,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -26187,41 +26187,45 @@
         }
       },
       "release": {
-        "version": "0.15.0@2026-11-03_1793718111",
-        "publishedAt": "2026-11-03T15:01:52Z",
+        "version": "0.22.0@2026-12-27_1798355779",
+        "publishedAt": "2026-12-27T07:16:20Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.15.0%402026-11-03_1793718111/WordCraft-0.15.0-anylinux-x86_64.AppImage",
-            "size": 39938506,
-            "sha256": "7f02e8af223be2f42d9f418978a29a8f9ac4b5198b1f34740bfa62350e67dc5f",
+            "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.22.0%402026-12-27_1798355779/WordCraft-0.22.0-anylinux-x86_64.AppImage",
+            "size": 78951647,
+            "sha256": "416625bf71d813376388c200296e1dc81fd1bf027570e0bd8bb8891c451eda6c",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 38431490
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 7236,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.15.0%402026-11-03_1793718111/WordCraft-0.15.0-anylinux-aarch64.AppImage",
-            "size": 35228641,
-            "sha256": "1c67fc094b331b3e4d050814545ea72eabd67ea787eba3bebf697d73f3ce9c1c",
+            "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.22.0%402026-12-27_1798355779/WordCraft-0.22.0-anylinux-aarch64.AppImage",
+            "size": 74431589,
+            "sha256": "4dc4c9eec183f86e0d7b158ca4623cb35d720751f4a16bb57ec24c89d34d4c99",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 33850593
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 7237,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true

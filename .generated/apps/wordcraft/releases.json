@@ -2,18 +2,18 @@
   "appId": "ai.storyteller.wordcraft",
   "releases": [
     {
-      "version": "0.15.0@2026-11-03_1793718111",
-      "publishedAt": "2026-11-03T15:01:52Z",
-      "page": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.15.0%402026-11-03_1793718111",
-      "releaseId": "432844350",
+      "version": "0.22.0@2026-12-27_1798355779",
+      "publishedAt": "2026-12-27T07:16:20Z",
+      "page": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.22.0%402026-12-27_1798355779",
+      "releaseId": "499281606",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "WordCraft-0.15.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.15.0%402026-11-03_1793718111/WordCraft-0.15.0-anylinux-x86_64.AppImage",
-          "assetId": "706000803",
-          "size": 39938506,
-          "sha256": "7f02e8af223be2f42d9f418978a29a8f9ac4b5198b1f34740bfa62350e67dc5f",
+          "name": "WordCraft-0.22.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.22.0%402026-12-27_1798355779/WordCraft-0.22.0-anylinux-x86_64.AppImage",
+          "assetId": "950893616",
+          "size": 78951647,
+          "sha256": "416625bf71d813376388c200296e1dc81fd1bf027570e0bd8bb8891c451eda6c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 38431490
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 7236,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.15.0%402026-11-03_1793718111"
+            "sourceUrl": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.22.0%402026-12-27_1798355779"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "WordCraft-0.15.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.15.0%402026-11-03_1793718111/WordCraft-0.15.0-anylinux-aarch64.AppImage",
-          "assetId": "706000796",
-          "size": 35228641,
-          "sha256": "1c67fc094b331b3e4d050814545ea72eabd67ea787eba3bebf697d73f3ce9c1c",
+          "name": "WordCraft-0.22.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/download/0.22.0%402026-12-27_1798355779/WordCraft-0.22.0-anylinux-aarch64.AppImage",
+          "assetId": "950893613",
+          "size": 74431589,
+          "sha256": "4dc4c9eec183f86e0d7b158ca4623cb35d720751f4a16bb57ec24c89d34d4c99",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 33850593
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 7237,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.15.0%402026-11-03_1793718111"
+            "sourceUrl": "https://github.com/pkgforge-dev/WordCraft-AppImage/releases/tag/0.22.0%402026-12-27_1798355779"
           }
         }
       ]

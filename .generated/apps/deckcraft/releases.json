@@ -2,18 +2,18 @@
   "appId": "ai.storyteller.deckcraft",
   "releases": [
     {
-      "version": "0.20.0@2026-12-22_1797965360",
-      "publishedAt": "2026-12-22T18:49:22Z",
-      "page": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360",
-      "releaseId": "493356579",
+      "version": "0.21.0@2026-12-27_1798356680",
+      "publishedAt": "2026-12-27T07:31:22Z",
+      "page": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.21.0%402026-12-27_1798356680",
+      "releaseId": "499291825",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "DeckCraft-0.20.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-x86_64.AppImage",
-          "assetId": "923329756",
-          "size": 43832390,
-          "sha256": "45509c175a2a09f41fe5c40c42cd094469269627c3ae3754a0eb72cf82b20236",
+          "name": "DeckCraft-0.21.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.21.0%402026-12-27_1798356680/DeckCraft-0.21.0-anylinux-x86_64.AppImage",
+          "assetId": "950946288",
+          "size": 57020699,
+          "sha256": "2c999fc5249778badad7703a12e464521c1c9040557a9f8f558f9611f54e3d1a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 9793,
+              "bytesUsed": 9832,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360"
+            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.21.0%402026-12-27_1798356680"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "DeckCraft-0.20.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.20.0%402026-12-22_1797965360/DeckCraft-0.20.0-anylinux-aarch64.AppImage",
-          "assetId": "923329758",
-          "size": 40892731,
-          "sha256": "838ecd47fe4e4dc63330bd89a67ff131eed2e12c1160a847526d112b65f3538c",
+          "name": "DeckCraft-0.21.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/download/0.21.0%402026-12-27_1798356680/DeckCraft-0.21.0-anylinux-aarch64.AppImage",
+          "assetId": "950946289",
+          "size": 53447932,
+          "sha256": "aa57d9773e9281949ebb1740dcc7d88ad6457b71aed7ae2b5a50d48a79f2b1a9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 9794,
+              "bytesUsed": 9833,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.20.0%402026-12-22_1797965360"
+            "sourceUrl": "https://github.com/pkgforge-dev/DeckCraft-AppImage/releases/tag/0.21.0%402026-12-27_1798356680"
           }
         }
       ]

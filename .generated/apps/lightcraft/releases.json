@@ -2,18 +2,18 @@
   "appId": "ai.storyteller.lightcraft",
   "releases": [
     {
-      "version": "0.23.0@2026-12-22_1797965963",
-      "publishedAt": "2026-12-22T18:59:25Z",
-      "page": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797965963",
-      "releaseId": "493370131",
+      "version": "0.24.0@2026-12-27_1798357751",
+      "publishedAt": "2026-12-27T07:49:12Z",
+      "page": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.24.0%402026-12-27_1798357751",
+      "releaseId": "499303820",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "LightCraft-0.23.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.23.0%402026-12-22_1797965963/LightCraft-0.23.0-anylinux-x86_64.AppImage",
-          "assetId": "923377221",
-          "size": 77959863,
-          "sha256": "ab0e4b2bd815944f6570cf047eee63a89b99880389b8172dfc021f14da2cae8b",
+          "name": "LightCraft-0.24.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.24.0%402026-12-27_1798357751/LightCraft-0.24.0-anylinux-x86_64.AppImage",
+          "assetId": "951010285",
+          "size": 85094345,
+          "sha256": "6fb09121df697f3a1ff79742e6fdd28472f0f68c7cce58c071811aeedb2752f9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 56431,
+              "bytesUsed": 56272,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797965963"
+            "sourceUrl": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.24.0%402026-12-27_1798357751"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "LightCraft-0.23.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.23.0%402026-12-22_1797965963/LightCraft-0.23.0-anylinux-aarch64.AppImage",
-          "assetId": "923377222",
-          "size": 72716128,
-          "sha256": "b215aa620161004b6599a69219648b3275a816f6aeda7d5d7c225e5ec6437c85",
+          "name": "LightCraft-0.24.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/download/0.24.0%402026-12-27_1798357751/LightCraft-0.24.0-anylinux-aarch64.AppImage",
+          "assetId": "951010286",
+          "size": 81226101,
+          "sha256": "a07b4f2c7ec508924d727884c83c167e6ad34c4a6812582d945139bb8b12d64f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 56432,
+              "bytesUsed": 56273,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.23.0%402026-12-22_1797965963"
+            "sourceUrl": "https://github.com/pkgforge-dev/LightCraft-AppImage/releases/tag/0.24.0%402026-12-27_1798357751"
           }
         }
       ]
