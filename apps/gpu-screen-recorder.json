@@ -1,0 +1,65 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "com.dec05eba.gpu_screen_recorder"
+  },
+  "addedAt": "2026-12-27",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/gpu-screen-recorder-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.dec05eba.gpu_screen_recorder",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Flatpak",
+          "access": "talk"
+        },
+        {
+          "name": "org.gnome.Shell.Extensions",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KWin",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.dec05eba.gpu_screen_recorder",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
