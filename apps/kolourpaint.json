@@ -1,0 +1,53 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.kde.kolourpaint"
+  },
+  "addedAt": "2026-12-28",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/KolourPaint-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "none",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kconfig.notify",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KGlobalSettings",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.kolourpaint",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

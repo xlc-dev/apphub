@@ -1,0 +1,57 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.godotengine.Godot"
+  },
+  "addedAt": "2026-12-28",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/Godot-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.a11y.Bus",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.Flatpak",
+          "access": "talk"
+        },
+        {
+          "name": "org.godotengine.Godot",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.godotengine.Godot",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
