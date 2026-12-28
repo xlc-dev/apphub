@@ -1,0 +1,34 @@
+{
+  "id": "org.kde.ktouch",
+  "name": "KTouch",
+  "summary": "Touch Typing Tutor",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KTouch is a typewriter trainer for learning to touch type. It provides you with text to train on and adjusts to different levels depending on how good you are. It displays your keyboard and indicates which key to press next and which is the correct finger to use. You learn typing with all fingers, step by step, without having to look down at the keyboard to find your keys. It is convenient for all ages and the perfect typing tutor for schools, universities, and personal use. KTouch ships with dozens of different courses in many languages and a comfortable course editor. Different keyboard layouts are supported and new user-defined layouts can be created. During training, KTouch collects comprehensive statistical information to help you or your teacher to analyze your progress."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://kde.org/applications/education/org.kde.ktouch"
+  },
+  "homepage": "https://kde.org/applications/education/org.kde.ktouch",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=ktouch",
+    "help": "https://docs.kde.org/?application=ktouch",
+    "donation": "https://www.kde.org/community/donations/?app=ktouch&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Education"
+  ]
+}

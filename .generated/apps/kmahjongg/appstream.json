@@ -1,0 +1,35 @@
+{
+  "id": "org.kde.kmahjongg",
+  "name": "KMahjongg",
+  "summary": "Mahjong Solitaire",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KMahjongg is a fun board game created after the famous oriental game of Mahjong (from Chinese 麻將)."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kmahjongg"
+  },
+  "homepage": "https://apps.kde.org/kmahjongg",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=kmahjongg",
+    "help": "https://docs.kde.org/?application=kmahjongg",
+    "donation": "https://www.kde.org/community/donations/?app=kmahjongg&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game",
+    "BoardGame"
+  ]
+}

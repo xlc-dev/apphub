@@ -1,0 +1,140 @@
+{
+  "id": "org.godotengine.Godot",
+  "name": "Godot Engine",
+  "summary": "Easily create 2D and 3D games",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface. Godot Engine provides a comprehensive set of common tools, so that you can focus on making games without having to reinvent the wheel. Games can be exported in one click to a number of platforms, including the major desktop platforms (Linux, macOS, Windows) as well as mobile (Android, iOS), web-based (HTML5) platforms and consoles (Switch, PS4 and Xbox One - via thirdparty publishers)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Completely free and open source under the very permissive MIT license. No strings attached, no royalties, nothing. Your game is yours down to the last line of engine code. Godot's development is fully independent and community-driven, empowering you to help shape the engine to match your expectations. It is supported by the non-profit Godot Foundation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Create games with ease, using Godot's unique approach to game development:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Nodes for all your needs. Godot comes with hundreds of built-in nodes that make game design a breeze. You can also create your own for custom behaviors, editors and much more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flexible scene system. Create node compositions with support for instancing and inheritance."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Visual editor with all the tools you need packed into a beautiful and uncluttered context-sensitive UI."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Friendly content creation pipeline for artists, level designers, animators and everything in between."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Persistent live editing where changes are not lost after stopping the game. It even works on mobile devices!"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Create your own custom tools with ease using the incredible tool system."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Current limitations of this Flatpak version:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "For C#/Mono support, install org.godotengine.GodotSharp instead: https://flathub.org/apps/org.godotengine.GodotSharp"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "External script editors are supported, but you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-an-external-script-editor"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Godot 4's Blender importer is supported, but Blender needs to be installed on your system and you need to follow the steps described here: https://github.com/flathub/org.godotengine.Godot#using-blender"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "For projects using text-to-speech, make sure speech-dispatcher is installed on your system, so that this Flatpak can access it."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "The Godot Engine Community",
+    "url": "https://github.com/godotengine"
+  },
+  "homepage": "https://godotengine.org/",
+  "repository": "https://github.com/godotengine/godot",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.godotengine.Godot/issues",
+    "help": "https://docs.godotengine.org",
+    "contact": "https://godotengine.org/contact/",
+    "donation": "https://godotengine.org/donate",
+    "translate": "https://hosted.weblate.org/projects/godot-engine/godot",
+    "contribute": "https://docs.godotengine.org/en/stable/contributing/how_to_contribute.html",
+    "faq": "https://docs.godotengine.org/en/latest/about/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "IDE"
+  ],
+  "categories": [
+    "Development",
+    "IDE"
+  ]
+}

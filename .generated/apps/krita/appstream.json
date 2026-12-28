@@ -1,0 +1,74 @@
+{
+  "id": "org.kde.krita",
+  "name": "Krita",
+  "summary": "Digital Painting, Creative Freedom",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This flatpak is community maintained. Please report Flatpak specific bugs that do not occur on the upstream AppImage at https://github.com/flathub/org.kde.krita/issues."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Krita is the full-featured digital art studio."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It is perfect for sketching and painting, and presents an end–to–end solution for creating digital painting files from scratch by masters."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Krita is a great choice for creating concept art, comics, textures for rendering and matte paintings. Krita supports many colorspaces like RGB and CMYK at 8 and 16 bits integer channels, as well as 16 and 32 bits floating point channels."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Have fun painting with the advanced brush engines, amazing filters and many handy features that make Krita enormously productive."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "Krita Foundation",
+    "url": "https://www.krita.org/"
+  },
+  "homepage": "https://www.krita.org/",
+  "links": {
+    "bugtracker": "https://docs.krita.org/en/untranslatable_pages/reporting_bugs.html",
+    "help": "https://docs.krita.org/",
+    "donation": "https://krita.org/support-us/donations/",
+    "contribute": "https://docs.krita.org/en/contributors_manual.html",
+    "faq": "https://docs.krita.org/KritaFAQ.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Graphics",
+    "2DGraphics",
+    "RasterGraphics"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "org.kde.kcalc",
+  "name": "KCalc",
+  "summary": "Scientific calculator",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KCalc has everything you would expect from a scientific calculator, plus:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Trigonometric functions, logic operations and statistical calculations"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A results stack which enables convenient recall of previous calculation results"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Precision is user-definable"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The display allows cut and paste of numbers"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The display colors and font are configurable, aiding usability"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The use of key-bindings make it easy to use without a pointing device"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kcalc"
+  },
+  "homepage": "https://apps.kde.org/kcalc",
+  "repository": "https://invent.kde.org/utilities/kcalc",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?product=kcalc",
+    "help": "https://docs.kde.org/?application=kcalc",
+    "donation": "https://www.kde.org/community/donations/?app=kcalc&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Utility",
+    "Calculator"
+  ]
+}

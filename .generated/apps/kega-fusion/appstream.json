@@ -1,0 +1,62 @@
+{
+  "id": "com.carpeludum.KegaFusion",
+  "name": "Kega Fusion",
+  "summary": "An emulator for Sega 8 and 16-bit consoles",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kega Fusion is an emulator for a number of different Sega 8 and 16-bit consoles."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Emulates the Sega SG-1000, SC-3000, Master System, and Game Gear"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Emulates the Sega MegaDrive/Genesis and its accessories the Sega Mega-CD/Sega-CD and the Sega 32X"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Emulates the Sega Pico"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Steve Snake",
+    "url": "https://www.carpeludum.com/kega-fusion/"
+  },
+  "homepage": "https://www.carpeludum.com/kega-fusion/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/com.carpeludum.KegaFusion/issues",
+    "donation": "https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=kegakat@gmail.com&lc=US&item_name=Kega+Fusion+Flathub+Donation"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "emulator",
+    "sega",
+    "genesis"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "org.gnome.Epiphany",
+  "releases": [
+    {
+      "version": "51.3-1@2026-12-22_1797965376",
+      "publishedAt": "2026-12-22T18:49:38Z",
+      "page": "https://github.com/pkgforge-dev/Gnome-Web-AppImage/releases/tag/51.3-1%402026-12-22_1797965376",
+      "releaseId": "493356925",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Web-51.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-Web-AppImage/releases/download/51.3-1%402026-12-22_1797965376/Web-51.3-1-anylinux-x86_64.AppImage",
+          "assetId": "923330912",
+          "size": 148125241,
+          "sha256": "9be9558dc342b5acdcf69d4a0c0349d6daabd3179b0d4b66336373a3e23d6690",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8490,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Web-AppImage/releases/tag/51.3-1%402026-12-22_1797965376"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Web-51.3-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gnome-Web-AppImage/releases/download/51.3-1%402026-12-22_1797965376/Web-51.3-1-anylinux-aarch64.AppImage",
+          "assetId": "923330924",
+          "size": 149258468,
+          "sha256": "58a6eb0335e4dbc953111cbf276e0a3167302982e1e35f7ead8d3f27303ec44e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8491,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Web-AppImage/releases/tag/51.3-1%402026-12-22_1797965376"
+          }
+        }
+      ]
+    }
+  ]
+}

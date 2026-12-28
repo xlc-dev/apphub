@@ -1,0 +1,74 @@
+{
+  "appId": "io.github.benjamimgois.goverlay",
+  "releases": [
+    {
+      "version": "2.1.1",
+      "publishedAt": "2026-12-16T17:36:56Z",
+      "page": "https://github.com/benjamimgois/goverlay/releases/tag/2.1.1",
+      "notes": "Emergency 2.1.1 update with some last minute fixes.  [@devZiyad](https://github.com/devZiyad)  you rock !\n\n## \n\nhttps://github.com/user-attachments/assets/1661526f-3919-445c-b285-3b1afc5969dd\n\n## Bug Fixes in 2.1.1\n- **Gamepad Navigation & Popups**: Prevented access violations after closing popups and dialogs (#513), hardened popup focus teardown in the changelog and UI helpers, and cleared the gamepad focus ring and hint bar when the controller disconnects (#513).\n- **ReShade Add-on Version Parsing**: Restricted `ParseReShadeMeHtml` to accept only version strings immediately followed by `_Addon.exe`, fixing failed downloads containing HTML when falling back to `reshade.me` (#514).\n- **Protontricks `d3dcompiler_47` Detection**: Recognized both `\"d3dcompiler_47\"=\"native\"` and `\"*d3dcompiler_47\"=\"native\"` in Proton prefixes' `user.reg`, eliminating repeated installation prompts (#516, refs #470).\n\n\n## Highlights\n\n- **Unified Single-Command Launcher (`bgmod`)**: Use a single launch command across your games — `bgmod` now automatically discovers Steam shortcuts (`shortcuts.vdf`), resolves the matching per-game profile, and detects the real game executable (with manual target executable and custom directory overrides when needed).\n- **Major Upscaler & DLSS-NR Update**:\n  - **DLSS-NR 0.1.1 (RDNA3 & RDNA4)**: Full support for the latest RDNA3/RDNA4 packages, automatic **NR Control (`End`)** helper deployment (`nr_present_probe.exe`) without `OptiScaler` hotkey collisions, derived/INT4 neural networks, and integrated **Check updates / Update** support.\n  - **DLSS-NR for 32-bit DirectX 8/9 Games**: Added a dedicated ReShade route for classic 32-bit DX8/DX9 titles with automatic DXVK `d3d8.dll` discovery (by @alijohnzy in #482).\n  - **OptiScaler, HelixSR & DLSS Enabler**: Updated support for **OptiScaler v0.9.5 / v0.10**, **HelixSR v3.4.1**, and **DLSS Enabler 4.10.2.0 (Stable) / 4.11.0.12 (Edge)**.\n- **Full Gamepad Navigation**: Navigate the entire Goverlay interface with a controller using spatial D-pad/left-stick navigation and right-stick mouse fallback — ideal for Steam Deck and HTPC setups.\n- **MAKO v5.5.0 & Frame Interpolation Improvements**: Added support for **MAKO v5.5.0** with dedicated Options/Overlay modals, Steam Deck Vulkan layer isolation, APU headroom warnings, automatic real-executable detection for per-game `lsfg-vk`/MAKO profiles, and Flatpak persistent `lsfg-vk` runtime mirroring.\n- **Launch Wrappers & Pre/Post-Launch Hooks**: Configure custom launch wrappers and pre/post-launch commands directly in **Tweaks**, plus inline copy/edit and one-click **Global-to-Local** forking for launch options and custom environment variables.\n- **Faster Startup & Smarter Game Library**: Noticeably faster startup via on-demand dialogs and reduced initialization work (by @Yousef-Mohamed22), automatic **Heroic** and **Faugus** JSON library discovery, Heroic Steam shortcut deduplication, and right-click context menus on game cards.\n\n## Improvements & UI\n\n- **Performance & vkNemu**: Renamed the idle limiter card to **vkNemu (Radeon Chill)**, isolated `vkNemu` from MangoHud presets/toggles, and added it to Component Setup (#506).\n- **Profile & Preview Polish**: Replaced the game profile banner with a segmented Global/Custom emerald pill, added a conflict warning when enabling `vkSumi` alongside `lsfg-vk`, and updated the PasCube benchmark alert to a generic **Frame interpolation** notice.\n- **Games & Covers**: Improved Faugus cover import and resampling, prioritized launcher covers over non-Steam cache, added WebP and PNG-in-JPG cover decoding, and ignored system paths during discovery.\n- **Post-Processing & Changelog Viewer**: Clarified ReShade/vkBasalt platform support, improved Wayland/Qt6 focus, text wrapping, and scrolling in the changelog popup, and added dynamic label measurement in reflow layouts.\n- **Localization & Documentation**: Updated Russian translations across the UI, desktop entry, and AppStream metainfo (by @wehrwolfm...",
+      "releaseId": "485203163",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "goverlay-2.1.1-x86_64.AppImage",
+          "url": "https://github.com/benjamimgois/goverlay/releases/download/2.1.1/goverlay-2.1.1-x86_64.AppImage",
+          "assetId": "891832181",
+          "size": 65138855,
+          "sha256": "0afcd379930f86fecfaa41f26a3f6a6e48053b9ffcec0924f13cbde24fe08249",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 6474,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/benjamimgois/goverlay/releases/tag/2.1.1"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "goverlay-2.1.1-aarch64.AppImage",
+          "url": "https://github.com/benjamimgois/goverlay/releases/download/2.1.1/goverlay-2.1.1-aarch64.AppImage",
+          "assetId": "891832184",
+          "size": 66752051,
+          "sha256": "61e3f65224206f1b5d9d27278d2a4031cae323eb14547b12f657275deb7abd3a",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 6475,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/benjamimgois/goverlay/releases/tag/2.1.1"
+          }
+        }
+      ]
+    }
+  ]
+}

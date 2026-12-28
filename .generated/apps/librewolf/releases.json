@@ -1,0 +1,73 @@
+{
+  "appId": "io.gitlab.librewolf-community",
+  "releases": [
+    {
+      "version": "162.0.1-1@2026-12-23_1798036583",
+      "publishedAt": "2026-12-23T14:36:24Z",
+      "page": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583",
+      "releaseId": "494726502",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "LibreWolf-162.0.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402026-12-23_1798036583/LibreWolf-162.0.1-1-anylinux-x86_64.AppImage",
+          "assetId": "928543086",
+          "size": 220255934,
+          "sha256": "626b283b32379754722e7f5769fbb4673bab55996cedaf7667ed0965956c0c88",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15471,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "LibreWolf-162.0.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402026-12-23_1798036583/LibreWolf-162.0.1-1-anylinux-aarch64.AppImage",
+          "assetId": "928543089",
+          "size": 206239678,
+          "sha256": "b3d96e824d7f85bdc93929f035135d28b935b118a0ebeff08f717f7d213ddbbc",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 15469,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583"
+          }
+        }
+      ]
+    }
+  ]
+}

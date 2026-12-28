@@ -1,0 +1,41 @@
+{
+  "appId": "com.carpeludum.KegaFusion",
+  "releases": [
+    {
+      "version": "3.63-17@2026-05-01_1777638966",
+      "publishedAt": "2026-05-01T12:36:07Z",
+      "page": "https://github.com/pkgforge-dev/Kega-Fusion-AppImage/releases/tag/3.63-17%402026-05-01_1777638966",
+      "releaseId": "316377024",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Kega_Fusion-3.63-17-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Kega-Fusion-AppImage/releases/download/3.63-17%402026-05-01_1777638966/Kega_Fusion-3.63-17-anylinux-x86_64.AppImage",
+          "assetId": "409849426",
+          "size": 88337600,
+          "sha256": "7663721ffc7e447ff960806143acd60996d5d26633da5ce607053bb468eabeab",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1454544,
+              "bytesUsed": 86883056
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Kega-Fusion-AppImage/releases/tag/3.63-17%402026-05-01_1777638966"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "appId": "br.gov.fazenda.receita.irpf2025",
+  "releases": [
+    {
+      "version": "1.8@2026-06-05_1780694138",
+      "publishedAt": "2026-06-05T21:15:39Z",
+      "page": "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/tag/1.8%402026-06-05_1780694138",
+      "releaseId": "335186538",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "IRPF_2025-1.8-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/download/1.8%402026-06-05_1780694138/IRPF_2025-1.8-anylinux-x86_64.AppImage",
+          "assetId": "439670024",
+          "size": 87019530,
+          "sha256": "4c9290a065bda7b31b33173e24539062b28ce60eb2a2309d4a50e2711c46ab2e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1454544,
+              "bytesUsed": 85564986
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/tag/1.8%402026-06-05_1780694138"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "IRPF_2025-1.8-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/download/1.8%402026-06-05_1780694138/IRPF_2025-1.8-anylinux-aarch64.AppImage",
+          "assetId": "439670027",
+          "size": 87285630,
+          "sha256": "864488dd7b91fc06c71d7b641f8ded77562fb5dda7fda2741a38003ae28508cd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1327144,
+              "bytesUsed": 85958486
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/IRPF2025-AppImage/releases/tag/1.8%402026-06-05_1780694138"
+          }
+        }
+      ]
+    }
+  ]
+}

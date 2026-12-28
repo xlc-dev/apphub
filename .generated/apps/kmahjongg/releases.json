@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.kmahjongg",
+  "releases": [
+    {
+      "version": "26.12.0-1@2026-12-22_1797965301",
+      "publishedAt": "2026-12-22T18:48:23Z",
+      "page": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301",
+      "releaseId": "493355286",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KMahjongg-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923325558",
+          "size": 56687714,
+          "sha256": "92a5874d7c8995014052006dd0358f09a4a2505a1f7a8d354c2cd08a0abb6077",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 19213,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KMahjongg-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923325567",
+          "size": 56745508,
+          "sha256": "bf95dccb8e6440c46f7d8cd4a9a4a411e7b4d240fb5fdf4375dff7a23feba8ca",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 19214,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301"
+          }
+        }
+      ]
+    }
+  ]
+}

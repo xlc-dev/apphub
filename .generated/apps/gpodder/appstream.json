@@ -1,0 +1,46 @@
+{
+  "id": "org.gpodder.gpodder",
+  "name": "gPodder",
+  "summary": "Media aggregator and podcast client",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "gPodder lets you manage your Podcast subscriptions, discover new content and download episodes to your devices."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "You can also take advantage of the service gpodder.net, which lets you sync subscriptions, playback progress and starred episodes."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0+",
+  "developer": {
+    "name": "The gPodder Team",
+    "url": "https://github.com/gpodder"
+  },
+  "homepage": "https://www.gpodder.org",
+  "repository": "https://github.com/gpodder/gpodder",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.gpodder.gpodder/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Network",
+    "FileTransfer",
+    "News"
+  ]
+}

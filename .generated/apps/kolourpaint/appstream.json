@@ -1,0 +1,80 @@
+{
+  "id": "org.kde.kolourpaint",
+  "name": "KolourPaint",
+  "summary": "Paint Program",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and for simple image editing tasks."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Support for drawing various shapes - lines, rectangles, rounded rectangles, ovals and polygons"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Curves, lines and text"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Color picker"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Selections"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Rotation, monochrome and other advanced effects"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "BSD-2-Clause and LGPL-2.0+ and GFDL-1.2",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kolourpaint/"
+  },
+  "homepage": "https://apps.kde.org/kolourpaint/",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=kolourpaint",
+    "help": "https://docs.kde.org/?application=kolourpaint",
+    "donation": "https://www.kde.org/community/donations/?app=kolourpaint&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Graphics",
+    "2DGraphics",
+    "RasterGraphics"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "br.gov.fazenda.receita.irpf2025",
+  "name": "IRPF 2025",
+  "summary": "Do your taxes in Brazil (Calendar year of 2024)",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "**This app is only available in Portuguese.**"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "IRPF is an app officially distributed by the Special Department of Federal Revenue of Brazil, to help Brazilian citizens file their income tax return."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "LicenseRef-proprietary",
+  "developer": {
+    "name": "Special Department of Federal Revenue of Brazil",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf"
+  },
+  "homepage": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf",
+  "links": {
+    "bugtracker": "https://github.com/flathub/br.gov.fazenda.receita.irpf2025/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "dirpf",
+    "imposto",
+    "irpf"
+  ],
+  "categories": [
+    "Office",
+    "Network"
+  ]
+}

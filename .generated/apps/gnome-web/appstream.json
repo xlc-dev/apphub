@@ -1,0 +1,53 @@
+{
+  "id": "org.gnome.Epiphany",
+  "name": "Web",
+  "summary": "Browse the web",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The web browser for GNOME, featuring tight integration with the desktop and a simple and intuitive user interface that allows you to focus on your web pages. If you’re looking for a simple, clean, beautiful view of the web, this is the browser for you."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Web is often referred to by its code name, Epiphany."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0+",
+  "developer": {
+    "name": "The GNOME Project",
+    "url": "https://gitlab.gnome.org/GNOME"
+  },
+  "homepage": "https://apps.gnome.org/Epiphany",
+  "repository": "https://gitlab.gnome.org/GNOME/epiphany",
+  "links": {
+    "bugtracker": "https://gitlab.gnome.org/GNOME/epiphany/issues",
+    "help": "https://help.gnome.org/users/epiphany/stable/",
+    "contact": "https://matrix.to/#/#epiphany:gnome.org",
+    "donation": "https://www.gnome.org/donate/",
+    "translate": "https://l10n.gnome.org/module/epiphany",
+    "contribute": "https://welcome.gnome.org/app/Epiphany"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "web",
+    "browser",
+    "internet"
+  ],
+  "categories": [
+    "Network",
+    "WebBrowser"
+  ]
+}

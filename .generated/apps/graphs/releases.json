@@ -1,0 +1,73 @@
+{
+  "appId": "se.sjoerd.Graphs",
+  "releases": [
+    {
+      "version": "2.0.10-1@2026-12-22_1797965549",
+      "publishedAt": "2026-12-22T18:52:30Z",
+      "page": "https://github.com/pkgforge-dev/Graphs-AppImage/releases/tag/2.0.10-1%402026-12-22_1797965549",
+      "releaseId": "493360896",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Graphs-2.0.10-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Graphs-AppImage/releases/download/2.0.10-1%402026-12-22_1797965549/Graphs-2.0.10-1-anylinux-x86_64.AppImage",
+          "assetId": "923344216",
+          "size": 87343686,
+          "sha256": "2e43a0231711f94c0698b2a328e8179df59c7063ef5073ad6cb87283b9130209",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5736,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Graphs-AppImage/releases/tag/2.0.10-1%402026-12-22_1797965549"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Graphs-2.0.10-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Graphs-AppImage/releases/download/2.0.10-1%402026-12-22_1797965549/Graphs-2.0.10-1-anylinux-aarch64.AppImage",
+          "assetId": "923344215",
+          "size": 82806025,
+          "sha256": "197ca9a1cd028907cb722e54298905a555017621f8bddd4f7287d899139ccd72",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 5735,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Graphs-AppImage/releases/tag/2.0.10-1%402026-12-22_1797965549"
+          }
+        }
+      ]
+    }
+  ]
+}

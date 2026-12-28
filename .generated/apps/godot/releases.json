@@ -1,0 +1,73 @@
+{
+  "appId": "org.godotengine.Godot",
+  "releases": [
+    {
+      "version": "4.7.2@2026-12-07_1796681106",
+      "publishedAt": "2026-12-07T22:05:07Z",
+      "page": "https://github.com/pkgforge-dev/Godot-AppImage/releases/tag/4.7.2%402026-12-07_1796681106",
+      "releaseId": "472950835",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Godot_Engine-4.7.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Godot-AppImage/releases/download/4.7.2%402026-12-07_1796681106/Godot_Engine-4.7.2-anylinux-x86_64.AppImage",
+          "assetId": "847570534",
+          "size": 137727548,
+          "sha256": "a76d77326e51249cad17609b66832a41895b0af1a4f82c60b15e7655b10eec87",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8952,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Godot-AppImage/releases/tag/4.7.2%402026-12-07_1796681106"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Godot_Engine-4.7.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Godot-AppImage/releases/download/4.7.2%402026-12-07_1796681106/Godot_Engine-4.7.2-anylinux-aarch64.AppImage",
+          "assetId": "847570535",
+          "size": 132385406,
+          "sha256": "f9fbc5a3b43d4187b6aa36770ab1e2d8fd555f10e1904bbdfe8068b09d3c7dac",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8953,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Godot-AppImage/releases/tag/4.7.2%402026-12-07_1796681106"
+          }
+        }
+      ]
+    }
+  ]
+}

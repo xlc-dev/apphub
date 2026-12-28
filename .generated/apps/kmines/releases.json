@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.kmines",
+  "releases": [
+    {
+      "version": "26.12.0-1@2026-12-22_1797965763",
+      "publishedAt": "2026-12-22T18:56:04Z",
+      "page": "https://github.com/pkgforge-dev/KMines-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965763",
+      "releaseId": "493365703",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KMines-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KMines-AppImage/releases/download/26.12.0-1%402026-12-22_1797965763/KMines-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923361057",
+          "size": 67807234,
+          "sha256": "ed8c9c5cdc481fb59a7d47c7d1d650f59aebf648b2f515e59b45eb428d52acb1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 12781,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KMines-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965763"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KMines-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KMines-AppImage/releases/download/26.12.0-1%402026-12-22_1797965763/KMines-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923361058",
+          "size": 67958605,
+          "sha256": "d39d364c020b31e771944568b3204894eb62c76f44564137f832cc4390edb5f7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 12782,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KMines-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965763"
+          }
+        }
+      ]
+    }
+  ]
+}

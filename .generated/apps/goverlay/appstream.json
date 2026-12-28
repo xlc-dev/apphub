@@ -1,0 +1,39 @@
+{
+  "id": "io.github.benjamimgois.goverlay",
+  "name": "Goverlay",
+  "summary": "Configure gaming overlays",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Goverlay is an easy graphical interface to configure MangoHud, vkBasalt, OptiScaler, and Lossless Scaling. Goverlay helps Linux gamers get the most out of their systems by providing an intuitive graphical interface to configure performance monitoring overlays, visual enhancements, DLSS/FSR upscaling, and frame generation in just a few clicks."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "Benjamim Gois",
+    "url": "https://github.com/benjamimgois"
+  },
+  "homepage": "https://github.com/benjamimgois/goverlay",
+  "repository": "https://github.com/benjamimgois/goverlay",
+  "links": {
+    "bugtracker": "https://github.com/benjamimgois/goverlay/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "MangoHud",
+    "vkBasalt",
+    "msi"
+  ],
+  "categories": [
+    "Game",
+    "Utility"
+  ]
+}

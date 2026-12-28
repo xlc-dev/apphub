@@ -1,0 +1,73 @@
+{
+  "appId": "no.bragefuglseth.Keypunch",
+  "releases": [
+    {
+      "version": "v7.0@2026-12-22_1797965009",
+      "publishedAt": "2026-12-22T18:43:31Z",
+      "page": "https://github.com/pkgforge-dev/Keypunch-AppImage/releases/tag/v7.0%402026-12-22_1797965009",
+      "releaseId": "493349080",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Keypunch-v7.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Keypunch-AppImage/releases/download/v7.0%402026-12-22_1797965009/Keypunch-v7.0-anylinux-x86_64.AppImage",
+          "assetId": "923304391",
+          "size": 24032427,
+          "sha256": "066cdb31eb9a655b99138f0c5fbb7b0032e602cc83f4fa9400f40f1014e124b4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 6099,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Keypunch-AppImage/releases/tag/v7.0%402026-12-22_1797965009"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Keypunch-v7.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Keypunch-AppImage/releases/download/v7.0%402026-12-22_1797965009/Keypunch-v7.0-anylinux-aarch64.AppImage",
+          "assetId": "923304396",
+          "size": 23470816,
+          "sha256": "645c63b37383bea3a36f1e8f0c4ab30bbe6b35bfc5ba67f21aacdd73bea62c4d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 6103,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Keypunch-AppImage/releases/tag/v7.0%402026-12-22_1797965009"
+          }
+        }
+      ]
+    }
+  ]
+}

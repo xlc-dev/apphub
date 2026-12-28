@@ -1,0 +1,73 @@
+{
+  "appId": "io.github.xiaoyifang.goldendict_ng",
+  "releases": [
+    {
+      "version": "26.11.1-1@2026-12-07_1796675487",
+      "publishedAt": "2026-12-07T20:31:28Z",
+      "page": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/tag/26.11.1-1%402026-12-07_1796675487",
+      "releaseId": "472852204",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "GoldenDict-ng-26.11.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/download/26.11.1-1%402026-12-07_1796675487/GoldenDict-ng-26.11.1-1-anylinux-x86_64.AppImage",
+          "assetId": "847257394",
+          "size": 198330984,
+          "sha256": "33d80d3ca49f5e5e57a4d97fe8a41ce9c4992e8ad222c34b0e8956eeb75b2052",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 22874,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/tag/26.11.1-1%402026-12-07_1796675487"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "GoldenDict-ng-26.11.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/download/26.11.1-1%402026-12-07_1796675487/GoldenDict-ng-26.11.1-1-anylinux-aarch64.AppImage",
+          "assetId": "847257395",
+          "size": 190019669,
+          "sha256": "f9c097d969a51aa5ef6bb471543c9f94f2674cdd2bc3afde555884ff2ed31089",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 22875,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage/releases/tag/26.11.1-1%402026-12-07_1796675487"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "org.kde.gwenview",
+  "name": "Gwenview",
+  "summary": "Image Viewer",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Gwenview is a fast and easy to use image viewer by KDE, ideal for browsing and displaying a collection of images."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Simple image editing: rotate, crop, resize, mirror, flip, reduce red eye, and adjust brightness, contrast, or gamma"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Annotate and mark up images with arrows, shapes, text boxes, image stamps, and more"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Basic file management actions such as copy, move, delete, and others"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/gwenview"
+  },
+  "homepage": "https://apps.kde.org/gwenview",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=gwenview",
+    "help": "https://docs.kde.org/?application=gwenview",
+    "donation": "https://www.kde.org/community/donations/?app=gwenview&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Graphics",
+    "Viewer",
+    "Photography"
+  ]
+}

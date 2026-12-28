@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.gwenview",
+  "releases": [
+    {
+      "version": "26.08.3-1@2026-12-07_1796675103",
+      "publishedAt": "2026-12-07T20:25:05Z",
+      "page": "https://github.com/pkgforge-dev/Gwenview-AppImage/releases/tag/26.08.3-1%402026-12-07_1796675103",
+      "releaseId": "472844717",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Gwenview-26.08.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gwenview-AppImage/releases/download/26.08.3-1%402026-12-07_1796675103/Gwenview-26.08.3-1-anylinux-x86_64.AppImage",
+          "assetId": "847234958",
+          "size": 65922493,
+          "sha256": "b93efcfc842bf4384465ef3efbb68a9b0534dba8e2d71ec555dd421f1741b241",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 12708,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gwenview-AppImage/releases/tag/26.08.3-1%402026-12-07_1796675103"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Gwenview-26.08.3-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gwenview-AppImage/releases/download/26.08.3-1%402026-12-07_1796675103/Gwenview-26.08.3-1-anylinux-aarch64.AppImage",
+          "assetId": "847234956",
+          "size": 65880130,
+          "sha256": "bc376abb935a255f3231364fd51c0f92b4269826978d731434e1478e871ab0c8",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 12709,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Gwenview-AppImage/releases/tag/26.08.3-1%402026-12-07_1796675103"
+          }
+        }
+      ]
+    }
+  ]
+}

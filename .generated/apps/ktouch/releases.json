@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.ktouch",
+  "releases": [
+    {
+      "version": "26.12.0-1@2026-12-22_1797965408",
+      "publishedAt": "2026-12-22T18:50:09Z",
+      "page": "https://github.com/pkgforge-dev/KTouch-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965408",
+      "releaseId": "493357632",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KTouch-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KTouch-AppImage/releases/download/26.12.0-1%402026-12-22_1797965408/KTouch-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923333442",
+          "size": 76479408,
+          "sha256": "d735db5aac37f2bc4f1c6b4502107f4f58a3ceae59ced75454ee13f90ad39722",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 11265,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KTouch-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965408"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KTouch-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KTouch-AppImage/releases/download/26.12.0-1%402026-12-22_1797965408/KTouch-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923333443",
+          "size": 76282942,
+          "sha256": "c17b05e490abe57688c55e443c98ede03275684ed67b8b7b4ea675dbf7073cce",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 11265,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KTouch-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965408"
+          }
+        }
+      ]
+    }
+  ]
+}

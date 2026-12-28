@@ -1,0 +1,73 @@
+{
+  "appId": "org.gpodder.gpodder",
+  "releases": [
+    {
+      "version": "3.11.5-6@2026-12-22_1797965446",
+      "publishedAt": "2026-12-22T18:50:48Z",
+      "page": "https://github.com/pkgforge-dev/gPodder-AppImage/releases/tag/3.11.5-6%402026-12-22_1797965446",
+      "releaseId": "493358501",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "gPodder-3.11.5-6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/gPodder-AppImage/releases/download/3.11.5-6%402026-12-22_1797965446/gPodder-3.11.5-6-anylinux-x86_64.AppImage",
+          "assetId": "923336572",
+          "size": 35613280,
+          "sha256": "02f23f103ede430e4702ac84f24d375bc1ec80912101445aeffa488743956dce",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10760,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/gPodder-AppImage/releases/tag/3.11.5-6%402026-12-22_1797965446"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "gPodder-3.11.5-6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/gPodder-AppImage/releases/download/3.11.5-6%402026-12-22_1797965446/gPodder-3.11.5-6-anylinux-aarch64.AppImage",
+          "assetId": "923336585",
+          "size": 33974878,
+          "sha256": "5fa7e854bd26001bc5e4f47a281120b4f64ccdfab8461dda3dbb6b6f551898ce",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 10759,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/gPodder-AppImage/releases/tag/3.11.5-6%402026-12-22_1797965446"
+          }
+        }
+      ]
+    }
+  ]
+}

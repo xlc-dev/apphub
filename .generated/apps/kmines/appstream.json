@@ -1,0 +1,38 @@
+{
+  "id": "org.kde.kmines",
+  "name": "KMines",
+  "summary": "Minesweeper-like Game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KMines is a classic Minesweeper game. The idea is to uncover all the squares without blowing up any mines. When a mine is blown up, the game is over."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kmines"
+  },
+  "homepage": "https://apps.kde.org/kmines",
+  "links": {
+    "bugtracker": "https://bugs.kde.org",
+    "help": "https://docs.kde.org/?application=kmines",
+    "donation": "https://www.kde.org/community/donations/?app=kmines&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3,
+    "warnings": [
+      "Cartoon characters in unsafe situations"
+    ]
+  },
+  "categories": [
+    "Game",
+    "StrategyGame"
+  ]
+}
