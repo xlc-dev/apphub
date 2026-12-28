@@ -48,33 +48,5 @@
   "categories": [
     "Audio",
     "AudioVideo"
-  ],
-  "translations": {
-    "nl": {
-      "summary": "Deel uw computeraudio",
-      "description": [
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "value": "Met Audio Sharing kunt u uw huidige computeraudio delen in de vorm van een RTSP-stream. Deze stream kan dan worden afgespeeld door andere apparaten, bijvoorbeeld met VLC."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "value": "Door de audio te delen als een netwerkstream, kunt u ook gewone apparaten gebruiken die niet bedoeld zijn om als audiosink te worden gebruikt (bijv. smartphones) om deze te ontvangen. Er zijn bijvoorbeeld audio-accessoires die niet compatibel zijn met desktopcomputers (bijv. omdat de computer geen Bluetooth-module heeft). Met behulp van deze toepassing kan de computeraudio worden afgespeeld op een smartphone, die vervolgens wordt aangesloten op het Bluetooth-accessoire."
-            }
-          ]
-        }
-      ],
-      "contentRating": {
-        "label": "3"
-      }
-    }
-  }
+  ]
 }

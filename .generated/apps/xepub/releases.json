@@ -2,18 +2,18 @@
   "appId": "io.github.xapp_project.xepub",
   "releases": [
     {
-      "version": "1.0.6@2026-12-02_1796196726",
-      "publishedAt": "2026-12-02T07:32:07Z",
-      "page": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.6%402026-12-02_1796196726",
-      "releaseId": "465953908",
+      "version": "1.0.9@2026-12-28_1798424930",
+      "publishedAt": "2026-12-28T02:28:51Z",
+      "page": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.9%402026-12-28_1798424930",
+      "releaseId": "500258014",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Xepub-1.0.6-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/download/1.0.6%402026-12-02_1796196726/Xepub-1.0.6-anylinux-x86_64.AppImage",
-          "assetId": "821138958",
-          "size": 92032150,
-          "sha256": "34b5330dfd8d56266d782a8056810e266dddbc247801cf2d15e1a77d96eaa316",
+          "name": "Xepub-1.0.9-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/download/1.0.9%402026-12-28_1798424930/Xepub-1.0.9-anylinux-x86_64.AppImage",
+          "assetId": "955727409",
+          "size": 94464475,
+          "sha256": "47ab7c263c636831033d661c6bbc8f188faebdc6ff164435e58d8474561f9434",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 3875,
+              "bytesUsed": 3998,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.6%402026-12-02_1796196726"
+            "sourceUrl": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.9%402026-12-28_1798424930"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Xepub-1.0.6-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/download/1.0.6%402026-12-02_1796196726/Xepub-1.0.6-anylinux-aarch64.AppImage",
-          "assetId": "821138957",
-          "size": 95702408,
-          "sha256": "dddc9f04dd28bbdce799ac7093fd19c7a2df137942e04c4a90b896e212cb1933",
+          "name": "Xepub-1.0.9-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/download/1.0.9%402026-12-28_1798424930/Xepub-1.0.9-anylinux-aarch64.AppImage",
+          "assetId": "955727408",
+          "size": 98199842,
+          "sha256": "96a6993e8a4a687d5f341b994a2a01f98a621e836c382a9503407c4bb2618979",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 3876,
+              "bytesUsed": 3998,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.6%402026-12-02_1796196726"
+            "sourceUrl": "https://github.com/pkgforge-dev/Xepub-AppImage/releases/tag/1.0.9%402026-12-28_1798424930"
           }
         }
       ]

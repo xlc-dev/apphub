@@ -2,18 +2,18 @@
   "appId": "com.blitterstudio.amiberry",
   "releases": [
     {
-      "version": "8.6.0@2026-12-22_1797965117",
-      "publishedAt": "2026-12-22T18:45:18Z",
-      "page": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117",
-      "releaseId": "493351273",
+      "version": "8.6.1@2026-12-28_1798419453",
+      "publishedAt": "2026-12-28T00:57:34Z",
+      "page": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.1%402026-12-28_1798419453",
+      "releaseId": "500188147",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Amiberry-8.6.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-x86_64.AppImage",
-          "assetId": "923311883",
-          "size": 45664324,
-          "sha256": "b61f10768ac595b90574ed5d4ec87d2b387f408fcd0027b9f75b0bf9cb83d165",
+          "name": "Amiberry-8.6.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.1%402026-12-28_1798419453/Amiberry-8.6.1-anylinux-x86_64.AppImage",
+          "assetId": "955364989",
+          "size": 45740376,
+          "sha256": "14291329f99a62444805c0c216717d6d936072ed5923b2856f735b9debd18306",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 67794,
+              "bytesUsed": 67834,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117"
+            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.1%402026-12-28_1798419453"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Amiberry-8.6.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.0%402026-12-22_1797965117/Amiberry-8.6.0-anylinux-aarch64.AppImage",
-          "assetId": "923311886",
-          "size": 42946334,
-          "sha256": "6213bb70cf6171f05ef2bbfcbeb0072b2b1a10345add3931bea16ddd238d6f3c",
+          "name": "Amiberry-8.6.1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/download/8.6.1%402026-12-28_1798419453/Amiberry-8.6.1-anylinux-aarch64.AppImage",
+          "assetId": "955364991",
+          "size": 43071173,
+          "sha256": "28896ee7597a2506947b4c033a526a526adf3cec7f2e8ee2a5de279b34e295a4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 67794,
+              "bytesUsed": 67835,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.0%402026-12-22_1797965117"
+            "sourceUrl": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced/releases/tag/8.6.1%402026-12-28_1798419453"
           }
         }
       ]

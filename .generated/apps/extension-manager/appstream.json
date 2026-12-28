@@ -64,51 +64,5 @@
   ],
   "categories": [
     "Utility"
-  ],
-  "translations": {
-    "nl": {
-      "name": "Uitbreidings­beheer",
-      "summary": "Installeer GNOME-uitbreidingen",
-      "description": [
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "value": "Ontdek en installeer GNOME Shell-uitbreidingen om uw bureaublad aan te passen."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "type": "text",
-              "value": "Functies:"
-            }
-          ]
-        },
-        {
-          "type": "unordered-list",
-          "items": [
-            [
-              {
-                "type": "text",
-                "value": "Blader door uitbreidingen van extensions.gnome.org recht­streeks in de app"
-              }
-            ],
-            [
-              {
-                "type": "text",
-                "value": "Beheer de reeds geïnstalleerde uitbreidingen"
-              }
-            ]
-          ]
-        }
-      ],
-      "contentRating": {
-        "label": "3"
-      }
-    }
-  }
+  ]
 }

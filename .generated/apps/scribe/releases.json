@@ -2,19 +2,19 @@
   "appId": "io.github.gnacho.Scribe",
   "releases": [
     {
-      "version": "v0.4.0",
-      "publishedAt": "2026-12-21T21:01:32Z",
-      "page": "https://github.com/gnacho/scribe/releases/tag/v0.4.0",
-      "notes": "Documents no longer have to live on this computer: a folder shared over SMB, SFTP or WebDAV opens, saves and recovers in place, images included, and the window no longer waits for a slow share. Reading mode leaves the rendered document with the whole window.\n\n### Added\n\n- **Documents on network locations** (#250): reading and writing go through GIO instead of `std::fs`, a document is identified by its location rather than by a local path, and the recovery copy stores that location as a URI, so a document on a share comes back on the share. Images resolve and load from there, pasting or dropping a picture writes it next to the document, and inside the Flatpak the locations are reached through the document portal. `scribe sftp://host/notes.md` works on the command line.\n- **Reading mode** (#285): View > Reading Mode hides the editor and leaves the rendered document with the whole window. Asking for it with the panel closed opens it, and leaving goes back to exactly what was there before.\n- **The table header stays on top while a long table scrolls** (#242).\n\n### Changed\n\n- **Typewriter mode, the split view and the synchronised scrolling left the View menu** (#306): they still work, with their shortcuts, and the shortcuts window is where they are documented. The menu is for what most people use.\n- **Preferences stops repeating the view modes and names the print colours** (#296).\n\n### Fixed\n\n- **CJK text in the PDF export** (#236): the export drew text with cairo's toy font API, which has no font fallback, so anything outside the chosen font came out as boxes. It renders through PangoLayout now.\n- **Inline images and `<br>` inside table cells** (#234): a cell with `![alt](src)` printed the Markdown source and a `<br>` printed the tag.\n- **Tables get their outer frame and zebra stripes in the PDF** (#237).\n- **An empty cell keeps its column** (#243) and **a wide table scrolls sideways and follows the window width** (#244).\n- **Task checkboxes line up with their text** (#232).\n- **The preview follows the text theme instead of the GTK one** (#299), and **every text theme has its own background and base text** (#298).\n- **The split view keeps both sides on the same text** (#286, #266).\n- **The sidebar filter filters** (#276): it shared its name with the search in the document.\n- **The recovery dialog shows on top of the window** (#292) and **every recovered document gets its snapshot** (#263).\n- **A document is not called saved when the buffer moved on** (#247): writing is asynchronous, so the text can change between taking it and the write finishing. The document now stays modified and keeps its recovery copy, and the close is aborted with a message instead of taking the tab with it (#308).\n- **Locations without a local path are reported instead of silently discarded** (#251).\n\n### Known issue\n\nOn GTK below 4.20 the view jumps by the top margin when text is edited above the viewport (#310), which is a GTK bug fixed upstream in 4.20. It affects builds against the system GTK of Ubuntu 24.04 (4.14) and Debian 13 (4.18). The Flatpak and the AppImage carry their own GTK and are not affected.\n\nThanks to [@pivica](https://github.com/pivica) for the sticky table header and for sending the two table fixes himself, [@eexpress](https://github.com/eexpress) for the print preview report that turned into three separate PDF bugs, [@mhofbauer06](https://github.com/mhofbauer06) for the checkbox alignment, [@qaxyri](https://github.com/qaxyri) for insisting that a document was not being saved, which it was not, and [@NearestWater262](https://github.com/NearestWater262) for asking for a way to read a document without the editor in the way.\n\n**Full changelog**: https://github.com/gnacho/scribe/compare/v0.3.54...v0.4.0",
-      "releaseId": "491853810",
+      "version": "v0.4.1",
+      "publishedAt": "2026-12-27T11:40:21Z",
+      "page": "https://github.com/gnacho/scribe/releases/tag/v0.4.1",
+      "notes": "In the Flatpak a document reaches Scribe through the document portal, which hands it over as a lone file in a directory of its own. The folder the document actually lives in does not come with it, so the images next to it cannot be read. Scribe used to blame itself for that: adding an image failed with \"Could not save the image\" when it was the sandbox refusing the `mkdir`.\n\nThis release closes that path.\n\nThank you [@pivica](https://github.com/pivica), who wrote the folder access feature and sent it as a pull request, and who also caught that a new tab stayed blank in a narrow window.\n\n### Added\n\n- **Access to the document's folder, offered when it is needed** (#316, sent as #323). A bar offers to allow access through the system's folder dialog. The allowed folders are remembered, so the question comes once per folder and not once per document. The portal never reveals the real path, so the folder is recognised by the document's name, size and dates inside it. An image that this access still cannot show says so in its place.\n\n### Fixed\n\n- **A document opened without its folder says why it has no images** (#318).\n- **Saving no longer invents a sibling path the user cannot reach** (#321): given a name without a Markdown extension, Scribe wrote to a path it built next to the one the save dialog had granted. Inside a sandbox that path does not have to exist, and worse, it does not have to fail.\n- **A new tab shows its text at once in a narrow window** (#325): the view waited for margins that never change there, so only the two second safety timer showed it.\n\n### Changed\n\n- **The Flatpak manifest in this repository matches the one users install** (#315). The two `--filesystem` grants Flathub does not give are gone; keeping them only hid the portal path while testing locally.\n\n### Internal\n\n- **The scroll tests run on a GTK that carries the fix** (#322, #310). They skip on the GTK 4.14.5 of ubuntu-24.04, which left the whole point of #265 checked by nobody, so the same set runs again on fedora:latest with GTK 4.24, the order of GTK users actually have.\n\n---\n\nPackages for Debian, Fedora and the AppImage are attached below, and the Flatpak follows on Flathub.\n\n**Full changelog**: https://github.com/gnacho/scribe/compare/v0.4.0...v0.4.1",
+      "releaseId": "499486525",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Scribe-0.4.0-x86_64.AppImage",
-          "url": "https://github.com/gnacho/scribe/releases/download/v0.4.0/Scribe-0.4.0-x86_64.AppImage",
-          "assetId": "917889732",
-          "size": 33421816,
-          "sha256": "370757ef645e1592219942aad6db28cdbaa60adea1a8f7fa81913bd9a1f04993",
+          "name": "Scribe-0.4.1-x86_64.AppImage",
+          "url": "https://github.com/gnacho/scribe/releases/download/v0.4.1/Scribe-0.4.1-x86_64.AppImage",
+          "assetId": "951951802",
+          "size": 33425912,
+          "sha256": "4526da4af4531c4fe83e649db14c99ef5067affd7c03494d6c9ec7420677f919",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,13 +29,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 944632,
-              "bytesUsed": 32474318,
+              "bytesUsed": 32480274,
               "inodes": 140,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/gnacho/scribe/releases/tag/v0.4.0"
+            "sourceUrl": "https://github.com/gnacho/scribe/releases/tag/v0.4.1"
           }
         }
       ]
