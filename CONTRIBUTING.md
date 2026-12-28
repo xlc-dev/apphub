@@ -42,8 +42,8 @@ The repository is split by purpose:
 - `apps/` contains the reviewed application manifests. Each app has one `apps/<slug>.json` file.
 - `src/pages/` defines website routes and the router that generates API endpoints.
 - `src/components/` contains reusable interface components.
-- `src/views/` contains pages shared by multiple routes or languages.
-- `src/lib/` contains shared website logic, translations, and catalog queries.
+- `src/views/` contains pages shared by multiple routes.
+- `src/lib/` contains shared website logic and catalog queries.
 - `src/client/` contains JavaScript that runs in the browser.
 - `catalog/` validates manifests and fetches application metadata, releases, and media.
 - `scripts/` contains catalog maintenance and validation commands.

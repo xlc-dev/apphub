@@ -1,7 +1,6 @@
 ---
 import CategoryList from "@/components/CategoryList.astro";
 import Icon from "@/components/Icon.astro";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   categories: Array<{ id: string; name: string; count: number }>;
@@ -10,8 +9,6 @@ interface Props {
 }
 
 const { categories, current, currentName } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
 ---
 
 <div class="card-surface flex min-h-0 flex-col rounded-lg lg:h-[80rem] lg:overflow-hidden lg:p-2 lg:shadow-sm xl:h-[53rem]">
@@ -19,7 +16,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
     class="peer sr-only"
     type="checkbox"
     id="category-navigation-toggle"
-    aria-label={t("apps.categories")}
+    aria-label="Categories"
     aria-controls="category-navigation-panel"
     data-category-toggle
   />
@@ -27,14 +24,14 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
     class="flex min-h-11 cursor-pointer items-center justify-between gap-2 px-3 py-2 font-medium lg:hidden"
     for="category-navigation-toggle"
   >
-    <span class="truncate">{currentName ?? t("apps.allCategories")}</span>
+    <span class="truncate">{currentName ?? "All categories"}</span>
     <Icon name="chevron-down" class="size-4 transition-transform motion-reduce:transition-none" />
   </label>
   <div
     class="hidden min-h-0 flex-col border-t border-[var(--border)] p-2 peer-checked:flex lg:flex lg:grow lg:border-t-0 lg:p-0"
     id="category-navigation-panel"
   >
-    <p class="hidden px-2 py-1 text-sm font-semibold lg:block">{t("apps.categories")}</p>
+    <p class="hidden px-2 py-1 text-sm font-semibold lg:block">Categories</p>
     <CategoryList
       class="max-h-72 min-h-0 grow lg:max-h-none"
       categories={categories}

@@ -9,10 +9,10 @@ import {
   type ReleaseLock,
   appManifestSchema,
   appSchema,
-  appstreamMetadataSchema,
   catalogProvenanceSchema,
-  generatedMediaSchema,
   releaseLockSchema,
+  storedAppstreamMetadataSchema,
+  storedGeneratedMediaSchema,
 } from "#catalog/schema";
 
 interface AppEntry {
@@ -191,10 +191,10 @@ export async function readApps(
     }
 
     const manifest = manifests.get(slug)!;
-    const metadata = appstreamMetadataSchema.parse(
+    const metadata = storedAppstreamMetadataSchema.parse(
       await readJson(new URL("appstream.json", generatedAppDirectory), manifestSizeLimit),
     );
-    const media = generatedMediaSchema.parse(
+    const media = storedGeneratedMediaSchema.parse(
       await readJson(new URL("media.json", generatedAppDirectory), manifestSizeLimit),
     );
     const provenance = catalogProvenanceSchema.parse(

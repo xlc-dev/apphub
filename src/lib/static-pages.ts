@@ -6,24 +6,7 @@ import {
   getRanking,
   getUpdatedApps,
 } from "#lib/catalog-queries";
-import { defaultLocale, locales } from "#lib/locales";
 import { catalogPageSize } from "#lib/pagination";
-
-interface StaticPath {
-  params: Record<string, string>;
-  props?: Record<string, unknown>;
-}
-
-export function localePaths<T extends StaticPath = { params: Record<string, string> }>(
-  paths: T[] = [{ params: {} }] as T[],
-) {
-  return locales.flatMap((locale) =>
-    paths.map((path) => ({
-      ...path,
-      params: { locale: locale === defaultLocale ? undefined : locale, ...path.params },
-    })),
-  );
-}
 
 function paginationPaths(total: number) {
   const pages = Math.ceil(total / catalogPageSize);

@@ -109,7 +109,7 @@ describe("catalog search", () => {
     );
   });
 
-  test("builds search index shard urls relative to the locale root", () => {
+  test("builds search index shard urls relative to the site root", () => {
     assert.equal(searchIndexShardUrl(undefined, 0), "search-index/shards/all/0.json");
     assert.equal(searchIndexShardUrl("Utility", 2), "search-index/shards/category-Utility/2.json");
   });

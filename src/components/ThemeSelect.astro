@@ -1,12 +1,9 @@
 ---
 import Icon from "@/components/Icon.astro";
-import { getLocale, translate } from "@/lib/i18n";
 import type { ThemeMode } from "@/lib/theme";
 
 const modes: ThemeMode[] = ["system", "light", "dark"];
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
-const labels = { system: t("theme.system"), light: t("theme.light"), dark: t("theme.dark") };
+const labels = { system: "System", light: "Light", dark: "Dark" };
 const icons = {
   system: "theme-system",
   light: "theme-light",
@@ -18,8 +15,8 @@ const icons = {
   <details class="relative" hidden data-theme-menu>
     <summary
       class="summary-reset focus-ring control-surface flex size-11 cursor-pointer items-center justify-center rounded-md shadow-sm"
-      aria-label={t("theme.label")}
-      title={t("theme.label")}
+      aria-label="Theme"
+      title="Theme"
       data-theme-summary
     >
       {modes.map((mode) => (
@@ -33,7 +30,7 @@ const icons = {
     <div
       class="card-surface absolute right-0 z-50 mt-2 w-40 rounded-md p-1 shadow-lg"
       role="group"
-      aria-label={t("theme.label")}
+      aria-label="Theme"
       data-dropdown-panel
     >
       {modes.map((mode) => (

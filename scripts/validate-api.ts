@@ -10,7 +10,6 @@ import {
   apiV1JsonSchema,
   apiV1ResourceSchema,
 } from "#lib/api-v1-schema";
-import { localeDefinitions, locales } from "#lib/locales";
 import { isSearchIndexManifest, searchIndexShardLimit } from "#lib/search-index-format";
 
 const limits = {
@@ -92,49 +91,45 @@ async function validateSearchIndexes(expectedAppCount: number) {
     return shard.length;
   };
 
-  for (const locale of locales) {
-    const root = `dist${localeDefinitions[locale].path}`;
-    const fullManifestPath = `${root}/search-index.json`;
-    const manifestPaths = [
-      fullManifestPath,
-      ...(await optionalJsonNames(`${root}/search-index`)).map(
-        (name) => `${root}/search-index/${name}`,
-      ),
-    ];
+  const root = "dist";
+  const fullManifestPath = `${root}/search-index.json`;
+  const manifestPaths = [
+    fullManifestPath,
+    ...(await optionalJsonNames(`${root}/search-index`)).map(
+      (name) => `${root}/search-index/${name}`,
+    ),
+  ];
 
-    for (const manifestPath of manifestPaths) {
-      await checkSize(manifestPath, limits.searchManifest);
-      const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as unknown;
+  for (const manifestPath of manifestPaths) {
+    await checkSize(manifestPath, limits.searchManifest);
+    const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as unknown;
 
-      if (!isSearchIndexManifest(manifest)) {
-        throw new Error(`${manifestPath}: search index manifest is invalid`);
+    if (!isSearchIndexManifest(manifest)) {
+      throw new Error(`${manifestPath}: search index manifest is invalid`);
+    }
+
+    let entryCount = 0;
+    const shardRoot = resolve(root, "search-index", "shards");
+
+    for (const shardUrl of manifest.shards) {
+      const shardPath = resolve(root, shardUrl);
+      const shardRelativePath = relative(shardRoot, shardPath);
+
+      if (
+        shardRelativePath === "" ||
+        shardRelativePath.startsWith("..") ||
+        isAbsolute(shardRelativePath)
+      ) {
+        throw new Error(`${manifestPath}: shard ${shardUrl} is outside the search index directory`);
       }
 
-      let entryCount = 0;
-      const shardRoot = resolve(root, "search-index", "shards");
+      entryCount += await readShard(shardPath);
+    }
 
-      for (const shardUrl of manifest.shards) {
-        const shardPath = resolve(root, shardUrl);
-        const shardRelativePath = relative(shardRoot, shardPath);
-
-        if (
-          shardRelativePath === "" ||
-          shardRelativePath.startsWith("..") ||
-          isAbsolute(shardRelativePath)
-        ) {
-          throw new Error(
-            `${manifestPath}: shard ${shardUrl} is outside the search index directory`,
-          );
-        }
-
-        entryCount += await readShard(shardPath);
-      }
-
-      if (manifestPath === fullManifestPath && entryCount !== expectedAppCount) {
-        throw new Error(
-          `${manifestPath}: indexed ${entryCount} apps but expected ${expectedAppCount}`,
-        );
-      }
+    if (manifestPath === fullManifestPath && entryCount !== expectedAppCount) {
+      throw new Error(
+        `${manifestPath}: indexed ${entryCount} apps but expected ${expectedAppCount}`,
+      );
     }
   }
 }

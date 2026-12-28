@@ -21,11 +21,13 @@ document.
 
 ## Features
 
-- Browse and filter AppImages by category, architecture, license, interface, and display server.
-- Discover new apps, recent releases, and download trends.
+- Browse and filter AppImages by category, architecture, license, compatibility, interface,
+  permissions, and display server.
+- Discover new apps, recently updated releases, and download trends.
 - Check the publisher, required permissions, file size, and SHA-256 before installing.
 - Download the right architecture directly from its release source.
 - Install through any `appimg://` compatible client.
+- Search the catalog locally from a static site with no backend server.
 - Build another installer or storefront with the versioned JSON API.
 
 Installing clients must follow the [signed client contract](docs/clients.md). The website and

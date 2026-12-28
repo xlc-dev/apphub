@@ -5,7 +5,6 @@ import Icon from "@/components/Icon.astro";
 import Button from "@/components/ui/Button.astro";
 import CarouselDots from "@/components/ui/CarouselDots.astro";
 import Section from "@/components/ui/Section.astro";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   label: string;
@@ -17,9 +16,6 @@ interface Props {
 
 const { label, screenshots } = Astro.props;
 const id = `${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-carousel`;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 ---
 
 <Section
@@ -27,7 +23,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
   title={label}
   headingId={`${id}-heading`}
   aria-labelledby={`${id}-heading`}
-  aria-roledescription={t("carousel.role")}
+  aria-roledescription="carousel"
   data-carousel-root="screenshots"
   data-carousel
 >
@@ -36,9 +32,9 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
     slot="actions"
     hidden
     class="size-11 shrink-0"
-    aria-label={t("screenshots.enlarge")}
-    data-expand-label={t("screenshots.enlarge")}
-    data-close-label={t("screenshots.close")}
+    aria-label="Enlarge screenshots"
+    data-expand-label="Enlarge screenshots"
+    data-close-label="Close enlarged screenshots"
     aria-expanded="false"
     data-carousel-fullscreen
   >
@@ -58,11 +54,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
         <figure
           class="m-0 flex h-full w-full shrink-0 snap-center flex-col items-center justify-center"
           role="group"
-          aria-roledescription={t("carousel.slide")}
-          aria-label={t("carousel.position", {
-            index: index + 1,
-            count: screenshots.length,
-          })}
+          aria-roledescription="slide"
+          aria-label={`${index + 1} of ${screenshots.length}`}
           data-carousel-slide
         >
           <Image
@@ -85,7 +78,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           icon
           hidden
           class="absolute top-1/2 left-2 z-10 size-11 -translate-y-1/2 rounded-full sm:static sm:col-start-1 sm:row-start-1 sm:translate-y-0"
-          aria-label={t("screenshots.previous")}
+          aria-label="Previous screenshot"
           data-carousel-previous
         >
           <Icon name="chevron-left" class="size-5" />
@@ -94,7 +87,7 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           icon
           hidden
           class="absolute top-1/2 right-2 z-10 size-11 -translate-y-1/2 rounded-full sm:static sm:col-start-3 sm:row-start-1 sm:translate-y-0"
-          aria-label={t("screenshots.next")}
+          aria-label="Next screenshot"
           data-carousel-next
         >
           <Icon name="chevron-right" class="size-5" />
@@ -106,9 +99,9 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
   {screenshots.length > 1 && (
     <div class="mt-2 flex min-h-11 items-center justify-center">
       <CarouselDots
-        groupLabel={t("screenshots.choose")}
-        labels={screenshots.map((_, index) =>
-          t("screenshots.show", { index: index + 1, count: screenshots.length }),
+        groupLabel="Choose screenshot"
+        labels={screenshots.map(
+          (_, index) => `Show screenshot ${index + 1} of ${screenshots.length}`,
         )}
         name={`${id}-slide`}
       />

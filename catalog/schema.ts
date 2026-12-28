@@ -166,20 +166,9 @@ const screenshotSchema = z
   .object({
     file: mediaFileSchema,
     caption: z.string().min(1).max(200),
-    captionTranslations: z
-      .record(
-        z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/),
-        z.string().min(1).max(200),
-      )
-      .optional(),
     source: httpsUrlSchema,
   })
   .strict();
-
-const captionTranslationsSchema = z.record(
-  z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/),
-  z.string().min(1).max(200),
-);
 
 const iconSchema = z
   .object({
@@ -234,28 +223,6 @@ const contentRatingSchema = z
     error: "Content rating must not be empty",
   });
 
-const localeTagSchema = z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/);
-
-const appstreamTranslationSchema = z
-  .object({
-    name: z.string().min(1).max(100).optional(),
-    summary: z.string().min(1).max(200).optional(),
-    description: z.array(descriptionBlockSchema).min(1).max(100).optional(),
-    developerName: z.string().min(1).max(100).optional(),
-    keywords: z.array(z.string().min(1).max(100)).max(50).optional(),
-    contentRating: z
-      .object({
-        label: z.string().min(1).max(100).optional(),
-        warnings: z.array(z.string().min(1).max(500)).max(50).optional(),
-      })
-      .strict()
-      .optional(),
-  })
-  .strict()
-  .refine((translation) => Object.values(translation).some((value) => value !== undefined), {
-    error: "Translation must not be empty",
-  });
-
 const generatedAppstreamFields = {
   id: z
     .string()
@@ -308,10 +275,24 @@ const generatedAppstreamFields = {
       "MIME types must be unique",
     )
     .optional(),
-  translations: z.record(localeTagSchema, appstreamTranslationSchema).optional(),
 };
 
 export const appstreamMetadataSchema = z.object(generatedAppstreamFields).strict();
+
+function stripLegacyAppstreamTranslations(value: unknown) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return value;
+  }
+
+  const { translations: _translations, ...metadata } = value as Record<string, unknown>;
+
+  return metadata;
+}
+
+export const storedAppstreamMetadataSchema = z.preprocess(
+  stripLegacyAppstreamTranslations,
+  appstreamMetadataSchema,
+);
 
 const upstreamMediaSchema = z
   .object({
@@ -321,7 +302,6 @@ const upstreamMediaSchema = z
         z
           .object({
             caption: z.string().min(1).max(200),
-            captionTranslations: captionTranslationsSchema.optional(),
             source: httpsUrlSchema,
           })
           .strict(),
@@ -377,6 +357,39 @@ export const generatedMediaSchema = z
       .max(5),
   })
   .strict();
+
+function stripLegacyCaptionTranslations(value: unknown) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return value;
+  }
+
+  const media = value as Record<string, unknown>;
+
+  if (!Array.isArray(media.screenshots)) {
+    return value;
+  }
+
+  return {
+    ...media,
+    screenshots: media.screenshots.map((screenshot) => {
+      if (!screenshot || typeof screenshot !== "object" || Array.isArray(screenshot)) {
+        return screenshot;
+      }
+
+      const { captionTranslations: _captionTranslations, ...rest } = screenshot as Record<
+        string,
+        unknown
+      >;
+
+      return rest;
+    }),
+  };
+}
+
+export const storedGeneratedMediaSchema = z.preprocess(
+  stripLegacyCaptionTranslations,
+  generatedMediaSchema,
+);
 
 export const appManifestSchema = z
   .object({

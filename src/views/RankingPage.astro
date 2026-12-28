@@ -6,8 +6,7 @@ import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import type { CatalogAppSummary, RankingPeriod } from "@/lib/catalog-model";
-import { getRanking, localizeAppSummaries } from "@/lib/catalog-queries";
-import { getLocale, translate } from "@/lib/i18n";
+import { getRanking } from "@/lib/catalog-queries";
 
 interface Props {
   page?: number;
@@ -16,64 +15,64 @@ interface Props {
 
 const { page = 1, period } = Astro.props;
 const collection = await getRanking(period);
-const locale = getLocale(Astro.currentLocale);
-const localizedApps = collection.entries
-  ? await localizeAppSummaries(
-      collection.entries.map(({ app }) => app),
-      locale,
-    )
-  : [];
-const ranking =
-  collection.entries?.map((entry, index) => ({ ...entry, app: localizedApps[index]! })) ?? null;
+const ranking = collection.entries;
 const paths: Record<RankingPeriod, string> = {
   week: "/trending/",
   month: "/trending/month/",
   "all-time": "/trending/all-time/",
 };
-const translationKey = period === "all-time" ? "allTime" : period;
 const basePath = paths[period];
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
-const title = t(`ranking.${translationKey}Title`);
-const description = t(`ranking.${translationKey}Description`);
+const headings: Record<RankingPeriod, { title: string; description: string }> = {
+  week: {
+    title: "Trending this week",
+    description: "Most downloaded AppImages this week.",
+  },
+  month: {
+    title: "Trending this month",
+    description: "Most downloaded AppImages this month.",
+  },
+  "all-time": {
+    title: "Most downloaded",
+    description: "Most downloaded AppImages of all time.",
+  },
+};
+const { title, description } = headings[period];
 const downloadCounts = new Map(
   ranking?.map(({ app, downloads }) => [app.slug, downloads] as const) ?? [],
 );
 const getDetail = (app: CatalogAppSummary) => {
   const downloads = downloadCounts.get(app.slug);
 
-  return downloads === undefined
-    ? undefined
-    : t("downloads.count", { count: downloads.toLocaleString(locale) });
+  return downloads === undefined ? undefined : `${downloads.toLocaleString("en")} downloads`;
 };
 ---
 
 <BaseLayout title={title} description={description} index={page === 1}>
   <Page>
     <PageHeader title={title} description={description} />
-    <nav class="flex flex-wrap gap-x-4 gap-y-2" aria-label={t("ranking.navigation")}>
+    <nav class="flex flex-wrap gap-x-4 gap-y-2" aria-label="Download period">
       <Link href="/trending/" aria-current={period === "week" ? "page" : undefined}>
-        {t("ranking.week")}
+        This week
       </Link>
       <Link href="/trending/month/" aria-current={period === "month" ? "page" : undefined}>
-        {t("ranking.month")}
+        This month
       </Link>
       <Link href="/trending/all-time/" aria-current={period === "all-time" ? "page" : undefined}>
-        {t("ranking.allTime")}
+        All time
       </Link>
     </nav>
     {ranking === null ? (
-      <EmptyState class="mt-8">{t("ranking.historyUnavailable")}</EmptyState>
+      <EmptyState class="mt-8">Download history is not available yet.</EmptyState>
     ) : (
       <AppCollection
         class="mt-8"
         apps={ranking.map(({ app }) => app)}
         basePath={basePath}
-        empty={t("ranking.none")}
+        empty="No download data is available."
         getDetail={getDetail}
-        heading={t("apps.applications")}
+        heading="Applications"
         page={page}
-        paginationLabel={t("ranking.pages")}
+        paginationLabel="Ranking pages"
       />
     )}
   </Page>

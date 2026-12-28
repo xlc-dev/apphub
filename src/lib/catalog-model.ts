@@ -18,7 +18,6 @@ const catalogImageSchema = z
 const catalogScreenshotSchema = catalogImageSchema
   .extend({
     caption: z.string().min(1),
-    captionTranslations: z.record(z.string(), z.string().min(1)).optional(),
   })
   .strict();
 

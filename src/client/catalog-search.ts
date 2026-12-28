@@ -1,6 +1,4 @@
 import { categoryName } from "#lib/categories";
-import { getLocale, localePath, translate } from "#lib/i18n";
-import type { Locale } from "#lib/locales";
 import { sitePath } from "#lib/paths";
 import {
   type CatalogFilters,
@@ -35,7 +33,7 @@ function isCatalogHistoryState(value: unknown): value is { apphubCatalog: true }
   );
 }
 
-function appCard(app: SearchIndexEntry, template: HTMLTemplateElement, locale: Locale) {
+function appCard(app: SearchIndexEntry, template: HTMLTemplateElement) {
   const article = template.content.firstElementChild?.cloneNode(true);
 
   if (!(article instanceof HTMLElement)) {
@@ -70,33 +68,28 @@ function appCard(app: SearchIndexEntry, template: HTMLTemplateElement, locale: L
 
   const hiddenCategories = Math.max(0, app.categories.length - 2);
 
-  link.href = sitePath(localePath(`/apps/${app.slug}/`, locale));
+  link.href = sitePath(`/apps/${app.slug}/`);
   icon.src = app.icon.url;
   name.textContent = app.name;
   summary.textContent = app.summary;
   origin.dataset.originBadge = app.origin;
   if (app.origin === "upstream") {
-    origin.title = translate(locale, "origin.upstreamMeaning");
+    origin.title =
+      "Official means published by the upstream developer. It does not mean audited or safe.";
   } else {
     origin.removeAttribute("title");
   }
-  originLabel.textContent = translate(
-    locale,
-    app.origin === "upstream" ? "origin.official" : "origin.community",
-  );
+  originLabel.textContent = app.origin === "upstream" ? "Official" : "Unofficial";
   categories.textContent = app.categories
     .slice(0, 2)
-    .map((category) => categoryName(category, locale))
+    .map((category) => categoryName(category))
     .join(", ");
   categoryCount.textContent = `, +${hiddenCategories}`;
   categoryCount.hidden = hiddenCategories === 0;
   stars.hidden = app.stars === undefined;
   if (app.stars !== undefined) {
-    stars.setAttribute(
-      "aria-label",
-      translate(locale, "stars.repository", { count: app.stars.toLocaleString(locale) }),
-    );
-    starCount.textContent = app.stars.toLocaleString(locale);
+    stars.setAttribute("aria-label", `${app.stars.toLocaleString("en")} repository stars`);
+    starCount.textContent = app.stars.toLocaleString("en");
   }
 
   return article;
@@ -157,9 +150,6 @@ export function initializeCatalogSearch() {
     return;
   }
 
-  const locale = getLocale(document.documentElement.lang);
-  const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-    translate(locale, key, values);
   let index: SearchIndexEntry[] | undefined;
   const currentCategory = results.dataset.currentCategory;
   const catalogPath = results.dataset.catalogPath ?? location.pathname;
@@ -256,20 +246,20 @@ export function initializeCatalogSearch() {
       : "/search-index.json";
 
     if (!index) {
-      const failed = (status: number) => t("search.failed", { status });
-      const manifest = await fetchSearchJson(sitePath(localePath(indexPath, locale)), failed);
+      const failed = (status: number) => `Search index request failed with HTTP ${status}`;
+      const manifest = await fetchSearchJson(sitePath(indexPath), failed);
 
       if (!isSearchIndexManifest(manifest)) {
-        throw new Error(t("search.invalid"));
+        throw new Error("Search index response is invalid");
       }
 
-      const localeRoot = new URL(sitePath(localePath("/", locale)), location.origin);
+      const siteRoot = new URL(sitePath("/"), location.origin);
       const shards = await Promise.all(
         manifest.shards.map(async (shard) => {
-          const entries = await fetchSearchJson(new URL(shard, localeRoot).toString(), failed);
+          const entries = await fetchSearchJson(new URL(shard, siteRoot).toString(), failed);
 
           if (!Array.isArray(entries)) {
-            throw new Error(t("search.invalid"));
+            throw new Error("Search index response is invalid");
           }
 
           return entries as SearchIndexEntry[];
@@ -284,29 +274,23 @@ export function initializeCatalogSearch() {
     const grid = document.createElement("div");
 
     grid.className = "grid gap-4 md:grid-cols-2 xl:grid-cols-3";
-    grid.append(...page.apps.map((app) => appCard(app, cardTemplate, locale)));
+    grid.append(...page.apps.map((app) => appCard(app, cardTemplate)));
     results.replaceChildren(grid);
     requestAnimationFrame(() => optimizeImageLoading(grid));
 
     const pageStatus = document.createElement("span");
 
     pageStatus.className = "min-w-24 text-center text-sm text-[var(--muted)]";
-    pageStatus.textContent = t("pagination.page", page);
+    pageStatus.textContent = `Page ${page.page} of ${page.pages}`;
     pagination.replaceChildren(
-      page.page > 1
-        ? pageLink(page.page - 1, t("pagination.previous"))
-        : disabledPageControl(t("pagination.previous")),
+      page.page > 1 ? pageLink(page.page - 1, "Previous") : disabledPageControl("Previous"),
       pageStatus,
-      page.page < page.pages
-        ? pageLink(page.page + 1, t("pagination.next"))
-        : disabledPageControl(t("pagination.next")),
+      page.page < page.pages ? pageLink(page.page + 1, "Next") : disabledPageControl("Next"),
     );
     pagination.hidden = page.pages <= 1;
 
     empty.hidden = page.total !== 0;
-    status.textContent = t(page.total === 1 ? "apps.appFound" : "apps.appsFound", {
-      count: page.total,
-    });
+    status.textContent = page.total === 1 ? "1 app found" : `${page.total} apps found`;
     if (visibleStatus) {
       visibleStatus.textContent = status.textContent;
     }

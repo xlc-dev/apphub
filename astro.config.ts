@@ -3,8 +3,6 @@ import { fileURLToPath } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
 
-import { defaultLocale, locales } from "./src/lib/locales";
-
 const base = process.env.BASE_PATH ?? "/";
 const site = new URL(process.env.SITE_URL ?? "https://xlc-dev.github.io").origin;
 export default defineConfig({
@@ -12,11 +10,6 @@ export default defineConfig({
   base,
   build: { inlineStylesheets: "never" },
   markdown: { syntaxHighlight: false },
-  i18n: {
-    defaultLocale,
-    locales: [...locales],
-    routing: { prefixDefaultLocale: false },
-  },
   security: {
     csp: {
       directives: [

@@ -8,9 +8,8 @@ import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getApps } from "@/lib/catalog-loader";
-import { getArchitectures, getCategories, getLocalizedAppSummaries } from "@/lib/catalog-queries";
-import { localizeCategories } from "@/lib/categories";
-import { getLocale, localePath, translate, translatedLabel } from "@/lib/i18n";
+import { getAppSummaries, getArchitectures, getCategories } from "@/lib/catalog-queries";
+import { formatLabel } from "@/lib/format";
 import { paginationState } from "@/lib/pagination";
 import { sitePath } from "@/lib/paths";
 import { getRepositoryStars } from "@/lib/repository-stars";
@@ -39,20 +38,60 @@ interface Props {
 }
 
 const { category, categoryName, page = 1 } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const [catalog, filterCatalog, categoryItems, architectureItems, stars] = await Promise.all([
-  getLocalizedAppSummaries(locale),
+const [catalog, filterCatalog, categories, architectureItems, stars] = await Promise.all([
+  getAppSummaries(),
   getApps(),
   getCategories(),
   getArchitectures(),
   getRepositoryStars(),
 ]);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
-const categories = localizeCategories(categoryItems, locale);
+const originLabels: Record<string, string> = {
+  upstream: "Official AppImage",
+  "third-party": "Unofficial AppImage",
+};
+const interfaceLabels: Record<string, string> = {
+  graphical: "Graphical",
+  terminal: "Terminal",
+};
+const displayLabels: Record<string, string> = {
+  wayland: "Wayland",
+  x11: "X11",
+};
+const compatibilityLabels: Record<string, string> = {
+  anylinux: "AnyLinux",
+};
+const appImageLabels: Record<string, string> = {
+  "type-1": "Type 1",
+  "type-2": "Type 2",
+  fuse: "FUSE runtime",
+  zsync: "zsync updates",
+};
+const networkLabels: Record<string, string> = {
+  none: "None",
+  full: "Full access",
+};
+const filesystemLabels: Record<string, string> = {
+  none: "None",
+  "read-only": "Read-only",
+  "read-write": "Read and write",
+};
+const audioLabels: Record<string, string> = {
+  none: "None",
+  full: "Input and output",
+};
+const processLabels: Record<string, string> = {
+  isolated: "No host process access",
+  full: "Full host process access",
+};
+const hostLabels: Record<string, string> = {
+  none: "None",
+  ipc: "Host IPC",
+  "session-bus": "Session bus",
+  "system-bus": "System bus",
+};
 const architectures = architectureItems.map(({ id, count }) => ({ id, label: id, count }));
-const collator = new Intl.Collator(locale);
-const optionLabel = (value: string) => translatedLabel(locale, value);
+const collator = new Intl.Collator("en");
+const optionLabel = (value: string) => formatLabel(value);
 
 function countedOptions<Value extends string>(
   values: readonly Value[],
@@ -74,12 +113,12 @@ const licenses = countedOptions(
 const origins = countedOptions(
   ["upstream", "third-party"],
   ({ origin }, value) => origin.type === value,
-  (value) => t(value === "upstream" ? "origin.upstream" : "origin.thirdParty"),
+  (value) => originLabels[value]!,
 );
 const interfaces = countedOptions(
   interfaceFilterValues,
   ({ sandbox }, value) => appInterface(sandbox.display) === value,
-  (value) => t(`filters.interface.${value}`),
+  (value) => interfaceLabels[value]!,
 );
 const displayModes = new Set(
   filterCatalog.map(({ sandbox }) => sandbox.display).filter((display) => display !== "none"),
@@ -89,27 +128,27 @@ const displays =
     ? countedOptions(
         displayFilterValues,
         ({ sandbox }, value) => displayBackends(sandbox.display).includes(value),
-        (value) => t(`filters.display.${value}`),
+        (value) => displayLabels[value]!,
       )
     : [];
 const compatibilities = countedOptions(
   compatibilityFilterValues,
   (app) => hasAnyLinuxBuild(app),
-  (value) => t(`filters.compatibility.${value}`),
+  (value) => compatibilityLabels[value]!,
 );
 const appImageOptions = countedOptions(
   appImageFilterValues,
   (app, value) => appImageCapabilities(app).includes(value),
-  (value) => t(`filters.appimage.${value}`),
+  (value) => appImageLabels[value]!,
 );
 const networks = networkFilterValues.map((id) => ({
   id,
-  label: t(`filters.network.${id}`),
+  label: networkLabels[id]!,
   count: filterCatalog.filter(({ sandbox }) => sandbox.network === id).length,
 }));
 const filesystems = filesystemFilterValues.map((id) => ({
   id,
-  label: t(`filters.filesystem.${id}`),
+  label: filesystemLabels[id]!,
   count: filterCatalog.filter(({ sandbox }) => directFilesystemAccess(sandbox.filesystem) === id)
     .length,
 }));
@@ -124,17 +163,17 @@ const locations = countedOptions(
 const audios = countedOptions(
   audioFilterValues,
   ({ sandbox }, value) => sandbox.audio === value,
-  (value) => t(`filters.audio.${value}`),
+  (value) => audioLabels[value]!,
 );
 const processes = countedOptions(
   processFilterValues,
   ({ sandbox }, value) => sandbox.processes === value,
-  (value) => t(`filters.process.${value}`),
+  (value) => processLabels[value]!,
 );
 const hostAccesses = countedOptions(
   hostAccessFilterValues,
   ({ sandbox }, value) => hostAccess(sandbox).includes(value),
-  (value) => t(`filters.host.${value}`),
+  (value) => hostLabels[value]!,
 );
 const devices = countedOptions(
   [
@@ -150,23 +189,23 @@ const interfaceGroups =
   displays.length > 0
     ? [
         {
-          name: t("filters.interfaceType"),
+          name: "Type",
           parameter: "interface",
           options: interfaces,
         },
         {
-          name: t("filters.displayBackend"),
+          name: "Display backend",
           parameter: "display",
           options: displays,
         },
       ]
     : [{ parameter: "interface", options: interfaces }];
 
-const systemAccessGroups = [{ name: t("sandbox.devices"), parameter: "device", options: devices }];
+const systemAccessGroups = [{ name: "Devices", parameter: "device", options: devices }];
 
 if (hostAccesses.length > 1) {
   systemAccessGroups.unshift({
-    name: t("filters.hostAccess"),
+    name: "Host integration",
     parameter: "host",
     options: hostAccesses,
   });
@@ -174,57 +213,49 @@ if (hostAccesses.length > 1) {
 
 const filterMenus = [
   {
-    name: t("filters.compatibility"),
+    name: "Compatibility",
     groups: [
-      { name: t("filters.architecture"), parameter: "architecture", options: architectures },
+      { name: "Architecture", parameter: "architecture", options: architectures },
       {
-        name: t("filters.platformCompatibility"),
+        name: "Linux compatibility",
         parameter: "compatibility",
         options: compatibilities,
       },
-      { name: t("filters.appimage"), parameter: "appimage", options: appImageOptions },
-      ...(origins.length > 1
-        ? [{ name: t("filters.origin"), parameter: "origin", options: origins }]
-        : []),
+      { name: "AppImage", parameter: "appimage", options: appImageOptions },
+      ...(origins.length > 1 ? [{ name: "Origin", parameter: "origin", options: origins }] : []),
       ...interfaceGroups,
     ],
   },
   {
-    name: t("filters.license"),
+    name: "License",
     groups: [{ parameter: "license", options: licenses }],
   },
   {
-    name: t("filters.permissions"),
+    name: "Permissions",
     groups: [
-      { name: t("sandbox.network"), parameter: "network", options: networks },
-      { name: t("sandbox.files"), parameter: "filesystem", options: filesystems },
-      { name: t("filters.fileLocations"), parameter: "location", options: locations },
-      { name: t("sandbox.audio"), parameter: "audio", options: audios },
-      { name: t("sandbox.processes"), parameter: "process", options: processes },
+      { name: "Network", parameter: "network", options: networks },
+      { name: "Files", parameter: "filesystem", options: filesystems },
+      { name: "Locations", parameter: "location", options: locations },
+      { name: "Audio", parameter: "audio", options: audios },
+      { name: "Processes", parameter: "process", options: processes },
       ...systemAccessGroups,
     ],
   },
 ];
-const localizedCategoryName = category
+const categoryDisplayName = category
   ? (categories.find(({ id }) => id === category)?.name ?? categoryName)
   : undefined;
-const heading = category
-  ? t("apps.categoryTitle", { category: localizedCategoryName })
-  : t("apps.all");
+const heading = category ? `${categoryDisplayName} apps` : "All apps";
 const displayedCatalog = category
   ? catalog.filter((app) => app.categories.includes(category))
   : catalog;
 const state = paginationState(displayedCatalog.length, page);
 const apps = displayedCatalog.slice(state.start, state.end);
 const basePath = category ? `/categories/${Astro.params.category}/` : "/apps/";
-const catalogPath = sitePath(localePath(basePath, locale));
+const catalogPath = sitePath(basePath);
 ---
 
-<BaseLayout
-  title={category ? heading : t("nav.apps")}
-  description={`${heading}.`}
-  index={page === 1}
->
+<BaseLayout title={category ? heading : "Apps"} description={`${heading}.`} index={page === 1}>
   <Page>
     <PageHeader title={heading} id="catalog-heading" />
     <div class="grid gap-x-8 gap-y-4 lg:grid-cols-[13rem_minmax(0,1fr)]">
@@ -232,7 +263,7 @@ const catalogPath = sitePath(localePath(basePath, locale));
         <CategorySidebar
           categories={categories}
           current={category}
-          currentName={localizedCategoryName}
+          currentName={categoryDisplayName}
         />
       </div>
       <div class="min-w-0 lg:col-start-2 lg:row-start-1">
@@ -247,11 +278,11 @@ const catalogPath = sitePath(localePath(basePath, locale));
               ))}
             </div>
           ) : (
-            <EmptyState>{t("apps.none")}</EmptyState>
+            <EmptyState>No apps are available.</EmptyState>
           )}
         </div>
         <div class="mt-8" hidden data-search-empty>
-          <EmptyState>{t("search.empty")}</EmptyState>
+          <EmptyState>No apps match these filters.</EmptyState>
         </div>
         {catalog[0] && (
           <template data-search-card-template>
@@ -263,9 +294,7 @@ const catalogPath = sitePath(localePath(basePath, locale));
         dynamic
         class="mt-4 lg:col-span-2 lg:col-start-1"
         basePath={basePath}
-        label={
-          category ? t("apps.categoryPages", { category: localizedCategoryName }) : t("apps.pages")
-        }
+        label={category ? `${categoryDisplayName} app pages` : "App pages"}
         page={state.page}
         pages={state.pages}
       />

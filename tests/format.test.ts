@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { formatBytes, formatVersion } from "#lib/format";
+import { formatBytes, formatLabel, formatValue, formatVersion } from "#lib/format";
 
 describe("byte formatting", () => {
   test("uses binary units", () => {
@@ -15,5 +15,13 @@ describe("version formatting", () => {
   test("removes packaging details", () => {
     assert.equal(formatVersion("1.2.3-4@2099-01-02_1234567890"), "1.2.3-4");
     assert.equal(formatVersion("v5.6.7@2099-01-02_1234567890"), "5.6.7");
+  });
+});
+
+describe("label formatting", () => {
+  test("formats hyphenated values and technical acronyms", () => {
+    assert.equal(formatValue("read-only"), "read only");
+    assert.equal(formatLabel("removable-media"), "Removable media");
+    assert.equal(formatLabel("gpu"), "GPU");
   });
 });

@@ -1,5 +1,3 @@
-import { localizeApp } from "#catalog/localization";
-import type { Locale } from "#lib/locales";
 import { type SearchIndexEntry, searchIndexEntry } from "#lib/search";
 import {
   type SearchIndexManifest,
@@ -9,38 +7,33 @@ import {
 import { getApps } from "@/lib/catalog-loader";
 import { getRepositoryStars } from "@/lib/repository-stars";
 
-const entriesByLocale = new Map<Locale, Promise<SearchIndexEntry[]>>();
+let entriesPromise: Promise<SearchIndexEntry[]> | undefined;
 const shardsByIndex = new Map<string, Promise<SearchIndexEntry[][]>>();
 
-async function buildEntries(locale: Locale) {
-  const collator = new Intl.Collator(locale);
+async function buildEntries() {
+  const collator = new Intl.Collator("en");
   const [apps, stars] = await Promise.all([getApps(), getRepositoryStars()]);
 
   return apps
-    .map((app) => searchIndexEntry(localizeApp(app, locale), stars[app.slug]))
+    .map((app) => searchIndexEntry(app, stars[app.slug]))
     .sort(
       (left, right) =>
         collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug),
     );
 }
 
-function getSearchIndexEntries(locale: Locale) {
-  let entries = entriesByLocale.get(locale);
+function getSearchIndexEntries() {
+  entriesPromise ??= buildEntries();
 
-  if (!entries) {
-    entries = buildEntries(locale);
-    entriesByLocale.set(locale, entries);
-  }
-
-  return entries;
+  return entriesPromise;
 }
 
-export function getSearchIndexShards(locale: Locale, category?: string) {
-  const key = `${locale}\0${category ?? ""}`;
+export function getSearchIndexShards(category?: string) {
+  const key = category ?? "";
   let shards = shardsByIndex.get(key);
 
   if (!shards) {
-    shards = getSearchIndexEntries(locale).then((entries) =>
+    shards = getSearchIndexEntries().then((entries) =>
       splitSearchIndex(
         category === undefined
           ? entries
@@ -53,11 +46,8 @@ export function getSearchIndexShards(locale: Locale, category?: string) {
   return shards;
 }
 
-export async function getSearchIndexManifest(
-  locale: Locale,
-  category?: string,
-): Promise<SearchIndexManifest> {
-  const shards = await getSearchIndexShards(locale, category);
+export async function getSearchIndexManifest(category?: string): Promise<SearchIndexManifest> {
+  const shards = await getSearchIndexShards(category);
 
   return {
     version: 1,
