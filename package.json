@@ -34,7 +34,7 @@
     "update-stars": "node scripts/update-stars.ts",
     "import-anylinux": "node scripts/import-anylinux.ts",
     "validate:catalog": "node scripts/validate.ts",
-    "validate:dist": "node scripts/validate-api.ts && node scripts/validate-locales.ts && node scripts/validate-security.ts && node scripts/validate-site-size.ts && node scripts/validate-base-path.ts && node scripts/validate-discovery.ts && node scripts/validate-release-media.ts",
+    "validate:dist": "node scripts/validate-api.ts && node scripts/validate-security.ts && node scripts/validate-site-size.ts && node scripts/validate-base-path.ts && node scripts/validate-discovery.ts && node scripts/validate-release-media.ts",
     "validate:project": "astro check && node scripts/validate.ts && BASE_PATH=/apphub astro build && pnpm run validate:dist",
     "validate": "oxfmt --check . && oxlint --deny-warnings . && pnpm run test && pnpm run validate:project"
   },
@@ -54,7 +54,7 @@
     "@types/node": "^26.6.12",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "oxlint-tsgolint": "^7.1.2000",
+    "tsrs": "^7.1.0",
     "typescript": "^6.0.3"
   },
   "engines": {

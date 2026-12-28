@@ -12,6 +12,14 @@ test("keeps the catalog usable without JavaScript", async () => {
   assert.match(categories, /href=\{categoryPath\(id\)\}/);
 });
 
+test("renders one category navigation per catalog page", async () => {
+  const sidebar = await readFile("src/components/CategorySidebar.astro", "utf8");
+
+  assert.equal(sidebar.match(/<CategoryList\b/g)?.length, 1);
+  assert.match(sidebar, /data-category-toggle/);
+  assert.match(sidebar, /peer-checked:flex/);
+});
+
 test("reveals JavaScript-only controls after initialization", async () => {
   const controls = [
     ["src/components/FeaturedCarousel.astro", "src/components/FeaturedCarousel.astro"],

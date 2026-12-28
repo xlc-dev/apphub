@@ -54,7 +54,8 @@ The GitHub Pages deployment allows browser requests from any origin. A self-host
 do the same if third-party websites need to use its API.
 
 There is no server-side search. Clients can download the paginated app summaries and search them
-locally. AppHub's website uses a generated `/search-index.json` file for each locale.
+locally. AppHub's website uses a generated `/search-index.json` manifest, which points to bounded
+shards under `/search-index/shards/`.
 
 API and hosted-media URLs are paths on the AppHub origin. Resolve them against the origin of the
 response. Upstream source and download URLs are absolute. `webUrl` points to the AppHub page, but a
@@ -109,8 +110,8 @@ Collection pages contain summaries with identity, origin, categories, statistics
 latest release. They do not include descriptions, screenshots, sandbox rules, or downloads.
 `latestRelease` is `null` when no release is known.
 
-`/api/v1/apps/{id}.json` contains the full app record. This includes descriptions, translations,
-screenshots, sandbox permissions, provenance, statistics, and the latest release. Downloads include
+`/api/v1/apps/{id}.json` contains the full app record. This includes descriptions, screenshots,
+sandbox permissions, provenance, statistics, and the latest release. Downloads include
 their size, the SHA-256 calculated by AppHub, inspection evidence, and an `installable` decision.
 `latestRelease.notes` contains the latest release notes as plain text when the source provides them.
 `submittedBy` names the listing submitter when the manifest records one or repository history
@@ -149,7 +150,7 @@ inspection evidence, the app status is `current` or `stale`, and the artifact ha
 
 ### Detail fields
 
-The detail record adds descriptions, translations, screenshots, links, and rating fields, plus the
+The detail record adds descriptions, screenshots, links, and rating fields, plus the
 `sandbox` policy, `origin` evidence, `submittedBy`, `provenance`, `statistics` with refresh state,
 and `latestRelease.artifacts` with inspection evidence, checksum evidence, signature URLs, and
 `capabilities`. Refresh state records `lastAttemptAt`, `lastSuccessAt` when present, and an optional
@@ -170,7 +171,8 @@ Every generated response is checked against the API schema. Size limits are:
 - Application detail: 128 KiB
 - Metadata: 16 KiB
 - JSON Schema: 512 KiB
-- Search index: 512 KiB
+- Search index manifest: 16 KiB
+- Search index shard: 256 KiB
 
 The public API schema is separate from the internal catalog schema. Catalog changes cannot change
 API v1 by accident. Sandbox v1 is shared with the catalog and accepts folder paths as filesystem

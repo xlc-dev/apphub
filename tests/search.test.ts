@@ -15,6 +15,11 @@ import {
   searchCardSelectors,
   searchPage,
 } from "#lib/search";
+import {
+  isSearchIndexManifest,
+  searchIndexShardUrl,
+  splitSearchIndex,
+} from "#lib/search-index-format";
 
 test("category search loads its category shard", async () => {
   const source = await readFile("src/client/catalog-search.ts", "utf8");
@@ -83,6 +88,44 @@ describe("catalog search", () => {
     host: [],
     device: [],
   };
+
+  test("splits the search index into bounded shards", () => {
+    const entries = Array.from({ length: 5 }, (_, index) => entry(`App ${index}`, "x".repeat(80)));
+    const limit = 1024;
+    const shards = splitSearchIndex(entries, limit);
+
+    assert.ok(shards.length > 1);
+    assert.deepEqual(shards.flat(), entries);
+
+    for (const shard of shards) {
+      assert.ok(new TextEncoder().encode(JSON.stringify(shard)).length <= limit);
+    }
+  });
+
+  test("rejects a search index entry that exceeds the shard limit", () => {
+    assert.throws(
+      () => splitSearchIndex([entry("Oversized", "x".repeat(1024))], 256),
+      /exceeds the 256-byte shard limit/,
+    );
+  });
+
+  test("builds search index shard urls relative to the site root", () => {
+    assert.equal(searchIndexShardUrl(undefined, 0), "search-index/shards/all/0.json");
+    assert.equal(searchIndexShardUrl("Utility", 2), "search-index/shards/category-Utility/2.json");
+  });
+
+  test("recognizes search index manifests", () => {
+    assert.equal(
+      isSearchIndexManifest({
+        version: 1,
+        shards: ["search-index/shards/all/0.json"],
+      }),
+      true,
+    );
+    assert.equal(isSearchIndexManifest([]), false);
+    assert.equal(isSearchIndexManifest({ version: 1, shards: [] }), false);
+    assert.equal(isSearchIndexManifest({ version: 2, shards: ["a.json"] }), false);
+  });
 
   test("includes all searchable app metadata", () => {
     assert.match(value, /example notes/);

@@ -17,7 +17,6 @@ const architectureSchema = z
   .string()
   .regex(/^[a-z0-9][a-z0-9_+-]*$/)
   .describe("Linux architecture name");
-const localeSchema = z.string().regex(/^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?$/);
 const statusSchema = z.enum(["current", "stale", "unavailable", "quarantined", "revoked"]);
 const incidentCategorySchema = z.enum([
   "network",
@@ -51,7 +50,6 @@ const imageSchema = z
 const screenshotSchema = imageSchema
   .extend({
     caption: z.string().min(1),
-    captionTranslations: z.record(z.string(), z.string().min(1)).optional(),
   })
   .strict();
 
@@ -86,26 +84,6 @@ const contentRatingSchema = z
   .strict()
   .refine((rating) => Object.values(rating).some((value) => value !== undefined), {
     error: "Content rating must not be empty",
-  });
-
-const translationSchema = z
-  .object({
-    name: z.string().min(1).max(100).optional(),
-    summary: z.string().min(1).max(200).optional(),
-    description: z.array(descriptionBlockSchema).min(1).max(100).optional(),
-    developerName: z.string().min(1).max(100).optional(),
-    keywords: z.array(z.string().min(1).max(100)).max(50).optional(),
-    contentRating: z
-      .object({
-        label: z.string().min(1).max(100).optional(),
-        warnings: z.array(z.string().min(1).max(500)).max(50).optional(),
-      })
-      .strict()
-      .optional(),
-  })
-  .strict()
-  .refine((translation) => Object.values(translation).some((value) => value !== undefined), {
-    error: "Translation must not be empty",
   });
 
 const originSchema = z.discriminatedUnion("type", [
@@ -310,7 +288,6 @@ export const apiAppResourceSchema = z
         "MIME types must be unique",
       )
       .optional(),
-    translations: z.record(localeSchema, translationSchema).optional(),
     addedAt: z.iso.date(),
     origin: originSchema,
     icon: imageSchema,

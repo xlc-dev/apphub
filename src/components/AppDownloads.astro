@@ -6,7 +6,6 @@ import EmptyState from "@/components/ui/EmptyState.astro";
 import Link from "@/components/ui/Link.astro";
 import type { CatalogApp } from "@/lib/catalog-model";
 import { formatBytes, formatVersion } from "@/lib/format";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   releases: CatalogApp["releases"];
@@ -15,11 +14,8 @@ interface Props {
 
 const { releases, blocked = false } = Astro.props;
 const latest = releases[0];
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 const releaseDate = latest
-  ? new Date(latest.publishedAt).toLocaleDateString(locale, { dateStyle: "long", timeZone: "UTC" })
+  ? new Date(latest.publishedAt).toLocaleDateString("en", { dateStyle: "long", timeZone: "UTC" })
   : undefined;
 ---
 
@@ -29,17 +25,15 @@ const releaseDate = latest
   aria-labelledby="downloads-heading"
 >
   <h2 class="text-xl font-bold" id="downloads-heading">
-    {t("downloads.direct")}
+    Direct downloads
   </h2>
   {latest ? (
     <>
       <p class="text-[var(--muted)]">
         {blocked ? (
-          <span>{t("downloads.version", { version: formatVersion(latest.version) })}</span>
+          <span>{`Version ${formatVersion(latest.version)}`}</span>
         ) : (
-          <Link href={latest.page}>
-            {t("downloads.version", { version: formatVersion(latest.version) })}
-          </Link>
+          <Link href={latest.page}>{`Version ${formatVersion(latest.version)}`}</Link>
         )}
         {releaseDate && (
           <>
@@ -51,12 +45,12 @@ const releaseDate = latest
       {latest.notes && (
         <details class="group mt-2 text-sm">
           <DisclosureSummary class="justify-between gap-2 rounded-sm text-[var(--muted)]">
-            {t("downloads.whatsNew", { version: formatVersion(latest.version) })}
+            {`What's new in ${formatVersion(latest.version)}`}
           </DisclosureSummary>
           <p class="mt-2 break-words whitespace-pre-line">{latest.notes}</p>
           <p class="mt-2">
             <Link accent href={latest.page}>
-              {t("downloads.fullNotes")}
+              Read the full release notes
             </Link>
           </p>
         </details>
@@ -71,38 +65,35 @@ const releaseDate = latest
               </div>
               {blocked || !artifact.installable ? (
                 <Button class="text-center" large disabled data-unavailable>
-                  {t("downloads.unavailable")}
+                  Download unavailable
                 </Button>
               ) : (
                 <ButtonLink
                   class="text-center"
                   href={artifact.url}
-                  aria-label={t("downloads.forArchitecture", {
-                    version: formatVersion(latest.version),
-                    architecture: artifact.architecture,
-                  })}
+                  aria-label={`Download version ${formatVersion(latest.version)} for ${artifact.architecture}`}
                 >
-                  {t("download.label")}
+                  Download
                 </ButtonLink>
               )}
             </div>
             <details class="group mt-3 text-sm">
               <DisclosureSummary
                 class="justify-between gap-2 rounded-sm text-[var(--muted)]"
-                aria-label={t("downloads.checksum", { architecture: artifact.architecture })}
+                aria-label={`Checksum for ${artifact.architecture}`}
               >
-                {t("downloads.checksum", { architecture: artifact.architecture })}
+                {`Checksum for ${artifact.architecture}`}
               </DisclosureSummary>
               <dl class="mt-2 grid gap-3">
                 <div>
-                  <dt class="text-[var(--muted)]">{t("downloads.observedChecksum")}</dt>
+                  <dt class="text-[var(--muted)]">SHA-256</dt>
                   <dd class="m-0 mt-1">
                     <code class="block break-all">{artifact.sha256}</code>
                   </dd>
                   {artifact.checksumEvidence && (
                     <dd class="m-0 mt-2">
                       <Link href={artifact.checksumEvidence.sourceUrl}>
-                        {t("downloads.upstreamChecksum")}
+                        Matches the checksum published by the release source
                       </Link>
                     </dd>
                   )}
@@ -111,7 +102,7 @@ const releaseDate = latest
                   <div>
                     <dt>
                       <Link href={signature.url}>
-                        {t("downloads.upstreamSignature", { kind: signature.kind })}
+                        {`Signature published by the release source (${signature.kind})`}
                       </Link>
                     </dt>
                   </div>
@@ -123,6 +114,6 @@ const releaseDate = latest
       </div>
     </>
   ) : (
-    <EmptyState>{t("downloads.none")}</EmptyState>
+    <EmptyState>No downloads are available.</EmptyState>
   )}
 </section>

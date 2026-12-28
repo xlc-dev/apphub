@@ -29,10 +29,12 @@ import {
 import type { HttpValidator } from "#catalog/refresh";
 import {
   type AppManifest,
-  appstreamMetadataSchema,
+  type appstreamMetadataSchema,
   catalogProvenanceSchema,
-  generatedMediaSchema,
+  type generatedMediaSchema,
   releaseLockSchema,
+  storedAppstreamMetadataSchema,
+  storedGeneratedMediaSchema,
 } from "#catalog/schema";
 import { readAppManifests } from "#catalog/storage";
 import { readAppstreamSource } from "#scripts/appstream-source";
@@ -176,7 +178,7 @@ async function pruneGeneratedMedia(appsPath: string, mediaPath: string) {
       continue;
     }
 
-    const media = generatedMediaSchema.parse(
+    const media = storedGeneratedMediaSchema.parse(
       JSON.parse(await readFile(`${appsPath}/${entry.name}/media.json`, "utf8")),
     );
 
@@ -241,10 +243,10 @@ async function readCachedApp(slug: string, manifest: AppManifest) {
 
       cached.developer.url ??= developerUrl(cached.repository, cached.homepage);
 
-      return appstreamMetadataSchema.parse(cached);
+      return storedAppstreamMetadataSchema.parse(cached);
     }),
     readFile(`${directory}/media.json`, "utf8").then((value) =>
-      generatedMediaSchema.parse(JSON.parse(value)),
+      storedGeneratedMediaSchema.parse(JSON.parse(value)),
     ),
     readFile(`${directory}/provenance.json`, "utf8").then((value) =>
       catalogProvenanceSchema.parse(JSON.parse(value)),
@@ -474,9 +476,6 @@ export async function generateCatalog({
             screenshots.push({
               file: image.file,
               caption: screenshot.caption,
-              ...(screenshot.captionTranslations
-                ? { captionTranslations: screenshot.captionTranslations }
-                : {}),
               source: screenshot.source!,
               ...(image.validator ? { validator: image.validator } : {}),
             });

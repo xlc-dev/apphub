@@ -1,7 +1,6 @@
 import { z } from "zod";
 
 import { downloadCounts } from "#catalog/downloads";
-import { localizeApp } from "#catalog/localization";
 import { getCatalogApps, getCatalogSnapshotTime, getDownloadHistory } from "#lib/catalog-loader";
 import {
   type CatalogAppResource,
@@ -56,33 +55,6 @@ function appSummary(app: CatalogAppResource) {
 
 export async function getAppSummaries() {
   return (await getCatalogApps()).map(appSummary);
-}
-
-export async function getLocalizedAppSummaries(locale: string) {
-  const collator = new Intl.Collator(locale);
-
-  return (await getCatalogApps())
-    .map((app) => appSummary(localizeApp(app, locale)))
-    .sort(
-      (left, right) =>
-        collator.compare(left.name, right.name) || collator.compare(left.slug, right.slug),
-    );
-}
-
-export async function localizeAppSummaries(apps: CatalogAppSummary[], locale: string) {
-  const catalog = new Map(
-    (await getCatalogApps()).map((app) => [app.id, appSummary(localizeApp(app, locale))]),
-  );
-
-  return apps.map((app) => {
-    const localized = catalog.get(app.id);
-
-    if (!localized) {
-      throw new Error(`Unknown application id: ${app.id}`);
-    }
-
-    return localized;
-  });
 }
 
 export async function getCategories() {

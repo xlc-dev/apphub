@@ -2,8 +2,7 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import { parseDescription, readAppstreamXml } from "#catalog/appstream";
-import { mergeFlathubTranslation, readFlathubAppstream, readFlathubAssets } from "#catalog/flathub";
-import { localizeApp, normalizeLocale } from "#catalog/localization";
+import { readFlathubAppstream } from "#catalog/flathub";
 
 describe("AppStream metadata", () => {
   test("preserves supported description structure", () => {
@@ -121,7 +120,7 @@ describe("AppStream metadata", () => {
     });
   });
 
-  test("preserves and resolves localized metadata", () => {
+  test("ignores localized metadata and keeps default values", () => {
     const { metadata, media } = readAppstreamXml(
       `
         <component type="desktop-application">
@@ -131,8 +130,14 @@ describe("AppStream metadata", () => {
           <name xml:lang="nl">Voorbeeld</name>
           <summary>Do example things</summary>
           <summary xml:lang="nl-NL">Doe voorbeelddingen</summary>
-          <description><p>An example app.</p></description>
-          <description xml:lang="nl"><p>Een voorbeeldapp.</p></description>
+          <description>
+            <p>An example app.</p>
+            <p xml:lang="nl">Een voorbeeldapp.</p>
+            <ul>
+              <li>Default item</li>
+              <li xml:lang="nl">Standaarditem</li>
+            </ul>
+          </description>
           <project_license>MIT</project_license>
           <developer><name>Example Developers</name><name xml:lang="nl">Voorbeeldontwikkelaars</name></developer>
           <url type="homepage">https://example.org/</url>
@@ -148,32 +153,21 @@ describe("AppStream metadata", () => {
       "org.example.App",
     );
 
-    assert.deepEqual(metadata.translations?.nl, {
-      name: "Voorbeeld",
-      description: [{ type: "paragraph", content: [{ type: "text", value: "Een voorbeeldapp." }] }],
-      developerName: "Voorbeeldontwikkelaars",
-      keywords: ["voorbeeld"],
-    });
-    assert.deepEqual(metadata.translations["nl-NL"], { summary: "Doe voorbeelddingen" });
-    assert.deepEqual(media.screenshots?.[0]?.captionTranslations, { nl: "Hoofdvenster" });
-
-    const localized = localizeApp(
+    assert.equal(metadata.name, "Example");
+    assert.equal(metadata.summary, "Do example things");
+    assert.equal(metadata.developer.name, "Example Developers");
+    assert.deepEqual(metadata.keywords, ["example"]);
+    assert.deepEqual(metadata.description, [
+      { type: "paragraph", content: [{ type: "text", value: "An example app." }] },
       {
-        ...metadata,
-        screenshots: media.screenshots,
+        type: "unordered-list",
+        items: [[{ type: "text", value: "Default item" }]],
       },
-      "nl-NL",
-    );
-
-    assert.equal(localized.name, "Voorbeeld");
-    assert.equal(localized.summary, "Doe voorbeelddingen");
-    assert.equal(localized.developer.name, "Voorbeeldontwikkelaars");
-    assert.equal(localized.screenshots[0]!.caption, "Hoofdvenster");
-  });
-
-  test("normalizes locale tags and rejects malformed values", () => {
-    assert.equal(normalizeLocale("nl_nl"), "nl-NL");
-    assert.throws(() => normalizeLocale("not a locale"), /Invalid locale tag/);
+    ]);
+    assert.equal(Object.hasOwn(metadata, "translations"), false);
+    assert.deepEqual(media.screenshots, [
+      { caption: "Main window", source: "https://example.org/screenshot.png" },
+    ]);
   });
 
   test("rejects unsupported component types", () => {
@@ -262,6 +256,11 @@ describe("AppStream metadata", () => {
             { id: "money", level: "none", description: "No ability to spend money" },
           ],
         },
+        nl: {
+          minimumAgeText: "Tiener",
+          minimumAge: 13,
+          categories: [{ id: "violence", level: "mild", description: "Mild tekenfilmgeweld" }],
+        },
       },
       icon: "https://example.org/icon.png",
       screenshots: [],
@@ -276,66 +275,6 @@ describe("AppStream metadata", () => {
       minimumAge: 13,
       warnings: ["Mild cartoon violence"],
     });
-  });
-
-  test("merges localized Flathub metadata without duplicating shared data", () => {
-    const source = {
-      id: "org.example.App",
-      name: "Calculator",
-      summary: "Perform calculations",
-      description: "<p>Calculate things.</p>",
-      developer_name: "Example Developers",
-      project_license: "MIT",
-      categories: ["Utility"],
-      keywords: ["calculation"],
-      urls: {
-        homepage: "https://example.org/",
-        vcs_browser: "https://example.org/source",
-      },
-      icon: "https://example.org/icon.png",
-      screenshots: [
-        {
-          default: true,
-          caption: "Basic mode",
-          sizes: [
-            {
-              src: "https://example.org/screenshot_orig.png",
-              width: "800",
-              height: "600",
-            },
-          ],
-        },
-      ],
-    };
-    const localized = {
-      ...source,
-      name: "Rekenmachine",
-      summary: "Voer berekeningen uit",
-      description: "<p>Bereken dingen.</p>",
-      screenshots: [{ ...source.screenshots[0]!, caption: "Eenvoudige modus" }],
-    };
-    const result = mergeFlathubTranslation(
-      readFlathubAppstream(source),
-      readFlathubAssets(source),
-      localized,
-      "nl",
-    );
-
-    assert.deepEqual(result.metadata.translations, {
-      nl: {
-        name: "Rekenmachine",
-        summary: "Voer berekeningen uit",
-        description: [
-          {
-            type: "paragraph",
-            content: [{ type: "text", value: "Bereken dingen." }],
-          },
-        ],
-      },
-    });
-    assert.deepEqual(result.media.screenshots[0]?.captionTranslations, {
-      nl: "Eenvoudige modus",
-    });
-    assert.equal(result.metadata.projectLicense, "MIT");
+    assert.equal(Object.hasOwn(metadata, "translations"), false);
   });
 });

@@ -1,28 +1,24 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 
-import { getLocale, localePath } from "@/lib/i18n";
-import type { Locale } from "@/lib/locales";
 import { sitePath } from "@/lib/paths";
 
 interface Props extends HTMLAttributes<"a"> {
   accent?: boolean;
   chip?: boolean;
-  locale?: Locale;
   unstyled?: boolean;
 }
 
 const {
   accent = false,
   chip = false,
-  locale = getLocale(Astro.currentLocale),
   unstyled = false,
   href,
   class: className,
   ...attributes
 } = Astro.props;
 
-const localizedHref = typeof href === "string" ? sitePath(localePath(href, locale)) : href;
+const destination = typeof href === "string" ? sitePath(href) : href;
 
 let linkClass: string | undefined;
 
@@ -39,6 +35,6 @@ if (!unstyled) {
 }
 ---
 
-<a {...attributes} href={localizedHref} class:list={[linkClass, className]}>
+<a {...attributes} href={destination} class:list={[linkClass, className]}>
   <slot />
 </a>

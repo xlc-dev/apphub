@@ -5,7 +5,6 @@ import Definition from "@/components/ui/Definition.astro";
 import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
 import Link from "@/components/ui/Link.astro";
 import type { CatalogApp } from "@/lib/catalog-model";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   app: CatalogApp;
@@ -20,16 +19,13 @@ const repository = app.repository && new URL(app.repository);
 const repositoryLabel =
   repository &&
   (repository.hostname.replace(/^www\./, "") + repository.pathname).replace(/\/$/, "");
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 const linkLabels = {
-  bugtracker: t("app.reportIssue"),
-  help: t("app.help"),
-  contact: t("app.contact"),
-  translate: t("app.translate"),
-  contribute: t("app.contribute"),
-  faq: t("app.faq"),
+  bugtracker: "Report an issue",
+  help: "Help",
+  contact: "Contact",
+  translate: "Translate",
+  contribute: "Contribute",
+  faq: "FAQ",
 };
 const projectLinks = Object.entries(app.links ?? {}).filter(([type]) => type !== "donation");
 const releaseSource = new URL(app.provenance.releaseSource.sourceUrl);
@@ -41,7 +37,7 @@ const metadataSource = app.provenance.metadata.sourceUrl
 const metadataSourceLabel = metadataSource
   ? metadataSource.hostname.replace(/^www\./, "") + metadataSource.pathname.replace(/\/$/, "")
   : app.provenance.metadata.provider;
-const lastChecked = new Intl.DateTimeFormat(locale, {
+const lastChecked = new Intl.DateTimeFormat("en", {
   dateStyle: "medium",
   timeZone: "UTC",
 }).format(new Date(app.provenance.refresh.releases.lastSuccessAt));
@@ -63,7 +59,7 @@ const formats = [1, 2].flatMap((type) => {
   const supported = appImages
     .filter(({ capabilities }) => capabilities?.runtimeType === type)
     .map(({ architecture }) => architecture);
-  const label = t("app.appImageType", { type });
+  const label = `Type ${type}`;
 
   return supported.length > 0 ? [supportedBy(label, supported)!] : [];
 });
@@ -93,34 +89,34 @@ const anylinux = supportedBy(
 >
   <div class="border-b border-[var(--border)] bg-[var(--card-raised)] px-5 py-4">
     <h2 class="m-0 text-xl font-bold" id="details-heading">
-      {t("app.details")}
+      Details
     </h2>
   </div>
   <dl class="m-0 divide-y divide-[var(--border)]">
-    <Definition label={t("app.website")} wrap>
+    <Definition label="Website" wrap>
       <Link href={app.homepage}>{websiteLabel}</Link>
     </Definition>
-    <Definition label={t("app.license")}>{app.projectLicense}</Definition>
-    <Definition label={t("app.categories")}>
+    <Definition label="License">{app.projectLicense}</Definition>
+    <Definition label="Categories">
       <CategoryLinks categories={app.categories} />
     </Definition>
     {app.repository && (
-      <Definition label={t("app.repository")} wrap>
+      <Definition label="Repository" wrap>
         <Link href={app.repository}>{repositoryLabel}</Link>
         {stars !== undefined && (
           <span
             class="mt-2 flex items-center gap-1.5 text-sm text-[var(--muted)]"
-            aria-label={t("stars.repository", { count: stars.toLocaleString(locale) })}
+            aria-label={`${stars.toLocaleString("en")} repository stars`}
           >
             <Icon name="star" class="size-4" />
-            {stars.toLocaleString(locale)}
+            {stars.toLocaleString("en")}
           </span>
         )}
       </Definition>
     )}
     {downloads !== undefined && (
-      <Definition label={t("downloads.total")} valueClass="font-medium tabular-nums">
-        {downloads.toLocaleString(locale)}
+      <Definition label="Total downloads" valueClass="font-medium tabular-nums">
+        {downloads.toLocaleString("en")}
       </Definition>
     )}
   </dl>
@@ -130,13 +126,13 @@ const anylinux = supportedBy(
       class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
       iconClass="text-[var(--muted)]"
     >
-      {t("app.appImage")}
+      AppImage
     </DisclosureSummary>
     <dl class="m-0 divide-y divide-[var(--border)] border-t border-[var(--border)]">
-      {formats.length > 0 && <Definition label={t("app.format")}>{formats.join("; ")}</Definition>}
-      {fuse && <Definition label={t("app.runtime")}>{fuse}</Definition>}
-      {zsync && <Definition label={t("app.updates")}>{zsync}</Definition>}
-      {anylinux && <Definition label={t("app.compatibility")}>{anylinux}</Definition>}
+      {formats.length > 0 && <Definition label="Format">{formats.join("; ")}</Definition>}
+      {fuse && <Definition label="Runtime">{fuse}</Definition>}
+      {zsync && <Definition label="Updates">{zsync}</Definition>}
+      {anylinux && <Definition label="Compatibility">{anylinux}</Definition>}
     </dl>
   </details>
   <details class="group border-t border-[var(--border)]">
@@ -145,29 +141,29 @@ const anylinux = supportedBy(
       class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
       iconClass="text-[var(--muted)]"
     >
-      {t("app.sourceInformation")}
+      Sources
     </DisclosureSummary>
     <dl class="m-0 divide-y divide-[var(--border)] border-t border-[var(--border)]">
-      <Definition label={t("app.origin")}>
-        {t(app.origin.type === "upstream" ? "origin.upstream" : "origin.thirdParty")}
+      <Definition label="AppImage source">
+        {app.origin.type === "upstream" ? "Official AppImage" : "Unofficial AppImage"}
         {app.origin.type === "upstream" && (
           <>
             {" | "}
-            <Link href={app.origin.evidence.url}>{t("app.originEvidence")}</Link>
+            <Link href={app.origin.evidence.url}>Source evidence</Link>
           </>
         )}
       </Definition>
-      <Definition label={t("app.releaseSource")} wrap>
+      <Definition label="Release source" wrap>
         <Link href={app.provenance.releaseSource.sourceUrl}>{releaseSourceLabel}</Link>
       </Definition>
-      <Definition label={t("app.metadataSource")} wrap>
+      <Definition label="Metadata source" wrap>
         {metadataSource ? (
           <Link href={metadataSource.toString()}>{metadataSourceLabel}</Link>
         ) : (
           metadataSourceLabel
         )}
       </Definition>
-      <Definition label={t("app.lastChecked")}>
+      <Definition label="Last checked">
         <time datetime={app.provenance.refresh.releases.lastSuccessAt}>{lastChecked}</time>
       </Definition>
     </dl>
@@ -179,7 +175,7 @@ const anylinux = supportedBy(
         class="justify-between gap-3 px-5 py-3 text-sm font-medium hover:bg-[var(--card-raised)]"
         iconClass="text-[var(--muted)]"
       >
-        {t("app.resources")}
+        Resources
       </DisclosureSummary>
       <ul class="m-0 list-none divide-y divide-[var(--border)] border-t border-[var(--border)] p-0">
         {projectLinks.map(([type, url]) => (

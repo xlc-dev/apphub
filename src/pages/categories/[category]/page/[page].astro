@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from "astro";
+
+import { categoryPagePaths } from "@/lib/static-pages";
+import CatalogPage from "@/views/CatalogPage.astro";
+
+export const getStaticPaths = (async () => await categoryPagePaths()) satisfies GetStaticPaths;
+
+const { category, categoryName, page } = Astro.props;
+---
+
+<CatalogPage category={category} categoryName={categoryName} page={page} />

@@ -2,7 +2,6 @@
 import Button from "@/components/ui/Button.astro";
 import Link from "@/components/ui/Link.astro";
 import type { CatalogApp } from "@/lib/catalog-model";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   artifacts: CatalogApp["releases"][number]["artifacts"];
@@ -13,15 +12,14 @@ const { blocked = false } = Astro.props;
 const artifacts = Astro.props.artifacts
   .filter(({ installable }) => installable)
   .map(({ architecture, sha256, url }) => ({ architecture, sha256, url }));
-const locale = getLocale(Astro.currentLocale);
 const messages = {
-  install: translate(locale, "install.label"),
-  unknown: translate(locale, "install.unknownArchitecture"),
-  mobile: translate(locale, "install.mobileUnsupported"),
-  wrong: translate(locale, "install.wrongArchitecture"),
-  missing: translate(locale, "install.noArchitecture"),
-  blocked: translate(locale, "install.downloadsBlocked"),
-  download: translate(locale, "download.label"),
+  install: "Install",
+  unknown: "Your system architecture could not be detected.",
+  mobile: "AppImage installation is not available on mobile devices.",
+  wrong: "This AppImage is built for {available}, but your system reports {detected}.",
+  missing: "This app does not provide an AppImage for your {architecture} system.",
+  blocked: "Downloads are currently unavailable. See the download details below.",
+  download: "Download",
 };
 ---
 
@@ -51,14 +49,13 @@ const messages = {
       messages.blocked
     ) : (
       <>
-        {translate(locale, "install.nothingHappened")}{" "}
-        {translate(locale, "install.compatibleClient")}{" "}
+        Nothing happened? Install an appimg:// compatible client such as{" "}
         <Link accent href="https://github.com/kem-a/AppManager">
           AppManager
         </Link>
-        , {translate(locale, "install.or")}{" "}
+        , or{" "}
         <Link accent href="#downloads">
-          {translate(locale, "install.downloadManually")}
+          download manually
         </Link>
       </>
     )}

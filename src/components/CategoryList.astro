@@ -1,7 +1,6 @@
 ---
 import Link from "@/components/ui/Link.astro";
 import { categoryPath } from "@/lib/categories";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   categories: Array<{ id: string; name: string; count: number }>;
@@ -10,43 +9,39 @@ interface Props {
 }
 
 const { categories, current, class: className } = Astro.props;
-const itemClass =
-  "focus-ring-inset grid min-h-11 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 rounded-md px-2 text-sm hover:bg-[var(--card-raised)] aria-[current=page]:bg-[var(--card-raised)] aria-[current=page]:font-medium aria-[current=page]:text-[var(--primary)]";
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
 ---
 
 <div
   class:list={["flex min-h-0 flex-col", className]}
   data-category-list
-  data-category-found={t("apps.categoryFound")}
-  data-categories-found={t("apps.categoriesFound")}
+  data-category-found="{count} category found"
+  data-categories-found="{count} categories found"
 >
   <input
     class="invisible my-2 min-h-11 w-full rounded-md border border-[var(--border)] bg-[var(--control-bg)] px-2 text-sm outline-none focus-visible:border-[var(--primary)]"
     type="search"
-    placeholder={t("apps.filterCategories")}
-    aria-label={t("apps.filterCategories")}
+    placeholder="Filter categories"
+    aria-label="Filter categories"
     autocomplete="off"
     inert
     aria-hidden="true"
     data-category-search
   />
   <p class="sr-only" aria-live="polite" data-category-status></p>
-  <nav class="min-h-0 grow overflow-y-auto" aria-label={t("apps.categories")}>
+  <nav class="min-h-0 grow overflow-y-auto" aria-label="Categories">
     <Link
       unstyled
-      class={itemClass}
+      class="category-link"
       href="/apps/"
       aria-current={!current ? "page" : undefined}
       data-category-link
     >
-      <span class="truncate">{t("apps.all")}</span>
+      <span class="truncate">All apps</span>
     </Link>
     {categories.map(({ id, name, count }) => (
       <Link
         unstyled
-        class={itemClass}
+        class="category-link"
         href={categoryPath(id)}
         aria-current={id === current ? "page" : undefined}
         data-category-option
@@ -54,7 +49,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
         data-category-value={name.toLowerCase()}
       >
         <span class="truncate">{name}</span>
-        <span class="text-right text-xs text-[var(--muted)] tabular-nums">{count}</span>
+        <span class="category-count">{count}</span>
       </Link>
     ))}
   </nav>

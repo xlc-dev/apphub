@@ -4,24 +4,20 @@ import { Image } from "astro:assets";
 import Icon from "@/components/Icon.astro";
 import ThemeSelect from "@/components/ThemeSelect.astro";
 import Link from "@/components/ui/Link.astro";
-import { getLocale, localePath, stripLocale, translate } from "@/lib/i18n";
 import { routePath, sitePath } from "@/lib/paths";
 
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
-const path = stripLocale(routePath(Astro.url.pathname));
+const path = routePath(Astro.url.pathname);
 const logo = sitePath("/logo.svg");
 const links = [
   {
     href: "/apps/",
-    label: t("nav.apps"),
+    label: "Apps",
     current:
       path === "/apps/" || /^\/apps\/page\/\d+\/$/.test(path) || path.startsWith("/categories/"),
   },
-  { href: "/new/", label: t("nav.new"), current: path.startsWith("/new/") },
-  { href: "/updated/", label: t("nav.updated"), current: path.startsWith("/updated/") },
-  { href: "/trending/", label: t("nav.trending"), current: path.startsWith("/trending/") },
+  { href: "/new/", label: "New", current: path.startsWith("/new/") },
+  { href: "/updated/", label: "Updated", current: path.startsWith("/updated/") },
+  { href: "/trending/", label: "Trending", current: path.startsWith("/trending/") },
 ];
 ---
 
@@ -33,7 +29,7 @@ const links = [
     <Link
       unstyled
       class="focus-ring col-start-1 row-start-1 flex items-center gap-2 justify-self-start rounded-sm text-xl font-bold transition-colors hover:text-[var(--primary)] focus-visible:text-[var(--primary)] motion-reduce:transition-none"
-      aria-label={t("nav.home")}
+      aria-label="AppHub home"
       href="/"
     >
       <Image src={logo} alt="" width={32} height={32} priority />
@@ -44,7 +40,7 @@ const links = [
       <details class="group">
         <summary
           class="summary-reset focus-ring control-surface relative flex size-11 cursor-pointer items-center justify-center rounded-md shadow-sm"
-          aria-label={t("nav.menu")}
+          aria-label="Main menu"
         >
           <Icon
             name="menu"
@@ -57,7 +53,7 @@ const links = [
         </summary>
         <nav
           class="absolute top-full right-0 left-0 border-t border-[var(--border)] bg-[var(--page)] shadow-lg"
-          aria-label={t("nav.main")}
+          aria-label="Main navigation"
           data-dropdown-panel
         >
           <div class="mx-auto grid max-w-6xl gap-1 px-4 py-3">
@@ -76,7 +72,7 @@ const links = [
     </div>
     <form
       class="invisible col-span-2 col-start-1 row-start-2 w-full md:col-span-1 md:col-start-2 md:row-start-1"
-      action={sitePath(localePath("/apps/", locale))}
+      action={sitePath("/apps/")}
       method="get"
       role="search"
       inert
@@ -88,8 +84,8 @@ const links = [
         id="catalog-search"
         type="search"
         name="q"
-        aria-label={t("search.label")}
-        placeholder={t("search.placeholder")}
+        aria-label="Search apps"
+        placeholder="Search apps"
         autocomplete="off"
         data-catalog-search-input
       />
@@ -97,7 +93,7 @@ const links = [
     </form>
     <nav
       class="col-start-3 row-start-1 hidden items-center justify-end gap-x-4 text-sm md:flex"
-      aria-label={t("nav.main")}
+      aria-label="Main navigation"
     >
       {links.map(({ href, label, current }) => (
         <Link href={href} aria-current={current ? "page" : undefined}>

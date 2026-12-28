@@ -3,7 +3,6 @@ import { z } from "zod";
 import { parseDescription, projectLinks } from "#catalog/appstream";
 import { developerUrl } from "#catalog/developer";
 import { readResponse, safeFetch } from "#catalog/http";
-import { normalizeLocale } from "#catalog/localization";
 import { appstreamMetadataSchema } from "#catalog/schema";
 
 const flathubSchema = z.object({
@@ -59,7 +58,6 @@ interface FlathubMedia {
   icon: string;
   screenshots: Array<{
     caption: string;
-    captionTranslations?: Record<string, string>;
     source: string | undefined;
   }>;
 }
@@ -72,30 +70,6 @@ export function readFlathubAppstream(value: unknown) {
     level !== "none" && description ? [description] : [],
   );
   const links = projectLinks(app.urls);
-  const ratingTranslations = Object.fromEntries(
-    Object.entries(ratings).flatMap(([language, translatedRating]) => {
-      if (translatedRating === rating) {
-        return [];
-      }
-
-      const translatedWarnings = translatedRating.categories.flatMap(({ level, description }) =>
-        level !== "none" && description ? [description] : [],
-      );
-
-      return [
-        [
-          normalizeLocale(language),
-          {
-            contentRating: {
-              label: translatedRating.minimumAgeText,
-              ...(translatedWarnings.length ? { warnings: translatedWarnings } : {}),
-            },
-          },
-        ],
-      ];
-    }),
-  );
-
   return appstreamMetadataSchema.parse({
     id: app.id,
     name: app.name,
@@ -121,7 +95,6 @@ export function readFlathubAppstream(value: unknown) {
     ...(app.keywords?.length ? { keywords: app.keywords } : {}),
     categories: app.categories,
     ...(app.mimetypes?.length ? { mimeTypes: app.mimetypes } : {}),
-    ...(Object.keys(ratingTranslations).length ? { translations: ratingTranslations } : {}),
   });
 }
 
@@ -145,99 +118,14 @@ export function readFlathubAssets(value: unknown): FlathubMedia {
   };
 }
 
-export function mergeFlathubTranslation(
-  metadata: z.infer<typeof appstreamMetadataSchema>,
-  media: FlathubMedia,
-  value: unknown,
-  locale: string,
-) {
-  const localized = readFlathubAppstream(value);
-
-  if (localized.id !== metadata.id) {
-    throw new Error(
-      `Translated AppStream response has id ${localized.id}, expected ${metadata.id}`,
-    );
-  }
-
-  const translation: Record<string, unknown> = {
-    ...metadata.translations?.[normalizeLocale(locale)],
-  };
-  const addIfDifferent = (field: string, translated: unknown, original: unknown) => {
-    if (translated !== undefined && JSON.stringify(translated) !== JSON.stringify(original)) {
-      translation[field] = translated;
-    }
-  };
-
-  addIfDifferent("name", localized.name, metadata.name);
-  addIfDifferent("summary", localized.summary, metadata.summary);
-  addIfDifferent("description", localized.description, metadata.description);
-  addIfDifferent("developerName", localized.developer.name, metadata.developer.name);
-  addIfDifferent("keywords", localized.keywords, metadata.keywords);
-
-  const translatedRating: Record<string, unknown> = {};
-
-  if (
-    localized.contentRating?.label !== undefined &&
-    localized.contentRating.label !== metadata.contentRating?.label
-  ) {
-    translatedRating.label = localized.contentRating.label;
-  }
-
-  if (
-    localized.contentRating?.warnings !== undefined &&
-    JSON.stringify(localized.contentRating.warnings) !==
-      JSON.stringify(metadata.contentRating?.warnings)
-  ) {
-    translatedRating.warnings = localized.contentRating.warnings;
-  }
-
-  if (Object.keys(translatedRating).length) {
-    translation.contentRating = translatedRating;
-  }
-
-  const normalizedLocale = normalizeLocale(locale);
-  const translations = {
-    ...metadata.translations,
-    ...(Object.keys(translation).length ? { [normalizedLocale]: translation } : {}),
-  };
-  const localizedScreenshots = new Map(
-    readFlathubAssets(value).screenshots.map((screenshot) => [screenshot.source, screenshot]),
-  );
-
-  return {
-    metadata: appstreamMetadataSchema.parse({
-      ...metadata,
-      ...(Object.keys(translations).length ? { translations } : {}),
-    }),
-    media: {
-      ...media,
-      screenshots: media.screenshots.map((screenshot) => {
-        const translatedCaption = localizedScreenshots.get(screenshot.source)?.caption;
-
-        return {
-          ...screenshot,
-          ...(translatedCaption && translatedCaption !== screenshot.caption
-            ? {
-                captionTranslations: {
-                  ...screenshot.captionTranslations,
-                  [normalizedLocale]: translatedCaption,
-                },
-              }
-            : {}),
-        };
-      }),
-    },
-  };
-}
-
-async function fetchFlathubAppstream(id: string, locale: string, label: string) {
+async function fetchFlathubAppstream(id: string, label: string) {
   const url = new URL(`https://flathub.org/api/v2/appstream/${encodeURIComponent(id)}`);
 
-  url.searchParams.set("locale", locale);
+  url.searchParams.set("locale", "en");
   const response = await safeFetch(url.toString(), { signal: AbortSignal.timeout(30_000) });
 
   if (!response.ok) {
-    throw new Error(`${label}: ${locale} AppStream request failed with HTTP ${response.status}`);
+    throw new Error(`${label}: AppStream request failed with HTTP ${response.status}`);
   }
 
   return JSON.parse(
@@ -245,35 +133,10 @@ async function fetchFlathubAppstream(id: string, locale: string, label: string) 
   ) as unknown;
 }
 
-export async function readFlathubSource(
-  id: string,
-  label: string,
-  locales: readonly string[],
-  defaultLocale: string,
-) {
-  const localizedSources = new Map(
-    await Promise.all(
-      locales.map(
-        async (locale) => [locale, await fetchFlathubAppstream(id, locale, label)] as const,
-      ),
-    ),
-  );
-  const defaultSource = localizedSources.get(defaultLocale);
-  let metadata = readFlathubAppstream(defaultSource);
-  let media = readFlathubAssets(defaultSource);
-
-  for (const locale of locales) {
-    if (locale === defaultLocale) {
-      continue;
-    }
-
-    ({ metadata, media } = mergeFlathubTranslation(
-      metadata,
-      media,
-      localizedSources.get(locale),
-      locale,
-    ));
-  }
+export async function readFlathubSource(id: string, label: string) {
+  const source = await fetchFlathubAppstream(id, label);
+  const metadata = readFlathubAppstream(source);
+  const media = readFlathubAssets(source);
 
   if (metadata.id !== id) {
     throw new Error(`${label}: AppStream response has the wrong application id`);

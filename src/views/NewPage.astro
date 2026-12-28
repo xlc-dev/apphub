@@ -3,8 +3,7 @@ import AppCollection from "@/components/AppCollection.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getNewApps, localizeAppSummaries } from "@/lib/catalog-queries";
-import { getLocale, translate } from "@/lib/i18n";
+import { getNewApps } from "@/lib/catalog-queries";
 
 interface Props {
   page?: number;
@@ -12,30 +11,24 @@ interface Props {
 
 const { page = 1 } = Astro.props;
 const collection = await getNewApps();
-const locale = getLocale(Astro.currentLocale);
-const apps = await localizeAppSummaries(collection.apps, locale);
+const apps = collection.apps;
 const { windowDays } = collection;
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 ---
 
 <BaseLayout
-  title={t("new.title")}
-  description={t("new.description", { days: windowDays })}
+  title="New apps"
+  description={`Apps added to AppHub in the last ${windowDays} days.`}
   index={page === 1}
 >
   <Page>
-    <PageHeader
-      title={t("new.title")}
-      description={t("new.shortDescription", { days: windowDays })}
-    />
+    <PageHeader title="New apps" description={`Added to AppHub in the last ${windowDays} days.`} />
     <AppCollection
       apps={apps}
       basePath="/new/"
-      empty={t("new.none")}
-      heading={t("apps.applications")}
+      empty="No new apps are available."
+      heading="Applications"
       page={page}
-      paginationLabel={t("new.pages")}
+      paginationLabel="New app pages"
     />
   </Page>
 </BaseLayout>

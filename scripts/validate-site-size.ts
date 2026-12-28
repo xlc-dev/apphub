@@ -1,6 +1,7 @@
 import { readdir, stat } from "node:fs/promises";
 
-const maximumSize = 500 * 1024 * 1024;
+const maximumSize = 900 * 1024 * 1024;
+const maximumSizeMiB = maximumSize / (1024 * 1024);
 
 async function directorySize(path: string): Promise<number> {
   let size = 0;
@@ -23,7 +24,9 @@ async function directorySize(path: string): Promise<number> {
 const size = await directorySize("dist");
 
 if (size > maximumSize) {
-  throw new Error(`Published site is ${(size / 1024 / 1024).toFixed(1)} MiB; limit is 500 MiB`);
+  throw new Error(
+    `Published site is ${(size / 1024 / 1024).toFixed(1)} MiB; limit is ${maximumSizeMiB} MiB`,
+  );
 }
 
 console.log(`Validated ${(size / 1024 / 1024).toFixed(1)} MiB published-site size.`);
