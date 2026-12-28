@@ -1,0 +1,53 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.gitlab.librewolf-community"
+  },
+  "addedAt": "2026-12-28",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/LibreWolf-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.gitlab.librewolf-community",
+          "access": "own"
+        },
+        {
+          "name": "org.a11y.Bus",
+          "access": "talk"
+        },
+        {
+          "name": "org.freedesktop.FileManager1",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.gitlab.librewolf-community",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
