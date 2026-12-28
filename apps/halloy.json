@@ -1,0 +1,44 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.squidowl.halloy"
+  },
+  "addedAt": "2026-12-27",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/halloy-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.org.squidowl.halloy",
+          "access": "own"
+        },
+        {
+          "name": "org.squidowl.halloy",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
