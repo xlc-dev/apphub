@@ -9,11 +9,22 @@ import {
   searchCardSelectors,
   searchPage,
 } from "#lib/search";
+import { isSearchIndexManifest } from "#lib/search-index-format";
 
 import { buttonClasses } from "../components/ui/buttonStyles.ts";
 import { optimizeImageLoading } from "./image-loading.ts";
 
 const paginationControlClass = buttonClasses("outline", "default");
+
+async function fetchSearchJson(url: string, failed: (status: number) => string) {
+  const response = await fetch(url);
+
+  if (!response.ok) {
+    throw new Error(failed(response.status));
+  }
+
+  return response.json() as Promise<unknown>;
+}
 
 function isCatalogHistoryState(value: unknown): value is { apphubCatalog: true } {
   return (
@@ -243,13 +254,30 @@ export function initializeCatalogSearch() {
     const indexPath = currentCategory
       ? `/search-index/${encodeURIComponent(currentCategory)}.json`
       : "/search-index.json";
-    index ??= (await fetch(sitePath(localePath(indexPath, locale))).then((response) => {
-      if (!response.ok) {
-        throw new Error(t("search.failed", { status: response.status }));
+
+    if (!index) {
+      const failed = (status: number) => t("search.failed", { status });
+      const manifest = await fetchSearchJson(sitePath(localePath(indexPath, locale)), failed);
+
+      if (!isSearchIndexManifest(manifest)) {
+        throw new Error(t("search.invalid"));
       }
 
-      return response.json();
-    })) as SearchIndexEntry[];
+      const localeRoot = new URL(sitePath(localePath("/", locale)), location.origin);
+      const shards = await Promise.all(
+        manifest.shards.map(async (shard) => {
+          const entries = await fetchSearchJson(new URL(shard, localeRoot).toString(), failed);
+
+          if (!Array.isArray(entries)) {
+            throw new Error(t("search.invalid"));
+          }
+
+          return entries as SearchIndexEntry[];
+        }),
+      );
+
+      index = shards.flat();
+    }
 
     const requestedPage = Number(url.searchParams.get("page") ?? "1");
     const page = searchPage(index, query, filters, requestedPage);

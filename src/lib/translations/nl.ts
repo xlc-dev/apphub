@@ -14,6 +14,7 @@ export const nl: Record<MessageKey, string> = {
   "search.empty": "Geen apps gevonden met deze filters.",
   "search.pages": "Pagina's met zoekresultaten",
   "search.failed": "Opvragen van de zoekindex is mislukt met HTTP {status}",
+  "search.invalid": "Zoekindexreactie is ongeldig",
   "apps.all": "Alle apps",
   "apps.allCategories": "Alle categorieën",
   "apps.categories": "Categorieën",

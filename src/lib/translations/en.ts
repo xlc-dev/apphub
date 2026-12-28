@@ -12,6 +12,7 @@ export const en = {
   "search.empty": "No apps match these filters.",
   "search.pages": "Search result pages",
   "search.failed": "Search index request failed with HTTP {status}",
+  "search.invalid": "Search index response is invalid",
   "apps.all": "All apps",
   "apps.allCategories": "All categories",
   "apps.categories": "Categories",

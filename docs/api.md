@@ -54,7 +54,8 @@ The GitHub Pages deployment allows browser requests from any origin. A self-host
 do the same if third-party websites need to use its API.
 
 There is no server-side search. Clients can download the paginated app summaries and search them
-locally. AppHub's website uses a generated `/search-index.json` file for each locale.
+locally. AppHub's website uses a generated `/search-index.json` manifest for each locale, which
+points to bounded shards under `/search-index/shards/`.
 
 API and hosted-media URLs are paths on the AppHub origin. Resolve them against the origin of the
 response. Upstream source and download URLs are absolute. `webUrl` points to the AppHub page, but a
@@ -170,7 +171,8 @@ Every generated response is checked against the API schema. Size limits are:
 - Application detail: 128 KiB
 - Metadata: 16 KiB
 - JSON Schema: 512 KiB
-- Search index: 512 KiB
+- Search index manifest: 16 KiB
+- Search index shard: 256 KiB
 
 The public API schema is separate from the internal catalog schema. Catalog changes cannot change
 API v1 by accident. Sandbox v1 is shared with the catalog and accepts folder paths as filesystem

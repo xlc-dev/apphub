@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
+import { isAbsolute, relative, resolve } from "node:path";
 
 import { readCatalogSnapshot } from "#catalog/snapshot";
 import {
@@ -10,13 +11,15 @@ import {
   apiV1ResourceSchema,
 } from "#lib/api-v1-schema";
 import { localeDefinitions, locales } from "#lib/locales";
+import { isSearchIndexManifest, searchIndexShardLimit } from "#lib/search-index-format";
 
 const limits = {
   collection: 128 * 1024,
   app: 128 * 1024,
   metadata: 16 * 1024,
   schema: 512 * 1024,
-  searchIndex: 512 * 1024,
+  searchManifest: 16 * 1024,
+  searchShard: searchIndexShardLimit,
 };
 
 async function checkSize(path: string, limit: number) {
@@ -64,6 +67,75 @@ async function checkServedTufFiles() {
 
   for (const file of served) {
     JSON.parse(await readFile(`dist/api/v1/tuf/${file}`, "utf8"));
+  }
+}
+
+async function validateSearchIndexes(expectedAppCount: number) {
+  const shardCounts = new Map<string, number>();
+
+  const readShard = async (shardPath: string) => {
+    const cached = shardCounts.get(shardPath);
+
+    if (cached !== undefined) {
+      return cached;
+    }
+
+    await checkSize(shardPath, limits.searchShard);
+    const shard = JSON.parse(await readFile(shardPath, "utf8")) as unknown;
+
+    if (!Array.isArray(shard)) {
+      throw new Error(`${shardPath}: search index shard is not an array`);
+    }
+
+    shardCounts.set(shardPath, shard.length);
+
+    return shard.length;
+  };
+
+  for (const locale of locales) {
+    const root = `dist${localeDefinitions[locale].path}`;
+    const fullManifestPath = `${root}/search-index.json`;
+    const manifestPaths = [
+      fullManifestPath,
+      ...(await optionalJsonNames(`${root}/search-index`)).map(
+        (name) => `${root}/search-index/${name}`,
+      ),
+    ];
+
+    for (const manifestPath of manifestPaths) {
+      await checkSize(manifestPath, limits.searchManifest);
+      const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as unknown;
+
+      if (!isSearchIndexManifest(manifest)) {
+        throw new Error(`${manifestPath}: search index manifest is invalid`);
+      }
+
+      let entryCount = 0;
+      const shardRoot = resolve(root, "search-index", "shards");
+
+      for (const shardUrl of manifest.shards) {
+        const shardPath = resolve(root, shardUrl);
+        const shardRelativePath = relative(shardRoot, shardPath);
+
+        if (
+          shardRelativePath === "" ||
+          shardRelativePath.startsWith("..") ||
+          isAbsolute(shardRelativePath)
+        ) {
+          throw new Error(
+            `${manifestPath}: shard ${shardUrl} is outside the search index directory`,
+          );
+        }
+
+        entryCount += await readShard(shardPath);
+      }
+
+      if (manifestPath === fullManifestPath && entryCount !== expectedAppCount) {
+        throw new Error(
+          `${manifestPath}: indexed ${entryCount} apps but expected ${expectedAppCount}`,
+        );
+      }
+    }
   }
 }
 
@@ -133,11 +205,7 @@ if (
   throw new Error("API app, pagination, and status counts do not match");
 }
 
-await Promise.all(
-  locales
-    .map((locale) => `dist${localeDefinitions[locale].path}/search-index.json`)
-    .map((path) => checkSize(path, limits.searchIndex)),
-);
+await validateSearchIndexes(metadata.counts.apps);
 
 await checkServedTufFiles();
 
