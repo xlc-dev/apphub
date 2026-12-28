@@ -1,0 +1,50 @@
+{
+  "id": "org.ghidra_sre.Ghidra",
+  "name": "Ghidra",
+  "summary": "Ghidra Reverse Engineering Suite",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ghidra is a software reverse engineering (SRE) framework. This framework includes a suite of full-featured, high-end software analysis tools that enable users to analyze compiled code."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Capabilities include disassembly, assembly, decompilation, graphing, and scripting, along with hundreds of other features. Ghidra supports a wide variety of processor instruction sets and executable formats and can be run in both user-interactive and automated modes. Users may also develop their own Ghidra plug-in components and/or scripts using Java or Python."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "National Security Agency",
+    "url": "https://github.com/NationalSecurityAgency"
+  },
+  "homepage": "https://ghidra-sre.org/",
+  "repository": "https://github.com/NationalSecurityAgency/ghidra",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.ghidra_sre.Ghidra/issues",
+    "help": "https://htmlpreview.github.io/?https://github.com/NationalSecurityAgency/ghidra/blob/stable/GhidraDocs/CheatSheet.html",
+    "contribute": "https://github.com/NationalSecurityAgency/ghidra/blob/master/CONTRIBUTING.md",
+    "faq": "https://github.com/NationalSecurityAgency/ghidra/wiki/Frequently-asked-questions"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "assembler",
+    "assembly",
+    "asm"
+  ],
+  "categories": [
+    "Development"
+  ]
+}

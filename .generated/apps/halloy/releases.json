@@ -1,0 +1,43 @@
+{
+  "appId": "org.squidowl.halloy",
+  "releases": [
+    {
+      "version": "2026.10.1@2026-12-22_1797965541",
+      "publishedAt": "2026-12-22T18:52:23Z",
+      "page": "https://github.com/pkgforge-dev/halloy-AppImage/releases/tag/2026.10.1%402026-12-22_1797965541",
+      "releaseId": "493360720",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Halloy-2026.10.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/halloy-AppImage/releases/download/2026.10.1%402026-12-22_1797965541/Halloy-2026.10.1-anylinux-x86_64.AppImage",
+          "assetId": "923343654",
+          "size": 39733741,
+          "sha256": "3c1aa14ab83788cd4e192d8d10a5eac477a4148e76d90db47cce0ac7ef964bab",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 71516,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/halloy-AppImage/releases/tag/2026.10.1%402026-12-22_1797965541"
+          }
+        }
+      ]
+    }
+  ]
+}

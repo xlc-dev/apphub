@@ -1,0 +1,100 @@
+{
+  "id": "org.kde.kdenlive",
+  "name": "Kdenlive",
+  "summary": "Video editor",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kdenlive is a video editing application with support for many audio and video formats. It offers advanced editing features, a variety of effects and transitions, color correction, audio post-production and subtitling tools. Additionally, it provides the flexibility to render into practically any format of your choice."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Nested Sequences"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Configurable interface and shortcuts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Scopes: Histogram, Vectorscope, RGB Parade, Waveform and Audio Meter"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Proxy editing"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Free online assets and templates"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Motion tracking"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "AI powered tools"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-only",
+  "developer": {
+    "name": "KDE",
+    "url": "https://kdenlive.org/?mtm_campaign=appstream_data&mtm_kwd=homepage"
+  },
+  "homepage": "https://kdenlive.org/?mtm_campaign=appstream_data&mtm_kwd=homepage",
+  "repository": "https://invent.kde.org/multimedia/kdenlive",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?product=kdenlive",
+    "help": "https://docs.kdenlive.org/?mtm_campaign=appstream_data&mtm_kwd=help",
+    "contact": "https://kdenlive.org/support/?mtm_campaign=appstream_data&mtm_kwd=contact",
+    "donation": "https://kdenlive.org/fund/?mtm_campaign=appstream_data&mtm_kwd=donation",
+    "translate": "https://l10n.kde.org/",
+    "contribute": "https://kdenlive.org/get-involved/?mtm_campaign=appstream_data&mtm_kwd=contribute"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "editing",
+    "video",
+    "audio"
+  ],
+  "categories": [
+    "AudioVideo",
+    "AudioVideoEditing"
+  ]
+}

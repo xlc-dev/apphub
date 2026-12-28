@@ -1,0 +1,131 @@
+{
+  "id": "org.gnome.gThumb",
+  "name": "Thumbnails",
+  "summary": "View and organize your images",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Image viewer, editor, browser and organizer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "View images: PNG, JPEG, WEBP, SVG, JXL, HEIF, AVIF, TIFF, GIF, RAW."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Edit images: scale, rotate and crop images, change contrast, brightness and saturation, as well as other color transformations."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "View and edit embedded metadata: EXIF, IPTC and XMP."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "File manager operations: copy, move, rename and delete files and folders, execute scripts on the selected files."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Image specific tools:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "JPEG lossless transformations"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Image resize"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Format conversion"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Slideshow"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Setting an image as desktop background"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Add comments and other metadata to images, organize images in catalogs and catalogs in libraries, search for images and save the result as a catalog."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "Paolo Bacchilega",
+    "url": "https://gitlab.gnome.org/GNOME"
+  },
+  "homepage": "https://gitlab.gnome.org/GNOME/gthumb/",
+  "repository": "https://gitlab.gnome.org/GNOME/gthumb/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.gnome.gThumb/issues",
+    "translate": "https://l10n.gnome.org/module/gthumb/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Image",
+    "Viewer"
+  ],
+  "categories": [
+    "Graphics",
+    "Viewer",
+    "RasterGraphics",
+    "2DGraphics",
+    "Photography"
+  ]
+}

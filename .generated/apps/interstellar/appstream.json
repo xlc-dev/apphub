@@ -1,0 +1,42 @@
+{
+  "id": "one.jwr.interstellar",
+  "name": "Interstellar",
+  "summary": "Connect with the fediverse",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Interstellar is a fediverse client, allowing you to access your Mbin/Lemmy/PieFed accounts and interact with your favorite communities."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-only",
+  "developer": {
+    "name": "jwr1",
+    "url": "https://github.com/interstellar-app"
+  },
+  "homepage": "https://interstellar.jwr.one",
+  "repository": "https://github.com/interstellar-app/interstellar",
+  "links": {
+    "bugtracker": "https://github.com/interstellar-app/interstellar/issues",
+    "contact": "https://matrix.to/#/#interstellar-space:matrix.org"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 15,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Uncontrolled audio or video chat functionality between users"
+    ]
+  },
+  "keywords": [
+    "lemmy",
+    "mbin",
+    "piefed"
+  ],
+  "categories": [
+    "Network"
+  ]
+}

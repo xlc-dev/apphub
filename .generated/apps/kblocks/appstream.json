@@ -1,0 +1,35 @@
+{
+  "id": "org.kde.kblocks",
+  "name": "KBlocks",
+  "summary": "Falling Blocks Game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KBlocks is the classic falling blocks game. The idea is to stack the falling blocks to create horizontal lines without any gaps. When a line is completed it is removed, and more space is available in the play area. When there is not enough space for blocks to fall, the game is over."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kblocks/"
+  },
+  "homepage": "https://apps.kde.org/kblocks/",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=kblocks",
+    "help": "https://docs.kde.org/?application=kblocks",
+    "donation": "https://www.kde.org/community/donations/?app=kblocks&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game",
+    "ArcadeGame"
+  ]
+}

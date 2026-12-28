@@ -1,0 +1,45 @@
+{
+  "id": "org.keepassxc.KeePassXC",
+  "name": "KeePassXC",
+  "summary": "Secure and Full-featured Password Manager",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KeePassXC is a modern, secure, and open-source password manager for your most sensitive information. Designed for people with extremely high demands of secure personal data management. You can store many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file. Major features include: Auto-Type into any window, browser integration, password generator, advanced search, comprehensive reports, FDO Secret Service integration, SSH agent key management, and many more!"
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "KeePassXC Team",
+    "url": "https://github.com/keepassxreboot"
+  },
+  "homepage": "https://keepassxc.org",
+  "repository": "https://github.com/keepassxreboot/keepassxc",
+  "links": {
+    "bugtracker": "https://github.com/keepassxreboot/keepassxc/issues",
+    "help": "https://keepassxc.org/docs/",
+    "contact": "https://keepassxc.org/team/#contact",
+    "donation": "https://keepassxc.org/donate/",
+    "translate": "https://explore.transifex.com/keepassxc/keepassxc/",
+    "contribute": "https://keepassxc.org/docs/#contribute",
+    "faq": "https://keepassxc.org/docs/#faq"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "security",
+    "privacy",
+    "yubikey"
+  ],
+  "categories": [
+    "Utility",
+    "Security"
+  ]
+}

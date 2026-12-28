@@ -1,0 +1,40 @@
+{
+  "id": "io.github.gopher64.gopher64",
+  "name": "Gopher64",
+  "summary": "Highly compatible N64 emulator, built-in netplay",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Gopher64 is an open-source Nintendo 64 emulator written in Rust. Although it is the successor to Simple64, Gopher64 was written from scratch. Where it made sense, portions of the code were adapted or inspired by existing elements in Simple64/Mupen64Plus and ares. Gopher64 does not use any per-game hacks or settings, and it does not use plugins."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "gopher64",
+    "url": "https://github.com/gopher64"
+  },
+  "homepage": "https://github.com/gopher64/gopher64",
+  "repository": "https://github.com/gopher64/gopher64",
+  "links": {
+    "bugtracker": "https://github.com/gopher64/gopher64/issues",
+    "donation": "https://www.patreon.com/loganmc10"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "emulator",
+    "Nintendo",
+    "64"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}

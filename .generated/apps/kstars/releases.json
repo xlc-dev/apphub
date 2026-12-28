@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.kstars",
+  "releases": [
+    {
+      "version": "3.8.6-1@2026-12-22_1797965121",
+      "publishedAt": "2026-12-22T18:45:23Z",
+      "page": "https://github.com/pkgforge-dev/KStars-AppImage/releases/tag/3.8.6-1%402026-12-22_1797965121",
+      "releaseId": "493351391",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KStars-3.8.6-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.6-1%402026-12-22_1797965121/KStars-3.8.6-1-anylinux-x86_64.AppImage",
+          "assetId": "923312260",
+          "size": 122524378,
+          "sha256": "ffd84a469d76a6c338f209d8c88bd6cfb707c5ee1495951307412a92546ed137",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 11956,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KStars-AppImage/releases/tag/3.8.6-1%402026-12-22_1797965121"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KStars-3.8.5-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.6-1%402026-12-22_1797965121/KStars-3.8.5-2-anylinux-aarch64.AppImage",
+          "assetId": "923312276",
+          "size": 106844134,
+          "sha256": "c8e8a6c252ad8292e5f376589633f8b0f42f4ff994b87776bb973053b6578e9c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 11970,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KStars-AppImage/releases/tag/3.8.6-1%402026-12-22_1797965121"
+          }
+        }
+      ]
+    }
+  ]
+}

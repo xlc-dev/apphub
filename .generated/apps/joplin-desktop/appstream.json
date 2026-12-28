@@ -1,0 +1,62 @@
+{
+  "id": "net.cozic.joplin_desktop",
+  "name": "Joplin",
+  "summary": "open source note taking and to-do application",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Joplin is a free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks. The notes are searchable, can be copied, tagged and modified either from the applications directly or from your own text editor. The notes are in Markdown format."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Notes exported from Evernote via .enex files can be imported into Joplin, including the formatted content (which is converted to Markdown), resources (images, attachments, etc.) and complete metadata (geolocation, updated time, created time, etc.). Plain Markdown files can also be imported."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The notes can be synchronised with various cloud services including Nextcloud, Dropbox, OneDrive, WebDAV or the file system (for example with a network directory). When synchronising the notes, notebooks, tags and other metadata are saved to plain text files which can be easily inspected, backed up and moved around."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The application is available for Windows, Linux, macOS, Android and iOS (the terminal app also works on FreeBSD). A Web Clipper, to save web pages and screenshots from your browser, is also available for Firefox and Chrome."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "AGPL-3.0-or-later",
+  "developer": {
+    "name": "laurent22",
+    "url": "https://github.com/laurent22"
+  },
+  "homepage": "https://joplinapp.org/",
+  "repository": "https://github.com/laurent22/joplin",
+  "links": {
+    "bugtracker": "https://github.com/flathub/net.cozic.joplin_desktop/issues",
+    "donation": "https://joplinapp.org/donate/",
+    "faq": "https://joplinapp.org/faq/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Office"
+  ]
+}

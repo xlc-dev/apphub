@@ -1,0 +1,73 @@
+{
+  "appId": "org.keepassxc.KeePassXC",
+  "releases": [
+    {
+      "version": "2.8.0-6@2026-12-22_1797965249",
+      "publishedAt": "2026-12-22T18:47:31Z",
+      "page": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/tag/2.8.0-6%402026-12-22_1797965249",
+      "releaseId": "493354176",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KeePassXC-2.8.0-6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-6%402026-12-22_1797965249/KeePassXC-2.8.0-6-anylinux-x86_64.AppImage",
+          "assetId": "923321713",
+          "size": 40971543,
+          "sha256": "f08269db74f75a7f6dd3fd2abf15c2af9ba37526b2bce09d32660101bc1ef616",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 32273,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/tag/2.8.0-6%402026-12-22_1797965249"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KeePassXC-2.8.0-6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-6%402026-12-22_1797965249/KeePassXC-2.8.0-6-anylinux-aarch64.AppImage",
+          "assetId": "923321717",
+          "size": 41191527,
+          "sha256": "50ee0695946efab60abc415142819b434004ea54dbbcc69fb60d79360fbf4ef4",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 32274,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/tag/2.8.0-6%402026-12-22_1797965249"
+          }
+        }
+      ]
+    }
+  ]
+}

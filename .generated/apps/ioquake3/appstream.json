@@ -1,0 +1,47 @@
+{
+  "id": "org.ioquake3.ioquake3",
+  "name": "ioquake3",
+  "summary": "Free and open-source Quake 3 based engine",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "ioquake3 is a free and open-source software first person shooter engine based on the Quake 3: Arena and Quake 3: Team Arena source code."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The source code is licensed under the GPL version 2, and was first released under that license by id software on August 20th, 2005. Since then, our dedicated team has been working hard to improve it, fixing bugs, and adding just the right new features to make the engine even better than before."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "The ioquake Group",
+    "url": "https://github.com/ioquake"
+  },
+  "homepage": "https://ioquake3.org",
+  "repository": "https://github.com/ioquake/ioq3",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.ioquake3.ioquake3/issues"
+  },
+  "contentRating": {
+    "label": "Adults Only",
+    "minimumAge": 18,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Uncontrolled audio or video chat functionality between users",
+      "Graphic violence involving realistic characters • Depictions of bloodshed and the mutilation of body parts"
+    ]
+  },
+  "categories": [
+    "Game",
+    "ActionGame"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "org.kde.kpat",
+  "name": "KPatience",
+  "summary": "Solitaire card game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KPat (aka KPatience) is a relaxing card sorting game. To win the game a player has to arrange a single deck of cards in certain order amongst each other."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/kpat"
+  },
+  "homepage": "https://apps.kde.org/kpat",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=kpat",
+    "help": "https://docs.kde.org/?application=kpat",
+    "donation": "https://www.kde.org/community/donations/?app=kpat&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "castle",
+    "freecell",
+    "gold"
+  ],
+  "categories": [
+    "Game",
+    "CardGame"
+  ]
+}

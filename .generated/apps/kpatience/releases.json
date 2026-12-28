@@ -1,0 +1,73 @@
+{
+  "appId": "org.kde.kpat",
+  "releases": [
+    {
+      "version": "26.12.0-1@2026-12-22_1797965040",
+      "publishedAt": "2026-12-22T18:44:02Z",
+      "page": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965040",
+      "releaseId": "493349687",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "KPatience-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.12.0-1%402026-12-22_1797965040/KPatience-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "923306287",
+          "size": 73259733,
+          "sha256": "42d5fe8b73eab67a30084d7c519ebdce5b9478133ff7c72e4bda9b148fd1d8e6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 67794,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965040"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "KPatience-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.12.0-1%402026-12-22_1797965040/KPatience-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "923306289",
+          "size": 73424929,
+          "sha256": "fd4ee00a7a74ad97f790b6a9f3d05a438603915a3ee2a9b36e51829fe883e2c1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 67790,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965040"
+          }
+        }
+      ]
+    }
+  ]
+}

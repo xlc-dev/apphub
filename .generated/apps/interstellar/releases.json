@@ -1,0 +1,70 @@
+{
+  "appId": "one.jwr.interstellar",
+  "releases": [
+    {
+      "version": "v0.12.0",
+      "publishedAt": "2026-11-28T20:51:41Z",
+      "page": "https://github.com/interstellar-app/interstellar/releases/tag/v0.12.0",
+      "notes": "## Features\n\n- Show user display names for Mbin; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/410.\n- Add hashtag support for Mbin; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/411.\n- Add support for PieFed image galleries; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/430.\n- Show comments and replies in Mbin Combined feeds; by @melroy89 in https://github.com/interstellar-app/interstellar/pull/434.\n\n## Fixes\n\n- Remove extraneous `text` parameter when sharing a file; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/407.\n- Fix files downloaded on Android so they appear in the media gallery, and don't show \"downloaded file\" message if cancelled download; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/416.\n- Handle specific case (if content is too long and has no whitespace) that caused extremely slow markdown parsing; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/419.\n- Fix markdown mention matching errors; by @olorin99 and @jwr1 in https://github.com/interstellar-app/interstellar/pull/418 & https://github.com/interstellar-app/interstellar/pull/429.\n- Fix issue that prevented creating posts on PieFed; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/422.\n- Fix issue with sorting user comments by top on Lemmy; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/428.\n- Fix Interstellar feeds from earlier app versions not being importable; by @jwr1 in https://github.com/interstellar-app/interstellar/pull/431.\n\n## Other\n\n- Use Mbin's server side combined API for the combined feed view; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/409.\n- Clarify action button values; by @olorin99 in https://github.com/interstellar-app/interstellar/pull/414.\n- Cache user & community mentions that are not found; by @jwr1 in https://github.com/interstellar-app/interstellar/pull/432.\n- Translations update from Hosted Weblate; in https://github.com/interstellar-app/interstellar/pull/408.\n- Upgrade dependencies and add a Nix development environment; by @jwr1 in https://github.com/interstellar-app/interstellar/pull/435.\n\n\n**Full Changelog**: https://github.com/interstellar-app/interstellar/compare/v0.11.4...v0.12.0",
+      "releaseId": "461654089",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "interstellar-linux-x86_64.AppImage",
+          "url": "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-x86_64.AppImage",
+          "assetId": "805222690",
+          "size": 93397341,
+          "sha256": "17d011169b8b2412f7f540f1ce34bff2aa5d44c08d8af5b8905dfbcf419a17d5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 3083496,
+              "bytesUsed": 90313845
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/interstellar-app/interstellar/releases/tag/v0.12.0"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "interstellar-linux-aarch64.AppImage",
+          "url": "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-aarch64.AppImage",
+          "assetId": "805227042",
+          "size": 85994924,
+          "sha256": "7f7642d05e1891e1b28a5298b3155fb1f9840306bffa15ed3bce02220206114f",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": false
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 2852888,
+              "bytesUsed": 83142036
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/interstellar-app/interstellar/releases/tag/v0.12.0"
+          }
+        }
+      ]
+    }
+  ]
+}

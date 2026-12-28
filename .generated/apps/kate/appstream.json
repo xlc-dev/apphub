@@ -1,0 +1,216 @@
+{
+  "id": "org.kde.kate",
+  "name": "Kate",
+  "summary": "Advanced text editor",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kate is a fast multi-document, multi-view text editor for programmers by KDE. It features stuff like LSP (Language Server Protocol) support, projects, multiple cursors and selections, git integration, folder wide search, horizontal and vertical splits, vi mode, syntax highlighting for 300+ languages, built-in terminal, dynamic word wrap and much more. It is available on Linux, BSD, Windows and MacOS."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "MDI, window splitting, window tabbing"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Spell checking"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "CR, CRLF, LF newline support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Encoding support (utf-8, utf-16, ascii etc.)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Encoding conversion"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Regular expression based find & replace"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Syntax highlighting for 300+ languages"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Code and text folding"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multiple cursors and multiple selections"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Block selection mode"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Auto indentation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Auto completion support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Shell integration"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Wide protocol support (http, ftp, ssh, webdav etc.)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extensible via plugins"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Integrated terminal"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Scriptable using JavaScript"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vi mode"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Intellisense support using LSP (Language Server Protocol)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "DAP (Debug Adapter Protocol) support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vertical tabs/document list"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Lightweight project support. Kate can open folders as projects"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Code formatting using native formatters such as clang-format, prettier etc"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Built in filesystem browser"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "CTags support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Project wide and folder wide search"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Git integration"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LGPL-2.1+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://kate-editor.org/"
+  },
+  "homepage": "https://kate-editor.org/",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=kate",
+    "help": "https://docs.kde.org/?application=kate",
+    "donation": "https://www.kde.org/community/donations/?app=kate&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "text",
+    "txt",
+    "editor"
+  ],
+  "categories": [
+    "Development",
+    "TextEditor"
+  ]
+}

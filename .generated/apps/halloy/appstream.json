@@ -1,0 +1,44 @@
+{
+  "id": "org.squidowl.halloy",
+  "name": "Halloy",
+  "summary": "IRC client written in Rust",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Halloy is an open-source IRC client written in Rust, with the Iced GUI library. It aims to provide a simple and fast client for macOS, Windows, and Linux."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "The Squidowl Development Team",
+    "url": "https://github.com/squidowl"
+  },
+  "homepage": "https://halloy.chat",
+  "repository": "https://github.com/squidowl/halloy",
+  "links": {
+    "bugtracker": "https://github.com/squidowl/halloy/issues",
+    "contribute": "https://halloy.chat/contributing",
+    "faq": "https://halloy.chat/getting-started"
+  },
+  "contentRating": {
+    "label": "Everyone 10+",
+    "minimumAge": 10,
+    "warnings": [
+      "Moderated chat functionality between users"
+    ]
+  },
+  "keywords": [
+    "IRC",
+    "IM",
+    "Chat"
+  ],
+  "categories": [
+    "Network",
+    "IRCClient"
+  ]
+}

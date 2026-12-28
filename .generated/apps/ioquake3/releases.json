@@ -1,0 +1,73 @@
+{
+  "appId": "org.ioquake3.ioquake3",
+  "releases": [
+    {
+      "version": "2d3151f65@2026-12-22_1797964978",
+      "publishedAt": "2026-12-22T18:43:00Z",
+      "page": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/tag/2d3151f65%402026-12-22_1797964978",
+      "releaseId": "493348415",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Quake_III_Arena-2d3151f65-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d3151f65%402026-12-22_1797964978/Quake_III_Arena-2d3151f65-anylinux-x86_64.AppImage",
+          "assetId": "923302212",
+          "size": 46590266,
+          "sha256": "450a445f25cd7b2493027260f440169b5de05c2cdad00ac5b305fd31b988476d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1432,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/tag/2d3151f65%402026-12-22_1797964978"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Quake_III_Arena-2d3151f65-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d3151f65%402026-12-22_1797964978/Quake_III_Arena-2d3151f65-anylinux-aarch64.AppImage",
+          "assetId": "923302224",
+          "size": 45816537,
+          "sha256": "7f72d3a6a39f2506d09a8fd696dabf2838b7e097677a1c261777085347ba7c1b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1433,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/tag/2d3151f65%402026-12-22_1797964978"
+          }
+        }
+      ]
+    }
+  ]
+}

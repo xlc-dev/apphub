@@ -1,0 +1,87 @@
+{
+  "id": "org.kde.haruna",
+  "name": "Haruna",
+  "summary": "Media player",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Open source media player with lots of options to make it work the way you want it."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "play online videos, through youtube-dl"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "supports youtube playlists"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "toggle playlist with mouse-over, playlist overlays the video"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "auto skip chapter containing certain words"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "configurable shortcuts and mouse buttons"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "quick jump to next chapter by middle click on progress bar"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "George Florea Bănuș",
+    "url": "https://haruna.kde.org"
+  },
+  "homepage": "https://haruna.kde.org",
+  "repository": "https://invent.kde.org/multimedia/haruna",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?product=haruna",
+    "donation": "https://github.com/sponsors/g-fb"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Player",
+    "Video",
+    "TV"
+  ]
+}

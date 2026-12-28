@@ -1,0 +1,97 @@
+{
+  "appId": "org.tuxfamily.hatari",
+  "releases": [
+    {
+      "version": "2.6.1-1@2026-10-25_1792902484",
+      "publishedAt": "2026-10-25T04:28:06Z",
+      "page": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-10-25_1792902484",
+      "releaseId": "423146529",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Hatari-2.6.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-x86_64.AppImage",
+          "assetId": "674083797",
+          "size": 24240009,
+          "sha256": "76ed93af02af8a5e78eef90ea0e7fe97afe06b8f1d101d3c98dc6ad3e3755325",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 22732993
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-10-25_1792902484"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Hatari-2.6.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-aarch64.AppImage",
+          "assetId": "674083794",
+          "size": 21669515,
+          "sha256": "1f61f67cfa0219f1403496a30d520591033b89df3acd7eb38426491be7cd58df",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 20291467
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-10-25_1792902484"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "Hatari-2.6.1-1-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-riscv64.AppImage",
+          "assetId": "674083796",
+          "size": 22478969,
+          "sha256": "fc9fc92ce8acad4800cc57fa205854e2837284deff68722a6130abeec8b30bd7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 20947457
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-10-25_1792902484"
+          }
+        }
+      ]
+    }
+  ]
+}

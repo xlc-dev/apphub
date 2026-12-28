@@ -1,0 +1,151 @@
+{
+  "id": "org.kde.knights",
+  "name": "KNights",
+  "summary": "Chess game",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KNights is a chess game. As a player, your goal is to defeat your opponent by checkmating their king."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Local play between two players on the same computer"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Play against any computer program that supports the XBoard protocol"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Play on the Free Internet Chess Server (FICS)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Watching two computer engines play against each other"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for legal move checking"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Markers for possible moves, opponent’s last move and sources of check"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Board borders and site notations"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Complete time control, with Plasma-styled clocks"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Several themes, with the possibility of downloading new ones from within the program"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Animated moves (configurable)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Views for playing on a chess server, including a seek graph, text console, and chat widget"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Option to undo and redo moves"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Graphic interface for making and receiving offers from remote players"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for the UCI protocol (used by Stockfish, Chessbase, and many others)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for saving and loading Portable game notation (PGN) files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Speak opponent’s moves"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Ability to control the program via a D-Bus interface"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/knights"
+  },
+  "homepage": "https://apps.kde.org/knights",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=knights",
+    "help": "https://docs.kde.org/?application=knights",
+    "donation": "https://www.kde.org/community/donations/?app=knights&source=appdata"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Game",
+    "BoardGame"
+  ]
+}

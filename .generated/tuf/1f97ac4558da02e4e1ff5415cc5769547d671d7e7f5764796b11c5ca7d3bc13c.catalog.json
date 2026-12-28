@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "9320c02d27cd8bf890241c3eee2a1d4943a1bcdb890f51cefd47c5afbc4a15f3",
-  "generatedAt": "2026-12-27T11:06:33.957Z",
+  "revision": "0d504c8da00a027598cc59bcfd3c66ded09c9b5261ddde05032775ab3dec0a17",
+  "generatedAt": "2026-12-28T11:38:09.524Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -13701,6 +13701,77 @@
       }
     },
     {
+      "id": "org.ghidra_sre.Ghidra",
+      "slug": "ghidra",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1413075573\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Ghidra-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Ghidra-AppImage"
+      },
+      "sandbox": {
+        "sha256": "bae2b425c661eedfd16a4353b35cbf135cf8a71830f9812fd6254c457366439f",
+        "policy": {
+          "network": "full",
+          "display": "x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.ghidra_sre.Ghidra",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.ghidra_sre.Ghidra",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "12.2-1@2026-12-22_1797965536",
+        "publishedAt": "2026-12-22T18:52:18Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Ghidra-AppImage/releases/download/12.2-1%402026-12-22_1797965536/Ghidra-12.2-1-anylinux-x86_64.AppImage",
+            "size": 398658886,
+            "sha256": "6d8695fcfb46440e1064c453bbcda214305d8f9199864270db3f0a142b226e6a",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 62081,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "com.ghostscript.ghostscript",
       "slug": "ghostscript",
       "status": "current",
@@ -14288,6 +14359,131 @@
       }
     },
     {
+      "id": "org.octave.Octave",
+      "slug": "gnu-octave",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1202389232\",\"configuredUrl\":\"https://github.com/pkgforge-dev/GNU-Octave-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/GNU-Octave-AppImage"
+      },
+      "sandbox": {
+        "sha256": "9b6a026f78cc3068f89ce6e07a50ae7c3cfaacd29ad933bc1deb0a7a403ccc96",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.octave.Octave",
+                "access": "own"
+              },
+              {
+                "name": "org.octave.Octave",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "11.3.0-1@2026-10-25_1792902689",
+        "publishedAt": "2026-10-25T04:31:30Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-x86_64.AppImage",
+            "size": 99978015,
+            "sha256": "41aff10001928e73f60df2dd94ca2c59f3531ac554907de946859198279196ab",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 98470999
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-aarch64.AppImage",
+            "size": 90366690,
+            "sha256": "9c4826c6a45f9a531530da1f38a2d69617c59e57d1bc1fd48cc1f137fd4a1e26",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 88988642
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-riscv64.AppImage",
+            "size": 100832368,
+            "sha256": "20ef4d6a664f028285cde780924d3d419643d771c3996e8b3e92213fd51901ba",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 99300856
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "ai.aaif.goose",
       "slug": "goose-desktop",
       "status": "current",
@@ -14386,6 +14582,213 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 46637,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.gopher64.gopher64",
+      "slug": "gopher64",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1184752500\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Gopher64-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Gopher64-AppImage"
+      },
+      "sandbox": {
+        "sha256": "991b22d7f63f6b1b49a2b21d4f265f164195116b7989a93494aa7c064f71d5ac",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.gopher64.gopher64",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.gopher64.gopher64",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v1.2.4@2026-12-07_1796675106",
+        "publishedAt": "2026-12-07T20:25:09Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Gopher64-AppImage/releases/download/v1.2.4%402026-12-07_1796675106/Gopher64-v1.2.4-anylinux-x86_64.AppImage",
+            "size": 46120166,
+            "sha256": "e9a9859f9bc2e422781f9972c434520d1229a77fde836f130993b74b366ab6b0",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 66438,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Gopher64-AppImage/releases/download/v1.2.4%402026-12-07_1796675106/Gopher64-v1.2.4-anylinux-aarch64.AppImage",
+            "size": 44033491,
+            "sha256": "c126523b0cbfc787358845bdebbb35b4893677da9218dcba84b7b3b6cf2066f0",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 66439,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "com.dec05eba.gpu_screen_recorder",
+      "slug": "gpu-screen-recorder",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1006294869\",\"configuredUrl\":\"https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage"
+      },
+      "sandbox": {
+        "sha256": "55a98b91525194a27262ce9d6c62b5909b43c0ba4c9a45ed4ad299e0ab6952d1",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.dec05eba.gpu_screen_recorder",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.Shell.Extensions",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KWin",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.dec05eba.gpu_screen_recorder",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "6.2.3@2026-12-15_1797318422",
+        "publishedAt": "2026-12-15T07:07:06Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage/releases/download/6.2.3%402026-12-15_1797318422/gpu-screen-recorder-6.2.3-anylinux-x86_64.AppImage",
+            "size": 44853467,
+            "sha256": "fdb1937164de1749e5165b69785e59f802915f821241523aab8dbd815eb1aebd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 3447,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage/releases/download/6.2.3%402026-12-15_1797318422/gpu-screen-recorder-6.2.3-anylinux-aarch64.AppImage",
+            "size": 38534827,
+            "sha256": "1dc63dcfaf4fa284d36eb04b1dc57eef68f73fbcf9cd286bbe6070f44714fced",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 3448,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -14732,6 +15135,404 @@
                 "bytesUsed": 9857,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.gnome.gThumb",
+      "slug": "gthumb",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1199243952\",\"configuredUrl\":\"https://github.com/pkgforge-dev/gThumb-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/gThumb-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b04beb3f80ac410e7f261ec09ef4ffc12bd0984940f12b78c3ed52b4693d819f",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.gThumb",
+                "access": "own"
+              },
+              {
+                "name": "org.gnome.gthumb",
+                "access": "own"
+              },
+              {
+                "name": "org.gtk.MountOperationHandler",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.gnome.gThumb",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "3.12.12-1@2026-11-01_1793557759",
+        "publishedAt": "2026-11-01T18:29:21Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/gThumb-AppImage/releases/download/3.12.12-1%402026-11-01_1793557759/gThumb-3.12.12-1-anylinux-x86_64.AppImage",
+            "size": 56480107,
+            "sha256": "3eef0c9a2a2da32e47e37bde2ddd6bec75dd2fb1d9a4daeabe99592b8954f791",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 54973091
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/gThumb-AppImage/releases/download/3.12.12-1%402026-11-01_1793557759/gThumb-3.12.12-1-anylinux-aarch64.AppImage",
+            "size": 53753483,
+            "sha256": "dc4d46582ff7ddd4c9e06e7ce3b09d63201d379a9682e4cb3504b86d5198ebfe",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 52375435
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.squidowl.halloy",
+      "slug": "halloy",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1445985760\",\"configuredUrl\":\"https://github.com/pkgforge-dev/halloy-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/halloy-AppImage"
+      },
+      "sandbox": {
+        "sha256": "0a6118693e5940e99b103af25f12619ea2db3fb50bd88dc221e66a69316a8e81",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.squidowl.halloy",
+                "access": "own"
+              },
+              {
+                "name": "org.squidowl.halloy",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2026.10.1@2026-12-22_1797965541",
+        "publishedAt": "2026-12-22T18:52:23Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/halloy-AppImage/releases/download/2026.10.1%402026-12-22_1797965541/Halloy-2026.10.1-anylinux-x86_64.AppImage",
+            "size": 39733741,
+            "sha256": "3c1aa14ab83788cd4e192d8d10a5eac477a4148e76d90db47cce0ac7ef964bab",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 71516,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.haruna",
+      "slug": "haruna",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1203440681\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Haruna-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Haruna-AppImage"
+      },
+      "sandbox": {
+        "sha256": "f3a1bca02b52855f3d866b39331fd2ac647312580d56899be89ced58851f7e1a",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-only"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.FileManager1",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.haruna",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.haruna",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.haruna",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.9.1-1@2026-12-22_1797965837",
+        "publishedAt": "2026-12-22T18:57:18Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402026-12-22_1797965837/Haruna-1.9.1-1-anylinux-x86_64.AppImage",
+            "size": 99187868,
+            "sha256": "813856611ee566f2c7c70707205a06fa1958935e81ecce6592002c353fa53606",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 4454,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402026-12-22_1797965837/Haruna-1.9.1-1-anylinux-aarch64.AppImage",
+            "size": 98216836,
+            "sha256": "ebf639dad8c45522d9e18b1200997888ed330d364b7bbe8c3736e00f16298dc5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 4454,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.tuxfamily.hatari",
+      "slug": "hatari",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1168149029\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Hatari-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Hatari-AppImage"
+      },
+      "sandbox": {
+        "sha256": "4255e37d1441839f19f13b07a4662e07ad2a7f1245ceae952b958e9adf893e8d",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.mpris.MediaPlayer2.org.tuxfamily.hatari",
+                "access": "own"
+              },
+              {
+                "name": "org.tuxfamily.hatari",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.6.1-1@2026-10-25_1792902484",
+        "publishedAt": "2026-10-25T04:28:06Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-x86_64.AppImage",
+            "size": 24240009,
+            "sha256": "76ed93af02af8a5e78eef90ea0e7fe97afe06b8f1d101d3c98dc6ad3e3755325",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 22732993
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-aarch64.AppImage",
+            "size": 21669515,
+            "sha256": "1f61f67cfa0219f1403496a30d520591033b89df3acd7eb38426491be7cd58df",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 20291467
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-10-25_1792902484/Hatari-2.6.1-1-anylinux-riscv64.AppImage",
+            "size": 22478969,
+            "sha256": "fc9fc92ce8acad4800cc57fa205854e2837284deff68722a6130abeec8b30bd7",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 20947457
               }
             },
             "installable": true
@@ -15553,6 +16354,179 @@
       }
     },
     {
+      "id": "one.jwr.interstellar",
+      "slug": "interstellar",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"208080793\",\"projectId\":\"730253649\",\"configuredUrl\":\"https://github.com/interstellar-app/interstellar\"}",
+        "evidence": "https://github.com/interstellar-app/interstellar"
+      },
+      "sandbox": {
+        "sha256": "b2bc0bdcab4a4cf140e149bb603113748ac08047eea0bc14796e3315806549d8",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "one.jwr.interstellar",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.one.jwr.interstellar",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.12.0",
+        "publishedAt": "2026-11-28T20:51:41Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-x86_64.AppImage",
+            "size": 93397341,
+            "sha256": "17d011169b8b2412f7f540f1ce34bff2aa5d44c08d8af5b8905dfbcf419a17d5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 3083496,
+                "bytesUsed": 90313845
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-aarch64.AppImage",
+            "size": 85994924,
+            "sha256": "7f7642d05e1891e1b28a5298b3155fb1f9840306bffa15ed3bce02220206114f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 2852888,
+                "bytesUsed": 83142036
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.ioquake3.ioquake3",
+      "slug": "ioquake3",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1163770027\",\"configuredUrl\":\"https://github.com/pkgforge-dev/ioquake3-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/ioquake3-AppImage"
+      },
+      "sandbox": {
+        "sha256": "dbc44614459059756649374fcc5b856bc509d9e8dcbf5114c2023661c1640a7b",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.ioquake3.ioquake3",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.ioquake3.ioquake3",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2d3151f65@2026-12-22_1797964978",
+        "publishedAt": "2026-12-22T18:43:00Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d3151f65%402026-12-22_1797964978/Quake_III_Arena-2d3151f65-anylinux-x86_64.AppImage",
+            "size": 46590266,
+            "sha256": "450a445f25cd7b2493027260f440169b5de05c2cdad00ac5b305fd31b988476d",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1432,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/2d3151f65%402026-12-22_1797964978/Quake_III_Arena-2d3151f65-anylinux-aarch64.AppImage",
+            "size": 45816537,
+            "sha256": "7f72d3a6a39f2506d09a8fd696dabf2838b7e097677a1c261777085347ba7c1b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1433,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.itsmattkc.isle_isle_portable",
       "slug": "isle-portable",
       "status": "current",
@@ -15866,6 +16840,415 @@
       }
     },
     {
+      "id": "net.cozic.joplin_desktop",
+      "slug": "joplin-desktop",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1323769731\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Joplin-Desktop-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Joplin-Desktop-AppImage"
+      },
+      "sandbox": {
+        "sha256": "a5d69025748a316752b7cd5cd737b8926bdc036091a0672a2a8d813091b1292a",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "net.cozic.joplin_desktop",
+                "access": "own"
+              },
+              {
+                "name": "org.a11y.Bus",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.cozic.joplin_desktop",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v3.6.16@2026-09-02_1788385775",
+        "publishedAt": "2026-09-02T21:49:36Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Joplin-Desktop-AppImage/releases/download/v3.6.16%402026-09-02_1788385775/Joplin-v3.6.16-anylinux-x86_64.AppImage",
+            "size": 152614156,
+            "sha256": "5bfb8fd2d514666193d3a63fc6a35f8a51ab32f987cd1c2ce612ec4f870a8a27",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1454864,
+                "bytesUsed": 151159292
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.kaffeine",
+      "slug": "kaffeine",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1124169974\",\"configuredUrl\":\"https://github.com/pkgforge-dev/kaffeine-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/kaffeine-AppImage"
+      },
+      "sandbox": {
+        "sha256": "39d73920949e54676e608af10f178179bd1b8be76e58a7d3fa79e5990cb086d4",
+        "policy": {
+          "network": "full",
+          "display": "x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kaffeine",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.kaffeine",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.Player",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.0.19-4@2026-12-07_1796675349",
+        "publishedAt": "2026-12-07T20:29:11Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/kaffeine-AppImage/releases/download/2.0.19-4%402026-12-07_1796675349/Kaffeine-2.0.19-4-anylinux-x86_64.AppImage",
+            "size": 97455649,
+            "sha256": "f8d98d5526bcea519ac80ca7c9594d2d48c6085f9dd26e60a07639def6a28746",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 4794,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/kaffeine-AppImage/releases/download/2.0.19-4%402026-12-07_1796675349/Kaffeine-2.0.19-4-anylinux-aarch64.AppImage",
+            "size": 88674765,
+            "sha256": "c9970d2e34509642a34d415751c4d0b6f0b6a211f1ea28d1282491b41fc63f60",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 4794,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.kate",
+      "slug": "kate",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1352167084\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Kate-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "12bacb574aeaa018ccb1a01482a1c9d189c629c5782a4e7b879a78e95a1e19c4",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kate",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-23_1797991698",
+        "publishedAt": "2026-12-23T02:08:20Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402026-12-23_1797991698/Kate-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 69948905,
+            "sha256": "26d29586e5ce825f3f31a289cef0f129a105691d629a64984d36cc13b43eb67b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 6793,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402026-12-23_1797991698/Kate-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 69982111,
+            "sha256": "64e6a88202e0738e612151acd60b785cd18e3c6292d1eeaf268d2ed72f8d2b93",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 6793,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.kblocks",
+      "slug": "kblocks",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1239326810\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KBlocks-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/KBlocks-AppImage"
+      },
+      "sandbox": {
+        "sha256": "ac1a6ae2e2803ba410be26875ea33b3bb2e6417fc82e5d0667c9a223831e9af2",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kblocks",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.kblocks",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-22_1797965286",
+        "publishedAt": "2026-12-22T18:48:08Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 56848612,
+            "sha256": "b692f5615751e08c98c6a9a1ef92cc66fd521e2b1c5d93c646b1c5aff52002da",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 6645,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 56875536,
+            "sha256": "44caedc21141e173105d623162e1b5c9099019ffa2b3257e977d8e6c0129ea0f",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 6644,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.kde.partitionmanager",
       "slug": "kde-partition-manager",
       "status": "current",
@@ -16064,6 +17447,258 @@
       }
     },
     {
+      "id": "org.kde.kdenlive",
+      "slug": "kdenlive",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1072495790\",\"configuredUrl\":\"https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "da1e189edb5b5ae12693586769f90197dff142150b82836931363b245050033d",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kdenlive",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.kdenlive",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-2@2026-12-22_1797965763",
+        "publishedAt": "2026-12-22T18:56:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-x86_64.AppImage",
+            "size": 200822633,
+            "sha256": "1884955b81266a4b1b21ee2b80bf896112f6f4a1d23a58fd4633d55e04f22c42",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 7577,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-aarch64.AppImage",
+            "size": 176349661,
+            "sha256": "842a42daf3305cf0d76fccefeba1c94a6093795a1ed5829067f4a9d55325f89a",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 7577,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.keepassxc.KeePassXC",
+      "slug": "keepassxc",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1187692088\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "635c9efca9a6d9f9b76c00ae10edbb52e9ab03a115b17bb2ffa5ae0de0e17256",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "com.canonical.Unity.Session",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "own"
+              },
+              {
+                "name": "org.gnome.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.SessionManager",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.SessionManager.Presence",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.keepassxc.KeePassXC",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.8.0-6@2026-12-22_1797965249",
+        "publishedAt": "2026-12-22T18:47:31Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-6%402026-12-22_1797965249/KeePassXC-2.8.0-6-anylinux-x86_64.AppImage",
+            "size": 40971543,
+            "sha256": "f08269db74f75a7f6dd3fd2abf15c2af9ba37526b2bce09d32660101bc1ef616",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 32273,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced/releases/download/2.8.0-6%402026-12-22_1797965249/KeePassXC-2.8.0-6-anylinux-aarch64.AppImage",
+            "size": 41191527,
+            "sha256": "50ee0695946efab60abc415142819b434004ea54dbbcc69fb60d79360fbf4ef4",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 32274,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "net.keeperfx.keeperfx",
       "slug": "keeperfx",
       "status": "current",
@@ -16234,6 +17869,202 @@
       }
     },
     {
+      "id": "org.kde.knights",
+      "slug": "knights",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1155869909\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Knights-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Knights-AppImage"
+      },
+      "sandbox": {
+        "sha256": "c6ddef2a35106d7718df59e7506dac28b7008d51377748d3a154a5e0199394b8",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.knights",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.knights",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-22_1797965749",
+        "publishedAt": "2026-12-22T18:55:51Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 65067227,
+            "sha256": "c5a2fc212a154445e72f9025946f086870ba601c8bbd33a554cf4df66b456c72",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8397,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 65050197,
+            "sha256": "67d28fe7c470d1bbd5b0461935d06b72a3c3410b9d4bd49525d4ea947a03d325",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8398,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.kpat",
+      "slug": "kpatience",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1213164883\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KPatience-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/KPatience-AppImage"
+      },
+      "sandbox": {
+        "sha256": "b2c1ade0d82974466880ab59ec8d065bdc8752fbefc21ef32884122fabb89730",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kpat",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.kpat",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-22_1797965040",
+        "publishedAt": "2026-12-22T18:44:02Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.12.0-1%402026-12-22_1797965040/KPatience-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 73259733,
+            "sha256": "42d5fe8b73eab67a30084d7c519ebdce5b9478133ff7c72e4bda9b148fd1d8e6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 67794,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/KPatience-AppImage/releases/download/26.12.0-1%402026-12-22_1797965040/KPatience-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 73424929,
+            "sha256": "fd4ee00a7a74ad97f790b6a9f3d05a438603915a3ee2a9b36e51829fe883e2c1",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 67790,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.fcare.kronos",
       "slug": "kronos",
       "status": "current",
@@ -16302,6 +18133,229 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 2343,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.kstars",
+      "slug": "kstars",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1239487569\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KStars-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/KStars-AppImage"
+      },
+      "sandbox": {
+        "sha256": "37827f4f6c12445deb13eef0996bd49ee363a0384561c1ff1740378b94f8e064",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "documents",
+              "access": "read-write"
+            },
+            {
+              "location": "pictures",
+              "access": "read-write"
+            },
+            {
+              "location": "videos",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kstars",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.kstars",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "3.8.6-1@2026-12-22_1797965121",
+        "publishedAt": "2026-12-22T18:45:23Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.6-1%402026-12-22_1797965121/KStars-3.8.6-1-anylinux-x86_64.AppImage",
+            "size": 122524378,
+            "sha256": "ffd84a469d76a6c338f209d8c88bd6cfb707c5ee1495951307412a92546ed137",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 11956,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/KStars-AppImage/releases/download/3.8.6-1%402026-12-22_1797965121/KStars-3.8.5-2-anylinux-aarch64.AppImage",
+            "size": 106844134,
+            "sha256": "c8e8a6c252ad8292e5f376589633f8b0f42f4ff994b87776bb973053b6578e9c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 11970,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.kde.ktorrent",
+      "slug": "ktorrent",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1244135407\",\"configuredUrl\":\"https://github.com/pkgforge-dev/KTorrent-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/KTorrent-AppImage"
+      },
+      "sandbox": {
+        "sha256": "8f86b4c44f5f15392e4972c6fd2e80365229ad00be808192e6473726125504a3",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.ktorrent",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-22_1797965475",
+        "publishedAt": "2026-12-22T18:51:17Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402026-12-22_1797965475/KTorrent-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 167929744,
+            "sha256": "48bbf598cdd445483d0bf756c7f007265c65b9a229c16b833dae6421c1cef8e3",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8519,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402026-12-22_1797965475/KTorrent-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 162288416,
+            "sha256": "846dc5c161834d811dd57faeea3a82dc8a5a5123c6aeac6f2ec536f57525e657",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8520,
                 "inodes": 4,
                 "blockSize": 131072
               }

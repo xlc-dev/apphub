@@ -1,0 +1,166 @@
+{
+  "id": "org.kde.ktorrent",
+  "name": "KTorrent",
+  "summary": "BitTorrent Client",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "KTorrent is a BitTorrent application by KDE which allows you to download files using the BitTorrent protocol. It enables you to run multiple torrents at the same time and comes with extended features to make it a full-featured client for BitTorrent."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Queuing of torrents"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Global and per torrent speed limits"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Previewing of certain file types, build in (video and audio)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Importing of partially or fully downloaded files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "File prioritization for multi-file torrents"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Selective downloading for multi-file torrents"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Kick/ban peers with an additional IP Filter dialog for list/edit purposes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "UDP tracker support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for private trackers and torrents"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for µTorrent's peer exchange"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for protocol encryption (compatible with Azureus)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for creating trackerless torrents"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for distributed hash tables (DHT, the Mainline version)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for UPnP to automatically forward ports on a LAN with dynamic assigned hosts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for webseeds"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "System tray integration"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Tracker authentication support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Connection through a proxy"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "In addition to the built-in functionalities, there are some plugins available for KTorrent."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "KDE",
+    "url": "https://kde.org/applications/internet/ktorrent/"
+  },
+  "homepage": "https://kde.org/applications/internet/ktorrent/",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?format=guided&product=ktorrent",
+    "help": "https://docs.kde.org/?application=ktorrent"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Network",
+    "FileTransfer",
+    "P2P"
+  ]
+}
