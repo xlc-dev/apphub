@@ -42,7 +42,6 @@ function apiAppResource(app: CatalogAppResource) {
     keywords: app.keywords,
     categories: app.categories,
     mimeTypes: app.mimeTypes,
-    translations: app.translations,
     addedAt: app.addedAt,
     origin: app.origin,
     icon: app.icon,

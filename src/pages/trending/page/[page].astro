@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from "astro";
+
+import { rankingPagePaths } from "@/lib/static-pages";
+import RankingPage from "@/views/RankingPage.astro";
+
+export const getStaticPaths = (async () => await rankingPagePaths("week")) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<RankingPage page={page} period="week" />

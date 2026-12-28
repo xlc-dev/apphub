@@ -2,19 +2,21 @@
 import ButtonLink from "@/components/ui/ButtonLink.astro";
 import Page from "@/components/ui/Page.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getLocale, translate } from "@/lib/i18n";
-
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
 ---
 
-<BaseLayout title={t("notFound.title")} description={t("notFound.description")} index={false}>
+<BaseLayout
+  title="Page not found"
+  description="The requested AppHub page does not exist."
+  index={false}
+>
   <Page class="text-center" padding="large">
     <p class="m-0 text-sm font-semibold text-[var(--muted)]">404</p>
-    <h1 class="mt-2 text-3xl font-bold sm:text-4xl">{t("notFound.title")}</h1>
-    <p class="mx-auto mt-4 max-w-2xl leading-6 text-[var(--muted)]">{t("notFound.message")}</p>
+    <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Page not found</h1>
+    <p class="mx-auto mt-4 max-w-2xl leading-6 text-[var(--muted)]">
+      The page may have moved, or the address may be incorrect.
+    </p>
     <ButtonLink class="mt-6" href="/apps/">
-      {t("home.browse")}
+      Browse apps
     </ButtonLink>
   </Page>
 </BaseLayout>

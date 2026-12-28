@@ -3,7 +3,6 @@ import { readFlathubSource } from "#catalog/flathub";
 import { conditionalHeaders, readResponse, responseValidator, safeFetch } from "#catalog/http";
 import type { HttpValidator } from "#catalog/refresh";
 import type { AppManifest, AppstreamMetadata } from "#catalog/schema";
-import { defaultLocale, locales } from "#lib/locales";
 
 interface CachedSource {
   metadata: AppstreamMetadata;
@@ -11,7 +10,6 @@ interface CachedSource {
     icon: { source: string };
     screenshots: Array<{
       caption: string;
-      captionTranslations?: Record<string, string> | undefined;
       source: string;
     }>;
   };
@@ -36,7 +34,7 @@ export async function readAppstreamSource(
 
   if (source.type === "flathub") {
     return {
-      ...(await readFlathubSource(source.id, label, locales, defaultLocale)),
+      ...(await readFlathubSource(source.id, label)),
       provenance: {
         provider: "flathub" as const,
         providerId: source.id,
@@ -59,13 +57,10 @@ export async function readAppstreamSource(
       metadata: cached.metadata,
       media: {
         icon: cached.media.icon.source,
-        screenshots: cached.media.screenshots.map(
-          ({ caption, captionTranslations, source: screenshotSource }) => ({
-            caption,
-            ...(captionTranslations ? { captionTranslations } : {}),
-            source: screenshotSource,
-          }),
-        ),
+        screenshots: cached.media.screenshots.map(({ caption, source: screenshotSource }) => ({
+          caption,
+          source: screenshotSource,
+        })),
       },
       provenance: {
         provider: "url" as const,

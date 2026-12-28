@@ -6,7 +6,6 @@ import SourceBadge from "@/components/SourceBadge.astro";
 import CardLink from "@/components/ui/CardLink.astro";
 import type { CatalogAppSummary } from "@/lib/catalog-model";
 import { categoryName } from "@/lib/categories";
-import { getLocale, translate } from "@/lib/i18n";
 
 type CardApp = Pick<
   CatalogAppSummary,
@@ -21,12 +20,7 @@ interface Props {
 }
 
 const { app, detail, headingLevel = 2, stars } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
-const visibleCategories = app.categories
-  .slice(0, 2)
-  .map((category) => categoryName(category, locale));
+const visibleCategories = app.categories.slice(0, 2).map((category) => categoryName(category));
 const hiddenCategoryCount = app.categories.length - visibleCategories.length;
 const categories = visibleCategories.join(", ");
 const headings = { 2: "h2", 3: "h3" } as const;
@@ -67,10 +61,10 @@ const Heading = headings[headingLevel];
           <span
             class="inline-flex shrink-0 items-center gap-1"
             data-app-card-stars
-            aria-label={t("stars.repository", { count: stars.toLocaleString(locale) })}
+            aria-label={`${stars.toLocaleString("en")} repository stars`}
           >
             <Icon name="star" class="size-3.5" />
-            <span data-app-card-star-count>{stars.toLocaleString(locale)}</span>
+            <span data-app-card-star-count>{stars.toLocaleString("en")}</span>
           </span>
         )}
         <span class="flex min-w-0 items-center">

@@ -9,7 +9,7 @@ import { refreshPlanSchema, validateRefreshResults } from "#catalog/refresh-plan
 import {
   architectureSchema,
   artifactInspectionSchema,
-  generatedMediaSchema,
+  storedGeneratedMediaSchema,
 } from "#catalog/schema";
 import { readCatalogSnapshot } from "#catalog/snapshot";
 import { readApps } from "#catalog/storage";
@@ -126,7 +126,7 @@ async function main() {
 
     const referenced = new Set<string>();
     for (const slug of await readdir(`${staged}/apps`)) {
-      const media = generatedMediaSchema.parse(
+      const media = storedGeneratedMediaSchema.parse(
         JSON.parse(await readFile(`${staged}/apps/${slug}/media.json`, "utf8")),
       );
       referenced.add(media.icon.file);

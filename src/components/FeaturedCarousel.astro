@@ -7,7 +7,6 @@ import ButtonLink from "@/components/ui/ButtonLink.astro";
 import CarouselDots from "@/components/ui/CarouselDots.astro";
 import Link from "@/components/ui/Link.astro";
 import type { CatalogAppResource } from "@/lib/catalog-model";
-import { getLocale, translate } from "@/lib/i18n";
 import { sitePath } from "@/lib/paths";
 
 interface Props {
@@ -15,16 +14,13 @@ interface Props {
 }
 
 const { apps } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 ---
 
 {apps.length > 0 && (
   <section
     class="card-surface overflow-hidden rounded-2xl shadow-sm"
-    aria-label={t("featured.label")}
-    aria-roledescription={t("carousel.role")}
+    aria-label="Featured apps"
+    aria-roledescription="carousel"
     data-carousel-root="featured"
     data-featured-carousel
   >
@@ -36,8 +32,8 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
       {apps.map((app, index) => (
         <article
           class="grid w-full shrink-0 snap-center md:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]"
-          aria-label={t("carousel.position", { index: index + 1, count: apps.length })}
-          aria-roledescription={t("carousel.slide")}
+          aria-label={`${index + 1} of ${apps.length}`}
+          aria-roledescription="slide"
           data-carousel-slide
         >
           <div class="flex min-w-0 flex-col items-center justify-center px-14 pt-8 pb-16 text-center sm:px-16 md:items-start md:py-12 md:pr-8 md:pl-14 md:text-left">
@@ -56,14 +52,14 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
             </h2>
             <p class="mt-2 line-clamp-3 max-w-xl leading-6 text-[var(--muted)]">{app.summary}</p>
             <ButtonLink class="mt-5" href={`/apps/${app.slug}/`}>
-              {t("app.view")}
+              View app
             </ButtonLink>
           </div>
           <Link
             unstyled
             class="focus-ring-deep-inset relative hidden aspect-[16/10] overflow-hidden bg-[var(--control-bg)] md:block"
             href={`/apps/${app.slug}/`}
-            aria-label={t("featured.view", { name: app.name })}
+            aria-label={`View ${app.name}`}
           >
             <img
               class="absolute inset-0 size-full object-cover"
@@ -85,23 +81,21 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
           icon
           hidden
           class="border-0 bg-transparent shadow-none"
-          aria-label={t("featured.previous")}
+          aria-label="Previous featured app"
           data-featured-previous
         >
           <Icon name="chevron-left" class="size-4" />
         </Button>
         <CarouselDots
-          groupLabel={t("featured.choose")}
-          labels={apps.map((_, index) =>
-            t("featured.show", { index: index + 1, count: apps.length }),
-          )}
+          groupLabel="Choose a featured app"
+          labels={apps.map((_, index) => `Show featured app ${index + 1} of ${apps.length}`)}
           name="featured-slide"
         />
         <Button
           icon
           hidden
           class="border-0 bg-transparent shadow-none"
-          aria-label={t("featured.next")}
+          aria-label="Next featured app"
           data-featured-next
         >
           <Icon name="chevron-right" class="size-4" />

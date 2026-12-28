@@ -195,6 +195,6 @@ expiry, and rotation.
 
 ## Deployment inputs and indexing
 
-The deployment sets `SITE_URL` and `BASE_PATH`, and canonical, language, sitemap, and robots URLs
+The deployment sets `SITE_URL` and `BASE_PATH`, and canonical, sitemap, and robots URLs
 are built from them. The sitemap lists indexable apps and categories only, so later listing pages
 and quarantined apps are not indexed. `robots.txt` keeps search crawlers out of the API.

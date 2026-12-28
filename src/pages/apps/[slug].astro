@@ -1,0 +1,202 @@
+---
+import type { GetStaticPaths } from "astro";
+import { Image } from "astro:assets";
+
+import { developerUrl } from "#catalog/developer";
+import AppDescription from "@/components/AppDescription.astro";
+import AppDetails from "@/components/AppDetails.astro";
+import AppDownloads from "@/components/AppDownloads.astro";
+import Capabilities from "@/components/Capabilities.astro";
+import Icon from "@/components/Icon.astro";
+import InstallButton from "@/components/InstallButton.astro";
+import ScreenshotCarousel from "@/components/ScreenshotCarousel.astro";
+import SourceBadge from "@/components/SourceBadge.astro";
+import ButtonLink from "@/components/ui/ButtonLink.astro";
+import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
+import Link from "@/components/ui/Link.astro";
+import Page from "@/components/ui/Page.astro";
+import Section from "@/components/ui/Section.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { getAppDownloads, getApps } from "@/lib/catalog-loader";
+import { isAppIndexable } from "@/lib/catalog-model";
+import { formatVersion } from "@/lib/format";
+import { publishedBy } from "@/lib/publisher";
+import { getRepositoryStars } from "@/lib/repository-stars";
+
+export const getStaticPaths = (async () =>
+  (await getApps()).map((app) => ({
+    params: { slug: app.slug },
+    props: { app },
+  }))) satisfies GetStaticPaths;
+
+const app = Astro.props.app;
+const [repositoryStars, downloads] = await Promise.all([
+  getRepositoryStars(),
+  getAppDownloads(app.id),
+]);
+const stars = repositoryStars[app.slug];
+const latest = app.releases[0];
+const downloadsBlocked =
+  app.status === "quarantined" ||
+  app.status === "unavailable" ||
+  app.status === "revoked" ||
+  !latest?.artifacts.some(({ installable }) => installable);
+let statusMessage: string | undefined;
+
+if (app.status === "quarantined") {
+  statusMessage = "Downloads are paused because the release failed integrity checks.";
+} else if (app.status === "unavailable") {
+  statusMessage =
+    "Downloads are unavailable because the release source could not be found repeatedly.";
+} else if (app.status === "stale") {
+  statusMessage = "Some app data could not be refreshed. The last known data is shown.";
+} else if (app.status === "revoked") {
+  statusMessage = "This release has been revoked and cannot be installed through AppHub.";
+}
+const ageRating =
+  app.contentRating?.minimumAge !== undefined ? `${app.contentRating.minimumAge}+` : undefined;
+const contentWarnings = app.contentRating?.warnings ?? [];
+const donation = app.links?.donation;
+const badgeClass =
+  "inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--control-bg)] px-2.5 py-1 text-xs font-medium text-[var(--text)]";
+const ageLabel = ageRating && `Ages ${ageRating}`;
+const ageLabelWithDescription = app.contentRating?.label
+  ? `${ageLabel}, ${app.contentRating.label}`
+  : ageLabel;
+const developerHref = app.developer.url ?? developerUrl(app.repository, app.homepage);
+const publisher = publishedBy(app);
+---
+
+<BaseLayout
+  title={app.name}
+  description={app.summary}
+  image={app.screenshots[0]!.url}
+  imageAlt={app.screenshots[0]!.caption ?? `${app.name} screenshot`}
+  imageType={app.screenshots[0]!.type}
+  pageType="product"
+  index={isAppIndexable(app)}
+>
+  <Page>
+    <div class="flex flex-col items-start gap-5 py-2 sm:flex-row sm:items-center sm:gap-6">
+      <Image
+        class="size-20 rounded-2xl sm:size-24"
+        src={app.icon.url}
+        alt=""
+        width={96}
+        height={96}
+        priority
+      />
+      <div class="min-w-0 break-words">
+        <h1 class="text-3xl font-bold sm:text-4xl">{app.name}</h1>
+        <p class="mt-1 max-w-2xl leading-6 text-[var(--muted)]">{app.summary}</p>
+        <p class="mt-2 text-sm text-[var(--muted)]">
+          By{" "}
+          <Link accent href={developerHref}>
+            {app.developer.name}
+          </Link>
+        </p>
+        <p class="mt-1 text-xs text-[var(--muted)]">
+          Submitted by{" "}
+          {publisher.url ? <Link href={publisher.url}>{publisher.name}</Link> : publisher.name}
+        </p>
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <SourceBadge origin={app.origin.type} />
+          {ageRating && (
+            <span
+              class={badgeClass}
+              title={app.contentRating?.label}
+              aria-label={ageLabelWithDescription}
+            >
+              <Icon name="age-rating" class="size-3.5 text-[var(--muted)]" />
+              {ageLabel}
+            </span>
+          )}
+        </div>
+        {app.origin.type === "upstream" && (
+          <p class="mt-2 max-w-2xl text-xs text-[var(--muted)]">
+            Official identifies the publisher. It does not mean this AppImage is safe or audited.
+          </p>
+        )}
+        {contentWarnings.length > 0 && (
+          <details class="group mt-3 max-w-2xl text-sm text-[var(--muted)]">
+            <DisclosureSummary class="gap-2 rounded-sm font-medium text-[var(--text)]">
+              Content notes
+            </DisclosureSummary>
+            <ul class="m-0 space-y-1 pl-5">
+              {contentWarnings.map((warning) => (
+                <li>{warning}</li>
+              ))}
+            </ul>
+          </details>
+        )}
+        <div class="mt-5">
+          <div class="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-2 gap-y-2">
+            <InstallButton
+              artifacts={latest?.artifacts ?? []}
+              blocked={downloadsBlocked || !latest}
+            />
+            {donation && (
+              <ButtonLink
+                class="col-start-2 row-start-1 gap-2 justify-self-start"
+                href={donation}
+                variant="outline"
+              >
+                <Icon name="donate" class="size-4" />
+                Donate
+              </ButtonLink>
+            )}
+            <p class="col-span-2 col-start-1 row-start-2 m-0 text-sm text-[var(--muted)]">
+              {latest && (
+                <>
+                  {`Version ${formatVersion(latest.version)}`}
+                  {" | "}
+                </>
+              )}
+              {!downloadsBlocked && (
+                <Link accent href="#downloads">
+                  Download manually
+                </Link>
+              )}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    {statusMessage && (
+      <aside
+        class="mt-6 rounded-xl border border-[var(--border)] bg-[var(--card-raised)] p-4"
+        aria-live="polite"
+      >
+        <p class="m-0">{statusMessage}</p>
+      </aside>
+    )}
+    <div class="mt-10 min-w-0">
+      <ScreenshotCarousel label="Screenshots" screenshots={app.screenshots} />
+    </div>
+    <div class="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-10">
+      <div class="contents lg:block">
+        <div class="order-1">
+          <Section
+            spaced={false}
+            title="About"
+            headingId="about-heading"
+            aria-labelledby="about-heading"
+          >
+            <AppDescription blocks={app.description} />
+          </Section>
+        </div>
+        <div class="order-4 lg:mt-10">
+          <Capabilities sandbox={app.sandbox} />
+        </div>
+      </div>
+      <div class="contents lg:block">
+        <div class="order-2 self-start">
+          <AppDownloads releases={app.releases} blocked={downloadsBlocked} />
+        </div>
+        <div class="order-3 self-start lg:mt-8">
+          <AppDetails app={app} downloads={downloads} stars={stars} />
+        </div>
+      </div>
+    </div>
+  </Page>
+</BaseLayout>

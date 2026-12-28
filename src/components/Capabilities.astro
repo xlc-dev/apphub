@@ -2,91 +2,110 @@
 import { namedFilesystemLocations } from "#catalog/sandbox-v1";
 import type { App } from "#catalog/schema";
 import Section from "@/components/ui/Section.astro";
-import { getLocale, translate, translateValue, translatedLabel } from "@/lib/i18n";
+import { formatLabel, formatValue } from "@/lib/format";
 
 interface Props {
   sandbox: App["sandbox"];
 }
 
 const { sandbox } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 
 const namedLocations = new Set<string>(namedFilesystemLocations);
 
 const filesystemAccess = {
-  "read-only": "filters.filesystem.read-only",
-  "read-write": "filters.filesystem.read-write",
+  "read-only": "Read-only",
+  "read-write": "Read and write",
+} as const;
+
+const networkLabels = {
+  none: "None",
+  full: "Full access",
+} as const;
+
+const displayLabels = {
+  none: "None",
+  wayland: "Wayland",
+  x11: "X11",
+  "wayland-or-x11": "Wayland or X11",
+} as const;
+
+const audioLabels = {
+  none: "None",
+  full: "Input and output",
+} as const;
+
+const processLabels = {
+  isolated: "No host process access",
+  full: "Full host process access",
 } as const;
 
 const locationLabel = (location: string) =>
-  namedLocations.has(location) ? translatedLabel(locale, location) : location;
+  namedLocations.has(location) ? formatLabel(location) : location;
 
 const filesystem = sandbox.filesystem.length
   ? sandbox.filesystem.map(
-      ({ location, access }) => `${locationLabel(location)} (${t(filesystemAccess[access])})`,
+      ({ location, access }) => `${locationLabel(location)} (${filesystemAccess[access]})`,
     )
-  : [t("sandbox.privateStorage")];
+  : ["Private app storage only"];
 
 const devices = sandbox.devices.length
-  ? sandbox.devices.map((device) => translatedLabel(locale, device))
-  : [t("sandbox.none")];
+  ? sandbox.devices.map((device) => formatLabel(device))
+  : ["None"];
 
 const busAccess = (bus: App["sandbox"]["sessionBus"]) => {
   if (bus.access === "none") {
-    return [t("sandbox.none")];
+    return ["None"];
   }
   if (bus.access === "full") {
-    return [t("sandbox.fullAccess")];
+    return ["Full access"];
   }
 
-  return bus.rules.map(({ name, access }) => `${name} (${translateValue(locale, access)})`);
+  return bus.rules.map(({ name, access }) => `${name} (${formatValue(access)})`);
 };
 
 const capabilities = [
   {
-    name: t("sandbox.network"),
-    values: [t(`filters.network.${sandbox.network}`)],
+    name: "Network",
+    values: [networkLabels[sandbox.network]],
     granted: sandbox.network !== "none",
   },
   {
-    name: t("sandbox.display"),
-    values: [t(`filters.display.${sandbox.display}`)],
+    name: "Display",
+    values: [displayLabels[sandbox.display]],
     granted: sandbox.display !== "none",
   },
   {
-    name: t("sandbox.audio"),
-    values: [t(`filters.audio.${sandbox.audio}`)],
+    name: "Audio",
+    values: [audioLabels[sandbox.audio]],
     granted: sandbox.audio !== "none",
   },
   {
-    name: t("sandbox.files"),
+    name: "Files",
     values: filesystem,
     granted: sandbox.filesystem.length > 0,
   },
   {
-    name: t("sandbox.devices"),
+    name: "Devices",
     values: devices,
     granted: sandbox.devices.length > 0,
   },
   {
-    name: t("sandbox.processes"),
-    values: [t(`filters.process.${sandbox.processes}`)],
+    name: "Processes",
+    values: [processLabels[sandbox.processes]],
     granted: sandbox.processes !== "isolated",
   },
   {
-    name: t("sandbox.ipc"),
-    values: [sandbox.ipc ? t("sandbox.allowed") : t("sandbox.denied")],
+    name: "Host IPC",
+    values: [sandbox.ipc ? "Allowed" : "Denied"],
     granted: sandbox.ipc,
   },
   {
-    name: t("sandbox.sessionBus"),
+    name: "Session bus",
     values: busAccess(sandbox.sessionBus),
     granted: sandbox.sessionBus.access !== "none",
   },
   {
-    name: t("sandbox.systemBus"),
+    name: "System bus",
     values: busAccess(sandbox.systemBus),
     granted: sandbox.systemBus.access !== "none",
   },
@@ -95,8 +114,8 @@ const capabilities = [
 
 <Section
   spaced={false}
-  title={t("sandbox.title")}
-  description={t("sandbox.description")}
+  title="App permissions"
+  description="Host access this app needs. Your installer or runtime must enforce these permissions."
   headingId="capabilities-heading"
   aria-labelledby="capabilities-heading"
 >

@@ -2,7 +2,6 @@
 import type { HTMLAttributes } from "astro/types";
 
 import { type ButtonSize, type ButtonVariant, buttonClasses } from "@/components/ui/buttonStyles";
-import { getLocale, localePath } from "@/lib/i18n";
 import { sitePath } from "@/lib/paths";
 
 interface Props extends HTMLAttributes<"a"> {
@@ -15,9 +14,7 @@ const { href, size = "large", variant = "primary", class: className, ...attribut
 
 <a
   {...attributes}
-  href={
-    typeof href === "string" ? sitePath(localePath(href, getLocale(Astro.currentLocale))) : href
-  }
+  href={typeof href === "string" ? sitePath(href) : href}
   class:list={[buttonClasses(variant, size), className]}
 >
   <slot />

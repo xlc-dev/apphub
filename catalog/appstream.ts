@@ -2,12 +2,16 @@ import { XMLParser } from "fast-xml-parser";
 import parseSpdxExpression from "spdx-expression-parse";
 
 import { developerUrl } from "#catalog/developer";
-import { normalizeLocale } from "#catalog/localization";
 import { type DescriptionBlock, appstreamMetadataSchema } from "#catalog/schema";
 
-type XmlNode = Record<string, XmlNode[] | string>;
+type XmlNode = Record<string, XmlNode[] | string | Record<string, string>>;
 
-const parser = new XMLParser({ preserveOrder: true, trimValues: false });
+const parser = new XMLParser({
+  preserveOrder: true,
+  trimValues: false,
+  ignoreAttributes: false,
+  attributeNamePrefix: "",
+});
 const metadataParser = new XMLParser({
   ignoreAttributes: false,
   attributeNamePrefix: "",
@@ -139,6 +143,14 @@ function validateXml(value: string, source: string) {
   }
 }
 
+function attributes(node: XmlNode) {
+  const value = node[":@"];
+
+  return value && !Array.isArray(value) && typeof value === "object"
+    ? (value as Record<string, string>)
+    : {};
+}
+
 function text(nodes: XmlNode[], allowed: Set<string>) {
   const parts: Array<{ type: "text" | "emphasis" | "code"; value: string }> = [];
 
@@ -172,7 +184,9 @@ function text(nodes: XmlNode[], allowed: Set<string>) {
   return parts.filter(({ value }) => value.length > 0);
 }
 
-export function parseDescription(value: string) {
+type DescriptionContent = Extract<DescriptionBlock, { type: "paragraph" }>["content"];
+
+function parseDescriptionDocument(value: string) {
   rejectDeclarations(value, "AppStream descriptions");
 
   const documentXml = `<description>${value}</description>`;
@@ -196,6 +210,10 @@ export function parseDescription(value: string) {
     }
 
     if (name === "p") {
+      if (attributes(node)["xml:lang"] !== undefined) {
+        continue;
+      }
+
       blocks.push({
         type: "paragraph",
         content: text(node[name] as XmlNode[], new Set(["em", "code"])),
@@ -204,11 +222,42 @@ export function parseDescription(value: string) {
     }
 
     if (name === "ul" || name === "ol") {
-      const items = (node[name] as XmlNode[]).flatMap((item) =>
-        Array.isArray(item.li) ? [text(item.li, new Set(["em", "code"]))] : [],
-      );
+      if (attributes(node)["xml:lang"] !== undefined) {
+        continue;
+      }
 
-      blocks.push({ type: name === "ul" ? "unordered-list" : "ordered-list", items });
+      const items: DescriptionContent[] = [];
+
+      for (const item of node[name] as XmlNode[]) {
+        const itemName = Object.keys(item)[0];
+
+        if (
+          itemName === "#text" &&
+          typeof item[itemName] === "string" &&
+          item[itemName].trim().length === 0
+        ) {
+          continue;
+        }
+
+        if (itemName !== "li") {
+          throw new Error(`Unsupported AppStream description element: ${itemName ?? "unknown"}`);
+        }
+
+        if (attributes(item)["xml:lang"] !== undefined) {
+          continue;
+        }
+
+        items.push(text(item.li as XmlNode[], new Set(["em", "code"])));
+      }
+
+      if (!items.length) {
+        throw new Error("AppStream description list is missing default items");
+      }
+
+      blocks.push({
+        type: name === "ul" ? "unordered-list" : "ordered-list",
+        items,
+      });
       continue;
     }
 
@@ -216,6 +265,10 @@ export function parseDescription(value: string) {
   }
 
   return blocks;
+}
+
+export function parseDescription(value: string) {
+  return parseDescriptionDocument(value);
 }
 
 function optionalArray(value: unknown) {
@@ -245,30 +298,11 @@ function isHttpsUrl(value: unknown): value is string {
 }
 
 function defaultText(value: unknown) {
-  if (typeof value === "string") {
-    return value;
-  }
-
-  if (Array.isArray(value)) {
-    return value.find((item) => typeof item === "string");
-  }
-
-  return undefined;
-}
-
-interface LocalizedText {
-  default?: string;
-  translations: Record<string, string>;
-}
-
-function localizedText(value: unknown): LocalizedText {
   const values = Array.isArray(value) ? value : [value];
-  const result: LocalizedText = { translations: {} };
 
   for (const item of values) {
     if (typeof item === "string") {
-      result.default ??= item;
-      continue;
+      return item;
     }
 
     if (!item || typeof item !== "object") {
@@ -276,48 +310,17 @@ function localizedText(value: unknown): LocalizedText {
     }
 
     const entry = item as Record<string, unknown>;
-    if (entry.lang !== undefined) {
-      throw new Error("AppStream translations must use xml:lang");
-    }
 
-    const text = entry["#text"];
-    const language = entry["xml:lang"];
-
-    if (typeof text !== "string") {
+    if (entry["xml:lang"] !== undefined) {
       continue;
     }
 
-    if (typeof language !== "string") {
-      result.default ??= text;
-      continue;
+    if (typeof entry["#text"] === "string") {
+      return entry["#text"];
     }
-
-    const locale = normalizeLocale(language);
-
-    if (result.translations[locale] !== undefined) {
-      throw new Error(`Duplicate AppStream translation for ${locale}`);
-    }
-
-    result.translations[locale] = text;
   }
 
-  return result;
-}
-
-function addTranslations(
-  translations: Record<string, Record<string, unknown>>,
-  field: string,
-  values: Record<string, unknown>,
-) {
-  for (const [locale, value] of Object.entries(values)) {
-    const translation = (translations[locale] ??= {});
-
-    if (translation[field] !== undefined) {
-      throw new Error(`Duplicate AppStream ${field} translation for ${locale}`);
-    }
-
-    translation[field] = value;
-  }
+  return undefined;
 }
 
 export function projectLinks(urls: Record<string, unknown>) {
@@ -345,35 +348,27 @@ export function projectLinks(urls: Record<string, unknown>) {
 
 function readWarnings(value: unknown) {
   const warnings: string[] = [];
-  const translations: Record<string, string[]> = {};
 
   for (const attribute of optionalObjects(value)) {
     if (typeof attribute.id !== "string") {
       continue;
     }
 
-    const values = localizedText(attribute);
     const label = attribute.id
       .replaceAll("-", " ")
       .replace(/^./, (character) => character.toUpperCase());
+    const text = defaultText(attribute);
 
-    if (values.default && values.default !== "none") {
-      warnings.push(`${label}: ${values.default}`);
-    }
-
-    for (const [locale, translated] of Object.entries(values.translations)) {
-      if (translated !== "none") {
-        (translations[locale] ??= []).push(`${label}: ${translated}`);
-      }
+    if (text && text !== "none") {
+      warnings.push(`${label}: ${text}`);
     }
   }
 
-  return { warnings, translations };
+  return warnings;
 }
 
 interface RemoteScreenshot {
   caption: string;
-  captionTranslations?: Record<string, string>;
   source: string;
 }
 
@@ -382,7 +377,8 @@ function readRemoteScreenshots(value: unknown, appName: string) {
 
   for (const screenshot of optionalObjects(value)) {
     const image = optionalObjects(screenshot.image).find(
-      (item) => item.type === "source" && isHttpsUrl(item["#text"]),
+      (item) =>
+        item.type === "source" && item["xml:lang"] === undefined && isHttpsUrl(item["#text"]),
     );
     const source = image?.["#text"];
 
@@ -390,17 +386,10 @@ function readRemoteScreenshots(value: unknown, appName: string) {
       continue;
     }
 
-    const captions = localizedText(screenshot.caption);
-    const result: RemoteScreenshot = {
-      caption: captions.default ?? `${appName} screenshot`,
+    screenshots.push({
+      caption: defaultText(screenshot.caption) ?? `${appName} screenshot`,
       source,
-    };
-
-    if (Object.keys(captions.translations).length) {
-      result.captionTranslations = captions.translations;
-    }
-
-    screenshots.push(result);
+    });
 
     if (screenshots.length === 10) {
       break;
@@ -414,7 +403,11 @@ function readUrlValues(urls: Array<Record<string, unknown>>) {
   const values: Record<string, string> = {};
 
   for (const item of urls) {
-    if (typeof item.type === "string" && typeof item["#text"] === "string") {
+    if (
+      typeof item.type === "string" &&
+      typeof item["#text"] === "string" &&
+      item["xml:lang"] === undefined
+    ) {
       values[item.type] = item["#text"];
     }
   }
@@ -467,9 +460,10 @@ export function readAppstreamXml(xml: string, expectedId: string) {
   const { component, id } = readComponent(xml, expectedId);
 
   const descriptions = [...xml.matchAll(/<description([^>]*)>([\s\S]*?)<\/description>/g)];
-  const description = descriptions.find(
+  const descriptionMatch = descriptions.find(
     ([, attributes]) => !attributes?.includes("xml:lang="),
-  )?.[2];
+  );
+  const description = descriptionMatch?.[2];
   const urls = (Array.isArray(component.url) ? component.url : []) as Array<
     Record<string, unknown>
   >;
@@ -480,71 +474,47 @@ export function readAppstreamXml(xml: string, expectedId: string) {
   const contentRating = component.content_rating as Record<string, unknown> | undefined;
   const screenshots = component.screenshots as Record<string, unknown> | undefined;
 
-  const url = (type: string) => urls.find((item) => item.type === type)?.["#text"];
+  const url = (type: string) =>
+    urls.find((item) => item.type === type && item["xml:lang"] === undefined)?.["#text"];
 
   if (!description) {
     throw new Error("Default AppStream description is missing");
   }
 
+  const descriptionBlocks = parseDescriptionDocument(description);
+
+  if (!descriptionBlocks.length) {
+    throw new Error("Default AppStream description is missing");
+  }
+
   const homepage = url("homepage");
   const repository = url("vcs-browser");
-  const names = localizedText(component.name);
-  const summaries = localizedText(component.summary);
-  const developerNames = localizedText(developer?.name);
+  const name = defaultText(component.name);
+  const summary = defaultText(component.summary);
+  const developerName = defaultText(developer?.name);
   const keywordEntries = Array.isArray(keywords?.keyword) ? keywords.keyword : [];
   const keywordValues = keywordEntries.flatMap((keyword) => {
-    const localized = localizedText(keyword);
+    const value = defaultText(keyword);
 
-    return localized.default ? [localized.default] : [];
+    return value ? [value] : [];
   });
   const mimeTypes = optionalArray(provides?.mediatype);
-  const { warnings, translations: warningTranslations } = readWarnings(
-    contentRating?.content_attribute,
-  );
+  const warnings = readWarnings(contentRating?.content_attribute);
   const links = projectLinks(readUrlValues(urls));
 
   const remoteIcon = optionalObjects(component.icon).find(
-    (icon) => icon.type === "remote" && isHttpsUrl(icon["#text"]),
+    (icon) => icon.type === "remote" && icon["xml:lang"] === undefined && isHttpsUrl(icon["#text"]),
   )?.["#text"] as string | undefined;
-  const remoteScreenshots = readRemoteScreenshots(screenshots?.screenshot, names.default ?? id);
-
-  const translations: Record<string, Record<string, unknown>> = {};
-
-  addTranslations(translations, "name", names.translations);
-  addTranslations(translations, "summary", summaries.translations);
-  addTranslations(translations, "developerName", developerNames.translations);
-
-  for (const match of descriptions) {
-    const language = match[1]?.match(/xml:lang=["']([^"']+)["']/)?.[1];
-
-    if (language && match[2]) {
-      addTranslations(translations, "description", {
-        [normalizeLocale(language)]: parseDescription(match[2]),
-      });
-    }
-  }
-
-  const translatedKeywords: Record<string, string[]> = {};
-
-  for (const keyword of keywordEntries) {
-    for (const [locale, value] of Object.entries(localizedText(keyword).translations)) {
-      (translatedKeywords[locale] ??= []).push(value);
-    }
-  }
-  addTranslations(translations, "keywords", translatedKeywords);
-
-  for (const [locale, translatedWarnings] of Object.entries(warningTranslations)) {
-    (translations[locale] ??= {}).contentRating = { warnings: translatedWarnings };
-  }
+  const remoteScreenshots = readRemoteScreenshots(screenshots?.screenshot, name ?? id);
 
   const metadata = appstreamMetadataSchema.parse({
     id,
-    name: names.default,
-    summary: summaries.default,
-    description: parseDescription(description),
+    name,
+    summary,
+    description: descriptionBlocks,
     projectLicense: defaultText(component.project_license),
     developer: {
-      name: developerNames.default,
+      name: developerName,
       url: developerUrl(
         typeof repository === "string" ? repository : undefined,
         typeof homepage === "string" ? homepage : "",
@@ -564,7 +534,6 @@ export function readAppstreamXml(xml: string, expectedId: string) {
     ...(keywordValues.length ? { keywords: keywordValues } : {}),
     categories: optionalArray(categories?.category),
     ...(mimeTypes.length ? { mimeTypes } : {}),
-    ...(Object.keys(translations).length ? { translations } : {}),
   });
 
   return {

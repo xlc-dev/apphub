@@ -1,7 +1,6 @@
 ---
 import Button from "@/components/ui/Button.astro";
 import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface FilterOption {
   id: string;
@@ -26,9 +25,6 @@ interface Props {
 }
 
 const { menus, total } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 ---
 
 <div
@@ -81,10 +77,10 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
   </div>
   <div class="flex items-center justify-between gap-2 sm:justify-end">
     <Button disabled data-clear-filters>
-      {t("filters.clear")}
+      Clear filters
     </Button>
     <p class="min-w-24 text-right text-sm text-[var(--muted)]" data-visible-filter-status>
-      {t(total === 1 ? "apps.appFound" : "apps.appsFound", { count: total })}
+      {total === 1 ? "1 app found" : `${total} apps found`}
     </p>
   </div>
 </div>

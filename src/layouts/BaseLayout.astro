@@ -3,8 +3,6 @@ import "@/global.css";
 import "@fontsource-variable/inter";
 import Footer from "@/components/Footer.astro";
 import Header from "@/components/Header.astro";
-import { getLocale, localePath, stripLocale, translate } from "@/lib/i18n";
-import { localeDefinitions, locales } from "@/lib/locales";
 import { sitePath } from "@/lib/paths";
 
 interface Props {
@@ -31,21 +29,12 @@ const logo = sitePath("/logo.svg");
 const socialImage = new URL(image ?? sitePath("/apphub.png"), Astro.site);
 const socialImageAlt = imageAlt ?? "AppHub";
 const socialImageType = imageType ?? (image ? undefined : "image/png");
-const locale = getLocale(Astro.currentLocale);
-const route = stripLocale(
-  Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ""), ""),
-);
-const canonicalPath = sitePath(localePath(route, locale));
-const canonicalUrl = new URL(canonicalPath, Astro.site);
-const alternateUrls = locales.map((alternateLocale) => ({
-  locale: alternateLocale,
-  url: new URL(sitePath(localePath(route, alternateLocale)), Astro.site),
-}));
-const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
+const route = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ""), "");
+const canonicalUrl = new URL(sitePath(route), Astro.site);
 ---
 
 <!doctype html>
-<html lang={locale}>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -55,15 +44,6 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fafafa" data-theme-color />
     <meta property="og:site_name" content="AppHub" />
-    <meta property="og:locale" content={localeDefinitions[locale].openGraph} />
-    {alternateUrls
-      .filter(({ locale: alternateLocale }) => alternateLocale !== locale)
-      .map(({ locale: alternateLocale }) => (
-        <meta
-          property="og:locale:alternate"
-          content={localeDefinitions[alternateLocale].openGraph}
-        />
-      ))}
     <meta property="og:title" content={pageTitle} />
     <meta property="og:type" content={pageType} />
     <meta property="og:url" content={canonicalUrl} />
@@ -80,16 +60,12 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
     <link rel="icon" href={sitePath("/favicon.ico")} />
     <link rel="manifest" href={sitePath("/manifest.webmanifest")} />
     <link rel="canonical" href={canonicalUrl} />
-    {alternateUrls.map(({ locale: alternateLocale, url }) => (
-      <link rel="alternate" hreflang={alternateLocale} href={url} />
-    ))}
-    <link rel="alternate" hreflang="x-default" href={alternateUrls[0]!.url} />
     <link rel="expect" href="#main-content" blocking="render" />
     <link
       rel="alternate"
       type="application/json"
       href={sitePath("/api/v1/apps.json")}
-      title={t("api.catalog")}
+      title="AppHub catalog"
     />
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
@@ -129,7 +105,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
       class="fixed top-2 left-2 z-[100] -translate-y-20 rounded-lg bg-[var(--text)] px-4 py-2 text-[var(--page)] focus:translate-y-0"
       href="#main-content"
     >
-      {t("nav.skip")}
+      Skip to content
     </a>
     <Header />
     <main class="relative z-10 mx-auto w-full max-w-7xl grow px-4 sm:px-6" id="main-content">

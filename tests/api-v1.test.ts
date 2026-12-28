@@ -89,7 +89,6 @@ describe("API v1 contract", () => {
       "status",
       "submittedBy",
       "summary",
-      "translations",
       "url",
       "webUrl",
     ]);

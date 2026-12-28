@@ -2,7 +2,6 @@
 import Icon from "@/components/Icon.astro";
 import Link from "@/components/ui/Link.astro";
 import { categoryName, categoryPath } from "@/lib/categories";
-import { getLocale } from "@/lib/i18n";
 
 interface Props {
   categories: string[];
@@ -11,7 +10,6 @@ interface Props {
 }
 
 const { categories, inline = false, prominent = false } = Astro.props;
-const locale = getLocale(Astro.currentLocale);
 ---
 
 {categories.length > 0 && (
@@ -26,7 +24,7 @@ const locale = getLocale(Astro.currentLocale);
         href={categoryPath(category)}
       >
         {prominent && <Icon name="category" class="size-3.5 text-[var(--muted)]" />}
-        {categoryName(category, locale)}
+        {categoryName(category)}
       </Link>
     ))}
   </p>

@@ -3,8 +3,6 @@ import type { APIRoute } from "astro";
 import { getApps } from "#lib/catalog-loader";
 import { isAppIndexable } from "#lib/catalog-model";
 import { getCategories } from "#lib/catalog-queries";
-import { localePath } from "#lib/i18n";
-import { locales } from "#lib/locales";
 import { sitePath } from "#lib/paths";
 
 const staticRoutes = [
@@ -30,11 +28,7 @@ export const GET: APIRoute = async ({ site }) => {
     ...apps.filter(isAppIndexable).map(({ slug }) => `/apps/${slug}/`),
     ...categories.map(({ slug }) => `/categories/${slug}/`),
   ];
-  const urls = locales
-    .flatMap((locale) =>
-      routes.map((route) => new URL(sitePath(localePath(route, locale)), site).href),
-    )
-    .sort();
+  const urls = routes.map((route) => new URL(sitePath(route), site).href).sort();
 
   if (urls.length > maximumUrls) {
     throw new Error(`Sitemap contains ${urls.length} URLs; limit is ${maximumUrls}`);

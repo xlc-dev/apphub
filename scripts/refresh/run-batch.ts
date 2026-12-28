@@ -6,8 +6,8 @@ import {
   type Artifact,
   artifactInspectionSchema,
   catalogProvenanceSchema,
-  generatedMediaSchema,
   releaseLockSchema,
+  storedGeneratedMediaSchema,
 } from "#catalog/schema";
 import { readCatalogSnapshot } from "#catalog/snapshot";
 import { generateCatalog } from "#scripts/generate-catalog";
@@ -50,7 +50,7 @@ const inspections: Array<{
 
 for (const slug of batch.slugs) {
   await cp(`.generated/apps/${slug}`, `${resultPath}/apps/${slug}`, { recursive: true });
-  const appMedia = generatedMediaSchema.parse(
+  const appMedia = storedGeneratedMediaSchema.parse(
     JSON.parse(await readFile(`.generated/apps/${slug}/media.json`, "utf8")),
   );
   media.add(appMedia.icon.file);

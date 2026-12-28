@@ -14,3 +14,19 @@ export function formatBytes(bytes: number) {
 export function formatVersion(version: string) {
   return version.split("@", 1)[0]!.replace(/^v(?=\d)/, "");
 }
+
+const technicalAcronyms = new Set(["fuse", "gpu", "kvm", "usb"]);
+
+export function formatValue(value: string) {
+  return value.replaceAll("-", " ");
+}
+
+export function formatLabel(value: string) {
+  if (technicalAcronyms.has(value)) {
+    return value.toUpperCase();
+  }
+
+  const formatted = formatValue(value);
+
+  return formatted.charAt(0).toUpperCase() + formatted.slice(1);
+}

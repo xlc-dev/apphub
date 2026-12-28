@@ -1,7 +1,6 @@
 ---
 import { buttonClasses } from "@/components/ui/buttonStyles";
 import Link from "@/components/ui/Link.astro";
-import { getLocale, translate } from "@/lib/i18n";
 
 interface Props {
   basePath: string;
@@ -15,9 +14,6 @@ interface Props {
 const { basePath, class: className, dynamic = false, label, page, pages } = Astro.props;
 const pagePath = (number: number) => (number === 1 ? basePath : `${basePath}page/${number}/`);
 const controlClass = buttonClasses("outline", "default");
-const locale = getLocale(Astro.currentLocale);
-const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown>) =>
-  translate(locale, key, values);
 ---
 
 {(pages > 1 || dynamic) && (
@@ -29,23 +25,23 @@ const t = (key: Parameters<typeof translate>[1], values?: Record<string, unknown
   >
     {page > 1 ? (
       <Link unstyled class={controlClass} href={pagePath(page - 1)}>
-        {t("pagination.previous")}
+        Previous
       </Link>
     ) : (
       <span class:list={[controlClass, "opacity-50"]} aria-disabled="true">
-        {t("pagination.previous")}
+        Previous
       </span>
     )}
     <span class="min-w-24 text-center text-sm text-[var(--muted)]">
-      {t("pagination.page", { page, pages })}
+      {`Page ${page} of ${pages}`}
     </span>
     {page < pages ? (
       <Link unstyled class={controlClass} href={pagePath(page + 1)}>
-        {t("pagination.next")}
+        Next
       </Link>
     ) : (
       <span class:list={[controlClass, "opacity-50"]} aria-disabled="true">
-        {t("pagination.next")}
+        Next
       </span>
     )}
   </nav>

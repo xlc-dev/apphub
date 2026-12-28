@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from "astro";
+
+import { newAppPagePaths } from "@/lib/static-pages";
+import NewPage from "@/views/NewPage.astro";
+
+export const getStaticPaths = (async () => await newAppPagePaths()) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<NewPage page={page} />

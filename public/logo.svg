@@ -1,11 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <path d="m5 18 13-9h40l-13 9z" fill="#62a0ea" />
-  <path d="M5 18h40.5v41H9a4 4 0 0 1-4-4z" fill="#3584e4" />
-  <path d="m45 18 13-9v41l-13 9z" fill="#ff7800" />
-  <path d="M22 25h6v7h4l-7 6-7-6h4z" fill="#fff" />
-  <rect x="22" y="39" width="6" height="14" rx="1.5" fill="#fff" />
-  <rect x="18" y="43" width="14" height="6" rx="1.5" fill="#fff" />
-  <rect x="18" y="43" width="14" height="6" rx="1.5" fill="#fff" transform="rotate(45 25 46)" />
-  <rect x="18" y="43" width="14" height="6" rx="1.5" fill="#fff" transform="rotate(-45 25 46)" />
-  <circle cx="25" cy="46" r="2.5" fill="#3584e4" />
+  <title>AppHub</title>
+  <style>
+    .dark {
+      display: none;
+    }
+    @media (prefers-color-scheme: dark) {
+      .light {
+        display: none;
+      }
+      .dark {
+        display: inline;
+      }
+    }
+  </style>
+  <g class="light">
+    <rect width="64" height="64" rx="15" fill="#1c71d8" />
+    <g fill="#ffffff">
+      <rect x="10" y="10" width="20" height="20" rx="6" />
+      <rect x="34" y="10" width="20" height="20" rx="6" />
+      <rect x="10" y="34" width="20" height="20" rx="6" />
+    </g>
+    <path d="M44 32v11" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+    <path
+      d="M35.5 41h17L44 52z"
+      fill="#ffffff"
+      stroke="#ffffff"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+  </g>
+  <g class="dark">
+    <rect width="64" height="64" rx="15" fill="#62a0ea" />
+    <g fill="#1e1e1e">
+      <rect x="10" y="10" width="20" height="20" rx="6" />
+      <rect x="34" y="10" width="20" height="20" rx="6" />
+      <rect x="10" y="34" width="20" height="20" rx="6" />
+    </g>
+    <path d="M44 32v11" fill="none" stroke="#1e1e1e" stroke-width="6" stroke-linecap="round" />
+    <path
+      d="M35.5 41h17L44 52z"
+      fill="#1e1e1e"
+      stroke="#1e1e1e"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+  </g>
 </svg>

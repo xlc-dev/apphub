@@ -88,8 +88,8 @@ The generator gets the following from AppStream:
 - Content rating and warnings when the source provides them.
 - Icon and screenshot sources and captions.
 
-English is the default locale. Other locales store only text that differs from English. Localized
-text falls back from the exact locale to its language and then to the default AppStream value.
+AppHub uses the default English metadata. Localized `xml:lang` elements in upstream AppStream
+documents are ignored.
 
 Descriptions preserve AppStream paragraphs, ordered and unordered lists, emphasis, and code as
 structured data. Unsupported description markup fails the build.
@@ -140,8 +140,8 @@ The normal source is Flathub:
 
 An application that is not on Flathub may point to its standalone upstream MetaInfo XML. AppHub uses
 remote HTTPS icons and screenshots from the XML when available. The document must use AppStream 1.0
-conventions, including `developer/name` and `provides/mediatype` elements and `xml:lang` attributes.
-Add explicit media only for package-local icons or missing screenshots:
+conventions, including `developer/name` and `provides/mediatype` elements. Add explicit media only
+for package-local icons or missing screenshots:
 
 ```json
 {
@@ -192,8 +192,7 @@ Use `manual` only when upstream publishes no AppStream metadata:
 }
 ```
 
-Optional fields are `repository`, `links`, `contentRating`, `keywords`, `mimeTypes`, and
-`translations`.
+Optional fields are `repository`, `links`, `contentRating`, `keywords`, and `mimeTypes`.
 
 Direct MetaInfo sources must describe one `desktop-application`, match the configured application
 ID, and use a redistributable AppStream metadata license. Collection catalogs and compressed indexes
