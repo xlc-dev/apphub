@@ -10,8 +10,6 @@ interface Props {
 }
 
 const { categories, current, class: className } = Astro.props;
-const itemClass =
-  "focus-ring-inset grid min-h-11 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 rounded-md px-2 text-sm hover:bg-[var(--card-raised)] aria-[current=page]:bg-[var(--card-raised)] aria-[current=page]:font-medium aria-[current=page]:text-[var(--primary)]";
 const locale = getLocale(Astro.currentLocale);
 const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
 ---
@@ -36,7 +34,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
   <nav class="min-h-0 grow overflow-y-auto" aria-label={t("apps.categories")}>
     <Link
       unstyled
-      class={itemClass}
+      class="category-link"
       href="/apps/"
       aria-current={!current ? "page" : undefined}
       data-category-link
@@ -46,7 +44,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
     {categories.map(({ id, name, count }) => (
       <Link
         unstyled
-        class={itemClass}
+        class="category-link"
         href={categoryPath(id)}
         aria-current={id === current ? "page" : undefined}
         data-category-option
@@ -54,7 +52,7 @@ const t = (key: Parameters<typeof translate>[1]) => translate(locale, key);
         data-category-value={name.toLowerCase()}
       >
         <span class="truncate">{name}</span>
-        <span class="text-right text-xs text-[var(--muted)] tabular-nums">{count}</span>
+        <span class="category-count">{count}</span>
       </Link>
     ))}
   </nav>
