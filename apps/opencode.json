@@ -1,0 +1,53 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "ai.opencode.opencode"
+  },
+  "addedAt": "2026-12-29",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/opencode-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "ai.opencode.opencode",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Flatpak",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.ai.opencode.opencode",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

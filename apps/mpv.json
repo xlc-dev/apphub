@@ -1,0 +1,61 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.mpv.Mpv"
+  },
+  "addedAt": "2026-12-29",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/mpv-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "pictures",
+        "access": "read-write"
+      },
+      {
+        "location": "videos",
+        "access": "read-write"
+      },
+      {
+        "location": "home",
+        "access": "read-only"
+      },
+      {
+        "location": "removable-media",
+        "access": "read-only"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.mpv.Mpv",
+          "access": "own"
+        },
+        {
+          "name": "org.gnome.SessionManager",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.mpv.Mpv",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}
