@@ -2,19 +2,19 @@
   "appId": "io.github.Faugus.faugus-launcher",
   "releases": [
     {
-      "version": "2.7.2",
-      "publishedAt": "2026-12-24T21:28:19Z",
-      "page": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.2",
-      "notes": "### Additions / Changes\n\n- Added a default Runtime option and a per-game Specific Runtime.\n- Redesigned the app icon.\n- Steam (Aurelia) games now run on the host from Flatpak.\n\n### Fixes\n\n- Fixed .lnk target paths being truncated with some non-Latin characters. Thanks @baimo\n- Fixed missing Pillow dependencies in the AppImage.\n- Fixed Steam not being detected when `which` is not installed.\n- Fixed the settings page resizing the window in a loop across monitors.\n- Fixed the missing gap below the top bar in Covers mode.\n- Fixed GOG games that need prerequisites.\n  The GOG setup and its dependencies are now installed before the first launch.\n- Restored the `UMU_USE_STEAM` environment variable. This fixes Zenless Zone Zero.\n\n### Translations\n\n- Bulgarian. Thanks @Любомир Василев\n- Chinese (Traditional). Thanks @orange-seele\n- Danish. Thanks @Jakob2803\n- German. Thanks @Michael Stahl\n- Indonesian. Thanks @Gilang Pradana @gilpra\n- Italian. Thanks @cas9 @nixxo\n- Japanese. Thanks @skyhighcaterpie\n- Portuguese (Brazil)\n- Spanish. Thanks @grego9\n- Swedish. Thanks @bittin1ddc447d824349b2\n- Ukrainian. Thanks @Михайло Щетінін\n\n---\n\nThis will probably be the last build of the year, barring any unexpected issues.\n\nI'd like to thank everyone who uses Faugus and has supported it in some way, whether by reporting bugs, suggesting improvements, translating, donating, or recommending Faugus to others ❤️\n\nHave a great end of the year, everyone, and enjoy your holidays.\n\n2027 will finally be the year of Linux 😂",
-      "releaseId": "496627058",
+      "version": "2.7.3",
+      "publishedAt": "2026-12-29T15:05:46Z",
+      "page": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.3",
+      "notes": "In the last release, I said it would be the final one of the year, but some important things came up, so I decided to release another one. Happy holidays!\n\n### Additions / Changes\n\n- Separated the store options from Tools.\n- Added update options for Steam, GOG, Epic Games and Battle.net games.\n  Each game has three options:\n  - Check for updates: checks for a new version when Faugus starts and every hour, and shows an Update button with progress.\n  - Auto-update: updates the game automatically when a new version is found.\n  - Update on launch: checks for and updates the game when launching it.\n- Added a DLCs option for Steam, GOG and Epic Games.\n  <details>\n  <summary><b>Store options</b></summary>\n  <img width=\"854\" height=\"833\" alt=\"Screenshot_20261229_115041\" src=\"https://github.com/user-attachments/assets/d42025d2-dbac-4911-8361-dcbf3de51fa6\" />\n  </details>\n  <details>\n  <summary><b>Update button</b></summary>\n  <img width=\"332\" height=\"497\" alt=\"Screenshot_20261229_114957\" src=\"https://github.com/user-attachments/assets/ea57ffbe-1af7-4d8f-a97b-b0f91517b09f\" />\n  </details>\n- Added an OptiScaler option.\n- Added an Update button for the Latest Protons in Proton Manager.\n- Now the Power Menu uses logind to shut down and reboot and works with Flatpak as well.\n- Faster Battle.net (Experimental) login on launch.\n- Playtime is now counted only after the game starts.\n\n### Fixes\n\n- Fixed the splash window reopening over running games.\n- Fixed thin lines around covers and kept them at an exact 2:3 ratio at every zoom level.\n\n### Translations\n\n- Bulgarian. Thanks @Любомир Василев\n- Chinese (Simplified). Thanks @EyKettle\n- Chinese (Traditional). Thanks @orange-seele\n- Danish. Thanks @Jakob2803\n- French. Thanks @Lucas\n- German. Thanks @Michael Stahl\n- Indonesian. Thanks @gilpra\n- Italian. Thanks @cas9 @nixxo\n- Japanese. Thanks @skyhighcaterpie\n- Polish. Thanks @Łukasz Zając\n- Portuguese (Brazil)\n- Russian. Thanks @Alexander Berg\n- Serbian. Thanks @Lop14\n- Swedish. Thanks @bittin1ddc447d824349b2\n- Turkish. Thanks @PEPEGOD\n- Ukrainian. Thanks @Михайло Щетінін",
+      "releaseId": "502564933",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Faugus-2.7.2-1-x86_64.AppImage",
-          "url": "https://github.com/Faugus/faugus-launcher/releases/download/2.7.2/Faugus-2.7.2-1-x86_64.AppImage",
-          "assetId": "936870170",
-          "size": 123721047,
-          "sha256": "35c8a70c78954aee21124dfe89fb27ce634d92b89d4baf591ac8a172fddb8826",
+          "name": "Faugus-2.7.3-1-x86_64.AppImage",
+          "url": "https://github.com/Faugus/faugus-launcher/releases/download/2.7.3/Faugus-2.7.3-1-x86_64.AppImage",
+          "assetId": "965772406",
+          "size": 123786002,
+          "sha256": "3599d133f1c525a7def89d93acbcbed55a388bf5bab18b7d436f65b209c35af8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,13 +29,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1059,
+              "bytesUsed": 1060,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.2"
+            "sourceUrl": "https://github.com/Faugus/faugus-launcher/releases/tag/2.7.3"
           }
         }
       ]

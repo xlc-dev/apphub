@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "5772c367e0c92e04da1e58cfa1fc63bc15d151c1467f8a42575eec3cc6ce4f09",
-  "generatedAt": "2026-12-29T17:38:31.147Z",
+  "revision": "02224d2a8b2e0d8072db56a69c20153a4c6291a13e4337da069efd839a926ef9",
+  "generatedAt": "2026-12-29T17:48:59.798Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -1759,14 +1759,14 @@
         }
       },
       "release": {
-        "version": "2.10.0@2026-12-22_1797965354",
-        "publishedAt": "2026-12-22T18:49:16Z",
+        "version": "2.10.0@2026-12-29_1798559188",
+        "publishedAt": "2026-12-29T15:46:30Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-22_1797965354/Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
-            "size": 184867669,
-            "sha256": "c798b46e0eea549de375d8edf88606258474688b36355a0f432371d2fae95acf",
+            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-29_1798559188/Antigravity_IDE-2.10.0-anylinux-x86_64.AppImage",
+            "size": 184833970,
+            "sha256": "291519dbcfff4ed1dc7ea6459cd4bee11c583fd44765147defec1afef61c4c73",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1775,7 +1775,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 67123,
+                "bytesUsed": 67162,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -1784,9 +1784,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-22_1797965354/Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
-            "size": 176113488,
-            "sha256": "f9b1daae13c0b929ebe36873bc1dc06e256e4659f910709ca5c458008ea04dcf",
+            "url": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage/releases/download/2.10.0%402026-12-29_1798559188/Antigravity_IDE-2.10.0-anylinux-aarch64.AppImage",
+            "size": 175727153,
+            "sha256": "b5e4bddd26e031de0502ed6a7260cd40b8b57f19a9cead14e2befe36d1570587",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -1795,7 +1795,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 67122,
+                "bytesUsed": 67162,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -5665,14 +5665,14 @@
         }
       },
       "release": {
-        "version": "19.39161.7@2026-12-22_1797965179",
-        "publishedAt": "2026-12-22T18:46:20Z",
+        "version": "20.3155.2@2026-12-29_1798558912",
+        "publishedAt": "2026-12-29T15:41:53Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/19.39161.7%402026-12-22_1797965179/Claude-19.39161.7-anylinux-x86_64.AppImage",
-            "size": 263773228,
-            "sha256": "4bc9aebfe1d7000c8314bf6c88e10485690c576437a4f7486fc342fb46d1fb9d",
+            "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/20.3155.2%402026-12-29_1798558912/Claude-20.3155.2-anylinux-x86_64.AppImage",
+            "size": 251708544,
+            "sha256": "1d1e9e744151db45b5ae833e5b8bfd8afde6915ae697f85368b7e6a7bed4eef1",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5681,7 +5681,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 73963,
+                "bytesUsed": 74009,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -5690,9 +5690,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/19.39161.7%402026-12-22_1797965179/Claude-19.39161.7-anylinux-aarch64.AppImage",
-            "size": 263387372,
-            "sha256": "77c785e203a35df38cf366ba92a2e0374bc75475b25f4d554a64a943dad07f69",
+            "url": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage/releases/download/20.3155.2%402026-12-29_1798558912/Claude-20.3155.2-anylinux-aarch64.AppImage",
+            "size": 250077405,
+            "sha256": "76ce40b0429e02237074ca66c751d331ca07a1310f9fbc554999e7f03772127f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -5701,7 +5701,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 73962,
+                "bytesUsed": 74009,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -8122,14 +8122,14 @@
         }
       },
       "release": {
-        "version": "3.18.2@2026-12-22_1797965349",
-        "publishedAt": "2026-12-22T18:49:11Z",
+        "version": "3.18.13@2026-12-29_1798559294",
+        "publishedAt": "2026-12-29T15:48:16Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/download/3.18.2%402026-12-22_1797965349/Devin-3.18.2-anylinux-x86_64.AppImage",
-            "size": 358136727,
-            "sha256": "c481de630bd85911134065d76f95446ba0dbb53cd8d5d7bfe8603bac400c8211",
+            "url": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/download/3.18.13%402026-12-29_1798559294/Devin-3.18.13-anylinux-x86_64.AppImage",
+            "size": 358306500,
+            "sha256": "b77a0b3155bb1b8e7a3d84680467668e976a614672ce163d84f63d8c3fbf52ff",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -8138,7 +8138,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 10828,
+                "bytesUsed": 10866,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -11103,14 +11103,14 @@
         }
       },
       "release": {
-        "version": "2.7.2",
-        "publishedAt": "2026-12-24T21:28:19Z",
+        "version": "2.7.3",
+        "publishedAt": "2026-12-29T15:05:46Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/Faugus/faugus-launcher/releases/download/2.7.2/Faugus-2.7.2-1-x86_64.AppImage",
-            "size": 123721047,
-            "sha256": "35c8a70c78954aee21124dfe89fb27ce634d92b89d4baf591ac8a172fddb8826",
+            "url": "https://github.com/Faugus/faugus-launcher/releases/download/2.7.3/Faugus-2.7.3-1-x86_64.AppImage",
+            "size": 123786002,
+            "sha256": "3599d133f1c525a7def89d93acbcbed55a388bf5bab18b7d436f65b209c35af8",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -11119,7 +11119,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 1059,
+                "bytesUsed": 1060,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -11350,14 +11350,14 @@
         }
       },
       "release": {
-        "version": "26.08.3-1@2026-12-02_1796184657",
-        "publishedAt": "2026-12-02T04:10:58Z",
+        "version": "26.12.0-1@2026-12-29_1798558492",
+        "publishedAt": "2026-12-29T15:34:54Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-x86_64.AppImage",
-            "size": 54368839,
-            "sha256": "ed3c884e5fa8d9b9876e118261f8bbb516ccbb7ddbe96a13288a50b2851a2763",
+            "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.12.0-1%402026-12-29_1798558492/Filelight-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 54536720,
+            "sha256": "dcf8c67f0b0eb991c282348e13efb5cb031bdbc11a11a2ad7d1c73e5ded08acd",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -11366,7 +11366,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 12536,
+                "bytesUsed": 12571,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -11375,9 +11375,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-aarch64.AppImage",
-            "size": 54715478,
-            "sha256": "ab3baf8800b9d150a1c3b69d63488d2791adae1ed7d65037dbcfb079cafa09e6",
+            "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.12.0-1%402026-12-29_1798558492/Filelight-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 54883438,
+            "sha256": "2c92a8c4843062925a71d23d35e0cb9c36a62b57312a8682a07dc69bd099ba9f",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -11386,7 +11386,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 12536,
+                "bytesUsed": 12572,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -14851,14 +14851,14 @@
         }
       },
       "release": {
-        "version": "1.64.0@2026-12-22_1797965059",
-        "publishedAt": "2026-12-22T18:44:22Z",
+        "version": "1.64.0@2026-12-29_1798558572",
+        "publishedAt": "2026-12-29T15:36:14Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-x86_64.AppImage",
-            "size": 193506487,
-            "sha256": "99b3412f88d79015bbc36949cae6c160d64f23ee4dfe6074083f67b9834ecec9",
+            "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-29_1798558572/Goose-1.64.0-anylinux-x86_64.AppImage",
+            "size": 193668928,
+            "sha256": "1482bd12191d763f87ff6d6b48faa900a7b0ae8e186f552874f3b615fa35066d",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -14867,7 +14867,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 46635,
+                "bytesUsed": 46673,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -14876,9 +14876,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-22_1797965059/Goose-1.64.0-anylinux-aarch64.AppImage",
-            "size": 191090950,
-            "sha256": "e082c5070c24c0e8655ef78387e909d4ed4be4eef7466c565a5288a3f781f290",
+            "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-29_1798558572/Goose-1.64.0-anylinux-aarch64.AppImage",
+            "size": 191299432,
+            "sha256": "4fa1ee17bc2427598c15744f5f3ef2797eefe1116dc9af4ff0c1a488fa2e9af7",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -14887,7 +14887,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 46637,
+                "bytesUsed": 46674,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -31110,14 +31110,14 @@
         }
       },
       "release": {
-        "version": "v1.3.1@2026-12-02_1796183220",
-        "publishedAt": "2026-12-02T03:47:01Z",
+        "version": "v1.3.1@2026-12-29_1798558415",
+        "publishedAt": "2026-12-29T15:33:37Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/download/v1.3.1%402026-12-02_1796183220/Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
-            "size": 31287168,
-            "sha256": "3c4fa1c833a7bbf7eb07efa044b9cfe26eeac642b1efb30a5ca89a0d0129761e",
+            "url": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/download/v1.3.1%402026-12-29_1798558415/Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
+            "size": 31365697,
+            "sha256": "a6de339f5afdaf6e4658944a5584ac2fc3c61b9a6189cc725773c9f8ec174ea4",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -31126,7 +31126,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 12777,
+                "bytesUsed": 12815,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -32201,14 +32201,14 @@
         }
       },
       "release": {
-        "version": "02d2cb5@2026-12-22_1797965192",
-        "publishedAt": "2026-12-22T18:46:33Z",
+        "version": "02d2cb5@2026-12-29_1798558594",
+        "publishedAt": "2026-12-29T15:36:36Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-22_1797965192/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage",
-            "size": 43397315,
-            "sha256": "118adeec812e6426c42e59d32a464011987d0c2b6a2741568b5111621afe92c3",
+            "url": "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-29_1798558594/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage",
+            "size": 43848701,
+            "sha256": "bf8bf7fc1f7f8773d37ffefb33d302428fb7d6e949982f60f1049fea6fd231bd",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -32217,7 +32217,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 16877,
+                "bytesUsed": 16916,
                 "inodes": 4,
                 "blockSize": 131072
               }

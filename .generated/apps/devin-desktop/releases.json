@@ -2,18 +2,18 @@
   "appId": "ai.cognition.devin_desktop",
   "releases": [
     {
-      "version": "3.18.2@2026-12-22_1797965349",
-      "publishedAt": "2026-12-22T18:49:11Z",
-      "page": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.2%402026-12-22_1797965349",
-      "releaseId": "493356336",
+      "version": "3.18.13@2026-12-29_1798559294",
+      "publishedAt": "2026-12-29T15:48:16Z",
+      "page": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.13%402026-12-29_1798559294",
+      "releaseId": "502624092",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Devin-3.18.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/download/3.18.2%402026-12-22_1797965349/Devin-3.18.2-anylinux-x86_64.AppImage",
-          "assetId": "923328910",
-          "size": 358136727,
-          "sha256": "c481de630bd85911134065d76f95446ba0dbb53cd8d5d7bfe8603bac400c8211",
+          "name": "Devin-3.18.13-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/download/3.18.13%402026-12-29_1798559294/Devin-3.18.13-anylinux-x86_64.AppImage",
+          "assetId": "965977178",
+          "size": 358306500,
+          "sha256": "b77a0b3155bb1b8e7a3d84680467668e976a614672ce163d84f63d8c3fbf52ff",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10828,
+              "bytesUsed": 10866,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.2%402026-12-22_1797965349"
+            "sourceUrl": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage/releases/tag/3.18.13%402026-12-29_1798559294"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.universal_debloater_alliance.universal_android_debloater_next_generation_uad_ng",
   "releases": [
     {
-      "version": "v1.3.1@2026-12-02_1796183220",
-      "publishedAt": "2026-12-02T03:47:01Z",
-      "page": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-02_1796183220",
-      "releaseId": "465787115",
+      "version": "v1.3.1@2026-12-29_1798558415",
+      "publishedAt": "2026-12-29T15:33:37Z",
+      "page": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-29_1798558415",
+      "releaseId": "502604472",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/download/v1.3.1%402026-12-02_1796183220/Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
-          "assetId": "820482227",
-          "size": 31287168,
-          "sha256": "3c4fa1c833a7bbf7eb07efa044b9cfe26eeac642b1efb30a5ca89a0d0129761e",
+          "url": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/download/v1.3.1%402026-12-29_1798558415/Universal_Android_Debloater_Next_Generation-v1.3.1-anylinux-x86_64.AppImage",
+          "assetId": "965899312",
+          "size": 31365697,
+          "sha256": "a6de339f5afdaf6e4658944a5584ac2fc3c61b9a6189cc725773c9f8ec174ea4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 12777,
+              "bytesUsed": 12815,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-02_1796183220"
+            "sourceUrl": "https://github.com/pkgforge-dev/uad-ng-AppImage/releases/tag/v1.3.1%402026-12-29_1798558415"
           }
         }
       ]

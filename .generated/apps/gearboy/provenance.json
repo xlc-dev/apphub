@@ -12,12 +12,16 @@
   },
   "refresh": {
     "metadata": {
-      "lastAttemptAt": "2026-12-29T12:13:01.073Z",
-      "lastSuccessAt": "2026-12-29T12:13:01.073Z"
+      "lastAttemptAt": "2026-12-29T17:43:26.178Z",
+      "lastSuccessAt": "2026-12-29T12:13:01.073Z",
+      "incident": {
+        "category": "network",
+        "consecutiveFailures": 1
+      }
     },
     "releases": {
-      "lastAttemptAt": "2026-12-29T12:13:21.039Z",
-      "lastSuccessAt": "2026-12-29T12:13:21.039Z"
+      "lastAttemptAt": "2026-12-29T17:45:23.901Z",
+      "lastSuccessAt": "2026-12-29T17:45:23.901Z"
     }
   }
 }

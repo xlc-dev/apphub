@@ -2,18 +2,18 @@
   "appId": "org.kde.filelight",
   "releases": [
     {
-      "version": "26.08.3-1@2026-12-02_1796184657",
-      "publishedAt": "2026-12-02T04:10:58Z",
-      "page": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.08.3-1%402026-12-02_1796184657",
-      "releaseId": "465803324",
+      "version": "26.12.0-1@2026-12-29_1798558492",
+      "publishedAt": "2026-12-29T15:34:54Z",
+      "page": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.12.0-1%402026-12-29_1798558492",
+      "releaseId": "502606195",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Filelight-26.08.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-x86_64.AppImage",
-          "assetId": "820548185",
-          "size": 54368839,
-          "sha256": "ed3c884e5fa8d9b9876e118261f8bbb516ccbb7ddbe96a13288a50b2851a2763",
+          "name": "Filelight-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.12.0-1%402026-12-29_1798558492/Filelight-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "965905861",
+          "size": 54536720,
+          "sha256": "dcf8c67f0b0eb991c282348e13efb5cb031bdbc11a11a2ad7d1c73e5ded08acd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 12536,
+              "bytesUsed": 12571,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.08.3-1%402026-12-02_1796184657"
+            "sourceUrl": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.12.0-1%402026-12-29_1798558492"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Filelight-26.08.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.08.3-1%402026-12-02_1796184657/Filelight-26.08.3-1-anylinux-aarch64.AppImage",
-          "assetId": "820548181",
-          "size": 54715478,
-          "sha256": "ab3baf8800b9d150a1c3b69d63488d2791adae1ed7d65037dbcfb079cafa09e6",
+          "name": "Filelight-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/download/26.12.0-1%402026-12-29_1798558492/Filelight-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "965905857",
+          "size": 54883438,
+          "sha256": "2c92a8c4843062925a71d23d35e0cb9c36a62b57312a8682a07dc69bd099ba9f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 12536,
+              "bytesUsed": 12572,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.08.3-1%402026-12-02_1796184657"
+            "sourceUrl": "https://github.com/pkgforge-dev/Filelight-AppImage/releases/tag/26.12.0-1%402026-12-29_1798558492"
           }
         }
       ]
