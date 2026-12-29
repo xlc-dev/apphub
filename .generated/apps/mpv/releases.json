@@ -1,0 +1,73 @@
+{
+  "appId": "io.mpv.Mpv",
+  "releases": [
+    {
+      "version": "v0.42.0@2026-12-11_1797008334",
+      "publishedAt": "2026-12-11T16:58:57Z",
+      "page": "https://github.com/pkgforge-dev/mpv-AppImage/releases/tag/v0.42.0%402026-12-11_1797008334",
+      "releaseId": "478530979",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "mpv-v0.42.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-12-11_1797008334/mpv-v0.42.0-anylinux-x86_64.AppImage",
+          "assetId": "866327476",
+          "size": 31662746,
+          "sha256": "837b501955a2717e58cdf1575b2e488badd0935f35abcfd98607d6b33df0cf36",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 25196,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/mpv-AppImage/releases/tag/v0.42.0%402026-12-11_1797008334"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "mpv-v0.42.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-12-11_1797008334/mpv-v0.42.0-anylinux-aarch64.AppImage",
+          "assetId": "866327472",
+          "size": 30953958,
+          "sha256": "8092eab51eac974ca9adf3754123e746f113521780021e02163037da6dd8b1dd",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 25197,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/mpv-AppImage/releases/tag/v0.42.0%402026-12-11_1797008334"
+          }
+        }
+      ]
+    }
+  ]
+}

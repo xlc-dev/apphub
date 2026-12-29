@@ -1,0 +1,73 @@
+{
+  "appId": "com.gitlab.guillermop.MasterKey",
+  "releases": [
+    {
+      "version": "v1.10.0@2026-12-22_1797965453",
+      "publishedAt": "2026-12-22T18:50:55Z",
+      "page": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453",
+      "releaseId": "493358651",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Master_Key-v1.10.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-x86_64.AppImage",
+          "assetId": "923337067",
+          "size": 37780206,
+          "sha256": "0d7a288e2b493dba7b2edcc847449daea2b46681a6c0d10f4a4b58763f3cf9a5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2441,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Master_Key-v1.10.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-aarch64.AppImage",
+          "assetId": "923337059",
+          "size": 37266782,
+          "sha256": "fc08d3fc7cc4c3fe0b554163ccf6c10145701e4be68069c1c051dbd0a71d4614",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2441,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453"
+          }
+        }
+      ]
+    }
+  ]
+}

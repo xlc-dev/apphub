@@ -1,0 +1,40 @@
+{
+  "id": "org.nomacs.ImageLounge",
+  "name": "nomacs - Image Lounge",
+  "summary": "nomacs is a free, open source image viewer",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "nomacs features semi-transparent widgets that display additional information such as thumbnails, metadata or histogram. It is able to browse images in zip or MS Office files which can be extracted to a directory. Metadata stored with the image can be displayed and you can add notes to images. A thumbnail preview of the current folder is included as well as a file explorer panel which allows switching between folders. Within a directory you can apply a file filter, so that only images are displayed whose filenames have a certain string or match a regular expression. Activating the cache allows for instantly switching between images."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "The nomacs Developers",
+    "url": "https://github.com/nomacs"
+  },
+  "homepage": "https://nomacs.org",
+  "repository": "https://github.com/nomacs/nomacs",
+  "links": {
+    "bugtracker": "https://github.com/nomacs/nomacs/issues"
+  },
+  "contentRating": {
+    "label": "Everyone 10+",
+    "minimumAge": 11,
+    "warnings": [
+      "References to alcoholic beverages",
+      "Mild or infrequent use of profanity"
+    ]
+  },
+  "categories": [
+    "Graphics",
+    "RasterGraphics",
+    "Viewer",
+    "2DGraphics"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "io.mpv.Mpv",
+  "name": "mpv",
+  "summary": "A free, open source, and cross-platform media player",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mpv is a movie player based on MPlayer and mplayer2. It supports a wide variety of video file formats, audio and video codecs, and subtitle types. Special input URL types are available to read input from a variety of sources other than disk files. Depending on platform, a variety of different video and audio output methods are supported."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Drag and drop playlist"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Loading external configuration files"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv-mpris support - multimedia keys play/pause support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv.conf: Screenshots (shortcut key 's') are saved in ~/Pictures/mpv directory"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv config directory is ~/.var/app/io.mpv.Mpv/config/mpv"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv scripts directory is ~/.var/app/io.mpv.Mpv/config/mpv/scripts"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv_inhibit_gnome is included which prevents screen blanking in GNOME while playing media"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Flatpak: mpv scripts needs write access. Use flatseal app to set home or host write permission"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+ AND LGPL-2.0-or-later",
+  "developer": {
+    "name": "The mpv player contributors",
+    "url": "https://github.com/mpv-player"
+  },
+  "homepage": "https://mpv.io/",
+  "repository": "https://github.com/mpv-player/mpv",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.mpv.Mpv/issues",
+    "help": "https://mpv.io/manual/stable",
+    "faq": "https://github.com/mpv-player/mpv/wiki/FAQ"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "mpv",
+    "media",
+    "player"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Video",
+    "Player",
+    "TV"
+  ]
+}

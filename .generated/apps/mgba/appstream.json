@@ -1,0 +1,43 @@
+{
+  "id": "io.mgba.mGBA",
+  "name": "mGBA",
+  "summary": "Nintendo Game Boy Advance Emulator",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MPL-2.0",
+  "developer": {
+    "name": "endrift",
+    "url": "https://mgba.io"
+  },
+  "homepage": "https://mgba.io",
+  "repository": "https://github.com/mgba-emu",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.mgba.mGBA/issues",
+    "donation": "https://patreon.com/mgba",
+    "translate": "https://hosted.weblate.org/engage/mgba",
+    "contribute": "https://github.com/mgba-emu/mgba/blob/master/CONTRIBUTING.md",
+    "faq": "https://mgba.io/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "emulator",
+    "Nintendo",
+    "advance"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}

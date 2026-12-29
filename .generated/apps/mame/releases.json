@@ -1,0 +1,69 @@
+{
+  "appId": "org.mamedev.MAME",
+  "releases": [
+    {
+      "version": "0.289-1@2026-11-01_1793557739",
+      "publishedAt": "2026-11-01T18:29:00Z",
+      "page": "https://github.com/pkgforge-dev/MAME-AppImage/releases/tag/0.289-1%402026-11-01_1793557739",
+      "releaseId": "430773105",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "MAME-0.289-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MAME-AppImage/releases/download/0.289-1%402026-11-01_1793557739/MAME-0.289-1-anylinux-x86_64.AppImage",
+          "assetId": "699154498",
+          "size": 202947142,
+          "sha256": "740cba5db0b37580a9a0df5b766c69d9e09f4d11e42a4a882ee81b315e4e0d04",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 201440126
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MAME-AppImage/releases/tag/0.289-1%402026-11-01_1793557739"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "MAME-0.289-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/MAME-AppImage/releases/download/0.289-1%402026-11-01_1793557739/MAME-0.289-1-anylinux-aarch64.AppImage",
+          "assetId": "699154501",
+          "size": 191879186,
+          "sha256": "a22e8ac88a4ed3ac33204723e80076da8f38236f3e7eaec172442d52e7f7df06",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 190501138
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/MAME-AppImage/releases/tag/0.289-1%402026-11-01_1793557739"
+          }
+        }
+      ]
+    }
+  ]
+}

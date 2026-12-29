@@ -1,0 +1,73 @@
+{
+  "appId": "org.gnome.Lollypop",
+  "releases": [
+    {
+      "version": "1.4.48-1@2026-12-22_1797965766",
+      "publishedAt": "2026-12-22T18:56:08Z",
+      "page": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/tag/1.4.48-1%402026-12-22_1797965766",
+      "releaseId": "493365775",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Lollypop-1.4.48-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/download/1.4.48-1%402026-12-22_1797965766/Lollypop-1.4.48-1-anylinux-x86_64.AppImage",
+          "assetId": "923361327",
+          "size": 95959369,
+          "sha256": "57ade9c611256199bf1574c8fa67f722f6c6d41fbe962dbc9b15cde499d00ff5",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 9721,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/tag/1.4.48-1%402026-12-22_1797965766"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Lollypop-1.4.48-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/download/1.4.48-1%402026-12-22_1797965766/Lollypop-1.4.48-1-anylinux-aarch64.AppImage",
+          "assetId": "923361328",
+          "size": 88555152,
+          "sha256": "24bcaa422a1ef89ca2b6e4ca88bd64a8d27f645f2e3aae85ed1e7e3d5da85559",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 9721,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/tag/1.4.48-1%402026-12-22_1797965766"
+          }
+        }
+      ]
+    }
+  ]
+}

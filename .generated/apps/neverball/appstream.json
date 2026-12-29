@@ -1,0 +1,43 @@
+{
+  "id": "org.neverball.Neverball",
+  "name": "Neverball",
+  "summary": "Deftly Guide a Rolling Ball through Many Slick 3D Levels",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Guide a rolling ball through dangerous territory that you control by tilting the floor. Balance on narrow bridges, navigate mazes, ride moving platforms, and dodge pushers and shovers to get to the goal. Race against the clock to collect coins to earn extra balls. With nice physics and very clean and appealing 3D graphics, this is definitely a must play."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bundled with Neverball is also Neverputt, a hot-seat local multiplayer miniature golf game, built on the physics and graphics engine of Neverball."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "Robert Kooima and others",
+    "url": "https://github.com/Neverball"
+  },
+  "homepage": "https://neverball.org/",
+  "repository": "https://github.com/Neverball/neverball",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.neverball.Neverball/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "ArcadeGame",
+    "Game"
+  ]
+}

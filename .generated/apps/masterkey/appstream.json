@@ -1,0 +1,78 @@
+{
+  "id": "com.gitlab.guillermop.MasterKey",
+  "name": "Master Key",
+  "summary": "Manage passwords without saving them",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Master Key is a password manager application that generates and manages passwords without the need to store them"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Passwords are generated using a combination of a master key, a site and a login"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Passwords are never stored"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Passwords can be recreated everywhere"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The accounts information is encrypted"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Follows the GNOME Human Interface Guidelines"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Guillermo Peña",
+    "url": "https://gitlab.com/guillermop"
+  },
+  "homepage": "https://gitlab.com/guillermop/master-key/",
+  "repository": "https://gitlab.com/guillermop/master-key/",
+  "links": {
+    "bugtracker": "https://gitlab.com/guillermop/master-key/-/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Security",
+    "Utility"
+  ]
+}

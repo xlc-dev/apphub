@@ -1,0 +1,73 @@
+{
+  "appId": "ai.opencode.opencode",
+  "releases": [
+    {
+      "version": "v2.7.0@2026-12-29_1798558742",
+      "publishedAt": "2026-12-29T15:39:04Z",
+      "page": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742",
+      "releaseId": "502611858",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenCode-v2.7.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-x86_64.AppImage",
+          "assetId": "965928526",
+          "size": 188934659,
+          "sha256": "8569298f3a94bd1a47f274cddfdcc5b8a2c1a71b14271acdbe2204c546eb876b",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 41341,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "OpenCode-v2.7.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-aarch64.AppImage",
+          "assetId": "965928523",
+          "size": 186675262,
+          "sha256": "02add240c826dcd3460f0c49c955418ae505473f043a5108c53f85c7f6e28287",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 41342,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742"
+          }
+        }
+      ]
+    }
+  ]
+}

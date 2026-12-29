@@ -1,0 +1,108 @@
+{
+  "id": "net.newpipe.NewPipe",
+  "name": "NewPipe (unofficial port)",
+  "summary": "Free and lightweight YouTube frontend for Android",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "**This is an unofficial and experimental Flatpak build based on Android Translation Layer. It is "
+        },
+        {
+          "type": "emphasis",
+          "value": "not"
+        },
+        {
+          "type": "text",
+          "value": " assembled by TeamNewPipe, and it is neither affiliated with nor endorsed by TeamNewPipe. Please report bugs to the ATL bug tracker instead of the NewPipe bug tracker: https://gitlab.com/android_translation_layer/android_translation_layer/-/issues.**"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NewPipe is a privacy-preserving YouTube frontend. NewPipe does not use any Google framework libraries, or the YouTube API. It only parses the website in order to gain the information it needs. Therefore this app can be used on devices without Google Services installed. Also, you don't need a YouTube account to use NewPipe, and it's FLOSS."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NewPipe currently supports these services:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "YouTube and YouTube Music"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "PeerTube and all its instances"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Bandcamp"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "SoundCloud"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "media.ccc.de"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0-or-later",
+  "developer": {
+    "name": "Packaged by Android Translation Layer",
+    "url": "https://github.com/flathub"
+  },
+  "homepage": "https://github.com/flathub/net.newpipe.NewPipe/blob/master/README.md",
+  "repository": "https://github.com/flathub/net.newpipe.NewPipe",
+  "links": {
+    "bugtracker": "https://github.com/flathub/net.newpipe.NewPipe/issues",
+    "donation": "https://newpipe.net/donate/",
+    "translate": "https://hosted.weblate.org/engage/newpipe/"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 14,
+    "warnings": [
+      "Moderated chat functionality between users • Checking for the latest application version",
+      "Use of alcoholic beverages • Use of illicit drugs • Use of tobacco products",
+      "Moderate use of profanity • Vulgar or bathroom humor • Discrimination designed to cause emotional harm",
+      "Explicit references to specific brands or trademarked products",
+      "Cartoon characters in aggressive conflict • Characters in aggressive conflict easily distinguishable from reality • Depictions of realistic characters in aggressive conflict • Realistic bloodshed"
+    ]
+  },
+  "keywords": [
+    "bandcamp",
+    "framatube",
+    "freetube"
+  ],
+  "categories": [
+    "AudioVideo"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "appId": "io.mgba.mGBA",
+  "releases": [
+    {
+      "version": "0.10.5-5@2026-12-22_1797965545",
+      "publishedAt": "2026-12-22T18:52:27Z",
+      "page": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545",
+      "releaseId": "493360814",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "mGBA-0.10.5-5-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-x86_64.AppImage",
+          "assetId": "923343953",
+          "size": 63861553,
+          "sha256": "c3a57e5e688d14a1a3bc9c2ec5a339df8b92ac197ef6efc3382d4c21a63486eb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 44191,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "mGBA-0.10.5-5-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-aarch64.AppImage",
+          "assetId": "923343945",
+          "size": 62373488,
+          "sha256": "bf62639d2b6bf713cd606f6effd28594885a90f26893653127532a9f04c4dfaa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 44192,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545"
+          }
+        }
+      ]
+    }
+  ]
+}

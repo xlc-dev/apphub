@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "b67819a2ec180a083cbf9450f91a0b91b6fc2d3753e0f333bd7379085be4e5f8",
-  "generatedAt": "2026-12-29T12:16:00.324Z",
+  "revision": "72706358e81a5ae1a9a959848e12eed0b35569c695f95f1c148771f1fd4ceb3f",
+  "generatedAt": "2026-12-29T17:35:52.861Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -2943,7 +2943,7 @@
       "slug": "basiliskii",
       "status": "current",
       "publisher": {
-        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1177549734\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BasiliskII-AppImage-Enhanced\"}",
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1177549734\",\"configuredUrl\":\"https://github.com/pkgforge-dev/BasiliskII-AppImage\"}",
         "evidence": "https://github.com/pkgforge-dev/BasiliskII-AppImage"
       },
       "sandbox": {
@@ -5936,7 +5936,7 @@
       "slug": "cli-chess",
       "status": "current",
       "publisher": {
-        "identity": "{\"provider\":\"github\",\"ownerId\":\"3620552\",\"projectId\":\"332327422\",\"configuredUrl\":\"https://github.com/trevorbayless/cli-chess\"}",
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"3620552\",\"projectId\":\"332327422\",\"configuredUrl\":\"https://github.com/trb346/cli-chess\"}",
         "evidence": "https://github.com/trb346/cli-chess"
       },
       "sandbox": {
@@ -20774,6 +20774,109 @@
       }
     },
     {
+      "id": "io.lmms.LMMS",
+      "slug": "lmms",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1080730871\",\"configuredUrl\":\"https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "bf5e2e676bab5ea0a4fe4d3f2be709f1d67d747d883a1fd01e24e1cc530ea4bc",
+        "policy": {
+          "network": "none",
+          "display": "x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "io.lmms.LMMS",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.lmms.LMMS",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.3.0.alpha.2.r74.g1fe6e8783-1@2026-12-22_1797965266",
+        "publishedAt": "2026-12-22T18:47:48Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced/releases/download/1.3.0.alpha.2.r74.g1fe6e8783-1%402026-12-22_1797965266/LMMS-1.3.0.alpha.2.r74.g1fe6e8783-1-anylinux-x86_64.AppImage",
+            "size": 103455284,
+            "sha256": "090eea1ae9ab77a770991901812c771abceaafd04b9620e5c38793611eee822c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2516,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced/releases/download/1.3.0.alpha.2.r74.g1fe6e8783-1%402026-12-22_1797965266/LMMS-1.3.0.alpha.2.r74.g1fe6e8783-1-anylinux-aarch64.AppImage",
+            "size": 100030638,
+            "sha256": "09d960fe12b0befc0b7d02c38dac46481567fafa8247b2b5f91da7ad40638766",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2514,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.localsend.localsend_app",
       "slug": "localsend",
       "status": "current",
@@ -20848,6 +20951,308 @@
                 "bytesUsed": 5193,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.gnome.Lollypop",
+      "slug": "lollypop",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1197628495\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Lollypop-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Lollypop-AppImage"
+      },
+      "sandbox": {
+        "sha256": "9725ead2b81ce504c925079e74766c333d5b302eed490b2a10ec98251d7f048e",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "music",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.gnome.Lollypop",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.Lollypop",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.gnome.Lollypop",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.4.48-1@2026-12-22_1797965766",
+        "publishedAt": "2026-12-22T18:56:08Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/download/1.4.48-1%402026-12-22_1797965766/Lollypop-1.4.48-1-anylinux-x86_64.AppImage",
+            "size": 95959369,
+            "sha256": "57ade9c611256199bf1574c8fa67f722f6c6d41fbe962dbc9b15cde499d00ff5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 9721,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Lollypop-AppImage/releases/download/1.4.48-1%402026-12-22_1797965766/Lollypop-1.4.48-1-anylinux-aarch64.AppImage",
+            "size": 88555152,
+            "sha256": "24bcaa422a1ef89ca2b6e4ca88bd64a8d27f645f2e3aae85ed1e7e3d5da85559",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 9721,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.luanti.luanti",
+      "slug": "luanti",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1210002285\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Luanti-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Luanti-AppImage"
+      },
+      "sandbox": {
+        "sha256": "2084ec5660fa7d57df9d5477a59aba2b207b203cf49daf4f3bccec43fec86e75",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.luanti.luanti",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.luanti.luanti",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "5.18.1-3@2026-12-22_1797965708",
+        "publishedAt": "2026-12-22T18:55:09Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-x86_64.AppImage",
+            "size": 37033224,
+            "sha256": "fe03cd804578c6b4de348b88e6241df5e130909929c527f40fc1e652a8d85553",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8907,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-aarch64.AppImage",
+            "size": 36416861,
+            "sha256": "a9400f457091c05cb064b855d6959a9efe816233d95a9688a1878511591dec4c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8909,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.mamedev.MAME",
+      "slug": "mame",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1053884076\",\"configuredUrl\":\"https://github.com/pkgforge-dev/MAME-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/MAME-AppImage"
+      },
+      "sandbox": {
+        "sha256": "0aecb84ff993e4eb31c13b953f13f6dc280656a2b8ee69b2d3f5728b5ebac7b0",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-only"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mamedev.MAME",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.mamedev.MAME",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.289-1@2026-11-01_1793557739",
+        "publishedAt": "2026-11-01T18:29:00Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/MAME-AppImage/releases/download/0.289-1%402026-11-01_1793557739/MAME-0.289-1-anylinux-x86_64.AppImage",
+            "size": 202947142,
+            "sha256": "740cba5db0b37580a9a0df5b766c69d9e09f4d11e42a4a882ee81b315e4e0d04",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 201440126
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/MAME-AppImage/releases/download/0.289-1%402026-11-01_1793557739/MAME-0.289-1-anylinux-aarch64.AppImage",
+            "size": 191879186,
+            "sha256": "a22e8ac88a4ed3ac33204723e80076da8f38236f3e7eaec172442d52e7f7df06",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 190501138
               }
             },
             "installable": true
@@ -20990,6 +21395,88 @@
       }
     },
     {
+      "id": "com.gitlab.guillermop.MasterKey",
+      "slug": "masterkey",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1240694203\",\"configuredUrl\":\"https://github.com/pkgforge-dev/masterkey-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/masterkey-AppImage"
+      },
+      "sandbox": {
+        "sha256": "d5b4b04b149e57ab496467d91847dace6ca56750aa554f6cb5933ec2b8af8d72",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.gitlab.guillermop.MasterKey",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v1.10.0@2026-12-22_1797965453",
+        "publishedAt": "2026-12-22T18:50:55Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-x86_64.AppImage",
+            "size": 37780206,
+            "sha256": "0d7a288e2b493dba7b2edcc847449daea2b46681a6c0d10f4a4b58763f3cf9a5",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2441,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-aarch64.AppImage",
+            "size": 37266782,
+            "sha256": "fc08d3fc7cc4c3fe0b554163ccf6c10145701e4be68069c1c051dbd0a71d4614",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2441,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.mate.calc",
       "slug": "mate-calculator",
       "status": "current",
@@ -21060,6 +21547,109 @@
                 "format": "dwarfs",
                 "offset": 1378048,
                 "bytesUsed": 16624476
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.github.mhogomchungu.media-downloader",
+      "slug": "media-downloader",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1201909591\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Media-Downloader-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Media-Downloader-AppImage"
+      },
+      "sandbox": {
+        "sha256": "6887dafbc74afd3206e3222a325c7f8a9f1d66d31026c4e5f62ebaded3c7ea1b",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "downloads",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "io.github.mhogomchungu.media-downloader",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "5.6.9@2026-12-22_1797964693",
+        "publishedAt": "2026-12-22T18:38:15Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402026-12-22_1797964693/Media_Downloader-5.6.9-anylinux-x86_64.AppImage",
+            "size": 71200533,
+            "sha256": "3caad4ff86221b3015d7e40be9fd9ab6262114efb5646bf536f9c8cd2840032e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 21676,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402026-12-22_1797964693/Media_Downloader-5.6.9-anylinux-aarch64.AppImage",
+            "size": 68177081,
+            "sha256": "612df56a08ad208da96db9a0104b38cb3e292168b74dc29913676ca8c355abd2",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 21676,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -21220,6 +21810,114 @@
       }
     },
     {
+      "id": "net.kuribo64.melonDS",
+      "slug": "melonds",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1156583920\",\"configuredUrl\":\"https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "db2b019f7a23d64320427a1491cc6fb6e6cad6dadfcc531f911a9a7784f30efa",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "net.kuribo64.melonDS",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.kuribo64.melonDS",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.1-2@2026-12-07_1796675864",
+        "publishedAt": "2026-12-07T20:37:46Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/download/1.1-2%402026-12-07_1796675864/melonDS-1.1-2-anylinux-x86_64.AppImage",
+            "size": 65066738,
+            "sha256": "16c58123057607d82d2ee2e1359e7d5f6c0efaae0b3180d7a8b43e50da7c1f3d",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1981,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/download/1.1-2%402026-12-07_1796675864/melonDS-1.1-2-anylinux-aarch64.AppImage",
+            "size": 63523448,
+            "sha256": "e045f5ca4782b7f831352c31fe32dbc65ce37fc6899af64b69b415a9de027b5e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1981,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.mesa3d.mesa",
       "slug": "mesa",
       "status": "current",
@@ -21302,6 +22000,230 @@
       }
     },
     {
+      "id": "io.mgba.mGBA",
+      "slug": "mgba",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1169690869\",\"configuredUrl\":\"https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "ff6492090a59f42b7c7b88e1287b4db3ac934916fdf8229307f8ec58b78b9cb9",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "io.mgba.mGBA",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.ScreenSaver",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.mgba.mGBA",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.10.5-5@2026-12-22_1797965545",
+        "publishedAt": "2026-12-22T18:52:27Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-x86_64.AppImage",
+            "size": 63861553,
+            "sha256": "c3a57e5e688d14a1a3bc9c2ec5a339df8b92ac197ef6efc3382d4c21a63486eb",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 44191,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-aarch64.AppImage",
+            "size": 62373488,
+            "sha256": "bf62639d2b6bf713cd606f6effd28594885a90f26893653127532a9f04c4dfaa",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 44192,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.mixxx.Mixxx",
+      "slug": "mixxx",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1192727460\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Mixxx-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Mixxx-AppImage"
+      },
+      "sandbox": {
+        "sha256": "81d46936d3db8b7f2e8406ab68c53c218f6a01ca79d823e880fe46dbbe7fd6e6",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            },
+            {
+              "location": "music",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mixxx.Mixxx",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.mixxx.Mixxx",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "2.5.6-7@2026-10-22_1792688999",
+        "publishedAt": "2026-10-22T17:10:01Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.6-7%402026-10-22_1792688999/Mixxx-2.5.6-7-anylinux-x86_64.AppImage",
+            "size": 83586513,
+            "sha256": "08e6e858244cadb97426fe274f4bbb9a54c226c31deb524f48c266510c2de51e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 82079497
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.6-7%402026-10-22_1792688999/Mixxx-2.5.6-7-anylinux-riscv64.AppImage",
+            "size": 101624353,
+            "sha256": "db16711bd90fb28de4609db8105323d7c0d6206eacb8c46f30042f5856fa0b6c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 100092841
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.seadve.Mousai",
       "slug": "mousai",
       "status": "current",
@@ -21369,6 +22291,118 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 4766,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.mpv.Mpv",
+      "slug": "mpv",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"805307556\",\"configuredUrl\":\"https://github.com/pkgforge-dev/mpv-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/mpv-AppImage"
+      },
+      "sandbox": {
+        "sha256": "84f95337b2e3b9976552fc60ca63dd5eda4551e55aa91690ae6c927cd1249a22",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "pictures",
+              "access": "read-write"
+            },
+            {
+              "location": "videos",
+              "access": "read-write"
+            },
+            {
+              "location": "home",
+              "access": "read-only"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-only"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.mpv.Mpv",
+                "access": "own"
+              },
+              {
+                "name": "org.gnome.SessionManager",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.mpv.Mpv",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.42.0@2026-12-11_1797008334",
+        "publishedAt": "2026-12-11T16:58:57Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-12-11_1797008334/mpv-v0.42.0-anylinux-x86_64.AppImage",
+            "size": 31662746,
+            "sha256": "837b501955a2717e58cdf1575b2e488badd0935f35abcfd98607d6b33df0cf36",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 25196,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-12-11_1797008334/mpv-v0.42.0-anylinux-aarch64.AppImage",
+            "size": 30953958,
+            "sha256": "8092eab51eac974ca9adf3754123e746f113521780021e02163037da6dd8b1dd",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 25197,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -21471,6 +22505,217 @@
       }
     },
     {
+      "id": "org.kde.neochat",
+      "slug": "neochat",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1245039970\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NeoChat-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/NeoChat-AppImage"
+      },
+      "sandbox": {
+        "sha256": "c6d688f5107e23a0cee3f4e3cafebe6ac16f98457da7e3aaed6e5defd8b5526f",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.secrets",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kuiserver",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd5",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kwalletd6",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.neochat",
+                "access": "own"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.kde.neochat",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "26.12.0-1@2026-12-22_1797965023",
+        "publishedAt": "2026-12-22T18:43:44Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402026-12-22_1797965023/NeoChat-26.12.0-1-anylinux-x86_64.AppImage",
+            "size": 176862824,
+            "sha256": "45feaec61c081fde7ae638adab7ff5966ae8eee9f2f7a5bda46cb4074be30ef6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2977,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402026-12-22_1797965023/NeoChat-26.12.0-1-anylinux-aarch64.AppImage",
+            "size": 171225533,
+            "sha256": "ddd028d8f38124e4432335776751d6c4fcedb32813e6bd4daeb6858a83526179",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2977,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "io.neovim.nvim",
+      "slug": "neovim",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1385016954\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Neovim-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Neovim-AppImage"
+      },
+      "sandbox": {
+        "sha256": "ed681fb93966a7b7e87764590e32c35483ca4cf0a965488944ace9702a5bb9d7",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "none",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.neovim.nvim",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "0.13.0-1@2026-12-23_1798021382",
+        "publishedAt": "2026-12-23T10:23:03Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.13.0-1%402026-12-23_1798021382/Neovim-0.13.0-1-anylinux-x86_64.AppImage",
+            "size": 13532981,
+            "sha256": "a9018194c17a31cbd470af9cf06d60137b3ab2b1f112502a52e739d72e19e41c",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 8635,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Neovim-AppImage/releases/download/0.13.0-1%402026-12-23_1798021382/Neovim-0.13.0-1-anylinux-aarch64.AppImage",
+            "size": 13009308,
+            "sha256": "992de279242192f139ac625b9364f52e3cc48002a039bcb2f579c284735510f6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 8637,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "org.nethack.nethack_x11",
       "slug": "nethack-x11",
       "status": "current",
@@ -21536,6 +22781,198 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 1137,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.neverball.Neverball",
+      "slug": "neverball",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1163727950\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Neverball-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Neverball-AppImage"
+      },
+      "sandbox": {
+        "sha256": "211e82a5fb5a60bfaa8b232bfde1fb8a80ef5e707e47c81ea89e1016208e6a53",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.mpris.MediaPlayer2.org.neverball.Neverball",
+                "access": "own"
+              },
+              {
+                "name": "org.neverball.Neverball",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "1.6.0@2026-12-22_1797965208",
+        "publishedAt": "2026-12-22T18:46:50Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-x86_64.AppImage",
+            "size": 77629758,
+            "sha256": "f5e9fd77c9923310e3c07370abe547606ae253fb4f1d375a2477128002f53d99",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 20628,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-aarch64.AppImage",
+            "size": 76938074,
+            "sha256": "08d672bbf64c26e9ecb23bcb4d15725c3657e148dece50f12341fb36f62d4178",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 20630,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-riscv64.AppImage",
+            "size": 75066369,
+            "sha256": "36b7344a664c0fd71d1d2e90d618758882473ee16e195a6b5a8093028c211914",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1507328,
+                "bytesUsed": 20630,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "net.newpipe.NewPipe",
+      "slug": "newpipe",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1327934347\",\"configuredUrl\":\"https://github.com/pkgforge-dev/NewPipe-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/NewPipe-AppImage"
+      },
+      "sandbox": {
+        "sha256": "61c7b1c5787a055b9eec17cbf3bd135312b6287c721c7325ba2a881d103b5f5b",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "net.newpipe.NewPipe",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.newpipe.NewPipe",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v0.28.8@2026-12-07_1796675643",
+        "publishedAt": "2026-12-07T20:34:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/download/v0.28.8%402026-12-07_1796675643/NewPipe-v0.28.8-anylinux-x86_64.AppImage",
+            "size": 9271811,
+            "sha256": "4150d56ec6c01f7756efabd96dfdd682d2ec80a63cc2a75fed7b13537062a6fa",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 1037,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/download/v0.28.8%402026-12-07_1796675643/NewPipe-v0.28.8-anylinux-aarch64.AppImage",
+            "size": 8971296,
+            "sha256": "89e67564100e963d4764ad79ee7e823d82c705e037d59ac8dcbcbbe305f873e6",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 1036,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -21767,6 +23204,113 @@
                 "format": "dwarfs",
                 "offset": 1378048,
                 "bytesUsed": 15986558
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "org.nomacs.ImageLounge",
+      "slug": "nomacs",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1137768102\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Nomacs-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Nomacs-AppImage"
+      },
+      "sandbox": {
+        "sha256": "113f1212e0d059edcffc9a7a0fa79633d2c12e0b52485165a4afd4cd2f89593f",
+        "policy": {
+          "network": "none",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.canonical.AppMenu.Registrar",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.kconfig.notify",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.KGlobalSettings",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.org.nomacs.ImageLounge",
+                "access": "own"
+              },
+              {
+                "name": "org.nomacs.ImageLounge",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "3.23.4-1@2026-12-02_1796197102",
+        "publishedAt": "2026-12-02T07:38:24Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.4-1%402026-12-02_1796197102/nomacs-3.23.4-1-anylinux-x86_64.AppImage",
+            "size": 62288159,
+            "sha256": "365d84367b2577f0e7cdd00a9ad217ae9aee851a4ba94d597b0220c19d8008ca",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 2155,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.4-1%402026-12-02_1796197102/nomacs-3.23.4-1-anylinux-aarch64.AppImage",
+            "size": 48606572,
+            "sha256": "84075c05f54aa30bbacce81952d174fb590c25d69029dafa6c00d58f13176d2b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 2153,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -22244,6 +23788,102 @@
       }
     },
     {
+      "id": "com.obsproject.Studio",
+      "slug": "obs-studio",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"884764593\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OBS-Studio-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/OBS-Studio-AppImage"
+      },
+      "sandbox": {
+        "sha256": "405eaa6e24c8fd04f5075ba515684c541a80a23c5685fbff5351530aa5125954",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "com.obsproject.Studio",
+                "access": "own"
+              },
+              {
+                "name": "org.a11y.Bus",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.freedesktop.Notifications",
+                "access": "talk"
+              },
+              {
+                "name": "org.kde.StatusNotifierWatcher",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.com.obsproject.Studio",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "33.0.3-1@2026-12-22_1797964803",
+        "publishedAt": "2026-12-22T18:40:05Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.3-1%402026-12-22_1797964803/OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage",
+            "size": 242277176,
+            "sha256": "0862c411ad8af185c7a9a9a94a25f73d8cbf574eb958c2b3f7257f296e3e37bc",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 50290,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "md.obsidian.Obsidian",
       "slug": "obsidian",
       "status": "current",
@@ -22444,6 +24084,116 @@
                 "bytesUsed": 14218,
                 "inodes": 4,
                 "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "net.odamex.Odamex",
+      "slug": "odamex",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1178432792\",\"configuredUrl\":\"https://github.com/pkgforge-dev/Odamex-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/Odamex-AppImage"
+      },
+      "sandbox": {
+        "sha256": "037bdf4fbc30e1fc5d7ae0727498cbc655e1fbdba942fab2b3eafdb83e37a584",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "net.odamex.Odamex",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.net.odamex.Odamex",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "12.3.0@2026-10-26_1792998066",
+        "publishedAt": "2026-10-26T07:01:07Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-x86_64.AppImage",
+            "size": 43674239,
+            "sha256": "9186708728360fb3ac982ec2fbbfd1b82dca5843b72a295f683bcc950e8815fb",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1507016,
+                "bytesUsed": 42167223
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-aarch64.AppImage",
+            "size": 42661513,
+            "sha256": "b5a236574a1900a0f9dab85417366eb14a1893796d7a07774a00e9825f8abeb9",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1378048,
+                "bytesUsed": 41283465
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-riscv64.AppImage",
+            "size": 46208719,
+            "sha256": "abb6054252d279fdf4c67cbab0e32a12208555f5c38499c65322898a6244c8b7",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "dwarfs",
+                "offset": 1531512,
+                "bytesUsed": 44677207
               }
             },
             "installable": true
@@ -22881,6 +24631,105 @@
                 "format": "squashfs",
                 "offset": 1373592,
                 "bytesUsed": 61071,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai.opencode.opencode",
+      "slug": "opencode",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1121715045\",\"configuredUrl\":\"https://github.com/pkgforge-dev/opencode-AppImage-Enhanced\"}",
+        "evidence": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced"
+      },
+      "sandbox": {
+        "sha256": "a80994eb968004237d2e1221b2e2c22757746792febf25136efb96f642ec2b08",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            },
+            {
+              "location": "removable-media",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "ai.opencode.opencode",
+                "access": "own"
+              },
+              {
+                "name": "org.freedesktop.Flatpak",
+                "access": "talk"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.ai.opencode.opencode",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "v2.7.0@2026-12-29_1798558742",
+        "publishedAt": "2026-12-29T15:39:04Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-x86_64.AppImage",
+            "size": 188934659,
+            "sha256": "8569298f3a94bd1a47f274cddfdcc5b8a2c1a71b14271acdbe2204c546eb876b",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 41341,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-aarch64.AppImage",
+            "size": 186675262,
+            "sha256": "02add240c826dcd3460f0c49c955418ae505473f043a5108c53f85c7f6e28287",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 41342,
                 "inodes": 4,
                 "blockSize": 131072
               }

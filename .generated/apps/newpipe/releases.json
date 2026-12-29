@@ -1,0 +1,73 @@
+{
+  "appId": "net.newpipe.NewPipe",
+  "releases": [
+    {
+      "version": "v0.28.8@2026-12-07_1796675643",
+      "publishedAt": "2026-12-07T20:34:05Z",
+      "page": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/tag/v0.28.8%402026-12-07_1796675643",
+      "releaseId": "472855062",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "NewPipe-v0.28.8-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/download/v0.28.8%402026-12-07_1796675643/NewPipe-v0.28.8-anylinux-x86_64.AppImage",
+          "assetId": "847266339",
+          "size": 9271811,
+          "sha256": "4150d56ec6c01f7756efabd96dfdd682d2ec80a63cc2a75fed7b13537062a6fa",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1037,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/tag/v0.28.8%402026-12-07_1796675643"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "NewPipe-v0.28.8-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/download/v0.28.8%402026-12-07_1796675643/NewPipe-v0.28.8-anylinux-aarch64.AppImage",
+          "assetId": "847266342",
+          "size": 8971296,
+          "sha256": "89e67564100e963d4764ad79ee7e823d82c705e037d59ac8dcbcbbe305f873e6",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1036,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/NewPipe-AppImage/releases/tag/v0.28.8%402026-12-07_1796675643"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "net.odamex.Odamex",
+  "name": "Odamex",
+  "summary": "Fast, faithful Classic DOOM action — solo or online",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Odamex is a multiplayer-oriented DOOM port with a focus on classic DOOM gameplay. Perfect for playing with friends or alone, Odamex is faithful to the original DOOM games. It has the ability to play back vanilla demos, while also providing an enhanced experience with modern quality-of-life features and expanded modding capabilities."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features include:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "General Improvements on the Original Games:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Can play many DOOM engine games, including Ultimate DOOM, DOOM II, Final DOOM, Freedoom, Chex Quest, Hacx, and REKKR"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports many modern editing features, such as “limit removing”, Boom, MBF, MBF21, and ID24"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports Hexen format and older ZDoom format maps"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Uncapped framerate"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "High resolutions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Widescreen support up to 32:9 ratio (ultra widescreen)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "32-bit color renderer"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multiple ways to playback MIDI music, including an FM Synth emulator to rekindle those 1990s memories"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Supports MOD and other tracker music, MP3, and OGG in custom wads"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Quake-style console and key bindings"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Crosshairs"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Extended HUD"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Mouselook, jumping, swimming, and flying"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Walk over/under monsters and other things"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Unmatched Online Experience:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Support for up to 255 players at once"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Top tier network code. Play with your friends on the other side of the world!"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Unlagged - Odamex will compensate for poor network conditions"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "In-game wad downloading"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "On-the-fly wad loading (servers can run hundreds of wads without you disconnecting!)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vote to change server settings such as fraglimit, timelimit, map, and more (must be enabled on server)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Custom player colors"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Exciting Multiplayer Gamemodes:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Cooperative & Survival"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Deathmatch / Team Deathmatch"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Last Man Standing / Team Last Man Standing"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Capture the Flag"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "The Cacoward winning Horde mode"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "And more!"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "To use your own Timidity config file, use this command: "
+        },
+        {
+          "type": "code",
+          "value": "flatpak override net.odamex.Odamex --env=TIMIDITY_CFG=<config location>"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "emphasis",
+          "value": "Note: The included version of Timidity does NOT support soundfonts, only GUS patches."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "A copy of DOOM, DOOM II, Final DOOM, Freedoom, Hacx, REKKR, or Chex Quest is required. If you do not own DOOM, it can be purchased on GOG or Steam."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "The Odamex Team",
+    "url": "https://github.com/odamex"
+  },
+  "homepage": "https://odamex.net",
+  "repository": "https://github.com/odamex/odamex",
+  "links": {
+    "bugtracker": "https://github.com/odamex/odamex/issues",
+    "help": "https://github.com/odamex/odamex/wiki",
+    "donation": "https://www.paypal.com/donate/?hosted_button_id=EL7NY74YC79BG"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 15,
+    "warnings": [
+      "Uncontrolled chat functionality between users",
+      "Depictions of realistic characters in aggressive conflict • Realistic bloodshed • Dead human remains that are exposed to the elements"
+    ]
+  },
+  "keywords": [
+    "doom",
+    "shooter",
+    "iwad"
+  ],
+  "categories": [
+    "Amusement",
+    "Game",
+    "ActionGame",
+    "AdventureGame",
+    "ArcadeGame"
+  ]
+}

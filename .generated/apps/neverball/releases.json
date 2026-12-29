@@ -1,0 +1,103 @@
+{
+  "appId": "org.neverball.Neverball",
+  "releases": [
+    {
+      "version": "1.6.0@2026-12-22_1797965208",
+      "publishedAt": "2026-12-22T18:46:50Z",
+      "page": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208",
+      "releaseId": "493353294",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Neverball-1.6.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-x86_64.AppImage",
+          "assetId": "923318671",
+          "size": 77629758,
+          "sha256": "f5e9fd77c9923310e3c07370abe547606ae253fb4f1d375a2477128002f53d99",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 20628,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Neverball-1.6.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-aarch64.AppImage",
+          "assetId": "923318669",
+          "size": 76938074,
+          "sha256": "08d672bbf64c26e9ecb23bcb4d15725c3657e148dece50f12341fb36f62d4178",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 20630,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "Neverball-1.6.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-riscv64.AppImage",
+          "assetId": "923318673",
+          "size": 75066369,
+          "sha256": "36b7344a664c0fd71d1d2e90d618758882473ee16e195a6b5a8093028c211914",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 20630,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+          }
+        }
+      ]
+    }
+  ]
+}

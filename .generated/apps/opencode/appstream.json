@@ -1,0 +1,71 @@
+{
+  "id": "ai.opencode.opencode",
+  "name": "OpenCode",
+  "summary": "Open source AI coding agent",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "OpenCode is an open source agent that helps you write and run code with any AI model."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Agent shell commands run inside the sandbox. Agents can run your installed tools outside the sandbox with "
+        },
+        {
+          "type": "code",
+          "value": "flatpak-spawn --host"
+        },
+        {
+          "type": "text",
+          "value": ". To prevent that, run: "
+        },
+        {
+          "type": "code",
+          "value": "flatpak override --user --no-talk-name=org.freedesktop.Flatpak ai.opencode.opencode"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Or remove "
+        },
+        {
+          "type": "code",
+          "value": "org.freedesktop.Flatpak"
+        },
+        {
+          "type": "text",
+          "value": " from Session Bus in Flatseal or KDE System Settings."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "MIT",
+  "developer": {
+    "name": "Anomaly Innovations Inc.",
+    "url": "https://github.com/anomalyco"
+  },
+  "homepage": "https://opencode.ai",
+  "repository": "https://github.com/anomalyco/opencode",
+  "links": {
+    "bugtracker": "https://github.com/flathub/ai.opencode.opencode/issues"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Development"
+  ]
+}

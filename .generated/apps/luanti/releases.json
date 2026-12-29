@@ -1,0 +1,73 @@
+{
+  "appId": "org.luanti.luanti",
+  "releases": [
+    {
+      "version": "5.18.1-3@2026-12-22_1797965708",
+      "publishedAt": "2026-12-22T18:55:09Z",
+      "page": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/tag/5.18.1-3%402026-12-22_1797965708",
+      "releaseId": "493364512",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Luanti-5.18.1-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-x86_64.AppImage",
+          "assetId": "923356570",
+          "size": 37033224,
+          "sha256": "fe03cd804578c6b4de348b88e6241df5e130909929c527f40fc1e652a8d85553",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 8907,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/tag/5.18.1-3%402026-12-22_1797965708"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Luanti-5.18.1-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/download/5.18.1-3%402026-12-22_1797965708/Luanti-5.18.1-3-anylinux-aarch64.AppImage",
+          "assetId": "923356573",
+          "size": 36416861,
+          "sha256": "a9400f457091c05cb064b855d6959a9efe816233d95a9688a1878511591dec4c",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 8909,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Luanti-AppImage/releases/tag/5.18.1-3%402026-12-22_1797965708"
+          }
+        }
+      ]
+    }
+  ]
+}

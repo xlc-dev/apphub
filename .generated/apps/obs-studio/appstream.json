@@ -1,0 +1,124 @@
+{
+  "id": "com.obsproject.Studio",
+  "name": "OBS Studio",
+  "summary": "Live stream and record videos",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Free and open source software for video capturing, recording, and live streaming."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Features:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "High performance real time video/audio capturing and mixing. Create scenes made up of multiple sources including window captures, images, text, browser windows, webcams, capture cards and more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Set up an unlimited number of scenes you can switch between seamlessly via custom transitions."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Intuitive audio mixer with per-source filters such as noise gate, noise suppression, and gain. Take full control with VST plugin support."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Powerful and easy to use configuration options. Add new Sources, duplicate existing ones, and adjust their properties effortlessly."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Streamlined Settings panel gives you access to a wide array of configuration options to tweak every aspect of your broadcast or recording."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Modular 'Dock' UI allows you to rearrange the layout exactly as you like. You can even pop out each individual Dock to its own window."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Create Professional Productions:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Choose from a number of different and customizable transitions for when you switch between your scenes or add your own stinger video files."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Set hotkeys for nearly every sort of action, such as switching between scenes, starting/stopping streams or recordings, muting audio sources, push to talk, and more."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Studio Mode lets you preview your scenes and sources before pushing them live. Adjust your scenes and sources or create new ones and ensure they're perfect before your viewers ever see them."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Get a high level view of your production using the Multiview. Monitor 8 different scenes and easily cue or transition to any of them with merely a single or double click."
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "OBS Project",
+    "url": "https://github.com/obsproject"
+  },
+  "homepage": "https://obsproject.com",
+  "repository": "https://github.com/obsproject/obs-studio",
+  "links": {
+    "bugtracker": "https://github.com/obsproject/obs-studio/issues",
+    "donation": "https://obsproject.com/contribute",
+    "translate": "https://crowdin.com/project/obs-studio"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Recorder"
+  ]
+}

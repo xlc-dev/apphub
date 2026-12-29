@@ -1,0 +1,84 @@
+{
+  "id": "org.kde.neochat",
+  "name": "NeoChat",
+  "summary": "Chat on Matrix",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NeoChat is a chat app that lets you take full advantage of the Matrix network. It provides you with a secure way to send text messages, videos and audio files to your family, colleagues and friends."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NeoChat aims to be a fully featured application for the Matrix specification. As such everything in the current stable specification with the notable exceptions of VoIP, threads and some aspects of End-to-End Encryption are supported. There are a few other smaller omissions due to the fact that the Matrix spec is constantly evolving but the aim remains to provide eventual support for the entire spec."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Due to the nature of the Matrix specification development NeoChat also supports numerous unstable features. Currently these are:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Polls - MSC3381"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Sticker Packs - MSC2545"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Location Events - MSC3488"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "KDE",
+    "url": "https://apps.kde.org/neochat"
+  },
+  "homepage": "https://apps.kde.org/neochat",
+  "repository": "https://invent.kde.org/network/neochat",
+  "links": {
+    "bugtracker": "https://bugs.kde.org/enter_bug.cgi?product=NeoChat",
+    "contact": "https://go.kde.org/matrix/#/#neochat:kde.org",
+    "donation": "https://kde.org/community/donations/?app=neochat",
+    "contribute": "https://community.kde.org/Get_Involved/"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 13,
+    "warnings": [
+      "Uncontrolled chat functionality between users"
+    ]
+  },
+  "keywords": [
+    "Matrix",
+    "Kirigami"
+  ],
+  "categories": [
+    "Network"
+  ]
+}

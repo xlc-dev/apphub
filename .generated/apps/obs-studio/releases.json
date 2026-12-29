@@ -1,0 +1,43 @@
+{
+  "appId": "com.obsproject.Studio",
+  "releases": [
+    {
+      "version": "33.0.3-1@2026-12-22_1797964803",
+      "publishedAt": "2026-12-22T18:40:05Z",
+      "page": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.0.3-1%402026-12-22_1797964803",
+      "releaseId": "493344699",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.3-1%402026-12-22_1797964803/OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage",
+          "assetId": "923287815",
+          "size": 242277176,
+          "sha256": "0862c411ad8af185c7a9a9a94a25f73d8cbf574eb958c2b3f7257f296e3e37bc",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 50290,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.0.3-1%402026-12-22_1797964803"
+          }
+        }
+      ]
+    }
+  ]
+}

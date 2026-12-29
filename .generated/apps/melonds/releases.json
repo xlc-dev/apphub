@@ -1,0 +1,73 @@
+{
+  "appId": "net.kuribo64.melonDS",
+  "releases": [
+    {
+      "version": "1.1-2@2026-12-07_1796675864",
+      "publishedAt": "2026-12-07T20:37:46Z",
+      "page": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/tag/1.1-2%402026-12-07_1796675864",
+      "releaseId": "472859078",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "melonDS-1.1-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/download/1.1-2%402026-12-07_1796675864/melonDS-1.1-2-anylinux-x86_64.AppImage",
+          "assetId": "847278648",
+          "size": 65066738,
+          "sha256": "16c58123057607d82d2ee2e1359e7d5f6c0efaae0b3180d7a8b43e50da7c1f3d",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1981,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/tag/1.1-2%402026-12-07_1796675864"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "melonDS-1.1-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/download/1.1-2%402026-12-07_1796675864/melonDS-1.1-2-anylinux-aarch64.AppImage",
+          "assetId": "847278649",
+          "size": 63523448,
+          "sha256": "e045f5ca4782b7f831352c31fe32dbc65ce37fc6899af64b69b415a9de027b5e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1981,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced/releases/tag/1.1-2%402026-12-07_1796675864"
+          }
+        }
+      ]
+    }
+  ]
+}

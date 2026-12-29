@@ -1,0 +1,151 @@
+{
+  "id": "org.mixxx.Mixxx",
+  "name": "Mixxx DJ Software",
+  "summary": "Everything you need to perform live DJ mixes",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mixxx is free DJ software that gives you everything you need to perform live DJ mixes. Blend songs together with automatic BPM matching and remix on-the-fly with looping and hot cues. Whether you're a pro DJ or just getting started, Mixxx has you covered."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mixxx works with ALSA, JACK, OSS and supports many popular DJ controllers. Key features include:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Parallel or split scratchable waveform displays"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "MP3, OGG, WAVE, FLAC, and optional AAC (M4A) playback"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "WAVE, OGG, and optional MP3 recording"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fast, database-powered library"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Crates and playlists for organizing your music"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Reads iTunes, Traktor, and Rhythmbox libraries"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Cross-platform - works on Windows, Mac OS X and Linux"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Shoutcast and Icecast broadcasting"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Support for many DJ MIDI and HID controllers out-of-the-box"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Advanced MIDI scripting engine for maximum flexibility"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Vinyl emulation with Serato, Traktor, and Mixvibes timecode support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Beat and key detection"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "ReplayGain volume normalization"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Automatic crossfading with Auto DJ"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Skinnable interface with several skins bundled"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0",
+  "developer": {
+    "name": "The Mixxx Development Team",
+    "url": "https://mixxx.org"
+  },
+  "homepage": "https://mixxx.org",
+  "links": {
+    "bugtracker": "https://github.com/mixxxdj/mixxx/issues/",
+    "help": "https://mixxx.org/support/",
+    "contact": "https://mixxx.zulipchat.com",
+    "donation": "https://mixxx.org/donate/",
+    "translate": "https://explore.transifex.com/mixxx-dj-software/"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "dj",
+    "music",
+    "alsa"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Midi",
+    "Mixer",
+    "Player",
+    "Recorder",
+    "Sequencer"
+  ]
+}

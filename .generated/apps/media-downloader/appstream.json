@@ -1,0 +1,35 @@
+{
+  "id": "io.github.mhogomchungu.media-downloader",
+  "name": "Media Downloader",
+  "summary": "A GUI to yt-dlp, gallery-dl and others",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "This application make it possible to easily download video files, audio files and image files from all sorts of websites."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0-or-later",
+  "developer": {
+    "name": "Francis Banyikwa",
+    "url": "https://github.com/mhogomchungu"
+  },
+  "homepage": "https://mhogomchungu.github.io/media-downloader",
+  "repository": "https://github.com/mhogomchungu/media-downloader",
+  "links": {
+    "bugtracker": "https://github.com/mhogomchungu/media-downloader/issues",
+    "faq": "https://github.com/mhogomchungu/media-downloader/wiki/Frequently-Asked-Questions"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "Network",
+    "Qt"
+  ]
+}

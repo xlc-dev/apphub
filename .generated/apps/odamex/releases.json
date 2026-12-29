@@ -1,0 +1,97 @@
+{
+  "appId": "net.odamex.Odamex",
+  "releases": [
+    {
+      "version": "12.3.0@2026-10-26_1792998066",
+      "publishedAt": "2026-10-26T07:01:07Z",
+      "page": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/tag/12.3.0%402026-10-26_1792998066",
+      "releaseId": "423937673",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "Odamex-12.3.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-x86_64.AppImage",
+          "assetId": "677305803",
+          "size": 43674239,
+          "sha256": "9186708728360fb3ac982ec2fbbfd1b82dca5843b72a295f683bcc950e8815fb",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1507016,
+              "bytesUsed": 42167223
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/tag/12.3.0%402026-10-26_1792998066"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "Odamex-12.3.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-aarch64.AppImage",
+          "assetId": "677305799",
+          "size": 42661513,
+          "sha256": "b5a236574a1900a0f9dab85417366eb14a1893796d7a07774a00e9825f8abeb9",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1378048,
+              "bytesUsed": 41283465
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/tag/12.3.0%402026-10-26_1792998066"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "Odamex-12.3.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/download/12.3.0%402026-10-26_1792998066/Odamex-12.3.0-anylinux-riscv64.AppImage",
+          "assetId": "677305796",
+          "size": 46208719,
+          "sha256": "abb6054252d279fdf4c67cbab0e32a12208555f5c38499c65322898a6244c8b7",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "dwarfs",
+              "offset": 1531512,
+              "bytesUsed": 44677207
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/Odamex-AppImage/releases/tag/12.3.0%402026-10-26_1792998066"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "org.gnome.Lollypop",
+  "name": "Lollypop",
+  "summary": "Play and organize your music collection",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lollypop is a lightweight modern music player designed to work excellently on the GNOME desktop environment."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "It also features :"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "A party mode which will auto-select party-related playlists"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Player access from your couch thanks to it fullscreen mode"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Fetching lyrics, artwork and biography online"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Provides native support for ReplayGain"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0+",
+  "developer": {
+    "name": "Cédric Bellegarde",
+    "url": "https://wiki.gnome.org/Apps/Lollypop"
+  },
+  "homepage": "https://wiki.gnome.org/Apps/Lollypop",
+  "links": {
+    "bugtracker": "https://github.com/flathub/org.gnome.Lollypop/issues",
+    "donation": "https://www.paypal.me/lollypopgnome",
+    "translate": "https://hosted.weblate.org/projects/gnumdk/"
+  },
+  "contentRating": {
+    "label": "Everyone",
+    "minimumAge": 7,
+    "warnings": [
+      "Product placement"
+    ]
+  },
+  "keywords": [
+    "Music",
+    "Player",
+    "Lollipop"
+  ],
+  "categories": [
+    "AudioVideo",
+    "Player",
+    "Audio"
+  ]
+}

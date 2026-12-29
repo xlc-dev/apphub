@@ -1,0 +1,44 @@
+{
+  "id": "io.neovim.nvim",
+  "name": "Neovim",
+  "summary": "Vim-fork focused on extensibility and usability",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Neovim is a refactor of the Vim text editor designed to encourage new features, advanced UIs, and powerful extensions."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "Apache-2.0",
+  "developer": {
+    "name": "Neovim contributors",
+    "url": "https://github.com/neovim"
+  },
+  "homepage": "https://neovim.io/",
+  "repository": "https://github.com/neovim/neovim",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.neovim.nvim/issues",
+    "help": "https://neovim.io/doc/",
+    "donation": "https://neovim.io/#sponsor",
+    "translate": "https://github.com/neovim/neovim/tree/master/src/nvim/po",
+    "faq": "https://neovim.io/doc/user/faq.html"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Text",
+    "editor"
+  ],
+  "categories": [
+    "Utility",
+    "TextEditor",
+    "Development",
+    "ConsoleOnly"
+  ]
+}

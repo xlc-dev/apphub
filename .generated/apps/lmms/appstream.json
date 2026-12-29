@@ -1,0 +1,37 @@
+{
+  "id": "io.lmms.LMMS",
+  "name": "LMMS",
+  "summary": "A music production application",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "LMMS is a music production application. It allows the creation of loops, synthesizing and mixing sounds, arranging samples having fun with your MIDI-keyboard and much more... It combines the features of a tracker-/sequencer-program and those of powerful synthesizers, samplers, effects etc. in a modern, user-friendly and easy to use graphical user-interface."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-2.0+",
+  "developer": {
+    "name": "LMMS Developers",
+    "url": "https://lmms.io/"
+  },
+  "homepage": "https://lmms.io/",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.lmms.LMMS/issues",
+    "help": "https://lmms.io/documentation/",
+    "translate": "https://github.com/LMMS/lmms/wiki/Creating-a-localization",
+    "faq": "https://docs.lmms.io/user-manual/getting-started/faq"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "categories": [
+    "AudioVideo",
+    "Audio",
+    "Midi"
+  ]
+}

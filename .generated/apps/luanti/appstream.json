@@ -1,0 +1,110 @@
+{
+  "id": "org.luanti.luanti",
+  "name": "Luanti",
+  "summary": "Block-based multiplayer game platform",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Luanti is a block-based sandbox game platform."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Players can create and destroy various types of blocks in a three-dimensional open world. This allows forming structures in every possible creation, on multiplayer servers or in singleplayer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Luanti is designed to be simple, stable, and portable. It is lightweight enough to run on fairly old hardware."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Luanti has many features, including:"
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Ability to walk around, dig, and build in a near-infinite voxel world"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Crafting of items from raw materials"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "A simple modding API that supports many additions and modifications to the game"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Multiplayer support via servers hosted by users"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Beautiful lightning-fast map generator"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "LGPL-2.1+ AND CC-BY-SA-3.0 AND MIT AND Apache-2.0",
+  "developer": {
+    "name": "Luanti Team",
+    "url": "https://github.com/luanti-org"
+  },
+  "homepage": "https://www.luanti.org",
+  "repository": "https://github.com/luanti-org/luanti",
+  "links": {
+    "bugtracker": "https://www.luanti.org/get-involved/#reporting-issues",
+    "help": "https://docs.luanti.org",
+    "donation": "https://www.luanti.org/get-involved/#donate",
+    "translate": "https://docs.luanti.org/for-creators/translation/",
+    "contribute": "https://www.luanti.org/get-involved",
+    "faq": "https://docs.luanti.org/about/faq"
+  },
+  "contentRating": {
+    "label": "Teen",
+    "minimumAge": 13,
+    "warnings": [
+      "Uncontrolled chat functionality between users • Checking for the latest application version",
+      "Cartoon characters in unsafe situations • Characters in unsafe situations easily distinguishable from reality"
+    ]
+  },
+  "keywords": [
+    "sandbox",
+    "world",
+    "mining"
+  ],
+  "categories": [
+    "Game",
+    "Simulation"
+  ]
+}

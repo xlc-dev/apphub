@@ -1,0 +1,99 @@
+{
+  "id": "net.kuribo64.melonDS",
+  "name": "melonDS",
+  "summary": "Nintendo DS and DSi emulator",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "melonDS aims at providing fast and accurate Nintendo DS emulation. While it is still a work in progress, it has a pretty solid set of features."
+        }
+      ]
+    },
+    {
+      "type": "unordered-list",
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "Nearly complete core (CPU, video, audio, ...)"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "OpenGL renderer, 3D upscaling"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "RTC, microphone, lid close/open"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Joystick support"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Savestates"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Various display position/sizing/rotations modes"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Work-in-progress Wi-Fi emulation for online connectivity and local multiplayer"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "Experimental emulation of the Nintendo DSi"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "...and even more is planned!"
+          }
+        ]
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "Arisotura",
+    "url": "https://github.com/melonDS-emu"
+  },
+  "homepage": "https://melonds.kuribo64.net/",
+  "repository": "https://github.com/melonDS-emu/melonDS",
+  "links": {
+    "bugtracker": "https://github.com/melonDS-emu/melonDS/issues",
+    "donation": "https://www.patreon.com/Arisotura"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "emulator",
+    "Nintendo",
+    "DS"
+  ],
+  "categories": [
+    "Game",
+    "Emulator"
+  ]
+}
