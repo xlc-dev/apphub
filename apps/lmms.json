@@ -1,0 +1,57 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.lmms.LMMS"
+  },
+  "addedAt": "2026-12-29",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/LMMS-AppImage-Enhanced"
+  },
+  "sandbox": {
+    "network": "none",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.canonical.AppMenu.Registrar",
+          "access": "talk"
+        },
+        {
+          "name": "io.lmms.LMMS",
+          "access": "own"
+        },
+        {
+          "name": "org.kde.kconfig.notify",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.KGlobalSettings",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.lmms.LMMS",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    }
+  }
+}

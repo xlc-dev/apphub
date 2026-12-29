@@ -69,10 +69,10 @@
       "projectLicense": "MIT",
       "developer": {
         "name": "Trevor Bayless",
-        "url": "https://github.com/trevorbayless"
+        "url": "https://github.com/trb346"
       },
-      "homepage": "https://github.com/trevorbayless/cli-chess",
-      "repository": "https://github.com/trevorbayless/cli-chess",
+      "homepage": "https://github.com/trb346/cli-chess",
+      "repository": "https://github.com/trb346/cli-chess",
       "keywords": ["chess", "lichess", "stockfish", "terminal", "tui", "boardgame", "pgn", "uci"],
       "categories": ["Game", "Network", "Chat"]
     },
@@ -95,12 +95,12 @@
     "type": "upstream",
     "evidence": {
       "method": "upstream-repository",
-      "url": "https://github.com/trevorbayless/cli-chess/releases"
+      "url": "https://github.com/trb346/cli-chess/releases"
     }
   },
   "releaseSource": {
     "type": "github",
-    "repository": "trevorbayless/cli-chess"
+    "repository": "trb346/cli-chess"
   },
   "sandbox": {
     "network": "full",
