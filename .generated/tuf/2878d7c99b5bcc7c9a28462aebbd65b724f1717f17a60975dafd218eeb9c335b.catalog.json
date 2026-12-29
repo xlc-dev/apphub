@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "42d587811b09a6c837ed5ac5080bebd539a7caa69ffd312a31904405f39ac47b",
-  "generatedAt": "2026-12-28T20:43:28.682Z",
+  "revision": "b67819a2ec180a083cbf9450f91a0b91b6fc2d3753e0f333bd7379085be4e5f8",
+  "generatedAt": "2026-12-29T12:16:00.324Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -2032,14 +2032,14 @@
         }
       },
       "release": {
-        "version": "v4.0.2",
-        "publishedAt": "2026-12-25T18:04:37Z",
+        "version": "v4.0.3",
+        "publishedAt": "2026-12-28T22:32:19Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-x86_64.AppImage",
-            "size": 38941987,
-            "sha256": "ed68af522adbd49a9851313aa85dc2afe79f573a6ec7a172d863a3b5999e2b15",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.3/AppManager-4.0.3-anylinux-x86_64.AppImage",
+            "size": 39023009,
+            "sha256": "7b3f9f43c4dbed629a7624ba69adde9c386991974e1c74b9e731b3dfe83b6830",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -2048,7 +2048,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1540408,
-                "bytesUsed": 4218,
+                "bytesUsed": 4219,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -2057,9 +2057,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.2/AppManager-4.0.2-anylinux-aarch64.AppImage",
-            "size": 38161441,
-            "sha256": "873dcffb0b38a6511d308c2ee29d712f8659203baa0c830609d6850831999b5d",
+            "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.3/AppManager-4.0.3-anylinux-aarch64.AppImage",
+            "size": 38284128,
+            "sha256": "5e20220781ee31a6eab24c889fa4b47e11760613c4ea9881cdfc03d098ff6b44",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
