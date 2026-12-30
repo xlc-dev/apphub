@@ -139,13 +139,15 @@ export function matchesSearch(value: string, query: string) {
 }
 
 export function directFilesystemAccess(
-  rules: Array<{ access: "read-only" | "read-write" }>,
+  rules: Array<{ access: "read-only" | "read-write" | "deny" }>,
 ): DirectFilesystemAccess {
-  if (rules.some(({ access }) => access === "read-write")) {
+  const grants = rules.filter(({ access }) => access !== "deny");
+
+  if (grants.some(({ access }) => access === "read-write")) {
     return "read-write";
   }
 
-  return rules.length > 0 ? "read-only" : "none";
+  return grants.length > 0 ? "read-only" : "none";
 }
 
 export function appInterface(display: string): AppInterface {
@@ -272,7 +274,9 @@ export function searchIndexEntry(app: CatalogApp, stars?: number): SearchIndexEn
     appImage,
     display: sandbox.supported ? displayBackends(sandbox.display) : [],
     filesystemLocations: sandbox.supported
-      ? sandbox.filesystem.map(({ location }) => location)
+      ? sandbox.filesystem
+          .filter(({ access }) => access !== "deny")
+          .map(({ location }) => location)
       : [],
     hostAccess: sandbox.supported ? hostAccess(sandbox) : ["unknown"],
     license: app.projectLicense,

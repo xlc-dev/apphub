@@ -21,6 +21,7 @@ export const maximumDeviceRules = 50;
 
 const deviceCategories = [
   "gpu",
+  "drm",
   "input",
   "hidraw",
   "uinput",
@@ -63,6 +64,26 @@ function isPathWithin(location: string, root: string) {
   return location === root || location.startsWith(`${root}/`);
 }
 
+function isWithinSystemRoot(location: string, root: string) {
+  return root === "/" ? location === "/" : isPathWithin(location, root);
+}
+
+const blockedFilesystemRoots = ["/run", "/var/run", "/tmp", "/var/tmp"] as const;
+
+const readOnlySystemRoots = [
+  "/",
+  "/etc",
+  "/usr",
+  "/bin",
+  "/sbin",
+  "/lib",
+  "/lib64",
+  "/lib32",
+  "/boot",
+  "/opt",
+  "/var",
+] as const;
+
 function hasControlCharacters(value: string) {
   for (let index = 0; index < value.length; index++) {
     const code = value.charCodeAt(index);
@@ -87,7 +108,7 @@ const filesystemPathSchema = z
 const filesystemRuleSchema = z
   .object({
     location: z.union([filesystemLocationSchema, filesystemPathSchema]),
-    access: z.enum(["read-only", "read-write"]),
+    access: z.enum(["read-only", "read-write", "deny"]),
   })
   .strict()
   .superRefine((rule, context) => {
@@ -118,7 +139,51 @@ const filesystemRuleSchema = z
         message: "Sysfs access must be read-only",
       });
     }
+
+    for (const root of blockedFilesystemRoots) {
+      if (isPathWithin(rule.location, root)) {
+        context.addIssue({
+          code: "custom",
+          path: ["location"],
+          message: `Host ${root} paths are not allowed`,
+        });
+        break;
+      }
+    }
+
+    for (const root of readOnlySystemRoots) {
+      if (!isWithinSystemRoot(rule.location, root)) {
+        continue;
+      }
+
+      if (rule.access === "read-write") {
+        context.addIssue({
+          code: "custom",
+          path: ["access"],
+          message: `System root ${root} must not be read-write`,
+        });
+      }
+
+      if (rule.access === "deny") {
+        context.addIssue({
+          code: "custom",
+          path: ["access"],
+          message: `System root ${root} cannot be denied`,
+        });
+      }
+    }
   });
+
+const busNamePattern = /^[A-Za-z_][A-Za-z0-9_-]*(?:\.[A-Za-z_][A-Za-z0-9_-]*)+$/;
+
+function isValidBusRuleName(value: string) {
+  if (!value.endsWith(".*")) {
+    return busNamePattern.test(value);
+  }
+
+  const prefix = value.slice(0, -2);
+  return prefix.split(".").length >= 3 && busNamePattern.test(prefix);
+}
 
 const busRuleSchema = z
   .object({
@@ -126,7 +191,10 @@ const busRuleSchema = z
       .string()
       .min(3)
       .max(255)
-      .regex(/^[A-Za-z_][A-Za-z0-9_-]*(?:\.[A-Za-z_][A-Za-z0-9_-]*)+$/),
+      .refine(
+        isValidBusRuleName,
+        "Must be an exact D-Bus name or a prefix ending in .* with at least three elements",
+      ),
     access: z.enum(["see", "talk", "own"]),
   })
   .strict();
@@ -145,6 +213,39 @@ const busAccessSchema = z.discriminatedUnion("access", [
   z.object({ access: z.literal("filtered"), rules: filteredBusRulesSchema }).strict(),
   z.object({ access: z.literal("full"), rules: z.array(busRuleSchema).length(0) }).strict(),
 ]);
+
+const desktopServicesSchema = z
+  .object({
+    notifications: z.boolean(),
+    "media-controls": z.boolean(),
+    "system-tray": z.boolean(),
+    accessibility: z.boolean(),
+    "network-information": z.boolean(),
+    location: z.boolean(),
+    bluetooth: z.boolean(),
+    "online-accounts": z.boolean(),
+  })
+  .strict();
+
+const maximumMediaPlayers = 20;
+
+const mediaPlayerNameSchema = z
+  .string()
+  .max(255)
+  .regex(
+    /^org\.mpris\.MediaPlayer2\.[A-Za-z_][A-Za-z0-9_-]*(?:\.[A-Za-z_][A-Za-z0-9_-]*)*(?:\.\*)?$/,
+    "Must be an org.mpris.MediaPlayer2 player name",
+  );
+
+const ownershipSchema = z
+  .object({
+    application: z.boolean(),
+    mediaPlayers: z
+      .array(mediaPlayerNameSchema)
+      .max(maximumMediaPlayers)
+      .refine((names) => uniqueBy(names, (name) => name), "Media player names must be unique"),
+  })
+  .strict();
 
 export const sandboxV2Schema = z
   .object({
@@ -191,6 +292,13 @@ export const sandboxV2Schema = z
       }, "A scoped device rule cannot be combined with a broader rule for the same device"),
     sessionBus: busAccessSchema,
     systemBus: busAccessSchema,
+    desktopServices: desktopServicesSchema,
+    ownership: ownershipSchema,
+    securityKeys: z.boolean(),
+    keyring: z.boolean(),
+    polkit: z.boolean(),
+    screenshots: z.boolean(),
+    screenSharing: z.boolean(),
   })
   .strict()
   .describe(

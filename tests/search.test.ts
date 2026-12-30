@@ -161,9 +161,18 @@ describe("catalog search", () => {
 
   test("derives direct filesystem access", () => {
     assert.equal(directFilesystemAccess([]), "none");
+    assert.equal(directFilesystemAccess([{ access: "deny" }]), "none");
     assert.equal(directFilesystemAccess([{ access: "read-only" }]), "read-only");
     assert.equal(
+      directFilesystemAccess([{ access: "read-only" }, { access: "deny" }]),
+      "read-only",
+    );
+    assert.equal(
       directFilesystemAccess([{ access: "read-only" }, { access: "read-write" }]),
+      "read-write",
+    );
+    assert.equal(
+      directFilesystemAccess([{ access: "read-write" }, { access: "deny" }]),
       "read-write",
     );
   });

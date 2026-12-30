@@ -15,7 +15,7 @@ export function formatVersion(version: string) {
   return version.split("@", 1)[0]!.replace(/^v(?=\d)/, "");
 }
 
-const technicalAcronyms = new Set(["fuse", "gpu", "kvm", "usb"]);
+const technicalAcronyms = new Set(["drm", "fuse", "gpu", "kvm", "usb"]);
 
 const specialLabels: Record<string, string> = {
   hidraw: "HID raw",

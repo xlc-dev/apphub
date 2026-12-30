@@ -16,6 +16,7 @@ type SupportedSandbox = Extract<SandboxSummary, { supported: true }>;
 const filesystemAccess = {
   "read-only": "Read-only",
   "read-write": "Read and write",
+  deny: "Denied",
 } as const;
 
 const networkLabels = {
@@ -71,6 +72,9 @@ const filesystem =
       )
     : ["Private app storage only"];
 
+const filesystemGranted =
+  summary.supported && summary.filesystem.some(({ access }) => access !== "deny");
+
 const devices =
   summary.supported && summary.devices.length ? summary.devices.map(deviceLabel) : ["None"];
 
@@ -102,7 +106,7 @@ const capabilities = summary.supported
       {
         name: "Files",
         values: filesystem,
-        granted: summary.filesystem.length > 0,
+        granted: filesystemGranted,
       },
       {
         name: "Devices",

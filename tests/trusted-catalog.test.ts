@@ -102,6 +102,25 @@ test(
     entry.app.sandbox = {
       ...entry.app.sandbox,
       version: 2,
+      desktopServices: {
+        notifications: false,
+        "media-controls": false,
+        "system-tray": false,
+        accessibility: false,
+        "network-information": false,
+        location: false,
+        bluetooth: false,
+        "online-accounts": false,
+      },
+      ownership: {
+        application: false,
+        mediaPlayers: [],
+      },
+      securityKeys: false,
+      keyring: false,
+      polkit: false,
+      screenshots: false,
+      screenSharing: false,
       devices: [{ category: "hidraw", vendorId: "1532" }],
     } as typeof entry.app.sandbox;
 
