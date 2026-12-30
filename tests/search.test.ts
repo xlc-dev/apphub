@@ -61,6 +61,7 @@ function entry(name: string, value: string): SearchIndexEntry {
     audio: "none",
     process: "isolated",
     devices: ["gpu"],
+    capabilities: {},
     icon: { url: `${name}.webp` },
     value,
   };
@@ -83,6 +84,7 @@ describe("catalog search", () => {
     process: [],
     host: [],
     device: [],
+    capabilities: {},
   };
 
   test("splits the search index into bounded shards", () => {
@@ -230,6 +232,28 @@ describe("catalog search", () => {
     assert.equal(
       matchesCatalogFilters({ ...candidate, devices: ["none"] }, { ...filters, device: ["none"] }),
       true,
+    );
+  });
+
+  test("matches additional capability fields without fixed filter entries", () => {
+    const candidate = {
+      ...entry("One", "editor"),
+      capabilities: { bluetooth: ["full"], notifications: ["false"] },
+    };
+
+    assert.equal(
+      matchesCatalogFilters(candidate, {
+        ...filters,
+        capabilities: { bluetooth: ["full"], notifications: ["false"] },
+      }),
+      true,
+    );
+    assert.equal(
+      matchesCatalogFilters(candidate, {
+        ...filters,
+        capabilities: { bluetooth: ["none"] },
+      }),
+      false,
     );
   });
 

@@ -1,0 +1,149 @@
+import type { ZodType } from "zod";
+
+export interface SandboxFilesystemRule {
+  location: string;
+  access: "read-only" | "read-write";
+}
+
+export interface SandboxDevice {
+  category: string;
+}
+
+export interface SandboxBusRule {
+  name: string;
+  access: "see" | "talk" | "own";
+}
+
+export interface SandboxBusAccess {
+  access: "none" | "filtered" | "full";
+  rules: SandboxBusRule[];
+}
+
+export interface SandboxCapability {
+  field: string;
+  values: string[];
+  granted: boolean;
+}
+
+export type SandboxSummary =
+  | {
+      supported: true;
+      version: number;
+      network: "none" | "full";
+      display: "none" | "wayland" | "x11" | "wayland-or-x11";
+      audio: "none" | "full";
+      processes: "isolated" | "full";
+      ipc: boolean;
+      filesystem: SandboxFilesystemRule[];
+      devices: SandboxDevice[];
+      sessionBus: SandboxBusAccess;
+      systemBus: SandboxBusAccess;
+      capabilities: SandboxCapability[];
+    }
+  | { supported: false; version: number };
+
+interface SummarizableSandboxPolicy {
+  network: "none" | "full";
+  display: "none" | "wayland" | "x11" | "wayland-or-x11";
+  audio: "none" | "full";
+  processes: "isolated" | "full";
+  ipc: boolean;
+  filesystem: SandboxFilesystemRule[];
+  devices: string[];
+  sessionBus: SandboxBusAccess;
+  systemBus: SandboxBusAccess;
+  [field: string]: unknown;
+}
+
+export interface SandboxVersionModule {
+  readonly version: number;
+  readonly policySchema: ZodType;
+  readonly manifestSchema: ZodType;
+  parsePayload(payload: unknown): Record<string, unknown>;
+  summarize(policy: unknown): SandboxSummary;
+}
+
+function summarizeDevices(devices: string[]): SandboxDevice[] {
+  return devices.map((category) => ({ category }));
+}
+
+const knownPolicyFields = new Set([
+  "version",
+  "network",
+  "display",
+  "audio",
+  "processes",
+  "ipc",
+  "filesystem",
+  "devices",
+  "sessionBus",
+  "systemBus",
+]);
+
+const deniedCapabilityValues = new Set([
+  "false",
+  "none",
+  "isolated",
+  "disabled",
+  "denied",
+  "off",
+  "no",
+]);
+
+function normalizeCapabilityValues(value: unknown): string[] {
+  if (typeof value === "string") {
+    return [value];
+  }
+  if (typeof value === "boolean" || typeof value === "number") {
+    return [String(value)];
+  }
+  if (Array.isArray(value)) {
+    return [...new Set(value.flatMap(normalizeCapabilityValues))];
+  }
+  if (value !== null && typeof value === "object") {
+    return [JSON.stringify(value)];
+  }
+
+  return [];
+}
+
+function summarizeExtraCapabilities(policy: object): SandboxCapability[] {
+  return Object.entries(policy)
+    .filter(([field]) => !knownPolicyFields.has(field))
+    .sort(([left], [right]) => left.localeCompare(right))
+    .flatMap(([field, value]) => {
+      const values = normalizeCapabilityValues(value);
+
+      if (values.length === 0) {
+        return [];
+      }
+
+      return [
+        {
+          field,
+          values,
+          granted: values.some((item) => !deniedCapabilityValues.has(item.toLowerCase())),
+        },
+      ];
+    });
+}
+
+export function summarizeSandboxPolicy<T extends SummarizableSandboxPolicy>(
+  version: number,
+  policy: T,
+): SandboxSummary {
+  return {
+    supported: true,
+    version,
+    network: policy.network,
+    display: policy.display,
+    audio: policy.audio,
+    processes: policy.processes,
+    ipc: policy.ipc,
+    filesystem: policy.filesystem,
+    devices: summarizeDevices(policy.devices),
+    sessionBus: policy.sessionBus,
+    systemBus: policy.systemBus,
+    capabilities: summarizeExtraCapabilities(policy),
+  };
+}

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { readApps } from "#pipeline/storage";
-import { createTrustedCatalog } from "#pipeline/tuf/catalog";
+import { createTrustedCatalogV1 } from "#pipeline/tuf/catalog-v1";
 
 const now = new Date("2026-09-07T00:00:00.000Z");
 const snapshot = { revision: "f".repeat(64), generatedAt: now.toISOString() };
@@ -46,7 +46,7 @@ function state(category?: "integrity" | "not-found", failures = 1) {
 }
 
 function result(entry: Awaited<ReturnType<typeof fixture>>, revoked = new Set<string>()) {
-  return createTrustedCatalog([entry], snapshot, now, revoked).apps[0]!;
+  return createTrustedCatalogV1([entry], snapshot, now, revoked).apps[0]!;
 }
 
 test(

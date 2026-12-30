@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+import { type SandboxVersionModule, summarizeSandboxPolicy } from "#pipeline/sandbox-common";
+
 export const namedFilesystemLocations = [
   "home",
   "desktop",
@@ -19,10 +21,6 @@ const maximumLocationLength = 4096;
 
 const filesystemLocationSchema = z.enum(namedFilesystemLocations);
 
-function hasNormalizedSegments(path: string) {
-  return path.split("/").every((segment) => segment !== "" && segment !== "." && segment !== "..");
-}
-
 function hasControlCharacters(value: string) {
   for (let index = 0; index < value.length; index++) {
     const code = value.charCodeAt(index);
@@ -35,24 +33,6 @@ function hasControlCharacters(value: string) {
   return false;
 }
 
-function isFolderPath(value: string) {
-  if (value.length > maximumLocationLength) {
-    return false;
-  }
-  if (hasControlCharacters(value)) {
-    return false;
-  }
-
-  if (value.startsWith("~/")) {
-    return hasNormalizedSegments(value.slice(2));
-  }
-  if (value.startsWith("/") && !value.startsWith("//")) {
-    return hasNormalizedSegments(value.slice(1));
-  }
-
-  return false;
-}
-
 const filesystemPathPattern =
   /^(?:~\/|\/)(?!\/)(?!.*\/\/)(?!.*\/(?:\.{1,2})(?:\/|$))(?!.*\/$)[^/]+(?:\/[^/]+)*$/;
 
@@ -60,7 +40,7 @@ const filesystemPathSchema = z
   .string()
   .max(maximumLocationLength)
   .regex(filesystemPathPattern, "Must be a normalized ~/ home path or absolute folder path")
-  .refine(isFolderPath, "Must be a normalized ~/ home path or absolute folder path");
+  .refine((value) => !hasControlCharacters(value), "Must not contain control characters");
 
 const filesystemRuleSchema = z
   .object({
@@ -123,3 +103,26 @@ export const sandboxV1Schema = z
   .meta({ title: "AppHub sandbox v1" });
 
 export type SandboxV1 = z.infer<typeof sandboxV1Schema>;
+export type SandboxV1Policy = SandboxV1 & { version: 1 };
+
+export const sandboxV1PolicySchema = sandboxV1Schema.extend({ version: z.literal(1) }).strict();
+
+export const sandboxV1ManifestSchema = sandboxV1Schema
+  .extend({ version: z.literal(1).optional() })
+  .strict()
+  .transform(({ version: _version, ...policy }): SandboxV1Policy => ({
+    ...policy,
+    version: 1,
+  }));
+
+export const sandboxV1Module = {
+  version: 1,
+  policySchema: sandboxV1PolicySchema,
+  manifestSchema: sandboxV1ManifestSchema,
+  parsePayload(payload: unknown) {
+    return sandboxV1Schema.parse(payload);
+  },
+  summarize(policy: unknown) {
+    return summarizeSandboxPolicy(1, sandboxV1PolicySchema.parse(policy));
+  },
+} satisfies SandboxVersionModule;

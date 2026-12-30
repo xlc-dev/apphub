@@ -18,12 +18,20 @@ import {
 import { newAppWindowDays, newApps } from "#lib/catalog/new-apps";
 import { downloadCounts } from "#pipeline/downloads";
 
+export type CatalogFilter = (app: CatalogAppResource) => boolean;
+
 const collator = new Intl.Collator("en");
 const rankingDays: Record<RankingPeriod, number | undefined> = {
   week: 7,
   month: 30,
   "all-time": undefined,
 };
+
+async function selectedApps(filter?: CatalogFilter) {
+  const apps = await getCatalogApps();
+
+  return filter ? apps.filter(filter) : apps;
+}
 
 function appSummary(app: CatalogAppResource) {
   const latest = app.releases[0];
@@ -53,16 +61,16 @@ function appSummary(app: CatalogAppResource) {
   });
 }
 
-export async function getAppSummaries() {
-  return (await getCatalogApps()).map(appSummary);
+export async function getAppSummaries(filter?: CatalogFilter) {
+  return (await selectedApps(filter)).map(appSummary);
 }
 
-export async function getCategories() {
-  return z.array(catalogCategorySchema).parse(facetItems(await getCatalogApps(), "category"));
+export async function getCategories(filter?: CatalogFilter) {
+  return z.array(catalogCategorySchema).parse(facetItems(await selectedApps(filter), "category"));
 }
 
-export async function getCategory(id: string) {
-  const category = (await getCategories()).find((item) => item.id === id);
+export async function getCategory(id: string, filter?: CatalogFilter) {
+  const category = (await getCategories(filter)).find((item) => item.id === id);
 
   if (!category) {
     return undefined;
@@ -70,21 +78,21 @@ export async function getCategory(id: string) {
 
   return catalogCategoryDetailsSchema.parse({
     ...category,
-    apps: (await getCatalogApps())
+    apps: (await selectedApps(filter))
       .filter((app) => matchesFacet(app, "category", category.id))
       .map(appSummary),
   });
 }
 
-export async function getNewApps(now = getCatalogSnapshotTime()) {
+export async function getNewApps(now = getCatalogSnapshotTime(), filter?: CatalogFilter) {
   return catalogNewAppsSchema.parse({
     windowDays: newAppWindowDays,
-    apps: newApps(await getCatalogApps(), now).map(appSummary),
+    apps: newApps(await selectedApps(filter), now).map(appSummary),
   });
 }
 
-export async function getUpdatedApps() {
-  const apps = (await getCatalogApps())
+export async function getUpdatedApps(filter?: CatalogFilter) {
+  const apps = (await selectedApps(filter))
     .filter((app) => app.releases[0])
     .sort(
       (left, right) =>
@@ -96,14 +104,14 @@ export async function getUpdatedApps() {
   return catalogUpdatedAppsSchema.parse({ apps: apps.map(appSummary) });
 }
 
-export async function getRanking(period: RankingPeriod) {
+export async function getRanking(period: RankingPeriod, filter?: CatalogFilter) {
   const counts = downloadCounts(await getDownloadHistory(), rankingDays[period]);
 
   if (!counts) {
     return catalogRankingSchema.parse({ period, entries: null });
   }
 
-  const apps = await getCatalogApps();
+  const apps = await selectedApps(filter);
   const entries: Array<{ app: CatalogAppSummary; downloads: number }> = [];
 
   for (const app of apps) {
@@ -124,14 +132,14 @@ export async function getRanking(period: RankingPeriod) {
   return catalogRankingSchema.parse({ period, entries });
 }
 
-export async function getArchitectures() {
+export async function getArchitectures(filter?: CatalogFilter) {
   return z
     .array(catalogArchitectureSchema)
-    .parse(facetItems(await getCatalogApps(), "architecture"));
+    .parse(facetItems(await selectedApps(filter), "architecture"));
 }
 
-export async function getArchitecture(id: string) {
-  const architecture = (await getArchitectures()).find((item) => item.id === id);
+export async function getArchitecture(id: string, filter?: CatalogFilter) {
+  const architecture = (await getArchitectures(filter)).find((item) => item.id === id);
 
   if (!architecture) {
     return undefined;
@@ -139,7 +147,7 @@ export async function getArchitecture(id: string) {
 
   return catalogArchitectureDetailsSchema.parse({
     ...architecture,
-    apps: (await getCatalogApps())
+    apps: (await selectedApps(filter))
       .filter((app) => matchesFacet(app, "architecture", id))
       .map(appSummary),
   });

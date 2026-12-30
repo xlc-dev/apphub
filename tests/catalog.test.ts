@@ -84,6 +84,7 @@ const app: App = {
     },
   ],
   sandbox: {
+    version: 1,
     network: "none",
     display: "wayland",
     audio: "none",
@@ -131,6 +132,8 @@ describe("catalog schema", () => {
   });
 
   test("requires upstream repository evidence inside the configured release source", () => {
+    const manifestSandbox = { ...app.sandbox };
+    delete (manifestSandbox as { version?: number }).version;
     const manifest = {
       appstream: { type: "flathub", id: "org.example.App" },
       addedAt: "2026-08-20",
@@ -142,7 +145,7 @@ describe("catalog schema", () => {
         },
       },
       releaseSource: { type: "github", repository: "example/app" },
-      sandbox: app.sandbox,
+      sandbox: manifestSandbox,
     };
 
     assert.equal(appManifestSchema.safeParse(manifest).success, true);

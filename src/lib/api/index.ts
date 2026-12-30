@@ -1,7 +1,8 @@
 import { type ApiVersion, collectApiPaths, resolveApiPath } from "#lib/api/paths";
 import { apiV1 } from "#lib/api/v1";
+import { apiV2 } from "#lib/api/v2";
 
-const apiVersions: readonly ApiVersion[] = [apiV1];
+export const apiVersions = [apiV1, apiV2] as const satisfies readonly ApiVersion[];
 
 export function apiStaticPaths() {
   return collectApiPaths(apiVersions);

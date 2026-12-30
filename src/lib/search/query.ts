@@ -1,5 +1,6 @@
 import type { CatalogApp } from "#lib/catalog/model";
 import { catalogPageSize, paginationState } from "#lib/site/pagination";
+import { type SandboxSummary, sandboxSummary } from "#pipeline/sandbox";
 import type { DescriptionBlock } from "#pipeline/schema";
 
 interface SearchableApp {
@@ -24,14 +25,15 @@ export interface SearchIndexEntry {
   appImage: string[];
   display: DisplayBackend[];
   filesystemLocations: string[];
-  hostAccess: HostAccess[];
+  hostAccess: Array<HostAccess | "unknown">;
   license: string;
-  interface: AppInterface;
+  interface: AppInterface | "unknown";
   network: string;
-  filesystem: DirectFilesystemAccess;
+  filesystem: DirectFilesystemAccess | "unknown";
   audio: string;
   process: string;
   devices: string[];
+  capabilities: Record<string, string[]>;
   stars?: number | undefined;
   icon: { url: string };
   value: string;
@@ -53,6 +55,19 @@ export interface CatalogFilters {
   process: string[];
   host: string[];
   device: string[];
+  capabilities: Record<string, string[]>;
+}
+
+const capabilityFilterPrefix = "capability.";
+
+export function capabilityFilterParameter(field: string) {
+  return `${capabilityFilterPrefix}${field}`;
+}
+
+export function capabilityFromFilterParameter(parameter: string) {
+  return parameter.startsWith(capabilityFilterPrefix)
+    ? parameter.slice(capabilityFilterPrefix.length)
+    : undefined;
 }
 
 export const catalogFilterParameters = [
@@ -149,7 +164,7 @@ export function displayBackends(display: string): DisplayBackend[] {
 }
 
 export function hostAccess(
-  sandbox: Pick<CatalogApp["sandbox"], "ipc" | "sessionBus" | "systemBus">,
+  sandbox: Pick<Extract<SandboxSummary, { supported: true }>, "ipc" | "sessionBus" | "systemBus">,
 ): HostAccess[] {
   const access: HostAccess[] = [];
 
@@ -212,7 +227,10 @@ export function matchesCatalogFilters(app: SearchIndexEntry, filters: CatalogFil
     matchesAny(filters.audio, [app.audio]) &&
     matchesAny(filters.process, [app.process]) &&
     matchesAny(filters.host, app.hostAccess) &&
-    matchesAny(filters.device, app.devices)
+    matchesAny(filters.device, app.devices) &&
+    Object.entries(filters.capabilities).every(([field, values]) =>
+      matchesAny(values, app.capabilities[field] ?? []),
+    )
   );
 }
 
@@ -238,6 +256,10 @@ export function searchPage(
 
 export function searchIndexEntry(app: CatalogApp, stars?: number): SearchIndexEntry {
   const appImage = appImageCapabilities(app);
+  const sandbox = sandboxSummary(app.sandbox);
+  const capabilities = sandbox.supported
+    ? Object.fromEntries(sandbox.capabilities.map(({ field, values }) => [field, values]))
+    : {};
 
   return {
     slug: app.slug,
@@ -248,18 +270,27 @@ export function searchIndexEntry(app: CatalogApp, stars?: number): SearchIndexEn
     architectures: app.releases[0]?.artifacts.map(({ architecture }) => architecture) ?? [],
     compatibility: hasAnyLinuxBuild(app) ? ["anylinux"] : [],
     appImage,
-    display: displayBackends(app.sandbox.display),
-    filesystemLocations: app.sandbox.filesystem.map(({ location }) => location),
-    hostAccess: hostAccess(app.sandbox),
+    display: sandbox.supported ? displayBackends(sandbox.display) : [],
+    filesystemLocations: sandbox.supported
+      ? sandbox.filesystem.map(({ location }) => location)
+      : [],
+    hostAccess: sandbox.supported ? hostAccess(sandbox) : ["unknown"],
     license: app.projectLicense,
-    interface: appInterface(app.sandbox.display),
-    network: app.sandbox.network,
-    filesystem: directFilesystemAccess(app.sandbox.filesystem),
-    audio: app.sandbox.audio,
-    process: app.sandbox.processes,
-    devices: app.sandbox.devices.length > 0 ? app.sandbox.devices : ["none"],
+    interface: sandbox.supported ? appInterface(sandbox.display) : "unknown",
+    network: sandbox.supported ? sandbox.network : "unknown",
+    filesystem: sandbox.supported ? directFilesystemAccess(sandbox.filesystem) : "unknown",
+    audio: sandbox.supported ? sandbox.audio : "unknown",
+    process: sandbox.supported ? sandbox.processes : "unknown",
+    devices: sandbox.supported
+      ? sandbox.devices.length > 0
+        ? [...new Set(sandbox.devices.map(({ category }) => category))]
+        : ["none"]
+      : ["unknown"],
+    capabilities,
     stars,
     icon: { url: app.icon.url },
-    value: `${catalogSearchValue(app)} ${appImage.join(" ")}`,
+    value: `${catalogSearchValue(app)} ${appImage.join(" ")} ${Object.entries(capabilities)
+      .flatMap(([field, values]) => [field, ...values])
+      .join(" ")}`,
   };
 }

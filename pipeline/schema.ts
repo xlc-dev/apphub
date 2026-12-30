@@ -3,7 +3,7 @@ import { z } from "zod";
 
 import { mainCategories, registeredCategories } from "#pipeline/category-registry";
 import { httpValidatorSchema, successfulRefreshStateSchema } from "#pipeline/refresh";
-import { sandboxV1Schema } from "#pipeline/sandbox-v1";
+import { manifestSandboxSchema, sandboxPolicySchema } from "#pipeline/sandbox";
 
 export const httpsUrlSchema = z.url().refine((value) => new URL(value).protocol === "https:", {
   error: "Must use HTTPS",
@@ -398,7 +398,7 @@ export const appManifestSchema = z
     submittedBy: personSchema.optional(),
     origin: originSchema,
     releaseSource: releaseSourceSchema,
-    sandbox: sandboxV1Schema,
+    sandbox: manifestSandboxSchema,
     assets: z
       .record(architectureSchema, assetPattern)
       .refine((assets) => Object.keys(assets).length > 0, "At least one asset is required")
@@ -441,7 +441,7 @@ export const appBaseSchema = z
         (screenshots) => new Set(screenshots.map(({ file }) => file)).size === screenshots.length,
         "Screenshot files must be unique",
       ),
-    sandbox: sandboxV1Schema,
+    sandbox: sandboxPolicySchema,
     assets: z
       .record(architectureSchema, assetPattern)
       .refine((assets) => Object.keys(assets).length > 0, "At least one asset is required")

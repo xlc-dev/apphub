@@ -31,15 +31,18 @@ const metadata = await createTufMetadata(
   keys as { targets: string; snapshot: string; timestamp: string },
   previous,
 );
-const catalogHash = hashTarget(Buffer.from(`${JSON.stringify(metadata.catalog, null, 2)}\n`)).hashes
-  .sha256;
 
 await mkdir(output, { recursive: true });
 for (const name of await readdir(output)) {
   await rm(new URL(name, output), { recursive: true });
 }
 
-await writeJsonAtomic(new URL(`${catalogHash}.catalog.json`, output), metadata.catalog);
+for (const { target, value } of metadata.catalogs) {
+  const catalogHash = hashTarget(Buffer.from(`${JSON.stringify(value, null, 2)}\n`)).hashes.sha256;
+
+  await writeJsonAtomic(new URL(`${catalogHash}.${target}`, output), value);
+}
+
 await writeJsonAtomic(
   new URL(`${metadata.targets.signed.version}.targets.json`, output),
   metadata.targets,

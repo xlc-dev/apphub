@@ -1,15 +1,16 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import {
-  apiAppDetailSchema,
-  apiAppSummarySchema,
-  apiMetadataV1Schema,
-  apiPaginationSchema,
-  apiSummaryPageSchema,
-  apiV1JsonSchema,
-} from "#lib/api/v1-schema";
+import { createApiSchemas } from "#lib/api/schema";
 import { namedFilesystemLocations, sandboxV1Schema } from "#pipeline/sandbox-v1";
+
+const schemas = createApiSchemas({ version: "v1", sandbox: sandboxV1Schema });
+const apiAppDetailSchema = schemas.appDetail;
+const apiMetadataV1Schema = schemas.metadata;
+const apiSummaryPageSchema = schemas.summaryPage;
+const apiPaginationSchema = apiSummaryPageSchema.shape.pagination;
+const apiAppSummarySchema = apiSummaryPageSchema.shape.items.element;
+const apiV1JsonSchema = schemas.jsonSchema;
 
 describe("API v1 contract", () => {
   test("publishes the resource union as JSON Schema", () => {

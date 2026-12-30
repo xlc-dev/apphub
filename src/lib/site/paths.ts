@@ -1,4 +1,7 @@
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const base = ((import.meta.env as { BASE_URL?: string } | undefined)?.BASE_URL ?? "/").replace(
+  /\/$/,
+  "",
+);
 
 export function sitePath(path: string) {
   return path.startsWith("/") ? `${base}${path}` : path;

@@ -3,6 +3,7 @@ import { isSearchIndexManifest } from "#lib/search/format";
 import {
   type CatalogFilters,
   type SearchIndexEntry,
+  capabilityFromFilterParameter,
   catalogFilterParameters,
   searchCardSelectors,
   searchPage,
@@ -155,6 +156,9 @@ export function initializeCatalogSearch() {
   const catalogPath = results.dataset.catalogPath ?? location.pathname;
   history.replaceState({ ...history.state, apphubCatalog: true }, "");
   const allowedFilters = new Set(filterInputs.map(({ name, value }) => `${name}\0${value}`));
+  const filterParameters = [
+    ...new Set([...catalogFilterParameters, ...filterInputs.map(({ name }) => name)]),
+  ];
 
   const filterValues = (url: URL, parameter: string) => [
     ...new Set(
@@ -164,30 +168,43 @@ export function initializeCatalogSearch() {
     ),
   ];
 
-  const filtersFromUrl = (url: URL): CatalogFilters => ({
-    categories: currentCategory ? [currentCategory] : [],
-    architecture: filterValues(url, "architecture"),
-    compatibility: filterValues(url, "compatibility"),
-    appimage: filterValues(url, "appimage"),
-    origin: filterValues(url, "origin"),
-    license: filterValues(url, "license"),
-    interface: filterValues(url, "interface"),
-    display: filterValues(url, "display"),
-    network: filterValues(url, "network"),
-    filesystem: filterValues(url, "filesystem"),
-    location: filterValues(url, "location"),
-    audio: filterValues(url, "audio"),
-    process: filterValues(url, "process"),
-    host: filterValues(url, "host"),
-    device: filterValues(url, "device"),
-  });
+  const filtersFromUrl = (url: URL): CatalogFilters => {
+    const capabilities: Record<string, string[]> = {};
+
+    for (const parameter of filterParameters) {
+      const field = capabilityFromFilterParameter(parameter);
+
+      if (field !== undefined) {
+        capabilities[field] = filterValues(url, parameter);
+      }
+    }
+
+    return {
+      categories: currentCategory ? [currentCategory] : [],
+      architecture: filterValues(url, "architecture"),
+      compatibility: filterValues(url, "compatibility"),
+      appimage: filterValues(url, "appimage"),
+      origin: filterValues(url, "origin"),
+      license: filterValues(url, "license"),
+      interface: filterValues(url, "interface"),
+      display: filterValues(url, "display"),
+      network: filterValues(url, "network"),
+      filesystem: filterValues(url, "filesystem"),
+      location: filterValues(url, "location"),
+      audio: filterValues(url, "audio"),
+      process: filterValues(url, "process"),
+      host: filterValues(url, "host"),
+      device: filterValues(url, "device"),
+      capabilities,
+    };
+  };
 
   const syncControls = (url: URL) => {
     for (const input of filterInputs) {
       input.checked = url.searchParams.getAll(input.name).includes(input.value);
     }
 
-    const hasFilters = catalogFilterParameters.some(
+    const hasFilters = filterParameters.some(
       (parameter) => filterValues(url, parameter).length > 0,
     );
 
@@ -212,7 +229,7 @@ export function initializeCatalogSearch() {
     for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-category-link]")) {
       const destination = new URL(link.href);
 
-      for (const parameter of ["q", ...catalogFilterParameters]) {
+      for (const parameter of ["q", ...filterParameters]) {
         destination.searchParams.delete(parameter);
         for (const value of url.searchParams.getAll(parameter)) {
           destination.searchParams.append(parameter, value);
@@ -374,7 +391,7 @@ export function initializeCatalogSearch() {
       const url = new URL(location.href);
 
       url.pathname = catalogPath;
-      for (const parameter of catalogFilterParameters) {
+      for (const parameter of filterParameters) {
         url.searchParams.delete(parameter);
       }
       url.searchParams.delete("page");
@@ -431,7 +448,7 @@ export function initializeCatalogSearch() {
   syncControls(url);
   if (
     input.value ||
-    catalogFilterParameters.some((parameter) => filterValues(url, parameter).length > 0)
+    filterParameters.some((parameter) => filterValues(url, parameter).length > 0)
   ) {
     runFilter();
   }

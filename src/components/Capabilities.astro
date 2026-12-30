@@ -1,16 +1,17 @@
 ---
-import { namedFilesystemLocations } from "#pipeline/sandbox-v1";
+import { type SandboxSummary, sandboxSummary } from "#pipeline/sandbox";
 import type { App } from "#pipeline/schema";
 import Section from "@/components/ui/Section.astro";
-import { formatLabel, formatValue } from "@/lib/site/format";
+import { formatCapabilityValue, formatLabel, formatValue } from "@/lib/site/format";
 
 interface Props {
   sandbox: App["sandbox"];
 }
 
 const { sandbox } = Astro.props;
+const summary = sandboxSummary(sandbox);
 
-const namedLocations = new Set<string>(namedFilesystemLocations);
+type SupportedSandbox = Extract<SandboxSummary, { supported: true }>;
 
 const filesystemAccess = {
   "read-only": "Read-only",
@@ -40,19 +41,9 @@ const processLabels = {
 } as const;
 
 const locationLabel = (location: string) =>
-  namedLocations.has(location) ? formatLabel(location) : location;
+  location.startsWith("/") || location.startsWith("~/") ? location : formatLabel(location);
 
-const filesystem = sandbox.filesystem.length
-  ? sandbox.filesystem.map(
-      ({ location, access }) => `${locationLabel(location)} (${filesystemAccess[access]})`,
-    )
-  : ["Private app storage only"];
-
-const devices = sandbox.devices.length
-  ? sandbox.devices.map((device) => formatLabel(device))
-  : ["None"];
-
-const busAccess = (bus: App["sandbox"]["sessionBus"]) => {
+const busAccess = (bus: SupportedSandbox["sessionBus"]) => {
   if (bus.access === "none") {
     return ["None"];
   }
@@ -63,53 +54,76 @@ const busAccess = (bus: App["sandbox"]["sessionBus"]) => {
   return bus.rules.map(({ name, access }) => `${name} (${formatValue(access)})`);
 };
 
-const capabilities = [
-  {
-    name: "Network",
-    values: [networkLabels[sandbox.network]],
-    granted: sandbox.network !== "none",
-  },
-  {
-    name: "Display",
-    values: [displayLabels[sandbox.display]],
-    granted: sandbox.display !== "none",
-  },
-  {
-    name: "Audio",
-    values: [audioLabels[sandbox.audio]],
-    granted: sandbox.audio !== "none",
-  },
-  {
-    name: "Files",
-    values: filesystem,
-    granted: sandbox.filesystem.length > 0,
-  },
-  {
-    name: "Devices",
-    values: devices,
-    granted: sandbox.devices.length > 0,
-  },
-  {
-    name: "Processes",
-    values: [processLabels[sandbox.processes]],
-    granted: sandbox.processes !== "isolated",
-  },
-  {
-    name: "Host IPC",
-    values: [sandbox.ipc ? "Allowed" : "Denied"],
-    granted: sandbox.ipc,
-  },
-  {
-    name: "Session bus",
-    values: busAccess(sandbox.sessionBus),
-    granted: sandbox.sessionBus.access !== "none",
-  },
-  {
-    name: "System bus",
-    values: busAccess(sandbox.systemBus),
-    granted: sandbox.systemBus.access !== "none",
-  },
-];
+const filesystem =
+  summary.supported && summary.filesystem.length
+    ? summary.filesystem.map(
+        ({ location, access }) => `${locationLabel(location)} (${filesystemAccess[access]})`,
+      )
+    : ["Private app storage only"];
+
+const devices =
+  summary.supported && summary.devices.length
+    ? summary.devices.map(({ category }) => formatLabel(category))
+    : ["None"];
+
+const extraCapabilities = summary.supported
+  ? summary.capabilities.map(({ field, values, granted }) => ({
+      name: formatLabel(field),
+      values: values.map(formatCapabilityValue),
+      granted,
+    }))
+  : [];
+
+const capabilities = summary.supported
+  ? [
+      {
+        name: "Network",
+        values: [networkLabels[summary.network]],
+        granted: summary.network !== "none",
+      },
+      {
+        name: "Display",
+        values: [displayLabels[summary.display]],
+        granted: summary.display !== "none",
+      },
+      {
+        name: "Audio",
+        values: [audioLabels[summary.audio]],
+        granted: summary.audio !== "none",
+      },
+      {
+        name: "Files",
+        values: filesystem,
+        granted: summary.filesystem.length > 0,
+      },
+      {
+        name: "Devices",
+        values: devices,
+        granted: summary.devices.length > 0,
+      },
+      {
+        name: "Processes",
+        values: [processLabels[summary.processes]],
+        granted: summary.processes !== "isolated",
+      },
+      {
+        name: "Host IPC",
+        values: [summary.ipc ? "Allowed" : "Denied"],
+        granted: summary.ipc,
+      },
+      {
+        name: "Session bus",
+        values: busAccess(summary.sessionBus),
+        granted: summary.sessionBus.access !== "none",
+      },
+      {
+        name: "System bus",
+        values: busAccess(summary.systemBus),
+        granted: summary.systemBus.access !== "none",
+      },
+      ...extraCapabilities,
+    ]
+  : [];
 ---
 
 <Section
@@ -119,30 +133,36 @@ const capabilities = [
   headingId="capabilities-heading"
   aria-labelledby="capabilities-heading"
 >
-  <dl class="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--border)] shadow-sm sm:grid-cols-3">
-    {capabilities.map(({ name, values, granted }) => (
-      <div class="min-w-0 bg-[var(--card)] p-4">
-        <dt class="font-semibold">{name}</dt>
-        <dd
-          class:list={[
-            "m-0 mt-2 flex min-w-0 items-start gap-2 text-sm",
-            granted ? "text-[var(--text)]" : "text-[var(--muted)]",
-          ]}
-        >
-          <span
+  {summary.supported ? (
+    <dl class="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--border)] shadow-sm sm:grid-cols-3">
+      {capabilities.map(({ name, values, granted }) => (
+        <div class="min-w-0 bg-[var(--card)] p-4">
+          <dt class="font-semibold">{name}</dt>
+          <dd
             class:list={[
-              "mt-[7px] size-1.5 shrink-0 rounded-full",
-              granted ? "bg-[var(--primary)]" : "bg-[var(--muted)]",
+              "m-0 mt-2 flex min-w-0 items-start gap-2 text-sm",
+              granted ? "text-[var(--text)]" : "text-[var(--muted)]",
             ]}
-            aria-hidden="true"
-          />
-          <span class="min-w-0">
-            {values.map((value) => (
-              <span class="block break-words">{value}</span>
-            ))}
-          </span>
-        </dd>
-      </div>
-    ))}
-  </dl>
+          >
+            <span
+              class:list={[
+                "mt-[7px] size-1.5 shrink-0 rounded-full",
+                granted ? "bg-[var(--primary)]" : "bg-[var(--muted)]",
+              ]}
+              aria-hidden="true"
+            />
+            <span class="min-w-0">
+              {values.map((value) => (
+                <span class="block break-words">{value}</span>
+              ))}
+            </span>
+          </dd>
+        </div>
+      ))}
+    </dl>
+  ) : (
+    <p class="m-0 rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 text-sm text-[var(--muted)]">
+      This app uses sandbox policy version {summary.version}, which this site cannot display yet.
+    </p>
+  )}
 </Section>

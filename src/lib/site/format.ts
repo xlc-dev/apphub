@@ -30,3 +30,14 @@ export function formatLabel(value: string) {
 
   return formatted.charAt(0).toUpperCase() + formatted.slice(1);
 }
+
+export function formatCapabilityValue(value: string) {
+  if (value === "true") {
+    return "Yes";
+  }
+  if (value === "false") {
+    return "No";
+  }
+
+  return formatLabel(value);
+}

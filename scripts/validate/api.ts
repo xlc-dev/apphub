@@ -2,15 +2,10 @@ import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
 import { isAbsolute, relative, resolve } from "node:path";
 
-import {
-  apiAppDetailSchema,
-  apiMetadataV1Schema,
-  apiSummaryPageSchema,
-  apiV1JsonSchema,
-  apiV1ResourceSchema,
-} from "#lib/api/v1-schema";
+import { apiVersions } from "#lib/api";
 import { isSearchIndexManifest, searchIndexShardLimit } from "#lib/search/format";
 import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
 
 const limits = {
   collection: 128 * 1024,
@@ -45,27 +40,27 @@ const tufFiles = [
   ...(await optionalJsonNames("trust")),
 ];
 
-async function checkServedTufFiles() {
+async function checkServedTufFiles(directory: string) {
   const expected = [...new Set(tufFiles)].sort();
   let served: string[];
 
   try {
-    served = (await readdir("dist/api/v1/tuf")).sort();
+    served = (await readdir(directory)).sort();
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") {
-      throw new Error("dist/api/v1/tuf: signed catalog metadata is missing from the build");
+      throw new Error(`${directory}: signed catalog metadata is missing from the build`);
     }
     throw error;
   }
 
   if (expected.join("\n") !== served.join("\n")) {
     throw new Error(
-      `dist/api/v1/tuf: served ${served.join(", ")} but expected ${expected.join(", ")}`,
+      `${directory}: served ${served.join(", ")} but expected ${expected.join(", ")}`,
     );
   }
 
   for (const file of served) {
-    JSON.parse(await readFile(`dist/api/v1/tuf/${file}`, "utf8"));
+    JSON.parse(await readFile(`${directory}/${file}`, "utf8"));
   }
 }
 
@@ -134,76 +129,138 @@ async function validateSearchIndexes(expectedAppCount: number) {
   }
 }
 
-const schemaPath = "dist/api/v1/schema.json";
-const paths = (await readdir("dist/api/v1", { recursive: true }))
-  .filter((path) => path.endsWith(".json"))
-  .map((path) => `dist/api/v1/${path}`)
-  .filter((path) => path !== schemaPath)
-  .filter((path) => !path.startsWith("dist/api/v1/tuf/"));
-const snapshot = await readCatalogSnapshot();
+interface ApiContract {
+  version: string;
+  jsonSchema: unknown;
+  resource: { parse(value: unknown): unknown };
+  appDetail: {
+    parse(value: unknown): {
+      app: {
+        slug: string;
+        status: string;
+        latestRelease: { artifacts: Array<{ url: string; installable: boolean }> } | null;
+      };
+    };
+  };
+  metadata: {
+    parse(value: unknown): {
+      counts: { apps: number };
+      freshness: { statuses: Record<string, number> };
+    };
+  };
+  summaryPage: { parse(value: unknown): { pagination: { totalItems: number } } };
+}
 
-await checkSize(schemaPath, limits.schema);
-assert.deepEqual(JSON.parse(await readFile(schemaPath, "utf8")), apiV1JsonSchema);
+async function validateApiVersion(
+  contract: ApiContract,
+  snapshot: { revision: string; generatedAt: string },
+) {
+  const directory = `dist/api/${contract.version}`;
+  const schemaPath = `${directory}/schema.json`;
+  const paths = (await readdir(directory, { recursive: true }))
+    .filter((path) => path.endsWith(".json"))
+    .map((path) => `${directory}/${path}`)
+    .filter((path) => path !== schemaPath)
+    .filter((path) => !path.startsWith(`${directory}/tuf/`));
+  const appPattern = new RegExp(`^${directory.replaceAll("/", "\\/")}\\/apps\\/[^/]+\\.json$`);
 
-for (const path of paths) {
-  const isApp = /^dist\/api\/v1\/apps\/[^/]+\.json$/.test(path);
-  const isMetadata = path.endsWith("/meta.json");
-  let sizeLimit = limits.collection;
+  await checkSize(schemaPath, limits.schema);
+  assert.deepEqual(JSON.parse(await readFile(schemaPath, "utf8")), contract.jsonSchema);
 
-  if (isApp) {
-    sizeLimit = limits.app;
-  } else if (isMetadata) {
-    sizeLimit = limits.metadata;
-  }
+  for (const path of paths) {
+    const isApp = appPattern.test(path);
+    const isMetadata = path.endsWith("/meta.json");
+    let sizeLimit = limits.collection;
 
-  await checkSize(path, sizeLimit);
-  const resource = apiV1ResourceSchema.parse(JSON.parse(await readFile(path, "utf8")));
-
-  if (isApp) {
-    const { app } = apiAppDetailSchema.parse(resource);
-    const html = await readFile(`dist/apps/${app.slug}/index.html`, "utf8");
-    const artifacts = app.latestRelease?.artifacts ?? [];
-
-    if (
-      !["current", "stale"].includes(app.status) &&
-      artifacts.some(({ installable }) => installable)
-    ) {
-      throw new Error(`${path}: ${app.status} app exposes an installable artifact`);
+    if (isApp) {
+      sizeLimit = limits.app;
+    } else if (isMetadata) {
+      sizeLimit = limits.metadata;
     }
-    for (const artifact of artifacts) {
-      if (!artifact.installable && html.includes(artifact.url)) {
-        throw new Error(`${path}: app page links an artifact that is not installable`);
+
+    await checkSize(path, sizeLimit);
+    const resource = contract.resource.parse(JSON.parse(await readFile(path, "utf8"))) as {
+      revision: string;
+      generatedAt: string;
+    };
+
+    if (isApp) {
+      const { app } = contract.appDetail.parse(resource);
+      const html = await readFile(`dist/apps/${app.slug}/index.html`, "utf8");
+      const artifacts = app.latestRelease?.artifacts ?? [];
+
+      if (
+        !["current", "stale"].includes(app.status) &&
+        artifacts.some(({ installable }) => installable)
+      ) {
+        throw new Error(`${path}: ${app.status} app exposes an installable artifact`);
+      }
+
+      for (const artifact of artifacts) {
+        if (!artifact.installable && html.includes(artifact.url)) {
+          throw new Error(`${path}: app page links an artifact that is not installable`);
+        }
       }
     }
+
+    if (resource.revision !== snapshot.revision || resource.generatedAt !== snapshot.generatedAt) {
+      throw new Error(`${path}: API resource does not match the generated catalog snapshot`);
+    }
   }
 
-  if (resource.revision !== snapshot.revision || resource.generatedAt !== snapshot.generatedAt) {
-    throw new Error(`${path}: API resource does not match the generated catalog snapshot`);
+  const metadata = contract.metadata.parse(
+    JSON.parse(await readFile(`${directory}/meta.json`, "utf8")),
+  );
+  const appPage = contract.summaryPage.parse(
+    JSON.parse(await readFile(`${directory}/apps.json`, "utf8")),
+  );
+  const statusCount = Object.values(metadata.freshness.statuses).reduce(
+    (total, count) => total + count,
+    0,
+  );
+
+  if (
+    metadata.counts.apps !== appPage.pagination.totalItems ||
+    statusCount !== metadata.counts.apps
+  ) {
+    throw new Error(`${directory}: API app, pagination, and status counts do not match`);
   }
+
+  return metadata;
 }
 
-const metadata = apiMetadataV1Schema.parse(
-  JSON.parse(await readFile("dist/api/v1/meta.json", "utf8")),
-);
-const appPage = apiSummaryPageSchema.parse(
-  JSON.parse(await readFile("dist/api/v1/apps.json", "utf8")),
-);
-const statusCount = Object.values(metadata.freshness.statuses).reduce(
-  (total, count) => total + count,
-  0,
-);
+const snapshot = await readCatalogSnapshot();
+const apiContracts: ApiContract[] = apiVersions.map(({ contract }) => contract);
 
-if (
-  metadata.counts.apps !== appPage.pagination.totalItems ||
-  statusCount !== metadata.counts.apps
-) {
-  throw new Error("API app, pagination, and status counts do not match");
+for (const contract of apiContracts) {
+  await validateApiVersion(contract, snapshot);
 }
 
-await validateSearchIndexes(metadata.counts.apps);
+const builtApiVersions = (await readdir("dist/api", { withFileTypes: true }))
+  .filter((entry) => entry.isDirectory() && /^v[1-9][0-9]*$/.test(entry.name))
+  .map((entry) => entry.name)
+  .sort();
+const validatedApiVersions = apiContracts.map(({ version }) => version).sort();
 
-await checkServedTufFiles();
+assert.deepEqual(
+  builtApiVersions,
+  validatedApiVersions,
+  `Built API versions (${builtApiVersions.join(", ")}) do not match validated API versions (${validatedApiVersions.join(", ")})`,
+);
+
+await validateSearchIndexes((await readApps()).length);
+
+const tufDirectories = [
+  "dist/tuf",
+  ...(builtApiVersions.includes("v1") ? ["dist/api/v1/tuf"] : []),
+];
+
+for (const directory of tufDirectories) {
+  await checkServedTufFiles(directory);
+}
+
+const versions = apiContracts.map(({ version }) => version).join(", ");
 
 console.log(
-  `Validated the API schema, ${paths.length} data resources, and ${tufFiles.length} signed TUF files.`,
+  `Validated API ${versions} schemas and data resources, search indexes, and ${tufFiles.length} signed TUF files in ${tufDirectories.length} TUF locations.`,
 );

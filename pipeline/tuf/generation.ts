@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 
 import { readCatalogSnapshot } from "#pipeline/snapshot";
 import { readApps } from "#pipeline/storage";
-import { createTrustedCatalog } from "#pipeline/tuf/catalog";
+import { trustedCatalogContracts } from "#pipeline/tuf/catalogs";
 import {
   hashTarget,
   signTuf,
@@ -52,20 +52,21 @@ export async function createTufMetadata(
   // Catalog status is derived from release age. Evaluate it at snapshot time so
   // metadata generated here matches what validate-tuf recomputes deterministically
   // from the committed snapshot, regardless of when signing runs.
-  const catalog = createTrustedCatalog(
-    entries,
-    snapshotState,
-    undefined,
-    await readRevokedHashes(undefined, now),
+  const revoked = await readRevokedHashes(undefined, now);
+  const catalogs = trustedCatalogContracts.map((contract) => ({
+    target: contract.target,
+    value: contract.create(entries, snapshotState, undefined, revoked),
+  }));
+  const targetMap = Object.fromEntries(
+    catalogs.map(({ target, value }) => [target, hashTarget(jsonBytes(value))]),
   );
-  const catalogBytes = jsonBytes(catalog);
   const targets = signTuf(
     tufTargetsSchema.parse({
       _type: "targets",
       spec_version: "1.0.31",
       version: (previous.targets ?? 0) + 1,
       expires: expires(now, 30),
-      targets: { "catalog.json": hashTarget(catalogBytes) },
+      targets: targetMap,
     }),
     keys.targets,
   );
@@ -101,7 +102,7 @@ export async function createTufMetadata(
   );
   verifyTufRole(root, "timestamp", timestamp, { now });
 
-  return { catalog, targets, snapshot, timestamp };
+  return { catalogs, targets, snapshot, timestamp };
 }
 
 export async function readTufVersion(path: URL) {
