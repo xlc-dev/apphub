@@ -156,6 +156,11 @@ function publicDer(key: KeyObject) {
 
 export function tufKeyFromPrivate(privatePem: string) {
   const key = createPrivateKey(privatePem);
+
+  if (key.asymmetricKeyType !== "ed25519") {
+    throw new Error("TUF signing keys must be Ed25519");
+  }
+
   const value = tufKeySchema.parse({
     keytype: "ed25519",
     scheme: "ed25519",
@@ -210,7 +215,7 @@ export function verifyTufRole(
   if (Date.parse(root.expires) <= now.getTime()) {
     throw new Error("root metadata is expired");
   }
-  if (Date.parse(metadata.expires) <= now.getTime()) {
+  if (!options.allowExpired && Date.parse(metadata.expires) <= now.getTime()) {
     throw new Error(`${role} metadata is expired`);
   }
   if (metadata.version < (options.minimumVersion ?? 0)) {

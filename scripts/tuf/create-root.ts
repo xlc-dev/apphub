@@ -1,6 +1,6 @@
 import { generateKeyPairSync } from "node:crypto";
-import { mkdir, writeFile } from "node:fs/promises";
-import { isAbsolute, relative, resolve } from "node:path";
+import { access, mkdir, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
 
 import { writeJsonAtomic } from "#pipeline/files";
 import {
@@ -9,17 +9,33 @@ import {
   tufRevocationsSchema,
   tufRootSchema,
 } from "#pipeline/tuf/metadata";
+import { resolvePrivateKeyDirectory } from "#scripts/tuf/key-directory";
 
 const privateDirectoryArgument = process.argv[2];
-if (!privateDirectoryArgument || !isAbsolute(privateDirectoryArgument)) {
-  throw new Error("usage: pnpm run create-tuf-root -- /absolute/offline/private-directory");
+if (!privateDirectoryArgument) {
+  throw new Error("usage: pnpm run create-tuf-root -- <private-directory>");
 }
 
-const project = resolve(new URL("../..", import.meta.url).pathname);
-const privateDirectory = resolve(privateDirectoryArgument);
-const relativePrivateDirectory = relative(project, privateDirectory);
-if (!relativePrivateDirectory.startsWith("..") || relativePrivateDirectory === "") {
-  throw new Error("private keys must be written outside the repository");
+const privateDirectory = resolvePrivateKeyDirectory(privateDirectoryArgument);
+const trustDirectory = new URL("../../trust/", import.meta.url);
+const rootPath = new URL("root.json", trustDirectory);
+const revocationsPath = new URL("revocations.json", trustDirectory);
+
+async function absent(path: URL) {
+  try {
+    await access(path);
+    return false;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      return true;
+    }
+
+    throw error;
+  }
+}
+
+if (!(await absent(rootPath)) || !(await absent(revocationsPath))) {
+  throw new Error("TUF trust metadata already exists; use rotate-tuf-keys to change keys");
 }
 
 function createPrivateKey() {
@@ -67,9 +83,6 @@ for (const name of names) {
   });
 }
 
-await mkdir(new URL("../../trust/", import.meta.url), { recursive: true });
-await writeJsonAtomic(new URL("../../trust/root.json", import.meta.url), signTuf(root, keys.root));
-await writeJsonAtomic(
-  new URL("../../trust/revocations.json", import.meta.url),
-  signTuf(revocations, keys.revocations),
-);
+await mkdir(trustDirectory, { recursive: true });
+await writeJsonAtomic(rootPath, signTuf(root, keys.root));
+await writeJsonAtomic(revocationsPath, signTuf(revocations, keys.revocations));

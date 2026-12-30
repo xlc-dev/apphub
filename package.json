@@ -27,6 +27,7 @@
     "run-refresh-batch": "node scripts/refresh/run-batch.ts",
     "finalize-refresh-batches": "node scripts/refresh/finalize.ts",
     "create-tuf-root": "node scripts/tuf/create-root.ts",
+    "rotate-tuf-keys": "node scripts/tuf/rotate-keys.ts",
     "generate-tuf": "node scripts/tuf/generate.ts",
     "update-revocations": "node scripts/tuf/update-revocations.ts",
     "validate-tuf": "node scripts/tuf/validate.ts",
