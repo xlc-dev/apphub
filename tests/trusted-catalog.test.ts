@@ -3,6 +3,7 @@ import { test } from "node:test";
 
 import { readApps } from "#pipeline/storage";
 import { createTrustedCatalogV1 } from "#pipeline/tuf/catalog-v1";
+import { createTrustedCatalogV2 } from "#pipeline/tuf/catalog-v2";
 
 const now = new Date("2026-09-07T00:00:00.000Z");
 const snapshot = { revision: "f".repeat(64), generatedAt: now.toISOString() };
@@ -90,5 +91,47 @@ test(
     trusted = result(entry, new Set([revoked]));
     assert.equal(trusted.status, "revoked");
     assert.ok(trusted.release?.artifacts.every(({ installable }) => !installable));
+  },
+);
+
+test(
+  "catalog v1 omits v2 policies and catalog v2 publishes versioned sandbox envelopes",
+  { timeout: 30_000 },
+  async () => {
+    const entry = await fixture();
+    entry.app.sandbox = {
+      ...entry.app.sandbox,
+      version: 2,
+      desktopServices: {
+        notifications: false,
+        "media-controls": false,
+        "system-tray": false,
+        accessibility: false,
+        "network-information": false,
+        location: false,
+        bluetooth: false,
+        "online-accounts": false,
+      },
+      ownership: {
+        application: false,
+        mediaPlayers: [],
+      },
+      securityKeys: false,
+      keyring: false,
+      polkit: false,
+      screenshots: false,
+      screenSharing: false,
+      devices: [{ category: "hidraw", vendorId: "1532" }],
+    } as typeof entry.app.sandbox;
+
+    const v1 = createTrustedCatalogV1([entry], snapshot, now);
+    const v2 = createTrustedCatalogV2([entry], snapshot, now);
+
+    assert.equal(v1.apps.length, 0);
+    assert.equal(v2.apps.length, 1);
+    assert.equal(v2.apps[0]?.sandbox.version, 2);
+    assert.deepEqual(v2.apps[0]?.sandbox.policy.devices, [
+      { category: "hidraw", vendorId: "1532" },
+    ]);
   },
 );

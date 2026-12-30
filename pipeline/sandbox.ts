@@ -7,6 +7,7 @@ import {
   sandboxV1Module,
   sandboxV1Schema,
 } from "#pipeline/sandbox-v1";
+import { sandboxV2Module } from "#pipeline/sandbox-v2";
 
 export type {
   SandboxBusAccess,
@@ -17,8 +18,9 @@ export type {
   SandboxSummary,
 } from "#pipeline/sandbox-common";
 export type { SandboxV1Policy } from "#pipeline/sandbox-v1";
+export type { SandboxV2Policy } from "#pipeline/sandbox-v2";
 
-const sandboxVersions = [sandboxV1Module] as const;
+const sandboxVersions = [sandboxV1Module, sandboxV2Module] as const;
 
 type RegisteredSandboxVersion = (typeof sandboxVersions)[number];
 

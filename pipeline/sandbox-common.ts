@@ -2,11 +2,13 @@ import type { ZodType } from "zod";
 
 export interface SandboxFilesystemRule {
   location: string;
-  access: "read-only" | "read-write";
+  access: "read-only" | "read-write" | "deny";
 }
 
 export interface SandboxDevice {
   category: string;
+  vendorId?: string;
+  productId?: string;
 }
 
 export interface SandboxBusRule {
@@ -17,6 +19,22 @@ export interface SandboxBusRule {
 export interface SandboxBusAccess {
   access: "none" | "filtered" | "full";
   rules: SandboxBusRule[];
+}
+
+export interface SandboxDesktopServices {
+  notifications: boolean;
+  "media-controls": boolean;
+  "system-tray": boolean;
+  accessibility: boolean;
+  "network-information": boolean;
+  location: boolean;
+  bluetooth: boolean;
+  "online-accounts": boolean;
+}
+
+export interface SandboxOwnership {
+  application: boolean;
+  mediaPlayers: string[];
 }
 
 export interface SandboxCapability {
@@ -42,6 +60,14 @@ export type SandboxSummary =
     }
   | { supported: false; version: number };
 
+type SandboxDeviceSource =
+  | string
+  | {
+      category: string;
+      vendorId: string;
+      productId?: string | undefined;
+    };
+
 interface SummarizableSandboxPolicy {
   network: "none" | "full";
   display: "none" | "wayland" | "x11" | "wayland-or-x11";
@@ -49,9 +75,16 @@ interface SummarizableSandboxPolicy {
   processes: "isolated" | "full";
   ipc: boolean;
   filesystem: SandboxFilesystemRule[];
-  devices: string[];
+  devices: SandboxDeviceSource[];
   sessionBus: SandboxBusAccess;
   systemBus: SandboxBusAccess;
+  desktopServices?: SandboxDesktopServices | undefined;
+  ownership?: SandboxOwnership | undefined;
+  securityKeys?: boolean | undefined;
+  keyring?: boolean | undefined;
+  polkit?: boolean | undefined;
+  screenshots?: boolean | undefined;
+  screenSharing?: boolean | undefined;
   [field: string]: unknown;
 }
 
@@ -63,8 +96,23 @@ export interface SandboxVersionModule {
   summarize(policy: unknown): SandboxSummary;
 }
 
-function summarizeDevices(devices: string[]): SandboxDevice[] {
-  return devices.map((category) => ({ category }));
+function summarizeDevices(devices: SandboxDeviceSource[]): SandboxDevice[] {
+  return devices.map((device) => {
+    if (typeof device === "string") {
+      return { category: device };
+    }
+
+    const summary: SandboxDevice = {
+      category: device.category,
+      vendorId: device.vendorId,
+    };
+
+    if (device.productId !== undefined) {
+      summary.productId = device.productId;
+    }
+
+    return summary;
+  });
 }
 
 const knownPolicyFields = new Set([
@@ -78,6 +126,13 @@ const knownPolicyFields = new Set([
   "devices",
   "sessionBus",
   "systemBus",
+  "desktopServices",
+  "ownership",
+  "securityKeys",
+  "keyring",
+  "polkit",
+  "screenshots",
+  "screenSharing",
 ]);
 
 const deniedCapabilityValues = new Set([
@@ -128,10 +183,57 @@ function summarizeExtraCapabilities(policy: object): SandboxCapability[] {
     });
 }
 
+function summarizeDesktopServices(services: SandboxDesktopServices): SandboxCapability[] {
+  const values = Object.entries(services)
+    .filter(([, granted]) => granted)
+    .map(([service]) => service);
+
+  if (values.length === 0) {
+    return [];
+  }
+
+  return [{ field: "desktop-services", values, granted: true }];
+}
+
+function summarizeOwnership(ownership: SandboxOwnership): SandboxCapability[] {
+  const values = [...(ownership.application ? ["application"] : []), ...ownership.mediaPlayers];
+
+  if (values.length === 0) {
+    return [];
+  }
+
+  return [{ field: "ownership", values, granted: true }];
+}
+
+const booleanPermissionFields = [
+  "securityKeys",
+  "keyring",
+  "polkit",
+  "screenshots",
+  "screenSharing",
+] as const;
+
+function summarizeBooleanPermissions(policy: SummarizableSandboxPolicy): SandboxCapability[] {
+  const values = booleanPermissionFields.filter((field) => policy[field] === true);
+
+  if (values.length === 0) {
+    return [];
+  }
+
+  return [{ field: "permissions", values, granted: true }];
+}
+
 export function summarizeSandboxPolicy<T extends SummarizableSandboxPolicy>(
   version: number,
   policy: T,
 ): SandboxSummary {
+  const capabilities = [
+    ...summarizeExtraCapabilities(policy),
+    ...(policy.desktopServices ? summarizeDesktopServices(policy.desktopServices) : []),
+    ...(policy.ownership ? summarizeOwnership(policy.ownership) : []),
+    ...summarizeBooleanPermissions(policy),
+  ].sort((left, right) => left.field.localeCompare(right.field));
+
   return {
     supported: true,
     version,
@@ -144,6 +246,6 @@ export function summarizeSandboxPolicy<T extends SummarizableSandboxPolicy>(
     devices: summarizeDevices(policy.devices),
     sessionBus: policy.sessionBus,
     systemBus: policy.systemBus,
-    capabilities: summarizeExtraCapabilities(policy),
+    capabilities,
   };
 }

@@ -15,13 +15,22 @@ export function formatVersion(version: string) {
   return version.split("@", 1)[0]!.replace(/^v(?=\d)/, "");
 }
 
-const technicalAcronyms = new Set(["fuse", "gpu", "kvm", "usb"]);
+const technicalAcronyms = new Set(["drm", "fuse", "gpu", "kvm", "usb"]);
+
+const specialLabels: Record<string, string> = {
+  hidraw: "HID raw",
+  uinput: "uinput",
+};
 
 export function formatValue(value: string) {
   return value.replaceAll("-", " ");
 }
 
 export function formatLabel(value: string) {
+  if (value in specialLabels) {
+    return specialLabels[value]!;
+  }
+
   if (technicalAcronyms.has(value)) {
     return value.toUpperCase();
   }
