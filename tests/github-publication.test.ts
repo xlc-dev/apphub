@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { createGitHubPublication } from "#catalog/github-publication";
+import { createGitHubPublication } from "#pipeline/github-publication";
 
 const snapshot = {
   revision: "f".repeat(64),

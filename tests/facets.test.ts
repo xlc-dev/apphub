@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { facetCounts, facetItems, facetResourcePath, matchesFacet } from "#lib/facets";
+import { facetCounts, facetItems, facetResourcePath, matchesFacet } from "#lib/catalog/facets";
 
 const apps = [
   {

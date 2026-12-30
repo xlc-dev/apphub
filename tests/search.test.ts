@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { describe, test } from "node:test";
 
+import { isSearchIndexManifest, searchIndexShardUrl, splitSearchIndex } from "#lib/search/format";
 import {
   type SearchIndexEntry,
   appInterface,
@@ -14,12 +15,7 @@ import {
   matchesSearch,
   searchCardSelectors,
   searchPage,
-} from "#lib/search";
-import {
-  isSearchIndexManifest,
-  searchIndexShardUrl,
-  splitSearchIndex,
-} from "#lib/search-index-format";
+} from "#lib/search/query";
 
 test("category search loads its category shard", async () => {
   const source = await readFile("src/client/catalog-search.ts", "utf8");

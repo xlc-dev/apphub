@@ -43,10 +43,15 @@ The repository is split by purpose:
 - `src/pages/` defines website routes and the router that generates API endpoints.
 - `src/components/` contains reusable interface components.
 - `src/views/` contains pages shared by multiple routes.
-- `src/lib/` contains shared website logic and catalog queries.
+- `src/lib/` contains shared website code grouped by domain: `api/` for versioned API resources
+  and schemas, `catalog/` for catalog loading, models, and queries, `search/` for search filters
+  and index generation, and `site/` for presentation helpers and static file access.
 - `src/client/` contains JavaScript that runs in the browser.
-- `catalog/` validates manifests and fetches application metadata, releases, and media.
-- `scripts/` contains catalog maintenance and validation commands.
+- `pipeline/` validates manifests, fetches application metadata, releases, and media, and generates
+  catalog and TUF state.
+- `scripts/` contains executable workflow commands grouped into `catalog/`, `media/`, `refresh/`,
+  `tuf/`, and `validate/`. Keep reusable catalog logic in `pipeline/` and command-line handling in
+  `scripts/`.
 - `public/` contains static files copied into the built website.
 - `tests/` contains the test suite.
 - `docs/` contains project documentation.
@@ -57,7 +62,7 @@ changes.
 
 ### API versions
 
-API versions are registered data, not separate route trees. `src/lib/api.ts` owns the registry and
+API versions are registered data, not separate route trees. `src/lib/api/index.ts` owns the registry and
 the single static JSON router at `src/pages/api/[...path].json.ts`. A version module exports an
 `ApiVersion` with its version name, a `paths()` function returning every version-relative path, and
 a `resolve(path)` function returning one response body.
@@ -68,10 +73,10 @@ response in memory at the same time and does not scale.
 
 To add a version:
 
-1. Add the wire schemas in `src/lib/api-v<N>-schema.ts`.
-2. Map catalog data in `src/lib/api-v<N>-resources.ts` when the resource shape differs.
-3. Add `src/lib/api-v<N>.ts` with the version object and its path table.
-4. Add it to `apiVersions` in `src/lib/api.ts`.
+1. Add the wire schemas in `src/lib/api/v<N>-schema.ts`.
+2. Map catalog data in `src/lib/api/v<N>-resources.ts` when the resource shape differs.
+3. Add `src/lib/api/v<N>.ts` with the version object and its path table.
+4. Add it to `apiVersions` in `src/lib/api/index.ts`.
 
 The router generates every `/api/v<N>/...` file at build time, so no endpoint files are added or
 changed. Each version name must match `v<N>` and each returned path must be relative, unique, and
@@ -79,8 +84,8 @@ free of empty, `.`, or `..` segments. Existing versions stay in the registry and
 
 ### Sandbox versions
 
-Sandbox policies are versioned modules. `catalog/sandbox-v1.ts` is the current contract. A new
-version adds `catalog/sandbox-v<N>.ts` and is adopted by the catalog schema and the API version that
+Sandbox policies are versioned modules. `pipeline/sandbox-v1.ts` is the current contract. A new
+version adds `pipeline/sandbox-v<N>.ts` and is adopted by the catalog schema and the API version that
 publishes it. API v1 keeps importing sandbox v1, so its responses do not change. Existing manifests
 need a data migration before the catalog requires the new shape, and the TUF catalog version must be
 decided separately because it hashes each policy.

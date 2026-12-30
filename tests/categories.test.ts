@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { categoryName, categoryPath, categorySlug } from "#lib/categories";
+import { categoryName, categoryPath, categorySlug } from "#lib/catalog/categories";
 
 describe("category URLs", () => {
   test("creates labels and stable paths from category identifiers", () => {

@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readApps } from "#catalog/storage";
-import { createTrustedCatalog, trustedCatalogSchema } from "#catalog/tuf/catalog";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
+import { createTrustedCatalog, trustedCatalogSchema } from "#pipeline/tuf/catalog";
 import {
   canonicalJson,
   signedEnvelopeSchema,
@@ -14,8 +14,8 @@ import {
   tufTimestampSchema,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
+} from "#pipeline/tuf/metadata";
+import { readRevokedHashes } from "#pipeline/tuf/revocations";
 
 const generated = new URL("../../.generated/tuf/", import.meta.url);
 const trust = new URL("../../trust/", import.meta.url);

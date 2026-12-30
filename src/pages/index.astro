@@ -7,10 +7,10 @@ import Link from "@/components/ui/Link.astro";
 import Page from "@/components/ui/Page.astro";
 import Section from "@/components/ui/Section.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getCatalogApps, getCatalogSnapshotTime } from "@/lib/catalog-loader";
-import { getArchitectures, getCategories, getRanking, getUpdatedApps } from "@/lib/catalog-queries";
-import { featuredApps } from "@/lib/featured-apps";
-import { formatVersion } from "@/lib/format";
+import { featuredApps } from "@/lib/catalog/featured-apps";
+import { getCatalogApps, getCatalogSnapshotTime } from "@/lib/catalog/loader";
+import { getArchitectures, getCategories, getRanking, getUpdatedApps } from "@/lib/catalog/queries";
+import { formatVersion } from "@/lib/site/format";
 
 const catalog = await getCatalogApps();
 const recentlyUpdated = (await getUpdatedApps()).apps.slice(0, 3);

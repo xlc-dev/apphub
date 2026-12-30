@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { isMobileDevice, normalizeArchitecture } from "#lib/architecture";
+import { isMobileDevice, normalizeArchitecture } from "#lib/site/architecture";
 
 test("normalizes browser architecture names", () => {
   assert.equal(normalizeArchitecture("x86", "64"), "x86_64");

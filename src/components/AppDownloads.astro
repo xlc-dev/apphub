@@ -4,8 +4,8 @@ import ButtonLink from "@/components/ui/ButtonLink.astro";
 import DisclosureSummary from "@/components/ui/DisclosureSummary.astro";
 import EmptyState from "@/components/ui/EmptyState.astro";
 import Link from "@/components/ui/Link.astro";
-import type { CatalogApp } from "@/lib/catalog-model";
-import { formatBytes, formatVersion } from "@/lib/format";
+import type { CatalogApp } from "@/lib/catalog/model";
+import { formatBytes, formatVersion } from "@/lib/site/format";
 
 interface Props {
   releases: CatalogApp["releases"];

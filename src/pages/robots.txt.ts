@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
 
-import { sitePath } from "#lib/paths";
+import { sitePath } from "#lib/site/paths";
 
 const searchCrawlers = [
   "Googlebot",

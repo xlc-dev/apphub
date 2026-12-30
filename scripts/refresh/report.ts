@@ -2,7 +2,8 @@ import { appendFile, readFile, writeFile } from "node:fs/promises";
 
 import { z } from "zod";
 
-import { downloadHistorySchema } from "#catalog/downloads";
+import { repositoryStarsSchema } from "#lib/catalog/repository-stars";
+import { downloadHistorySchema } from "#pipeline/downloads";
 import {
   type RefreshState,
   catalogStatus,
@@ -10,12 +11,11 @@ import {
   isStale,
   refreshStateSchema,
   staleAfterDays,
-} from "#catalog/refresh";
-import { catalogProvenanceSchema, releaseLockSchema } from "#catalog/schema";
-import { catalogSnapshotSchema, readCatalogSnapshot } from "#catalog/snapshot";
-import { readAppManifests } from "#catalog/storage";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
-import { repositoryStarsSchema } from "#lib/repository-stars";
+} from "#pipeline/refresh";
+import { catalogProvenanceSchema, releaseLockSchema } from "#pipeline/schema";
+import { catalogSnapshotSchema, readCatalogSnapshot } from "#pipeline/snapshot";
+import { readAppManifests } from "#pipeline/storage";
+import { readRevokedHashes } from "#pipeline/tuf/revocations";
 
 const statePath = process.env.APPHUB_REFRESH_STATE ?? "/tmp/apphub-refresh-state.json";
 const reportPath = process.env.APPHUB_REFRESH_REPORT ?? "/tmp/apphub-refresh-report.json";

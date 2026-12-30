@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { mediaTagSchema } from "#catalog/github-publication";
+import { mediaTagSchema } from "#pipeline/github-publication";
 
 export const releaseSchema = z.object({
   id: z.number().int().positive(),

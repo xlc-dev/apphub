@@ -7,12 +7,9 @@ import EmptyState from "@/components/ui/EmptyState.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getApps } from "@/lib/catalog-loader";
-import { getAppSummaries, getArchitectures, getCategories } from "@/lib/catalog-queries";
-import { formatLabel } from "@/lib/format";
-import { paginationState } from "@/lib/pagination";
-import { sitePath } from "@/lib/paths";
-import { getRepositoryStars } from "@/lib/repository-stars";
+import { getApps } from "@/lib/catalog/loader";
+import { getAppSummaries, getArchitectures, getCategories } from "@/lib/catalog/queries";
+import { getRepositoryStars } from "@/lib/catalog/repository-stars";
 import {
   appImageCapabilities,
   appImageFilterValues,
@@ -29,7 +26,10 @@ import {
   interfaceFilterValues,
   networkFilterValues,
   processFilterValues,
-} from "@/lib/search";
+} from "@/lib/search/query";
+import { formatLabel } from "@/lib/site/format";
+import { paginationState } from "@/lib/site/pagination";
+import { sitePath } from "@/lib/site/paths";
 
 interface Props {
   category?: string;

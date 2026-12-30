@@ -9,7 +9,7 @@ come from `blob:` and GitHub media hosts. GitHub controls the HTTP headers, so A
 policy as an HTML meta tag. Meta tags cannot enforce header-only rules such as `frame-ancestors`.
 
 The directives and allowed inline-script hashes live in `astro.config.ts` under `security.csp`.
-`scripts/validate-security.ts` checks every built page for the policy and rejects `'unsafe-inline'`,
+`scripts/validate/security.ts` checks every built page for the policy and rejects `'unsafe-inline'`,
 `'unsafe-eval'`, inline style attributes, and inline scripts whose SHA-256 is absent from
 `security.csp.scriptDirective.hashes`. It also rejects `set:html` in Astro templates because that
 construct bypasses Astro's escaping.

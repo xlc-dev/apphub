@@ -1,9 +1,9 @@
 import type { APIRoute } from "astro";
 
-import { getApps } from "#lib/catalog-loader";
-import { isAppIndexable } from "#lib/catalog-model";
-import { getCategories } from "#lib/catalog-queries";
-import { sitePath } from "#lib/paths";
+import { getApps } from "#lib/catalog/loader";
+import { isAppIndexable } from "#lib/catalog/model";
+import { getCategories } from "#lib/catalog/queries";
+import { sitePath } from "#lib/site/paths";
 
 const staticRoutes = [
   "/",

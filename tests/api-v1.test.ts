@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { namedFilesystemLocations, sandboxV1Schema } from "#catalog/sandbox-v1";
 import {
   apiAppDetailSchema,
   apiAppSummarySchema,
@@ -9,7 +8,8 @@ import {
   apiPaginationSchema,
   apiSummaryPageSchema,
   apiV1JsonSchema,
-} from "#lib/api-v1-schema";
+} from "#lib/api/v1-schema";
+import { namedFilesystemLocations, sandboxV1Schema } from "#pipeline/sandbox-v1";
 
 describe("API v1 contract", () => {
   test("publishes the resource union as JSON Schema", () => {

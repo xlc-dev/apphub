@@ -1,7 +1,7 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 
-import { getSearchIndexManifest } from "#lib/search-index";
-import { getCategories } from "@/lib/catalog-queries";
+import { getSearchIndexManifest } from "#lib/search/index";
+import { getCategories } from "@/lib/catalog/queries";
 
 export const getStaticPaths = (async () =>
   (await getCategories()).map(({ id }) => ({

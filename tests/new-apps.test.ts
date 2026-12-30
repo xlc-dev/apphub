@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { newApps } from "#lib/new-apps";
+import { newApps } from "#lib/catalog/new-apps";
 
 const now = new Date("2026-08-19T12:00:00Z");
 

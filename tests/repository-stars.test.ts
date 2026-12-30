@@ -7,7 +7,7 @@ import {
   repositoryStarEtagsSchema,
   repositoryStarRequest,
   repositoryStarsSchema,
-} from "#lib/repository-stars";
+} from "#lib/catalog/repository-stars";
 
 test("validates stored repository stars", () => {
   const state = {

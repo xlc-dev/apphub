@@ -7,9 +7,9 @@
     "noImplicitOverride": true,
     "noUncheckedIndexedAccess": true,
     "paths": {
-      "#catalog/*": ["./catalog/*"],
+      "#pipeline/*": ["./pipeline/*"],
       "#lib/*": ["./src/lib/*"],
-      "#media-loader": ["./src/lib/media-loader.ts"],
+      "#lib/api": ["./src/lib/api/index.ts"],
       "#scripts/*": ["./scripts/*"],
       "@/*": ["./src/*"]
     },

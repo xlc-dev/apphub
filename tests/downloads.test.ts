@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { downloadCounts, downloadHistorySchema, sumReleaseDownloads } from "#catalog/downloads";
+import { downloadCounts, downloadHistorySchema, sumReleaseDownloads } from "#pipeline/downloads";
 
 const history = downloadHistorySchema.parse({
   snapshots: [

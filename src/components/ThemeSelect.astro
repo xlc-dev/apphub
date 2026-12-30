@@ -1,6 +1,6 @@
 ---
 import Icon from "@/components/Icon.astro";
-import type { ThemeMode } from "@/lib/theme";
+import type { ThemeMode } from "@/lib/site/theme";
 
 const modes: ThemeMode[] = ["system", "light", "dark"];
 const labels = { system: "System", light: "Light", dark: "Dark" };
@@ -50,7 +50,7 @@ const icons = {
 </div>
 
 <script>
-  import { type ThemeMode, parseThemeMode, resolveTheme } from "@/lib/theme";
+  import { type ThemeMode, parseThemeMode, resolveTheme } from "@/lib/site/theme";
 
   function initializeThemeMenus() {
     const menus = Array.from(document.querySelectorAll<HTMLDetailsElement>("[data-theme-menu]"));

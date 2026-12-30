@@ -1,8 +1,8 @@
 import { mkdir, readFile, readdir, rm } from "node:fs/promises";
 
-import { createTufMetadata, readTufVersion } from "#catalog/tuf/generation";
-import { hashTarget } from "#catalog/tuf/metadata";
-import { writeJsonAtomic } from "#scripts/files";
+import { writeJsonAtomic } from "#pipeline/files";
+import { createTufMetadata, readTufVersion } from "#pipeline/tuf/generation";
+import { hashTarget } from "#pipeline/tuf/metadata";
 
 const rootPath = new URL("../../trust/root.json", import.meta.url);
 const output = new URL("../../.generated/tuf/", import.meta.url);

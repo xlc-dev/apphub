@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { type ApiVersion, collectApiPaths, resolveApiPath } from "#lib/api-paths";
+import { type ApiVersion, collectApiPaths, resolveApiPath } from "#lib/api/paths";
 
 function version(
   name: string,

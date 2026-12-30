@@ -3,6 +3,7 @@ import { describe, test } from "node:test";
 
 import sharp from "sharp";
 
+import { isAppIndexable } from "#lib/catalog/model";
 import {
   globRegex,
   hashDownload,
@@ -10,23 +11,22 @@ import {
   needsArtifactInspection,
   selectAssets,
   sha256,
-} from "#catalog/artifacts";
+} from "#pipeline/artifacts";
 import {
   maximumIconSize,
   maximumScreenshotHeight,
   maximumScreenshotWidth,
   normalizeImage,
   validateImage,
-} from "#catalog/media";
+} from "#pipeline/media";
 import {
   type App,
   appManifestSchema,
   appSchema,
   generatedMediaSchema,
   releaseLockSchema,
-} from "#catalog/schema";
-import { isAppIndexable } from "#lib/catalog-model";
-import { canReuseObservation } from "#scripts/update-releases";
+} from "#pipeline/schema";
+import { canReuseObservation } from "#pipeline/update-releases";
 
 const origin = {
   type: "upstream" as const,

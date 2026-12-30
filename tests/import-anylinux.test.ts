@@ -6,7 +6,7 @@ import {
   isStaleRelease,
   releaseRepositoryKey,
   withCatalogAddedAt,
-} from "#scripts/import-anylinux";
+} from "#pipeline/anylinux";
 
 const reviewed = { name: "Example", addedAt: "2026-09-16" };
 

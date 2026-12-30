@@ -10,7 +10,7 @@ import {
   verifyRootUpdate,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
+} from "#pipeline/tuf/metadata";
 
 function privateKey() {
   return generateKeyPairSync("ed25519").privateKey.export({ type: "pkcs8", format: "pem" });

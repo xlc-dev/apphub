@@ -168,7 +168,7 @@ jobs:
         run: pnpm run update-downloads && pnpm run update-stars
 
       - name: Write final snapshot
-        run: node scripts/write-snapshot.ts
+        run: node scripts/catalog/write-snapshot.ts
 
       - name: Validate complete catalog
         run: pnpm run validate:catalog
@@ -194,7 +194,7 @@ jobs:
         run: pnpm run publish-github-media
 
       - name: Write published snapshot
-        run: node scripts/write-snapshot.ts
+        run: node scripts/catalog/write-snapshot.ts
 
       - name: Generate signed catalog
         env:

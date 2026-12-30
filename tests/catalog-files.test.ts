@@ -8,7 +8,7 @@ import { pathToFileURL } from "node:url";
 
 import sharp from "sharp";
 
-import { readApps, validateCatalogIdentities } from "#catalog/storage";
+import { readApps, validateCatalogIdentities } from "#pipeline/storage";
 
 const temporaryDirectories: string[] = [];
 

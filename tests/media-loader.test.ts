@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 
 test("all site media uses GitHub Release URLs", async () => {
-  const source = await readFile("src/lib/media-loader.ts", "utf8");
+  const source = await readFile("src/lib/site/media.ts", "utf8");
 
   assert.match(source, /releases\/download\/\$\{asset\.tag\}/);
   assert.match(source, /githubMediaMapSchema/);
@@ -15,7 +15,7 @@ test("all site media uses GitHub Release URLs", async () => {
 });
 
 test("only preview builds may serve unpublished media", async () => {
-  const source = await readFile("src/lib/media-loader.ts", "utf8");
+  const source = await readFile("src/lib/site/media.ts", "utf8");
 
   assert.match(source, /process\.env\.APPHUB_ALLOW_UNPUBLISHED_MEDIA === "1"/);
   assert.match(source, /sitePath\(`\/media\/\$\{file\}`\)/);

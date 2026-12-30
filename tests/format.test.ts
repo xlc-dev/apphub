@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { formatBytes, formatLabel, formatValue, formatVersion } from "#lib/format";
+import { formatBytes, formatLabel, formatValue, formatVersion } from "#lib/site/format";
 
 describe("byte formatting", () => {
   test("uses binary units", () => {

@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import { Image } from "astro:assets";
 
-import { developerUrl } from "#catalog/developer";
+import { developerUrl } from "#pipeline/developer";
 import AppDescription from "@/components/AppDescription.astro";
 import AppDetails from "@/components/AppDetails.astro";
 import AppDownloads from "@/components/AppDownloads.astro";
@@ -17,11 +17,11 @@ import Link from "@/components/ui/Link.astro";
 import Page from "@/components/ui/Page.astro";
 import Section from "@/components/ui/Section.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getAppDownloads, getApps } from "@/lib/catalog-loader";
-import { isAppIndexable } from "@/lib/catalog-model";
-import { formatVersion } from "@/lib/format";
-import { publishedBy } from "@/lib/publisher";
-import { getRepositoryStars } from "@/lib/repository-stars";
+import { getAppDownloads, getApps } from "@/lib/catalog/loader";
+import { isAppIndexable } from "@/lib/catalog/model";
+import { publishedBy } from "@/lib/catalog/publisher";
+import { getRepositoryStars } from "@/lib/catalog/repository-stars";
+import { formatVersion } from "@/lib/site/format";
 
 export const getStaticPaths = (async () =>
   (await getApps()).map((app) => ({

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { readApps } from "#catalog/storage";
-import { createTrustedCatalog } from "#catalog/tuf/catalog";
+import { readApps } from "#pipeline/storage";
+import { createTrustedCatalog } from "#pipeline/tuf/catalog";
 
 const now = new Date("2026-09-07T00:00:00.000Z");
 const snapshot = { revision: "f".repeat(64), generatedAt: now.toISOString() };

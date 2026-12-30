@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { paginationState } from "#lib/pagination";
+import { paginationState } from "#lib/site/pagination";
 
 test("paginates eighteen items at a time", () => {
   assert.deepEqual(paginationState(37, 1), { page: 1, pages: 3, start: 0, end: 18 });

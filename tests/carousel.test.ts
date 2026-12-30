@@ -27,7 +27,7 @@ test("uses no-JavaScript carousel controls without fragment navigation", async (
 });
 
 test("keeps enhanced carousel state synchronized with native choices", async () => {
-  const carousel = await readFile("src/lib/carousel.ts", "utf8");
+  const carousel = await readFile("src/lib/site/carousel.ts", "utf8");
 
   assert.match(carousel, /choices: HTMLInputElement\[\]/);
   assert.match(carousel, /choice\.checked = index === current/);

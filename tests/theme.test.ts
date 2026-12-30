@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { parseThemeMode, resolveTheme } from "#lib/theme";
+import { parseThemeMode, resolveTheme } from "#lib/site/theme";
 
 test("parses stored theme modes", () => {
   assert.equal(parseThemeMode("light"), "light");

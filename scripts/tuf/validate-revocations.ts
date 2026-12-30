@@ -5,7 +5,7 @@ import {
   tufRevocationsSchema,
   tufRootSchema,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
+} from "#pipeline/tuf/metadata";
 
 const trust = new URL("../../trust/", import.meta.url);
 const rootEnvelope = signedEnvelopeSchema.parse(

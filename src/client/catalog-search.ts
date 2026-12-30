@@ -1,13 +1,13 @@
-import { categoryName } from "#lib/categories";
-import { sitePath } from "#lib/paths";
+import { categoryName } from "#lib/catalog/categories";
+import { isSearchIndexManifest } from "#lib/search/format";
 import {
   type CatalogFilters,
   type SearchIndexEntry,
   catalogFilterParameters,
   searchCardSelectors,
   searchPage,
-} from "#lib/search";
-import { isSearchIndexManifest } from "#lib/search-index-format";
+} from "#lib/search/query";
+import { sitePath } from "#lib/site/paths";
 
 import { buttonClasses } from "../components/ui/buttonStyles.ts";
 import { optimizeImageLoading } from "./image-loading.ts";

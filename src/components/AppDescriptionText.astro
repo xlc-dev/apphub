@@ -1,5 +1,5 @@
 ---
-import type { DescriptionBlock } from "#catalog/schema";
+import type { DescriptionBlock } from "#pipeline/schema";
 
 type DescriptionPart = Extract<DescriptionBlock, { type: "paragraph" }>["content"][number];
 

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { mergeReleaseSource, reconcileRelease } from "#catalog/provenance";
-import { type CatalogProvenance, type ReleaseLock, originSchema } from "#catalog/schema";
+import { mergeReleaseSource, reconcileRelease } from "#pipeline/provenance";
+import { type CatalogProvenance, type ReleaseLock, originSchema } from "#pipeline/schema";
 
 const releaseSource = {
   provider: "github",

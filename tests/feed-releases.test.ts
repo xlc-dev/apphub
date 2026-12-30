@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import type { App, ReleaseLock } from "#catalog/schema";
-import { feedSourceReleases } from "#scripts/releases/feed";
+import { feedSourceReleases } from "#pipeline/releases/feed";
+import type { App, ReleaseLock } from "#pipeline/schema";
 
 const app = {
   id: "org.example.App",

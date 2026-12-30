@@ -1,10 +1,10 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 import sharp from "sharp";
 
-import { readApps } from "#catalog/storage";
-import { getCatalogApps, getCatalogSnapshotTime } from "#lib/catalog-loader";
-import { featuredApps } from "#lib/featured-apps";
-import { mediaBytes } from "#media-loader";
+import { featuredApps } from "#lib/catalog/featured-apps";
+import { getCatalogApps, getCatalogSnapshotTime } from "#lib/catalog/loader";
+import { mediaBytes } from "#lib/site/media";
+import { readApps } from "#pipeline/storage";
 
 export const prerender = true;
 

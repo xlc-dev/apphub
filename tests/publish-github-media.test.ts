@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { pathToFileURL } from "node:url";
 
-import { createGitHubPublication } from "#catalog/github-publication";
+import { createGitHubPublication } from "#pipeline/github-publication";
 import { missingMediaAssets, publishGitHubMedia } from "#scripts/media/publish";
 
 const originalFetch = globalThis.fetch;

@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 
-import { githubMediaMapSchema } from "#catalog/github-publication";
+import { githubMediaMapSchema } from "#pipeline/github-publication";
 import {
   type GitHubClientOptions,
   githubRequest,

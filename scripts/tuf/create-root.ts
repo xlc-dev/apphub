@@ -2,13 +2,13 @@ import { generateKeyPairSync } from "node:crypto";
 import { mkdir, writeFile } from "node:fs/promises";
 import { isAbsolute, relative, resolve } from "node:path";
 
+import { writeJsonAtomic } from "#pipeline/files";
 import {
   signTuf,
   tufKeyFromPrivate,
   tufRevocationsSchema,
   tufRootSchema,
-} from "#catalog/tuf/metadata";
-import { writeJsonAtomic } from "#scripts/files";
+} from "#pipeline/tuf/metadata";
 
 const privateDirectoryArgument = process.argv[2];
 if (!privateDirectoryArgument || !isAbsolute(privateDirectoryArgument)) {

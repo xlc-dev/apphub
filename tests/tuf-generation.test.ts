@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { generateKeyPairSync } from "node:crypto";
 import { test } from "node:test";
 
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readApps } from "#catalog/storage";
-import { createTrustedCatalog } from "#catalog/tuf/catalog";
-import { createTufMetadata } from "#catalog/tuf/generation";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
+import { createTrustedCatalog } from "#pipeline/tuf/catalog";
+import { createTufMetadata } from "#pipeline/tuf/generation";
 import {
   hashTarget,
   signTuf,
@@ -13,8 +13,8 @@ import {
   tufRootSchema,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
+} from "#pipeline/tuf/metadata";
+import { readRevokedHashes } from "#pipeline/tuf/revocations";
 
 function privateKey() {
   return generateKeyPairSync("ed25519").privateKey.export({ type: "pkcs8", format: "pem" });

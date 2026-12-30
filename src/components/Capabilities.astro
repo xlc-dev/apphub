@@ -1,8 +1,8 @@
 ---
-import { namedFilesystemLocations } from "#catalog/sandbox-v1";
-import type { App } from "#catalog/schema";
+import { namedFilesystemLocations } from "#pipeline/sandbox-v1";
+import type { App } from "#pipeline/schema";
 import Section from "@/components/ui/Section.astro";
-import { formatLabel, formatValue } from "@/lib/format";
+import { formatLabel, formatValue } from "@/lib/site/format";
 
 interface Props {
   sandbox: App["sandbox"];
