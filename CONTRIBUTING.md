@@ -12,7 +12,8 @@ Read the relevant guide before making a change:
 - [Catalog documentation](docs/catalog.md) for application listings, assets, sandbox policies, and
   releases.
 - [Admission and provenance](docs/admission.md) for release checks, origin, and recorded provenance.
-- [Sandbox v1](docs/sandbox.md) for the host access a manifest may request.
+- [Sandbox policies](docs/sandbox.md) for the host access a manifest may request.
+- [Versioning](docs/versioning.md) for published contracts and sandbox versions.
 - [API documentation](docs/api.md) for public endpoint behavior and response structures.
 - [Client integration](docs/clients.md) before changing anything an installer depends on.
 - [Security](docs/security.md) before changing remote fetches or website security controls.
@@ -62,8 +63,8 @@ changes.
 
 ### API versions
 
-API versions are registered data, not separate route trees. `src/lib/api/index.ts` owns the registry and
-the single static JSON router at `src/pages/api/[...path].json.ts`. A version module exports an
+API versions are registered data, not separate route trees. `src/lib/api/index.ts` owns the registry
+and the single static JSON router at `src/pages/api/[...path].json.ts`. A version module exports an
 `ApiVersion` with its version name, a `paths()` function returning every version-relative path, and
 a `resolve(path)` function returning one response body.
 
@@ -73,22 +74,38 @@ response in memory at the same time and does not scale.
 
 To add a version:
 
-1. Add the wire schemas in `src/lib/api/v<N>-schema.ts`.
-2. Map catalog data in `src/lib/api/v<N>-resources.ts` when the resource shape differs.
-3. Add `src/lib/api/v<N>.ts` with the version object and its path table.
-4. Add it to `apiVersions` in `src/lib/api/index.ts`.
+1. Add `src/lib/api/v<N>.ts` with an `ApiVersion` created by `createApiVersion`, passing the version
+   name, its published sandbox schema, and `createApiResources` or a custom resource projection when
+   the resource shape differs.
+2. Add it to `apiVersions` in `src/lib/api/index.ts`.
 
-The router generates every `/api/v<N>/...` file at build time, so no endpoint files are added or
-changed. Each version name must match `v<N>` and each returned path must be relative, unique, and
-free of empty, `.`, or `..` segments. Existing versions stay in the registry and keep their output.
+The shared API schema factory builds each version's wire schemas and JSON Schema from the catalog
+schema and sandbox schema. The API validator reads the same registry, so no validation list or schema
+copy is maintained separately. The router generates every `/api/v<N>/...` file at build time, so no
+endpoint files are added or changed. Each version name must match `v<N>` and each returned path must
+be relative, unique, and free of empty, `.`, or `..` segments. Existing versions stay in the registry
+and keep their output until they are retired.
 
-### Sandbox versions
+### Versioned outputs
 
-Sandbox policies are versioned modules. `pipeline/sandbox-v1.ts` is the current contract. A new
-version adds `pipeline/sandbox-v<N>.ts` and is adopted by the catalog schema and the API version that
-publishes it. API v1 keeps importing sandbox v1, so its responses do not change. Existing manifests
-need a data migration before the catalog requires the new shape, and the TUF catalog version must be
-decided separately because it hashes each policy.
+Source manifests are internal build inputs. Published clients consume versioned API resources and
+signed TUF catalog targets. [Versioning](docs/versioning.md) defines the published contracts and how
+they fit together. Each sandbox version lives in `pipeline/sandbox-v<N>.ts` and exports a module
+with its schema, manifest schema, payload parser, and summary projection. Simple new top-level
+fields are summarized automatically and flow into app permission cards, catalog filters, and search
+indexes. Register the module in `sandboxVersions` in `pipeline/sandbox.ts`. API versions are
+registered in `src/lib/api/index.ts`.
+Signed catalog targets
+are registered in `pipeline/tuf/catalogs.ts`. That registry drives generation, signing, validation,
+and static serving.
+
+Published versions are immutable while they are published. Adding a field or enum value, changing
+optionality, or changing a field's meaning requires a new API, catalog, or sandbox version through
+the matching registry. A version can be retired as a whole once no app uses it and clients have
+migrated. [Versioning](docs/versioning.md#retiring-versions) describes the retirement steps.
+`tests/published-contracts.test.ts` pins field names, required fields, enums, and sample payloads for
+every published version. Update it only when adding a new version or retiring an old one. Security
+fixes that only change published status, revocation, or availability data keep the existing schema.
 
 Run the complete validation before submitting a pull request:
 

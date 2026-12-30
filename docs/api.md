@@ -1,11 +1,11 @@
 # API
 
-AppHub provides a read-only JSON API under `/api/v1`. It is made of static files and needs no
-authentication.
+AppHub serves read-only JSON from `/api/v1` and `/api/v2`. The responses are static files and need
+no authentication.
 
-API v1 is the published contract. Existing fields, types, values, and meanings are stable. A change
-to an existing response requires a new API version. New endpoints may be added when they do not
-change an existing response.
+Both APIs have the same data endpoints. They differ in which apps they include and how they publish
+sandbox policies. [Versioning](versioning.md) defines the contract for each API and signed catalog
+target.
 
 ## Endpoints
 
@@ -28,17 +28,18 @@ change an existing response.
 | `/api/v1/updated/page/{page}.json`                      | Additional latest-release page        |
 | `/api/v1/trending/{period}.json`                        | First download-ranking page           |
 | `/api/v1/trending/{period}/page/{page}.json`            | Additional download-ranking page      |
-| `/api/v1/tuf/root.json`                                 | TUF trust root                        |
-| `/api/v1/tuf/timestamp.json`                            | TUF timestamp metadata                |
-| `/api/v1/tuf/snapshot.json`                             | TUF snapshot metadata                 |
-| `/api/v1/tuf/targets.json`                              | Signed install targets                |
-| `/api/v1/tuf/{sha256}.catalog.json`                     | Signed catalog target                 |
-| `/api/v1/tuf/revocations.json`                          | Independently signed revocations      |
+| `/tuf/root.json`                                        | TUF trust root                        |
+| `/tuf/timestamp.json`                                   | TUF timestamp metadata                |
+| `/tuf/snapshot.json`                                    | TUF snapshot metadata                 |
+| `/tuf/targets.json`                                     | Signed install targets                |
+| `/tuf/{sha256}.catalog.json`                            | Signed v1 catalog target              |
+| `/tuf/{sha256}.catalog-v2.json`                         | Signed v2 catalog target              |
+| `/tuf/revocations.json`                                 | Independently signed revocations      |
 
-TUF metadata is content-addressed. `catalog.json` is the target name recorded in the signed targets
-metadata, and the served file is `{sha256}.catalog.json`. The immutable copies
-`{version}.targets.json` and `{version}.snapshot.json` are served alongside the `targets.json` and
-`snapshot.json` files that the snapshot and timestamp reference. See [Catalog signing](signing.md).
+The table lists API v1 data paths. API v2 mirrors the data endpoints under `/api/v2` and adds
+`/api/v2/schema.json`. TUF lives at `/tuf/`, outside the API version tree. The old `/api/v1/tuf/`
+path still serves the same files. [Catalog signing](signing.md) covers the signed metadata chain and
+immutable copies.
 
 `root.json` and `revocations.json` come from the reviewed `trust/` directory. See
 [Catalog signing](signing.md#revocation) for the revocation document's deployed and raw copies.
@@ -116,11 +117,11 @@ their size, the SHA-256 calculated by AppHub, inspection evidence, and an `insta
 `latestRelease.notes` contains the latest release notes as plain text when the source provides them.
 `submittedBy` names the listing submitter when the manifest records one or repository history
 identifies a GitHub account. Artifact URLs can
-remain in the machine-readable record for review and auditing. A client must never use API v1 alone
-to authorize an installation: it must verify the signed TUF catalog and require an installable
+remain in the machine-readable record for review and auditing. A client must never use an API alone
+to authorize an installation: it must verify a signed TUF catalog target and require an installable
 `current` or `stale` target that exactly matches the artifact and sandbox policy.
 
-API v1 contains only the latest release. It does not provide release history. The AppStream ID is
+The API contains only the latest release. It does not provide release history. The AppStream ID is
 the app's stable identity. A website slug can change without a redirect.
 
 A status of `revoked` means one of the latest release's artifacts appears in the signed revocation
@@ -129,8 +130,13 @@ hash, and the app never reports `current` or `stale` again until its manifest or
 under review.
 
 Optional fields are left out when absent. A `null` statistic means AppHub has no measurement, not
-that the value is zero. [Sandbox v1](sandbox.md) defines the sandbox fields. The JSON Schema at
-`/api/v1/schema.json` is the field-level reference for both summaries and detail records.
+that the value is zero. See [sandbox policies](sandbox.md) for the policy fields and runtime rules.
+The JSON Schema at `/api/v<N>/schema.json` is the field-level reference for that version.
+
+API v1 publishes the bare sandbox v1 policy. API v2 publishes a `{ "version": N, "policy": { ... } }`
+envelope. In `/api/v2/schema.json`, `sandbox.policy` is intentionally an open object because API v2
+accepts any sandbox version. Clients must read `sandbox.version`, validate `sandbox.policy` against
+the matching sandbox schema, and refuse versions they do not support.
 
 ### App status
 
@@ -174,9 +180,8 @@ Every generated response is checked against the API schema. Size limits are:
 - Search index manifest: 16 KiB
 - Search index shard: 256 KiB
 
-The public API schema is separate from the internal catalog schema. Catalog changes cannot change
-API v1 by accident. Sandbox v1 is shared with the catalog and accepts folder paths as filesystem
-locations. A different sandbox contract needs a new sandbox schema and API version.
+Each public API schema is separate from the internal catalog schema and from the other API versions.
+A catalog change therefore cannot alter a published response. See [Versioning](versioning.md).
 
 ## Reuse
 
