@@ -274,9 +274,7 @@ export function searchIndexEntry(app: CatalogApp, stars?: number): SearchIndexEn
     appImage,
     display: sandbox.supported ? displayBackends(sandbox.display) : [],
     filesystemLocations: sandbox.supported
-      ? sandbox.filesystem
-          .filter(({ access }) => access !== "deny")
-          .map(({ location }) => location)
+      ? sandbox.filesystem.filter(({ access }) => access !== "deny").map(({ location }) => location)
       : [],
     hostAccess: sandbox.supported ? hostAccess(sandbox) : ["unknown"],
     license: app.projectLicense,

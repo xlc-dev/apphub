@@ -126,31 +126,31 @@ extract-and-run support.
 
 ## Permissions
 
-| Field        | Value                | Required behavior                                              |
-| ------------ | -------------------- | -------------------------------------------------------------- |
-| `network`    | `none`               | Use an isolated network namespace with private loopback up.    |
-|              | `full`               | Share the host network available to the launching user.        |
-| `display`    | `none`               | Expose no display socket.                                      |
-|              | `wayland`            | Expose only the active Wayland socket.                         |
-|              | `x11`                | Expose only the active X11 socket and its authentication data. |
-|              | `wayland-or-x11`     | Prefer Wayland and fall back to X11. Never expose both.        |
-| `audio`      | `none`               | Expose no host audio service or audio device.                  |
-|              | `full`               | Allow audio input and output through the host audio service.   |
-| `processes`  | `isolated`           | Use an isolated PID namespace.                                 |
-|              | `full`               | Expose host processes available to the launching user.         |
-| `ipc`        | `false`              | Use an isolated IPC namespace.                                 |
-|              | `true`               | Share the host IPC namespace.                                  |
-| `filesystem` | location and access  | Bind the resolved host location read-only or read-write, or deny it. |
-| `devices`    | device category list | Expose only devices belonging to the requested categories.     |
-| `sessionBus` | bus access object    | Apply the session D-Bus behavior described below.              |
-| `systemBus`  | bus access object    | Apply the system D-Bus behavior described below.               |
-| `desktopServices` | service booleans | Grant or deny each per-app desktop service. Required in version 2. |
-| `ownership`  | application and media players | Allow owning the app bus name and listed media-player names. Required in version 2. |
-| `securityKeys` | boolean | Allow FIDO2 security keys through the filtered HID report descriptor. Required in version 2. |
-| `keyring`    | boolean | Allow the desktop keyring service. Required in version 2. |
-| `polkit`     | boolean | Allow checking the app's own polkit authorization. Required in version 2. |
-| `screenshots` | boolean | Allow the screenshot portal. Required in version 2. |
-| `screenSharing` | boolean | Allow the screen-sharing portal. Required in version 2. |
+| Field             | Value                         | Required behavior                                                                            |
+| ----------------- | ----------------------------- | -------------------------------------------------------------------------------------------- |
+| `network`         | `none`                        | Use an isolated network namespace with private loopback up.                                  |
+|                   | `full`                        | Share the host network available to the launching user.                                      |
+| `display`         | `none`                        | Expose no display socket.                                                                    |
+|                   | `wayland`                     | Expose only the active Wayland socket.                                                       |
+|                   | `x11`                         | Expose only the active X11 socket and its authentication data.                               |
+|                   | `wayland-or-x11`              | Prefer Wayland and fall back to X11. Never expose both.                                      |
+| `audio`           | `none`                        | Expose no host audio service or audio device.                                                |
+|                   | `full`                        | Allow audio input and output through the host audio service.                                 |
+| `processes`       | `isolated`                    | Use an isolated PID namespace.                                                               |
+|                   | `full`                        | Expose host processes available to the launching user.                                       |
+| `ipc`             | `false`                       | Use an isolated IPC namespace.                                                               |
+|                   | `true`                        | Share the host IPC namespace.                                                                |
+| `filesystem`      | location and access           | Bind the resolved host location read-only or read-write, or deny it.                         |
+| `devices`         | device category list          | Expose only devices belonging to the requested categories.                                   |
+| `sessionBus`      | bus access object             | Apply the session D-Bus behavior described below.                                            |
+| `systemBus`       | bus access object             | Apply the system D-Bus behavior described below.                                             |
+| `desktopServices` | service booleans              | Grant or deny each per-app desktop service. Required in version 2.                           |
+| `ownership`       | application and media players | Allow owning the app bus name and listed media-player names. Required in version 2.          |
+| `securityKeys`    | boolean                       | Allow FIDO2 security keys through the filtered HID report descriptor. Required in version 2. |
+| `keyring`         | boolean                       | Allow the desktop keyring service. Required in version 2.                                    |
+| `polkit`          | boolean                       | Allow checking the app's own polkit authorization. Required in version 2.                    |
+| `screenshots`     | boolean                       | Allow the screenshot portal. Required in version 2.                                          |
+| `screenSharing`   | boolean                       | Allow the screen-sharing portal. Required in version 2.                                      |
 
 `full` never grants privileges the launching user does not already have.
 
@@ -217,19 +217,19 @@ primary display nodes. In version 2, `gpu` and `drm` are split. A runtime expose
 nodes that belong to each requested category. Direct input, HID raw, uinput, USB, FUSE, and KVM
 access are powerful. Another field must never imply any of them.
 
-| Category  | Host devices                                                        |
-| --------- | ------------------------------------------------------------------- |
+| Category  | Host devices                                                                                                                                                                                                                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `gpu`     | GPU acceleration and compute devices: render nodes such as `/dev/dri/renderD*` and driver-specific acceleration or compute nodes such as `/dev/nvidiactl`, `/dev/nvidia-uvm`, `/dev/nvidia*`, `/dev/kfd`, `/dev/mali*`, `/dev/udmabuf`, and `/dev/ntsync`. Does not expose primary display nodes. |
-| `drm`     | Primary DRM display nodes such as `/dev/dri/card*` and driver-specific display nodes such as `/dev/nvidia-modeset`. For apps that need direct display control or DRM master. |
-| `input`   | All user-accessible devices under `/dev/input`                      |
-| `hidraw`  | All user-accessible HID raw devices, normally `/dev/hidraw*`        |
-| `uinput`  | `/dev/uinput`                                                       |
-| `camera`  | All user-accessible video and media capture devices                 |
-| `usb`     | All user-accessible devices under `/dev/bus/usb`                    |
-| `serial`  | All user-accessible serial character devices                        |
-| `optical` | All user-accessible optical block and matching generic SCSI devices |
-| `fuse`    | `/dev/fuse` and the mount permission needed to use it               |
-| `kvm`     | `/dev/kvm`                                                          |
+| `drm`     | Primary DRM display nodes such as `/dev/dri/card*` and driver-specific display nodes such as `/dev/nvidia-modeset`. For apps that need direct display control or DRM master.                                                                                                                      |
+| `input`   | All user-accessible devices under `/dev/input`                                                                                                                                                                                                                                                    |
+| `hidraw`  | All user-accessible HID raw devices, normally `/dev/hidraw*`                                                                                                                                                                                                                                      |
+| `uinput`  | `/dev/uinput`                                                                                                                                                                                                                                                                                     |
+| `camera`  | All user-accessible video and media capture devices                                                                                                                                                                                                                                               |
+| `usb`     | All user-accessible devices under `/dev/bus/usb`                                                                                                                                                                                                                                                  |
+| `serial`  | All user-accessible serial character devices                                                                                                                                                                                                                                                      |
+| `optical` | All user-accessible optical block and matching generic SCSI devices                                                                                                                                                                                                                               |
+| `fuse`    | `/dev/fuse` and the mount permission needed to use it                                                                                                                                                                                                                                             |
+| `kvm`     | `/dev/kvm`                                                                                                                                                                                                                                                                                        |
 
 Every category exposes only nodes the launching user can access. Runtimes must not change ownership,
 permissions, or ACLs to make a device available. If no node in a requested category is accessible,

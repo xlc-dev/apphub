@@ -196,10 +196,7 @@ function summarizeDesktopServices(services: SandboxDesktopServices): SandboxCapa
 }
 
 function summarizeOwnership(ownership: SandboxOwnership): SandboxCapability[] {
-  const values = [
-    ...(ownership.application ? ["application"] : []),
-    ...ownership.mediaPlayers,
-  ];
+  const values = [...(ownership.application ? ["application"] : []), ...ownership.mediaPlayers];
 
   if (values.length === 0) {
     return [];

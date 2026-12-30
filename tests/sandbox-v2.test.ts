@@ -454,10 +454,7 @@ describe("sandbox v2 desktop services and ownership", () => {
       false,
     );
 
-    const many = Array.from(
-      { length: 21 },
-      (_, index) => `org.mpris.MediaPlayer2.player${index}`,
-    );
+    const many = Array.from({ length: 21 }, (_, index) => `org.mpris.MediaPlayer2.player${index}`);
     assert.equal(sandboxV2Schema.safeParse(withMediaPlayers(many)).success, false);
     assert.equal(sandboxV2Schema.safeParse(withMediaPlayers(many.slice(0, 20))).success, true);
   });
