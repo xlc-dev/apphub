@@ -1,0 +1,66 @@
+{
+  "appstream": {
+    "type": "url",
+    "id": "io.github.remesis.UnSynapsed",
+    "url": "https://raw.githubusercontent.com/remesis/UnSynapsed/main/io.github.remesis.UnSynapsed.metainfo.xml",
+    "media": {
+      "icon": "https://raw.githubusercontent.com/remesis/UnSynapsed/main/assets/sidewinder.png"
+    }
+  },
+  "addedAt": "2026-12-29",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "remesis/UnSynapsed"
+  },
+  "sandbox": {
+    "network": "full",
+    "audio": "full",
+    "display": "wayland-or-x11",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.remesis.UnSynapsed",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.UnSynapsed",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.github.remesis.UnSynapsed",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
