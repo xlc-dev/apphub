@@ -43,6 +43,16 @@ const processLabels = {
 const locationLabel = (location: string) =>
   location.startsWith("/") || location.startsWith("~/") ? location : formatLabel(location);
 
+const deviceLabel = (device: SupportedSandbox["devices"][number]) => {
+  if (!device.vendorId) {
+    return formatLabel(device.category);
+  }
+
+  const ids = device.productId ? `${device.vendorId}:${device.productId}` : device.vendorId;
+
+  return `${formatLabel(device.category)} (${ids})`;
+};
+
 const busAccess = (bus: SupportedSandbox["sessionBus"]) => {
   if (bus.access === "none") {
     return ["None"];
@@ -62,9 +72,7 @@ const filesystem =
     : ["Private app storage only"];
 
 const devices =
-  summary.supported && summary.devices.length
-    ? summary.devices.map(({ category }) => formatLabel(category))
-    : ["None"];
+  summary.supported && summary.devices.length ? summary.devices.map(deviceLabel) : ["None"];
 
 const extraCapabilities = summary.supported
   ? summary.capabilities.map(({ field, values, granted }) => ({

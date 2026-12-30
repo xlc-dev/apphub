@@ -7,6 +7,8 @@ export interface SandboxFilesystemRule {
 
 export interface SandboxDevice {
   category: string;
+  vendorId?: string;
+  productId?: string;
 }
 
 export interface SandboxBusRule {
@@ -42,6 +44,14 @@ export type SandboxSummary =
     }
   | { supported: false; version: number };
 
+type SandboxDeviceSource =
+  | string
+  | {
+      category: string;
+      vendorId: string;
+      productId?: string | undefined;
+    };
+
 interface SummarizableSandboxPolicy {
   network: "none" | "full";
   display: "none" | "wayland" | "x11" | "wayland-or-x11";
@@ -49,7 +59,7 @@ interface SummarizableSandboxPolicy {
   processes: "isolated" | "full";
   ipc: boolean;
   filesystem: SandboxFilesystemRule[];
-  devices: string[];
+  devices: SandboxDeviceSource[];
   sessionBus: SandboxBusAccess;
   systemBus: SandboxBusAccess;
   [field: string]: unknown;
@@ -63,8 +73,23 @@ export interface SandboxVersionModule {
   summarize(policy: unknown): SandboxSummary;
 }
 
-function summarizeDevices(devices: string[]): SandboxDevice[] {
-  return devices.map((category) => ({ category }));
+function summarizeDevices(devices: SandboxDeviceSource[]): SandboxDevice[] {
+  return devices.map((device) => {
+    if (typeof device === "string") {
+      return { category: device };
+    }
+
+    const summary: SandboxDevice = {
+      category: device.category,
+      vendorId: device.vendorId,
+    };
+
+    if (device.productId !== undefined) {
+      summary.productId = device.productId;
+    }
+
+    return summary;
+  });
 }
 
 const knownPolicyFields = new Set([

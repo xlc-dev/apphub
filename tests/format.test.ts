@@ -23,5 +23,7 @@ describe("label formatting", () => {
     assert.equal(formatValue("read-only"), "read only");
     assert.equal(formatLabel("removable-media"), "Removable media");
     assert.equal(formatLabel("gpu"), "GPU");
+    assert.equal(formatLabel("hidraw"), "HID raw");
+    assert.equal(formatLabel("uinput"), "uinput");
   });
 });

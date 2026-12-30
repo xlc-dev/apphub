@@ -281,8 +281,9 @@ authenticated by its TLS certificate. A release can have at most ten files. Each
 
 The sandbox policy lists the host access an app needs. AppHub publishes the policy. Installers and
 runtimes enforce it. Start with the denied defaults in the template and grant only what the app
-needs. A manifest without `sandbox.version` uses a v1 policy. `"version": 1` is also accepted.
-[Sandbox v1](sandbox.md) covers all fields and runtime rules.
+needs. A manifest without `sandbox.version` uses a v1 policy. To use v2, add `"version": 2` inside
+`sandbox`. [Sandbox policies](sandbox.md) covers all fields, the v1 differences, and a full v2
+manifest example.
 
 ## Listing identity
 

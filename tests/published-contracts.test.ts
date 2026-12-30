@@ -10,6 +10,11 @@ import {
   sandboxV1PolicySchema,
   sandboxV1Schema,
 } from "#pipeline/sandbox-v1";
+import {
+  namedFilesystemLocations as sandboxV2FilesystemLocations,
+  sandboxV2PolicySchema,
+  sandboxV2Schema,
+} from "#pipeline/sandbox-v2";
 import { trustedCatalogV1Schema } from "#pipeline/tuf/catalog-v1";
 import { trustedCatalogV2Schema } from "#pipeline/tuf/catalog-v2";
 import { trustedCatalogContracts } from "#pipeline/tuf/catalogs";
@@ -458,5 +463,88 @@ describe("published sandbox contracts", () => {
       "wayland-or-x11",
       "x11",
     ]);
+  });
+
+  test("pins sandbox v2", () => {
+    const filesystem = sandboxV2Schema.shape.filesystem.element;
+    const devices = jsonShape(sandboxV2Schema.shape.devices.element);
+    const broadDevices = devices.anyOf?.find((schema) => schema.enum);
+    const scopedDevices = devices.anyOf?.find((schema) => schema.properties);
+    const busRule = sandboxV2Schema.shape.sessionBus.options[1].shape.rules.element;
+
+    assert.deepEqual(fields(sandboxV2Schema), [
+      "audio",
+      "devices",
+      "display",
+      "filesystem",
+      "ipc",
+      "network",
+      "processes",
+      "sessionBus",
+      "systemBus",
+    ]);
+    assert.deepEqual(requiredFields(sandboxV2Schema), fields(sandboxV2Schema));
+    assert.deepEqual(fields(sandboxV2PolicySchema), [
+      "audio",
+      "devices",
+      "display",
+      "filesystem",
+      "ipc",
+      "network",
+      "processes",
+      "sessionBus",
+      "systemBus",
+      "version",
+    ]);
+    assert.equal(sandboxV2PolicySchema.shape.version.value, 2);
+    assert.deepEqual([...sandboxV2FilesystemLocations].sort(), filesystemLocations);
+    assert.deepEqual(fields(filesystem), ["access", "location"]);
+    assert.deepEqual(options(filesystem.shape.access), ["read-only", "read-write"]);
+    assert.deepEqual(options(sandboxV2Schema.shape.network), ["full", "none"]);
+    assert.deepEqual(options(sandboxV2Schema.shape.audio), ["full", "none"]);
+    assert.deepEqual(options(sandboxV2Schema.shape.processes), ["full", "isolated"]);
+    assert.deepEqual(options(sandboxV2Schema.shape.display), [
+      "none",
+      "wayland",
+      "wayland-or-x11",
+      "x11",
+    ]);
+
+    assert.ok(broadDevices?.enum);
+    assert.deepEqual([...broadDevices.enum].sort(), [
+      "camera",
+      "fuse",
+      "gpu",
+      "hidraw",
+      "input",
+      "kvm",
+      "optical",
+      "serial",
+      "uinput",
+      "usb",
+    ]);
+    assert.ok(scopedDevices?.properties);
+    assert.deepEqual(Object.keys(scopedDevices.properties).sort(), [
+      "category",
+      "productId",
+      "vendorId",
+    ]);
+    assert.deepEqual([...(scopedDevices.required ?? [])].sort(), ["category", "vendorId"]);
+    assert.ok(scopedDevices.properties.category?.enum);
+    assert.deepEqual([...scopedDevices.properties.category.enum].sort(), [
+      "camera",
+      "hidraw",
+      "input",
+      "optical",
+      "serial",
+      "usb",
+    ]);
+
+    assert.deepEqual(
+      sandboxV2Schema.shape.sessionBus.options.map((option) => option.shape.access.value).sort(),
+      ["filtered", "full", "none"],
+    );
+    assert.deepEqual(fields(busRule), ["access", "name"]);
+    assert.deepEqual(options(busRule.shape.access), ["own", "see", "talk"]);
   });
 });
