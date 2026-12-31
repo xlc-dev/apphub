@@ -2,18 +2,18 @@
   "appId": "io.github.fataldecomp.roller",
   "releases": [
     {
-      "version": "f360813bc@2026-10-27_1793086976",
-      "publishedAt": "2026-10-27T07:42:57Z",
-      "page": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/f360813bc%402026-10-27_1793086976",
-      "releaseId": "425154026",
+      "version": "306ee81ea@2026-12-30_1798620830",
+      "publishedAt": "2026-12-30T08:53:52Z",
+      "page": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830",
+      "releaseId": "503659345",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Roller-f360813bc-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/f360813bc%402026-10-27_1793086976/Roller-f360813bc-anylinux-x86_64.AppImage",
-          "assetId": "680844249",
-          "size": 52714429,
-          "sha256": "ac5ad1f02d7a785c5d319afe1322acd25dcffa8a3046b0e61f4ec65ce436b723",
+          "name": "Roller-306ee81ea-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-x86_64.AppImage",
+          "assetId": "970543929",
+          "size": 51810514,
+          "sha256": "53eaae06e9e4c1b94a5a6f2f941bfe4e8207b0765e77724fe92ae6efd422a06e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 51207413
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 65583,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/f360813bc%402026-10-27_1793086976"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Roller-f360813bc-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/f360813bc%402026-10-27_1793086976/Roller-f360813bc-anylinux-aarch64.AppImage",
-          "assetId": "680844248",
-          "size": 52732509,
-          "sha256": "02b6277af2b4db40fac722fdf625a06d90684192e212cd8908ca045466d82b12",
+          "name": "Roller-306ee81ea-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-aarch64.AppImage",
+          "assetId": "970543935",
+          "size": 52930573,
+          "sha256": "435c793ae0215cda525c004432a0038ebd955502761c5ee32b6cdeddc8605e27",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 51354461
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 65588,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/f360813bc%402026-10-27_1793086976"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Roller-f360813bc-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/f360813bc%402026-10-27_1793086976/Roller-f360813bc-anylinux-riscv64.AppImage",
-          "assetId": "680844246",
-          "size": 45281183,
-          "sha256": "0de75f42d9bf3ac5381d5eb0a6d96505c1e901bbf666d9623a08130c255a097c",
+          "name": "Roller-306ee81ea-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-riscv64.AppImage",
+          "assetId": "970543928",
+          "size": 44310821,
+          "sha256": "0219e40b46a47057b9f0b0a58574d636f9c1c6ad8e7eaea8c8d694ae690e4870",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 43749671
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 65587,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/f360813bc%402026-10-27_1793086976"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
           }
         }
       ]

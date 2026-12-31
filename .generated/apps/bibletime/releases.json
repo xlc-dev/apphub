@@ -2,18 +2,18 @@
   "appId": "info.bibletime.BibleTime",
   "releases": [
     {
-      "version": "3.2.0-3@2026-10-22_1792689150",
-      "publishedAt": "2026-10-22T17:12:32Z",
-      "page": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-10-22_1792689150",
-      "releaseId": "420990387",
+      "version": "3.2.0-3@2026-12-30_1798618000",
+      "publishedAt": "2026-12-30T08:06:42Z",
+      "page": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000",
+      "releaseId": "503610707",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-10-22_1792689150/BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
-          "assetId": "666522184",
-          "size": 81448873,
-          "sha256": "2794c5b5e04577c21ab94003f47f61b24c7c16b687e6315c8b01961ac951ceb9",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
+          "assetId": "970326026",
+          "size": 83860789,
+          "sha256": "9fa1672189170e0f40b9c6b7442ce684156be92cef41e35846955cd84ac6b50c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 79941857
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3772,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-10-22_1792689150"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
           }
         },
         {
           "architecture": "aarch64",
           "name": "BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-10-22_1792689150/BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
-          "assetId": "666522191",
-          "size": 73930151,
-          "sha256": "1c39320a349fea2ad165db71e6e0fac32b0ca0a0a355dc6ae40a9250cecbaa24",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
+          "assetId": "970326024",
+          "size": 78938734,
+          "sha256": "f4738fae329d593544a3ba4224b0cf2154d7b07c9db5802bc1ed71c417504700",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 72552103
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3772,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-10-22_1792689150"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
           }
         },
         {
           "architecture": "riscv64",
           "name": "BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-10-22_1792689150/BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
-          "assetId": "666522185",
-          "size": 79754869,
-          "sha256": "398663a823cc870d519a9344d9f75567f3f52f23a3f97c4d81c466c42ae918bc",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
+          "assetId": "970326019",
+          "size": 84652499,
+          "sha256": "35b788102b360e044e4b398804ef95704542070a6d5ae58dd39fe1652bc19dee",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 78223357
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 3773,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-10-22_1792689150"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
           }
         }
       ]

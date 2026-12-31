@@ -2,18 +2,18 @@
   "appId": "io.jor.cromagrally",
   "releases": [
     {
-      "version": "3.0.1@2026-10-22_1792688524",
-      "publishedAt": "2026-10-22T17:02:07Z",
-      "page": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-10-22_1792688524",
-      "releaseId": "420981038",
+      "version": "3.0.1@2026-12-30_1798623572",
+      "publishedAt": "2026-12-30T09:39:33Z",
+      "page": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-12-30_1798623572",
+      "releaseId": "503709451",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Cro-Mag_Rally-3.0.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-x86_64.AppImage",
-          "assetId": "666497001",
-          "size": 143650387,
-          "sha256": "55a4d7d23b35758795b884b489d2a8c0dc7d55b8ec43f109a8accce0b3276366",
+          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-12-30_1798623572/Cro-Mag_Rally-3.0.1-anylinux-x86_64.AppImage",
+          "assetId": "970758735",
+          "size": 142551605,
+          "sha256": "1ba8b3b30b9602c252ae35dc000c515e1348a0c98a14dd06a020bb8d32f9cad7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 142143371
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 56318,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-10-22_1792688524"
+            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-12-30_1798623572"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Cro-Mag_Rally-3.0.1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-aarch64.AppImage",
-          "assetId": "666497009",
-          "size": 142865754,
-          "sha256": "29b00b0013b332aaf0aa55c7b92f941b9c0b0bf78e67060d19de7a659b66d005",
+          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-12-30_1798623572/Cro-Mag_Rally-3.0.1-anylinux-aarch64.AppImage",
+          "assetId": "970758748",
+          "size": 141910494,
+          "sha256": "2d8a9f526b57d54a2262cb0c81afe5a2ae02796410f059deb2bd7378d9b6c43a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 141487706
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 56319,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-10-22_1792688524"
+            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-12-30_1798623572"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Cro-Mag_Rally-3.0.1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-10-22_1792688524/Cro-Mag_Rally-3.0.1-anylinux-riscv64.AppImage",
-          "assetId": "666497007",
-          "size": 140738947,
-          "sha256": "f6772dda45b2b07335d6242ebd5591a3e808f08618d7ec121599736ab0842934",
+          "url": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/download/3.0.1%402026-12-30_1798623572/Cro-Mag_Rally-3.0.1-anylinux-riscv64.AppImage",
+          "assetId": "970758738",
+          "size": 139833382,
+          "sha256": "50eb6b7fee4c0ad0fcfa7dee83ebfb21b10666319871f9bd303789b4d75da4ee",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 139207435
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 56319,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-10-22_1792688524"
+            "sourceUrl": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced/releases/tag/3.0.1%402026-12-30_1798623572"
           }
         }
       ]

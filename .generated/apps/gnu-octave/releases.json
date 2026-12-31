@@ -2,18 +2,18 @@
   "appId": "org.octave.Octave",
   "releases": [
     {
-      "version": "11.3.0-1@2026-10-25_1792902689",
-      "publishedAt": "2026-10-25T04:31:30Z",
-      "page": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-10-25_1792902689",
-      "releaseId": "423147680",
+      "version": "11.3.0-1@2026-12-30_1798616863",
+      "publishedAt": "2026-12-30T07:47:44Z",
+      "page": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-12-30_1798616863",
+      "releaseId": "503592102",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "GNU_Octave-11.3.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-x86_64.AppImage",
-          "assetId": "674088808",
-          "size": 99978015,
-          "sha256": "41aff10001928e73f60df2dd94ca2c59f3531ac554907de946859198279196ab",
+          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-12-30_1798616863/GNU_Octave-11.3.0-1-anylinux-x86_64.AppImage",
+          "assetId": "970240805",
+          "size": 100070182,
+          "sha256": "99945e67043a200cadda244fcf5ac58ed92e35eea921e30b3307b77c41fe3177",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 98470999
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15274,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-10-25_1792902689"
+            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-12-30_1798616863"
           }
         },
         {
           "architecture": "aarch64",
           "name": "GNU_Octave-11.3.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-aarch64.AppImage",
-          "assetId": "674088795",
-          "size": 90366690,
-          "sha256": "9c4826c6a45f9a531530da1f38a2d69617c59e57d1bc1fd48cc1f137fd4a1e26",
+          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-12-30_1798616863/GNU_Octave-11.3.0-1-anylinux-aarch64.AppImage",
+          "assetId": "970240801",
+          "size": 90172734,
+          "sha256": "d66d585e70808a24afd90957b1b67bf01b363e176e30fe66d1b9384430d60091",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 88988642
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 15275,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-10-25_1792902689"
+            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-12-30_1798616863"
           }
         },
         {
           "architecture": "riscv64",
           "name": "GNU_Octave-11.3.0-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-10-25_1792902689/GNU_Octave-11.3.0-1-anylinux-riscv64.AppImage",
-          "assetId": "674088799",
-          "size": 100832368,
-          "sha256": "20ef4d6a664f028285cde780924d3d419643d771c3996e8b3e92213fd51901ba",
+          "url": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/download/11.3.0-1%402026-12-30_1798616863/GNU_Octave-11.3.0-1-anylinux-riscv64.AppImage",
+          "assetId": "970240806",
+          "size": 101932424,
+          "sha256": "d7d0fd7596cee3d765897f51e3a16f7975557c0d99f3a1a8feecd36142f6cfca",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 99300856
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 15275,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-10-25_1792902689"
+            "sourceUrl": "https://github.com/pkgforge-dev/GNU-Octave-AppImage/releases/tag/11.3.0-1%402026-12-30_1798616863"
           }
         }
       ]

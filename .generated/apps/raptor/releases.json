@@ -2,18 +2,18 @@
   "appId": "io.github.skynettx.raptor",
   "releases": [
     {
-      "version": "746c35a25@2026-10-27_1793081141",
-      "publishedAt": "2026-10-27T06:05:43Z",
-      "page": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-10-27_1793081141",
-      "releaseId": "425086723",
+      "version": "746c35a25@2026-12-30_1798619064",
+      "publishedAt": "2026-12-30T08:24:26Z",
+      "page": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-12-30_1798619064",
+      "releaseId": "503628856",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Raptor-746c35a25-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-10-27_1793081141/Raptor-746c35a25-anylinux-x86_64.AppImage",
-          "assetId": "680637820",
-          "size": 18992154,
-          "sha256": "f8fd43e54435e790336d123d7f0168d04dcbffefb9e40ff8cf6d0ca09e9c4967",
+          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-12-30_1798619064/Raptor-746c35a25-anylinux-x86_64.AppImage",
+          "assetId": "970408512",
+          "size": 17934595,
+          "sha256": "940add4b98d3b4417efc4041498c055200741191b737cfc1a0259b633cbf911d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 17485138
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2651,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-10-27_1793081141"
+            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-12-30_1798619064"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Raptor-746c35a25-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-10-27_1793081141/Raptor-746c35a25-anylinux-aarch64.AppImage",
-          "assetId": "680637821",
-          "size": 18073375,
-          "sha256": "b49a15e6456c6c954419e8a3504f7a4e0411df7d0601f237e1341c1a54181b3a",
+          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-12-30_1798619064/Raptor-746c35a25-anylinux-aarch64.AppImage",
+          "assetId": "970408515",
+          "size": 17367284,
+          "sha256": "6ea7f18a595bd39412e2aa74f1e462da475a109ed473c6c9480d3cc5f4e8e509",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 16695327
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2652,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-10-27_1793081141"
+            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-12-30_1798619064"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Raptor-746c35a25-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-10-27_1793081141/Raptor-746c35a25-anylinux-riscv64.AppImage",
-          "assetId": "680637823",
-          "size": 16397188,
-          "sha256": "90f8805c494629c90976f085223a6051150d9c7ff3b67350d112fd898175553e",
+          "url": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/download/746c35a25%402026-12-30_1798619064/Raptor-746c35a25-anylinux-riscv64.AppImage",
+          "assetId": "970408516",
+          "size": 15499947,
+          "sha256": "f02110784a986e07a9cbac832e813c1dbed509e8e264b639b7febe404ff99c5a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 14865676
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 2652,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-10-27_1793081141"
+            "sourceUrl": "https://github.com/pkgforge-dev/Raptor-AppImage/releases/tag/746c35a25%402026-12-30_1798619064"
           }
         }
       ]

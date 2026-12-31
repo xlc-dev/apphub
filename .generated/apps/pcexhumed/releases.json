@@ -2,18 +2,18 @@
   "appId": "io.github.nblood.nblood_pcexhumed",
   "releases": [
     {
-      "version": "497385d64@2026-10-26_1793048339",
-      "publishedAt": "2026-10-26T20:59:00Z",
-      "page": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/497385d64%402026-10-26_1793048339",
-      "releaseId": "424763708",
+      "version": "af094bfa6@2026-12-30_1798622970",
+      "publishedAt": "2026-12-30T09:29:32Z",
+      "page": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/af094bfa6%402026-12-30_1798622970",
+      "releaseId": "503698357",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "PCExhumed-497385d64-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/497385d64%402026-10-26_1793048339/PCExhumed-497385d64-anylinux-x86_64.AppImage",
-          "assetId": "679456694",
-          "size": 29544610,
-          "sha256": "79640abb56d12408ba7f48d82d4a068c932e878b6b8dfdb75bdb5bbb52f21557",
+          "name": "PCExhumed-af094bfa6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/af094bfa6%402026-12-30_1798622970/PCExhumed-af094bfa6-anylinux-x86_64.AppImage",
+          "assetId": "970712299",
+          "size": 29367961,
+          "sha256": "8d9383a63f487bf03e761913ffe3306fccd210b3a108dded16a7babb793aad35",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 28037594
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 16612,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/497385d64%402026-10-26_1793048339"
+            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/af094bfa6%402026-12-30_1798622970"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "PCExhumed-497385d64-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/497385d64%402026-10-26_1793048339/PCExhumed-497385d64-anylinux-aarch64.AppImage",
-          "assetId": "679456697",
-          "size": 28590826,
-          "sha256": "4697a96b62506c287b07eac9b600ac9e74f27917e65dddca38a40ad372c00c13",
+          "name": "PCExhumed-af094bfa6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/af094bfa6%402026-12-30_1798622970/PCExhumed-af094bfa6-anylinux-aarch64.AppImage",
+          "assetId": "970712291",
+          "size": 28622963,
+          "sha256": "dce73ff59c0447f8bba2d55581b04e6c5429b863a79e3af9fc36ff4f78038865",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 27212778
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 16613,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/497385d64%402026-10-26_1793048339"
+            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/af094bfa6%402026-12-30_1798622970"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "PCExhumed-497385d64-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/497385d64%402026-10-26_1793048339/PCExhumed-497385d64-anylinux-riscv64.AppImage",
-          "assetId": "679456692",
-          "size": 18659133,
-          "sha256": "223592215fdad3e448802b37807536852ef1294c5ed0a34ca797d2930488b4bc",
+          "name": "PCExhumed-af094bfa6-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/download/af094bfa6%402026-12-30_1798622970/PCExhumed-af094bfa6-anylinux-riscv64.AppImage",
+          "assetId": "970712302",
+          "size": 17894143,
+          "sha256": "0f838de3e08347a68e54693d0d3f6869311f17ccc92261bf6e3565b18ecc531b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 17127621
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 16613,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/497385d64%402026-10-26_1793048339"
+            "sourceUrl": "https://github.com/pkgforge-dev/PCExhumed-AppImage/releases/tag/af094bfa6%402026-12-30_1798622970"
           }
         }
       ]

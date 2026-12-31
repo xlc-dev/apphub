@@ -2,18 +2,18 @@
   "appId": "io.github.dscharrer.innoextract",
   "releases": [
     {
-      "version": "1.9-17@2026-10-25_1792907224",
-      "publishedAt": "2026-10-25T05:47:05Z",
-      "page": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-17%402026-10-25_1792907224",
-      "releaseId": "423173850",
+      "version": "1.9-18@2026-12-30_1798623382",
+      "publishedAt": "2026-12-30T09:36:23Z",
+      "page": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382",
+      "releaseId": "503706034",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "innoextract-1.9-17-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-17%402026-10-25_1792907224/innoextract-1.9-17-anylinux-x86_64.AppImage",
-          "assetId": "674221737",
-          "size": 5743130,
-          "sha256": "1aa07939eef301e43f16863e82c64be0fd41a17cf9cdb5087e3a151035fd6b16",
+          "name": "innoextract-1.9-18-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-x86_64.AppImage",
+          "assetId": "970744001",
+          "size": 6374979,
+          "sha256": "f69e54d85099714efe7112ed051a6b0c9f57973868d270913389be38ef14a3a0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 4236114
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 15851,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-17%402026-10-25_1792907224"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "innoextract-1.9-17-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-17%402026-10-25_1792907224/innoextract-1.9-17-anylinux-aarch64.AppImage",
-          "assetId": "674221736",
-          "size": 5281834,
-          "sha256": "f9e028c58dd3e58faf3f92559ac10ce68886325affbd6dd37fc40657493a513f",
+          "name": "innoextract-1.9-18-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-aarch64.AppImage",
+          "assetId": "970744007",
+          "size": 5890964,
+          "sha256": "d56183044917919231a0bd3e289f1c6c12ace161dbffaa701952f91fc858ad89",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 3903786
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 15852,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-17%402026-10-25_1792907224"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "innoextract-1.9-17-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-17%402026-10-25_1792907224/innoextract-1.9-17-anylinux-riscv64.AppImage",
-          "assetId": "674221739",
-          "size": 5643799,
-          "sha256": "4b9cdee7583fae2960e5420deedfec1e5f4773a78f75c51deb3b8c0ff738d63a",
+          "name": "innoextract-1.9-18-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-riscv64.AppImage",
+          "assetId": "970744010",
+          "size": 6307213,
+          "sha256": "f260c7ae16d842e72e9d39722879d9dced578e3950d1a01a964d29e2e3b6c617",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 4112287
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 15852,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-17%402026-10-25_1792907224"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
           }
         }
       ]

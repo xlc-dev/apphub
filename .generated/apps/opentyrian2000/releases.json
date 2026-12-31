@@ -2,18 +2,18 @@
   "appId": "io.github.kscl.opentyrian2000",
   "releases": [
     {
-      "version": "aad5aca01@2026-10-26_1792995188",
-      "publishedAt": "2026-10-26T06:13:09Z",
-      "page": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-10-26_1792995188",
-      "releaseId": "423909815",
+      "version": "aad5aca01@2026-12-30_1798622103",
+      "publishedAt": "2026-12-30T09:15:04Z",
+      "page": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-12-30_1798622103",
+      "releaseId": "503682081",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenTyrian2000-aad5aca01-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-10-26_1792995188/OpenTyrian2000-aad5aca01-anylinux-x86_64.AppImage",
-          "assetId": "677206817",
-          "size": 22691239,
-          "sha256": "8df7c21e5123ff2e5ba04f340b058fa25f070ff001ed05400984562d90f1b022",
+          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-12-30_1798622103/OpenTyrian2000-aad5aca01-anylinux-x86_64.AppImage",
+          "assetId": "970643690",
+          "size": 21610891,
+          "sha256": "87a11408dc6783bdfa00aa6e7d3a3c310c233d1e97547ceb4096447efe2c423e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 21184223
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5533,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-10-26_1792995188"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-12-30_1798622103"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenTyrian2000-aad5aca01-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-10-26_1792995188/OpenTyrian2000-aad5aca01-anylinux-aarch64.AppImage",
-          "assetId": "677206819",
-          "size": 21778155,
-          "sha256": "bb08ec51f00efaf3fff137d738393db5e0aac3291ec0bbe3b65af1bac045b298",
+          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-12-30_1798622103/OpenTyrian2000-aad5aca01-anylinux-aarch64.AppImage",
+          "assetId": "970643699",
+          "size": 21042528,
+          "sha256": "f2934a9b0c0d5be55fdc1e183dc335d19630bb04574abf4a1a398bc49e7f8274",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 20400107
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 5533,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-10-26_1792995188"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-12-30_1798622103"
           }
         },
         {
           "architecture": "riscv64",
           "name": "OpenTyrian2000-aad5aca01-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-10-26_1792995188/OpenTyrian2000-aad5aca01-anylinux-riscv64.AppImage",
-          "assetId": "677206823",
-          "size": 20111565,
-          "sha256": "51db677547c98db15e4915c2a37b67db17d29c069d21e10b05f5b2b52e06fce6",
+          "url": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/download/aad5aca01%402026-12-30_1798622103/OpenTyrian2000-aad5aca01-anylinux-riscv64.AppImage",
+          "assetId": "970643694",
+          "size": 19209264,
+          "sha256": "7446d4a2c226086f2d57a4b87b7d09978f46f9421bafca73bb5d91349f43ac60",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 18580053
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 5534,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-10-26_1792995188"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage/releases/tag/aad5aca01%402026-12-30_1798622103"
           }
         }
       ]

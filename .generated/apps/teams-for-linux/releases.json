@@ -2,19 +2,19 @@
   "appId": "com.github.IsmaelMartinez.teams_for_linux",
   "releases": [
     {
-      "version": "v2.36.0",
-      "publishedAt": "2026-12-20T21:34:11Z",
-      "page": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.36.0",
-      "notes": "## [2.36.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.1...v2.36.0) (2026-12-20)\n\n\n### Features\n\n* **config:** remove legacy flat configuration names ([#3353](https://github.com/IsmaelMartinez/teams-for-linux/issues/3353)) ([be88364](https://github.com/IsmaelMartinez/teams-for-linux/commit/be88364adc89848a3b2574823ea21b999d21659b))\n* **debug:** add Debug &gt; Copy Diagnostics for bug reports ([#3382](https://github.com/IsmaelMartinez/teams-for-linux/issues/3382)) ([c3eb0a6](https://github.com/IsmaelMartinez/teams-for-linux/commit/c3eb0a6fe467c579d1c0a6c8820ae5a22c0bb8cb))\n* **diagnostics:** log GPU and utility process crashes ([#3383](https://github.com/IsmaelMartinez/teams-for-linux/issues/3383)) ([043c1be](https://github.com/IsmaelMartinez/teams-for-linux/commit/043c1be16603069ae93ed4f93dff62e72d0fa9fe))\n* **links:** add a default Open in browser button to the Ctrl+click dialog ([#3372](https://github.com/IsmaelMartinez/teams-for-linux/issues/3372)) ([6f93124](https://github.com/IsmaelMartinez/teams-for-linux/commit/6f931241421ec07fc6dfb83b34d84daceba81107))\n\n\n### Bug Fixes\n\n* **app:** keep running when a side window's renderer dies ([#3384](https://github.com/IsmaelMartinez/teams-for-linux/issues/3384)) ([3e2ce42](https://github.com/IsmaelMartinez/teams-for-linux/commit/3e2ce4276072f05788a899121777837830d5709f))\n* **calls:** clear stale incoming calls after a missed dismissal ([#3378](https://github.com/IsmaelMartinez/teams-for-linux/issues/3378)) ([a5a6efc](https://github.com/IsmaelMartinez/teams-for-linux/commit/a5a6efc5e2abad184d6c9c1e899cd6aa4a107fc0))\n* **config:** system-wide config guidance and leftover flat names in docs ([#3375](https://github.com/IsmaelMartinez/teams-for-linux/issues/3375)) ([a8e5bee](https://github.com/IsmaelMartinez/teams-for-linux/commit/a8e5beeb94f2f86bbf7ca6f485826110274960d9))\n* **idle:** restore Away-on-idle by resolving Teams coreServices on React 18 roots ([#3360](https://github.com/IsmaelMartinez/teams-for-linux/issues/3360)) ([1613a88](https://github.com/IsmaelMartinez/teams-for-linux/commit/1613a88f5c718b35261f4cc3cac5a3bcd9aae3bf))\n* **snap:** pass ibus the Wayland session's address so typing works ([#3348](https://github.com/IsmaelMartinez/teams-for-linux/issues/3348)) ([93199d0](https://github.com/IsmaelMartinez/teams-for-linux/commit/93199d0ca5d4dbcd8b0bc58ed7c9aabb5639d334))\n* **webauthn:** default an omitted rpId to the caller's host ([#3380](https://github.com/IsmaelMartinez/teams-for-linux/issues/3380)) ([964273b](https://github.com/IsmaelMartinez/teams-for-linux/commit/964273b20e19679eb3e31c568f1cd000beaa22fc))\n* **webauthn:** skip ClientPin for UV-only fido2 tokens ([#3368](https://github.com/IsmaelMartinez/teams-for-linux/issues/3368)) ([d2d7de1](https://github.com/IsmaelMartinez/teams-for-linux/commit/d2d7de1715013157f7a6113607b641c036524f82))\n* **webauthn:** stop Microsoft's login page starting a conditional passkey request ([#3386](https://github.com/IsmaelMartinez/teams-for-linux/issues/3386)) ([e1ef939](https://github.com/IsmaelMartinez/teams-for-linux/commit/e1ef939fd5ec48011b381638adceedf21ef7bd90))\n\n\n### Performance\n\n* **window:** build the incoming call toast window only when it is enabled ([#3381](https://github.com/IsmaelMartinez/teams-for-linux/issues/3381)) ([2c92574](https://github.com/IsmaelMartinez/teams-for-linux/commit/2c925747eba3df580a420c186b2c038b8a6a8f18))\n\n\n### Documentation\n\n* **issues:** lead bug reports and triage asks with Copy Diagnostics ([#3385](https://github.com/IsmaelMartinez/teams-for-linux/issues/3385)) ([29f4591](https://github.com/IsmaelMartinez/teams-for-linux/commit/29f45914d53b5bc5290031702d64ff3c711dc452))\n* **roadmap:** record the toast, diagnostics and crash handling work ([#3387](https://github.com/IsmaelMartinez/teams-for-linux/issues/3387)) ([3c5d26b](https://github.com/IsmaelMartinez/teams-for-linux/commit/3c5d26b8d00b4c84f479c6d852a8092d8b49bb65))\n\n\n### Maintenance\n\n* **deps:** bump semver from 6.3.1 to...",
-      "releaseId": "490421817",
+      "version": "v2.37.0",
+      "publishedAt": "2026-12-24T15:52:18Z",
+      "page": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.37.0",
+      "notes": "## [2.37.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.36.0...v2.37.0) (2026-12-23)\n\n\n### Features\n\n* **dbus:** return calendar events with GetCalendar ([#3408](https://github.com/IsmaelMartinez/teams-for-linux/issues/3408)) ([5d1435a](https://github.com/IsmaelMartinez/teams-for-linux/commit/5d1435ad007b7cc20e8cb34cf8f9dac66471cd86))\n* **mainAppWindow:** keep screen lock per call and add a window role to the preload ([#3400](https://github.com/IsmaelMartinez/teams-for-linux/issues/3400)) ([aa00673](https://github.com/IsmaelMartinez/teams-for-linux/commit/aa0067391f0578c25a98c7ed3d540248f597c626))\n* **mqtt:** add commands to answer or decline a call and set your status ([#3405](https://github.com/IsmaelMartinez/teams-for-linux/issues/3405)) ([62740e2](https://github.com/IsmaelMartinez/teams-for-linux/commit/62740e2951ed0e035f5b1b6919665865e3e926e7)), closes [#3403](https://github.com/IsmaelMartinez/teams-for-linux/issues/3403)\n* **multi-account:** flag profiles that need sign-in in the switcher pill ([#3393](https://github.com/IsmaelMartinez/teams-for-linux/issues/3393)) ([4fe6614](https://github.com/IsmaelMartinez/teams-for-linux/commit/4fe6614664a1945619c6f427f669f91f0b52f466)), closes [#2495](https://github.com/IsmaelMartinez/teams-for-linux/issues/2495)\n* **pip:** add a back to call button to the Call Monitor window ([#3342](https://github.com/IsmaelMartinez/teams-for-linux/issues/3342)) ([0f8d2ed](https://github.com/IsmaelMartinez/teams-for-linux/commit/0f8d2ed7b4a72d5af9dd28db87c2f8cd9a2a4acb))\n\n\n### Bug Fixes\n\n* **calls:** send toast clicks to the account that is ringing ([#3416](https://github.com/IsmaelMartinez/teams-for-linux/issues/3416)) ([9d845f7](https://github.com/IsmaelMartinez/teams-for-linux/commit/9d845f7f871c39dafe08589c08facff79c3eaa73))\n* **config:** show configuration dialogs attached to main window ([#3417](https://github.com/IsmaelMartinez/teams-for-linux/issues/3417)) ([b930c4f](https://github.com/IsmaelMartinez/teams-for-linux/commit/b930c4f5511da4070b8f2172457b0309e01279e1))\n* **downloads:** keep downloaded filenames out of the log ([#3413](https://github.com/IsmaelMartinez/teams-for-linux/issues/3413)) ([9a794af](https://github.com/IsmaelMartinez/teams-for-linux/commit/9a794af2dfeff68b4568adadb93da5d1925876e9))\n* **downloads:** open finished files when notifications are off ([#3414](https://github.com/IsmaelMartinez/teams-for-linux/issues/3414)) ([7eabc57](https://github.com/IsmaelMartinez/teams-for-linux/commit/7eabc57e385f902076ffdbb4e75b97f40e7f709b))\n* **media:** read the mute state from Teams itself ([#3398](https://github.com/IsmaelMartinez/teams-for-linux/issues/3398)) ([3f4eba8](https://github.com/IsmaelMartinez/teams-for-linux/commit/3f4eba852934033c06a1320a52dc6b41c37ae4e1)), closes [#2465](https://github.com/IsmaelMartinez/teams-for-linux/issues/2465)\n* **media:** recover Bluetooth headsets that switch profile around calls ([#3371](https://github.com/IsmaelMartinez/teams-for-linux/issues/3371)) ([84a25bf](https://github.com/IsmaelMartinez/teams-for-linux/commit/84a25bf8bc75ad6e7c840bb350e47020da80e337))\n* **multi-account:** clear the sign-in marker when extraHosts also covers Teams ([#3409](https://github.com/IsmaelMartinez/teams-for-linux/issues/3409)) ([b87b6bd](https://github.com/IsmaelMartinez/teams-for-linux/commit/b87b6bdeb8ec78f72e7276baa0b3149cec70472c))\n* **notifications:** restore Teams when clicking a custom notification ([#3390](https://github.com/IsmaelMartinez/teams-for-linux/issues/3390)) ([169195e](https://github.com/IsmaelMartinez/teams-for-linux/commit/169195e555875a25a6a4d182f8eb0f24e5b44ae2))\n* **profiles:** keep custom initials when a profile is renamed ([#3412](https://github.com/IsmaelMartinez/teams-for-linux/issues/3412)) ([80012ac](https://github.com/IsmaelMartinez/teams-for-linux/commit/80012ac4daa517dbc9658218ed8b7f003f3f1f2f))\n* remove obsolete Wayland screen capture flag ([#3350](https://github.com/IsmaelMartinez/teams-for-linux/issues/335...",
+      "releaseId": "496308855",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "teams-for-linux-2.36.0.AppImage",
-          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux-2.36.0.AppImage",
-          "assetId": "912628351",
-          "size": 134850995,
-          "sha256": "8030ce80eb8c3cafeb3ed8fabcd7dd781fec7962853869e78a95320922bf9a7d",
+          "name": "teams-for-linux-2.37.0.AppImage",
+          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux-2.37.0.AppImage",
+          "assetId": "935348236",
+          "size": 135110978,
+          "sha256": "0f4166fe6e5a99263512a87cda84d7c40c8f9cdb7f4363bea9f5bd736228fdf3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,22 +29,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 944632,
-              "bytesUsed": 133762618,
+              "bytesUsed": 134025136,
               "inodes": 140,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.36.0"
+            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.37.0"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "teams-for-linux-2.36.0-arm64.AppImage",
-          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux-2.36.0-arm64.AppImage",
-          "assetId": "912628261",
-          "size": 134862276,
-          "sha256": "7a6af08baa6f76d3e95b0e822e447b9f4382e18ae7678a1c74111ae15d356bad",
+          "name": "teams-for-linux-2.37.0-arm64.AppImage",
+          "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux-2.37.0-arm64.AppImage",
+          "assetId": "935349836",
+          "size": 135221912,
+          "sha256": "f42903d4d48bee2e86bc31c3d5dc7da41526513ad6587b1559b21e840a58f6d7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -59,13 +59,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 936456,
-              "bytesUsed": 133782483,
+              "bytesUsed": 134140516,
               "inodes": 140,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.36.0"
+            "sourceUrl": "https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.37.0"
           }
         }
       ]

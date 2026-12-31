@@ -2,18 +2,18 @@
   "appId": "info.exult.exult",
   "releases": [
     {
-      "version": "14f4b8bb9@2026-10-24_1792829532",
-      "publishedAt": "2026-10-24T08:12:13Z",
-      "page": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/14f4b8bb9%402026-10-24_1792829532",
-      "releaseId": "422602292",
+      "version": "052bd1531@2026-12-30_1798625958",
+      "publishedAt": "2026-12-30T10:19:19Z",
+      "page": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/052bd1531%402026-12-30_1798625958",
+      "releaseId": "503753309",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Exult-14f4b8bb9-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/14f4b8bb9%402026-10-24_1792829532/Exult-14f4b8bb9-anylinux-x86_64.AppImage",
-          "assetId": "671674834",
-          "size": 31501200,
-          "sha256": "9a7beec6155d90a3a7ae9744f231b5f43b5adb6481fd89780a90ed54297bb7d7",
+          "name": "Exult-052bd1531-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/052bd1531%402026-12-30_1798625958/Exult-052bd1531-anylinux-x86_64.AppImage",
+          "assetId": "970945105",
+          "size": 37329678,
+          "sha256": "5967bb109f66f2d9a8474a17216eca8c63b0ce532cd822fefa84a9aa0f531913",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 29994184
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5507,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/14f4b8bb9%402026-10-24_1792829532"
+            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/052bd1531%402026-12-30_1798625958"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Exult-14f4b8bb9-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/14f4b8bb9%402026-10-24_1792829532/Exult-14f4b8bb9-anylinux-aarch64.AppImage",
-          "assetId": "671674843",
-          "size": 30449504,
-          "sha256": "cab07196278425abf655374da7811fb0a4eb28d744034ce88bd0b4bda9a657c8",
+          "name": "Exult-052bd1531-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/052bd1531%402026-12-30_1798625958/Exult-052bd1531-anylinux-aarch64.AppImage",
+          "assetId": "970945106",
+          "size": 37612002,
+          "sha256": "b0f27a9000b5ad859e77b75ddcee227504e2a79d60e73240fc94e33d64a8b790",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 29071456
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 5507,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/14f4b8bb9%402026-10-24_1792829532"
+            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/052bd1531%402026-12-30_1798625958"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Exult-14f4b8bb9-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/14f4b8bb9%402026-10-24_1792829532/Exult-14f4b8bb9-anylinux-riscv64.AppImage",
-          "assetId": "671674836",
-          "size": 29342671,
-          "sha256": "faa7b4b1fea040e88cd84cf085f45a1707d7b8ddde9bd8ff314bf84060510819",
+          "name": "Exult-052bd1531-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Exult-AppImage/releases/download/052bd1531%402026-12-30_1798625958/Exult-052bd1531-anylinux-riscv64.AppImage",
+          "assetId": "970945103",
+          "size": 29719147,
+          "sha256": "97b99bfb1dacce938e6f79327467e2a9e9f9ba6ae5885c37983909197621e26d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 27811159
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 5508,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/14f4b8bb9%402026-10-24_1792829532"
+            "sourceUrl": "https://github.com/pkgforge-dev/Exult-AppImage/releases/tag/052bd1531%402026-12-30_1798625958"
           }
         }
       ]

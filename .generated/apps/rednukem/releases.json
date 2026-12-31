@@ -2,18 +2,18 @@
   "appId": "io.github.nukeykt.rednukem",
   "releases": [
     {
-      "version": "497385d64@2026-10-22_1792688606",
-      "publishedAt": "2026-10-22T17:03:28Z",
-      "page": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/497385d64%402026-10-22_1792688606",
-      "releaseId": "420982258",
+      "version": "af094bfa6@2026-12-30_1798619160",
+      "publishedAt": "2026-12-30T08:26:01Z",
+      "page": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/af094bfa6%402026-12-30_1798619160",
+      "releaseId": "503630439",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Rednukem-497385d64-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/497385d64%402026-10-22_1792688606/Rednukem-497385d64-anylinux-x86_64.AppImage",
-          "assetId": "666500859",
-          "size": 29622231,
-          "sha256": "141c0550d3b3ea5832930a437fe87c281a25d0c384769049637f4021b5e776bd",
+          "name": "Rednukem-af094bfa6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/af094bfa6%402026-12-30_1798619160/Rednukem-af094bfa6-anylinux-x86_64.AppImage",
+          "assetId": "970415180",
+          "size": 29518608,
+          "sha256": "50219031a4bb8a1c29d561797f63944d6694c6c9f918d3653a63cb5a99deba04",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 28115215
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 56425,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/497385d64%402026-10-22_1792688606"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/af094bfa6%402026-12-30_1798619160"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Rednukem-497385d64-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/497385d64%402026-10-22_1792688606/Rednukem-497385d64-anylinux-aarch64.AppImage",
-          "assetId": "666500862",
-          "size": 28649918,
-          "sha256": "4dd5b4ae72d01a0fe4c060d2ce182064f124b3ec7a5d46fc83b8e84332bf4df7",
+          "name": "Rednukem-af094bfa6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/af094bfa6%402026-12-30_1798619160/Rednukem-af094bfa6-anylinux-aarch64.AppImage",
+          "assetId": "970415184",
+          "size": 28759529,
+          "sha256": "42ace437e438f2fb0ed2bdf90a4a78f2db7b89e6de3c8744e03c8dab5d655979",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 27271870
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 56424,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/497385d64%402026-10-22_1792688606"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/af094bfa6%402026-12-30_1798619160"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Rednukem-497385d64-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/497385d64%402026-10-22_1792688606/Rednukem-497385d64-anylinux-riscv64.AppImage",
-          "assetId": "666500866",
-          "size": 18986936,
-          "sha256": "eeabacdcced4fa3f82e1c0a1bbd63fe8b284424cf7461407998025aa08edc2e1",
+          "name": "Rednukem-af094bfa6-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/download/af094bfa6%402026-12-30_1798619160/Rednukem-af094bfa6-anylinux-riscv64.AppImage",
+          "assetId": "970415187",
+          "size": 18303764,
+          "sha256": "7b233bb1e0a74a4036ea706fe249e8534308f01ef610e0a36c05cd8d6c6f764d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 17455424
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 56424,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/497385d64%402026-10-22_1792688606"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rednukem-AppImage/releases/tag/af094bfa6%402026-12-30_1798619160"
           }
         }
       ]

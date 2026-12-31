@@ -2,18 +2,18 @@
   "appId": "org.DolphinEmu.dolphin-emu",
   "releases": [
     {
-      "version": "2609b@2026-12-22_1797965277",
-      "publishedAt": "2026-12-22T18:48:00Z",
-      "page": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2609b%402026-12-22_1797965277",
-      "releaseId": "493354774",
+      "version": "2612@2026-12-30_1798669487",
+      "publishedAt": "2026-12-30T22:24:49Z",
+      "page": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2612%402026-12-30_1798669487",
+      "releaseId": "504590768",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Dolphin_Emulator-2609b-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-22_1797965277/Dolphin_Emulator-2609b-anylinux-x86_64.AppImage",
-          "assetId": "923323931",
-          "size": 61657158,
-          "sha256": "46931c34fdcb95cb1a402bca284aed962ae92a9c9ee2e18d31dd8188db84a008",
+          "name": "Dolphin_Emulator-2612-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2612%402026-12-30_1798669487/Dolphin_Emulator-2612-anylinux-x86_64.AppImage",
+          "assetId": "974417234",
+          "size": 62060661,
+          "sha256": "21c613d27a4d61ffdb3ab0e6a81d60ca96559e718f9afd2dac2deb00ac03e41e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 18594,
+              "bytesUsed": 18631,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2609b%402026-12-22_1797965277"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2612%402026-12-30_1798669487"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Dolphin_Emulator-2609b-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-22_1797965277/Dolphin_Emulator-2609b-anylinux-aarch64.AppImage",
-          "assetId": "923323938",
-          "size": 62630297,
-          "sha256": "6cd2fb4f555ad6fb58b2fbc731ad83967f2c1127795c5e0a391db43be5997ac2",
+          "name": "Dolphin_Emulator-2612-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2612%402026-12-30_1798669487/Dolphin_Emulator-2612-anylinux-aarch64.AppImage",
+          "assetId": "974417230",
+          "size": 62916950,
+          "sha256": "9c8fc27b0e4cbe6afe98ec6ca3b33ac322d06b0d87fae399bb06b213f161ea2b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 18595,
+              "bytesUsed": 18632,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2609b%402026-12-22_1797965277"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2612%402026-12-30_1798669487"
           }
         }
       ]

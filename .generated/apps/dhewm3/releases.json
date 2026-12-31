@@ -2,18 +2,18 @@
   "appId": "org.dhewm3.Dhewm3",
   "releases": [
     {
-      "version": "455b88e8d@2026-10-24_1792811656",
-      "publishedAt": "2026-10-24T03:14:17Z",
-      "page": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/455b88e8d%402026-10-24_1792811656",
-      "releaseId": "422485184",
+      "version": "505c5c853@2026-12-30_1798625190",
+      "publishedAt": "2026-12-30T10:06:32Z",
+      "page": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/505c5c853%402026-12-30_1798625190",
+      "releaseId": "503739028",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Dhewm3-455b88e8d-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-x86_64.AppImage",
-          "assetId": "671127905",
-          "size": 28384590,
-          "sha256": "d0f49dd7a7c94ce87df1e90de45577b6b6f16dbb4d6d8ccdeb3003e1f099c23b",
+          "name": "Dhewm3-505c5c853-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/505c5c853%402026-12-30_1798625190/Dhewm3-505c5c853-anylinux-x86_64.AppImage",
+          "assetId": "970885992",
+          "size": 27433383,
+          "sha256": "67844d324a9b783010e3f661c7bcefd7b56689269349748f6738bc142fe6c236",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 26877574
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 2036,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/455b88e8d%402026-10-24_1792811656"
+            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/505c5c853%402026-12-30_1798625190"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Dhewm3-455b88e8d-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-aarch64.AppImage",
-          "assetId": "671127909",
-          "size": 27719846,
-          "sha256": "ce8f8ad962c5f1fbb878e45c160fd746e324a10b13a8c574df8c86cdee8991c2",
+          "name": "Dhewm3-505c5c853-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/505c5c853%402026-12-30_1798625190/Dhewm3-505c5c853-anylinux-aarch64.AppImage",
+          "assetId": "970885999",
+          "size": 26923849,
+          "sha256": "bcb48a4fd1773ab3160dabc4c97c115642f5f979c09ecb58b35f0ccec5f52a91",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 26341798
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 2036,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/455b88e8d%402026-10-24_1792811656"
+            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/505c5c853%402026-12-30_1798625190"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Dhewm3-455b88e8d-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/455b88e8d%402026-10-24_1792811656/Dhewm3-455b88e8d-anylinux-riscv64.AppImage",
-          "assetId": "671127904",
-          "size": 26448635,
-          "sha256": "1a7279eb11b35f9e4abb6c86f342f6f87edd875651ac8804c19b46cbe2047cd2",
+          "name": "Dhewm3-505c5c853-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/download/505c5c853%402026-12-30_1798625190/Dhewm3-505c5c853-anylinux-riscv64.AppImage",
+          "assetId": "970885993",
+          "size": 26313376,
+          "sha256": "5db51aaf97261830c529e18f7e3b7bcc41cf90498693dad61771977f96301622",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 24917123
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 2036,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/455b88e8d%402026-10-24_1792811656"
+            "sourceUrl": "https://github.com/pkgforge-dev/dhewm3-AppImage/releases/tag/505c5c853%402026-12-30_1798625190"
           }
         }
       ]

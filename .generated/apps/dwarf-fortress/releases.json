@@ -2,18 +2,18 @@
   "appId": "io.github.mcarcady.lnp_forge_dwarf_fortress",
   "releases": [
     {
-      "version": "53.16-1@2026-10-24_1792824642",
-      "publishedAt": "2026-10-24T06:50:44Z",
-      "page": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.16-1%402026-10-24_1792824642",
-      "releaseId": "422568679",
+      "version": "53.18-1@2026-12-30_1798623335",
+      "publishedAt": "2026-12-30T09:35:36Z",
+      "page": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335",
+      "releaseId": "503705145",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Dwarf_Fortress-53.16-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.16-1%402026-10-24_1792824642/Dwarf_Fortress-53.16-1-anylinux-x86_64.AppImage",
-          "assetId": "671522293",
-          "size": 44832170,
-          "sha256": "19f7c2949c25db83a6c371f5d25afb2c654872e26cf255f026d040f2e05786b2",
+          "name": "Dwarf_Fortress-53.18-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402026-12-30_1798623335/Dwarf_Fortress-53.18-1-anylinux-x86_64.AppImage",
+          "assetId": "970740301",
+          "size": 44487237,
+          "sha256": "1e753612920f5eac81e3bfc9c25f0685a3276f976ce80bd27de70a57a32aeca5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 43325154
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 5294,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.16-1%402026-10-24_1792824642"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Dwarf_Fortress-53.16-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.16-1%402026-10-24_1792824642/Dwarf_Fortress-53.16-1-anylinux-riscv64.AppImage",
-          "assetId": "671522302",
-          "size": 31926926,
-          "sha256": "3e336103c48e21ddb10ac024a6e20354b5c38ff29398040a8ccb8c175787cb55",
+          "name": "Dwarf_Fortress-53.18-1-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402026-12-30_1798623335/Dwarf_Fortress-53.18-1-anylinux-riscv64.AppImage",
+          "assetId": "970740299",
+          "size": 31489606,
+          "sha256": "65a18dbcce2822bd866de7ffa9f44a5610c639744bac5d0560857429ac2a97c2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 30395414
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 5295,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.16-1%402026-10-24_1792824642"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335"
           }
         }
       ]
