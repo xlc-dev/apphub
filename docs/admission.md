@@ -57,12 +57,14 @@ relationship, not project ownership.
 The pull request records who submitted the listing, and the reviewed manifest can store that person
 as `submittedBy`. That person is not necessarily the app developer.
 
-The app page shows listing attribution under "Submitted by". It uses `submittedBy` when present.
-Otherwise it reads the first human GitHub account that added the manifest from repository history.
-When neither is available, it falls back to the account or group that owns the release source: the
-first path segment for GitHub and Codeberg, the namespace without the project for GitLab, and the
-host for a release feed. This is attribution, not an endorsement. The signed catalog's publisher
-identity remains the release source.
+The app page always shows who publishes the AppImage, derived from the release source: the first
+path segment for GitHub and Codeberg, the namespace without the project for GitLab, and the host for
+a release feed. For a third-party listing this appears as "AppImage by" or "AppImage from".
+
+Listing attribution is shown separately as "Submitted by" when it adds information. `submittedBy`
+is used when present, otherwise the first human GitHub account that added the manifest from
+repository history. It is omitted when it matches the AppImage publisher. This is attribution, not
+an endorsement. The signed catalog's publisher identity remains the release source.
 
 ## Recorded provenance
 

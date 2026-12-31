@@ -26,7 +26,10 @@ const featured = featuredApps(catalog, getCatalogSnapshotTime());
 const releaseDate = new Intl.DateTimeFormat("en", { dateStyle: "medium" });
 ---
 
-<BaseLayout title="AppHub" description="The Universal AppImage Store.">
+<BaseLayout
+  title="AppHub"
+  description="Browse AppImage apps for Linux and download them directly from their release sources."
+>
   <Page>
     <header class="mx-auto max-w-3xl text-center">
       <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Find AppImages for Linux</h1>

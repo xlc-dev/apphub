@@ -10,7 +10,8 @@ test("provides installable app metadata without offline caching", async () => {
   assert.deepEqual(manifest, {
     name: "AppHub",
     short_name: "AppHub",
-    description: "The universal AppImage store.",
+    description:
+      "Browse AppImage apps for Linux and download them directly from their release sources.",
     id: "./",
     start_url: "./",
     scope: "./",
