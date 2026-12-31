@@ -7,19 +7,6 @@ interface Publisher {
   url?: string;
 }
 
-export function publishedBy(app: {
-  submittedBy?: CatalogApp["submittedBy"];
-  provenance: { releaseSource: ReleaseSource };
-}): Publisher {
-  if (app.submittedBy) {
-    return app.submittedBy.url
-      ? { name: app.submittedBy.name, url: app.submittedBy.url }
-      : { name: app.submittedBy.name };
-  }
-
-  return releasePublisher(app.provenance.releaseSource);
-}
-
 export function releasePublisher(source: ReleaseSource): Publisher {
   const url = new URL(source.sourceUrl);
   const host = url.hostname.replace(/^www\./, "");

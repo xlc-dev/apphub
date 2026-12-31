@@ -5,10 +5,6 @@
 <h1 align="center">AppHub</h1>
 
 <p align="center">
-  The Universal AppImage Store.
-</p>
-
-<p align="center">
   Discover AppImages and download them directly from their release sources.
 </p>
 
