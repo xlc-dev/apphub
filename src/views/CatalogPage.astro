@@ -1,4 +1,5 @@
 ---
+import { sandboxSummary } from "#pipeline/sandbox";
 import AppCard from "@/components/AppCard.astro";
 import CatalogFilters from "@/components/CatalogFilters.astro";
 import CategorySidebar from "@/components/CategorySidebar.astro";
@@ -7,17 +8,15 @@ import EmptyState from "@/components/ui/EmptyState.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { getApps } from "@/lib/catalog-loader";
-import { getAppSummaries, getArchitectures, getCategories } from "@/lib/catalog-queries";
-import { formatLabel } from "@/lib/format";
-import { paginationState } from "@/lib/pagination";
-import { sitePath } from "@/lib/paths";
-import { getRepositoryStars } from "@/lib/repository-stars";
+import { getApps } from "@/lib/catalog/loader";
+import { getAppSummaries, getArchitectures, getCategories } from "@/lib/catalog/queries";
+import { getRepositoryStars } from "@/lib/catalog/repository-stars";
 import {
   appImageCapabilities,
   appImageFilterValues,
   appInterface,
   audioFilterValues,
+  capabilityFilterParameter,
   compatibilityFilterValues,
   directFilesystemAccess,
   displayBackends,
@@ -29,7 +28,10 @@ import {
   interfaceFilterValues,
   networkFilterValues,
   processFilterValues,
-} from "@/lib/search";
+} from "@/lib/search/query";
+import { formatCapabilityValue, formatLabel } from "@/lib/site/format";
+import { paginationState } from "@/lib/site/pagination";
+import { sitePath } from "@/lib/site/paths";
 
 interface Props {
   category?: string;
@@ -92,6 +94,7 @@ const hostLabels: Record<string, string> = {
 const architectures = architectureItems.map(({ id, count }) => ({ id, label: id, count }));
 const collator = new Intl.Collator("en");
 const optionLabel = (value: string) => formatLabel(value);
+const sandboxOf = (app: (typeof filterCatalog)[number]) => sandboxSummary(app.sandbox);
 
 function countedOptions<Value extends string>(
   values: readonly Value[],
@@ -117,17 +120,29 @@ const origins = countedOptions(
 );
 const interfaces = countedOptions(
   interfaceFilterValues,
-  ({ sandbox }, value) => appInterface(sandbox.display) === value,
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && appInterface(sandbox.display) === value;
+  },
   (value) => interfaceLabels[value]!,
 );
 const displayModes = new Set(
-  filterCatalog.map(({ sandbox }) => sandbox.display).filter((display) => display !== "none"),
+  filterCatalog.flatMap((app) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && sandbox.display !== "none" ? [sandbox.display] : [];
+  }),
 );
 const displays =
   displayModes.size > 1
     ? countedOptions(
         displayFilterValues,
-        ({ sandbox }, value) => displayBackends(sandbox.display).includes(value),
+        (app, value) => {
+          const sandbox = sandboxOf(app);
+
+          return sandbox.supported && displayBackends(sandbox.display).includes(value);
+        },
         (value) => displayLabels[value]!,
       )
     : [];
@@ -144,47 +159,119 @@ const appImageOptions = countedOptions(
 const networks = networkFilterValues.map((id) => ({
   id,
   label: networkLabels[id]!,
-  count: filterCatalog.filter(({ sandbox }) => sandbox.network === id).length,
+  count: filterCatalog.filter((app) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && sandbox.network === id;
+  }).length,
 }));
 const filesystems = filesystemFilterValues.map((id) => ({
   id,
   label: filesystemLabels[id]!,
-  count: filterCatalog.filter(({ sandbox }) => directFilesystemAccess(sandbox.filesystem) === id)
-    .length,
+  count: filterCatalog.filter((app) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && directFilesystemAccess(sandbox.filesystem) === id;
+  }).length,
 }));
 const locations = countedOptions(
   [
     ...new Set(
-      filterCatalog.flatMap(({ sandbox }) => sandbox.filesystem.map(({ location }) => location)),
+      filterCatalog.flatMap((app) => {
+        const sandbox = sandboxOf(app);
+
+        return sandbox.supported ? sandbox.filesystem.map(({ location }) => location) : [];
+      }),
     ),
   ].sort(collator.compare),
-  ({ sandbox }, value) => sandbox.filesystem.some(({ location }) => location === value),
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && sandbox.filesystem.some(({ location }) => location === value);
+  },
 );
 const audios = countedOptions(
   audioFilterValues,
-  ({ sandbox }, value) => sandbox.audio === value,
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && sandbox.audio === value;
+  },
   (value) => audioLabels[value]!,
 );
 const processes = countedOptions(
   processFilterValues,
-  ({ sandbox }, value) => sandbox.processes === value,
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && sandbox.processes === value;
+  },
   (value) => processLabels[value]!,
 );
 const hostAccesses = countedOptions(
   hostAccessFilterValues,
-  ({ sandbox }, value) => hostAccess(sandbox).includes(value),
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    return sandbox.supported && hostAccess(sandbox).includes(value);
+  },
   (value) => hostLabels[value]!,
 );
 const devices = countedOptions(
   [
     "none",
-    ...[...new Set(filterCatalog.flatMap(({ sandbox }) => sandbox.devices))].sort(collator.compare),
+    ...[
+      ...new Set(
+        filterCatalog.flatMap((app) => {
+          const sandbox = sandboxOf(app);
+
+          return sandbox.supported ? sandbox.devices.map(({ category }) => category) : [];
+        }),
+      ),
+    ].sort(collator.compare),
   ],
-  ({ sandbox }, value) =>
-    value === "none"
+  (app, value) => {
+    const sandbox = sandboxOf(app);
+
+    if (!sandbox.supported) {
+      return false;
+    }
+
+    return value === "none"
       ? sandbox.devices.length === 0
-      : sandbox.devices.includes(value as (typeof sandbox.devices)[number]),
+      : sandbox.devices.some(({ category }) => category === value);
+  },
 );
+const capabilityCounts = new Map<string, Map<string, number>>();
+for (const app of filterCatalog) {
+  const sandbox = sandboxOf(app);
+
+  if (!sandbox.supported) {
+    continue;
+  }
+
+  for (const { field, values } of sandbox.capabilities) {
+    let counts = capabilityCounts.get(field);
+
+    if (!counts) {
+      counts = new Map();
+      capabilityCounts.set(field, counts);
+    }
+
+    for (const value of values) {
+      counts.set(value, (counts.get(value) ?? 0) + 1);
+    }
+  }
+}
+const capabilityGroups = [...capabilityCounts.entries()]
+  .sort(([left], [right]) => collator.compare(left, right))
+  .map(([field, counts]) => ({
+    name: formatLabel(field),
+    parameter: capabilityFilterParameter(field),
+    options: [...counts.entries()]
+      .sort(([left], [right]) => collator.compare(left, right))
+      .map(([id, count]) => ({ id, label: formatCapabilityValue(id), count })),
+  }));
 const interfaceGroups =
   displays.length > 0
     ? [
@@ -239,6 +326,7 @@ const filterMenus = [
       { name: "Audio", parameter: "audio", options: audios },
       { name: "Processes", parameter: "process", options: processes },
       ...systemAccessGroups,
+      ...capabilityGroups,
     ],
   },
 ];

@@ -3,6 +3,7 @@ import { describe, test } from "node:test";
 
 import sharp from "sharp";
 
+import { isAppIndexable } from "#lib/catalog/model";
 import {
   globRegex,
   hashDownload,
@@ -10,23 +11,22 @@ import {
   needsArtifactInspection,
   selectAssets,
   sha256,
-} from "#catalog/artifacts";
+} from "#pipeline/artifacts";
 import {
   maximumIconSize,
   maximumScreenshotHeight,
   maximumScreenshotWidth,
   normalizeImage,
   validateImage,
-} from "#catalog/media";
+} from "#pipeline/media";
 import {
   type App,
   appManifestSchema,
   appSchema,
   generatedMediaSchema,
   releaseLockSchema,
-} from "#catalog/schema";
-import { isAppIndexable } from "#lib/catalog-model";
-import { canReuseObservation } from "#scripts/update-releases";
+} from "#pipeline/schema";
+import { canReuseObservation } from "#pipeline/update-releases";
 
 const origin = {
   type: "upstream" as const,
@@ -84,6 +84,7 @@ const app: App = {
     },
   ],
   sandbox: {
+    version: 1,
     network: "none",
     display: "wayland",
     audio: "none",
@@ -131,6 +132,8 @@ describe("catalog schema", () => {
   });
 
   test("requires upstream repository evidence inside the configured release source", () => {
+    const manifestSandbox = { ...app.sandbox };
+    delete (manifestSandbox as { version?: number }).version;
     const manifest = {
       appstream: { type: "flathub", id: "org.example.App" },
       addedAt: "2026-08-20",
@@ -142,7 +145,7 @@ describe("catalog schema", () => {
         },
       },
       releaseSource: { type: "github", repository: "example/app" },
-      sandbox: app.sandbox,
+      sandbox: manifestSandbox,
     };
 
     assert.equal(appManifestSchema.safeParse(manifest).success, true);

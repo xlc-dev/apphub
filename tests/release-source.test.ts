@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import type { App, ReleaseLock } from "#catalog/schema";
-import { forgeSourceReleases } from "#scripts/releases/forge";
-import { type SourceRelease, normalizeDate, selectCurrent } from "#scripts/releases/model";
+import { forgeSourceReleases } from "#pipeline/releases/forge";
+import { type SourceRelease, normalizeDate, selectCurrent } from "#pipeline/releases/model";
+import type { App, ReleaseLock } from "#pipeline/schema";
 
 const releases: SourceRelease[] = [
   {

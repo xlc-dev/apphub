@@ -5,8 +5,8 @@ import Link from "@/components/ui/Link.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import type { CatalogAppSummary, RankingPeriod } from "@/lib/catalog-model";
-import { getRanking } from "@/lib/catalog-queries";
+import type { CatalogAppSummary, RankingPeriod } from "@/lib/catalog/model";
+import { getRanking } from "@/lib/catalog/queries";
 
 interface Props {
   page?: number;

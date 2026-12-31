@@ -6,8 +6,8 @@ import Button from "@/components/ui/Button.astro";
 import ButtonLink from "@/components/ui/ButtonLink.astro";
 import CarouselDots from "@/components/ui/CarouselDots.astro";
 import Link from "@/components/ui/Link.astro";
-import type { CatalogAppResource } from "@/lib/catalog-model";
-import { sitePath } from "@/lib/paths";
+import type { CatalogAppResource } from "@/lib/catalog/model";
+import { sitePath } from "@/lib/site/paths";
 
 interface Props {
   apps: CatalogAppResource[];
@@ -106,7 +106,7 @@ const { apps } = Astro.props;
 )}
 
 <script>
-  import { connectCarousel } from "@/lib/carousel";
+  import { connectCarousel } from "@/lib/site/carousel";
 
   function initializeFeaturedCarousels() {
     for (const carousel of document.querySelectorAll<HTMLElement>("[data-featured-carousel]")) {

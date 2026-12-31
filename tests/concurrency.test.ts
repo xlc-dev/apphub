@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { forEachConcurrent } from "#scripts/concurrency";
+import { forEachConcurrent } from "#pipeline/concurrency";
 
 describe("bounded concurrency", () => {
   test("never exceeds the worker limit", async () => {

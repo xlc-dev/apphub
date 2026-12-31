@@ -1,7 +1,7 @@
 ---
 import Button from "@/components/ui/Button.astro";
 import Link from "@/components/ui/Link.astro";
-import type { CatalogApp } from "@/lib/catalog-model";
+import type { CatalogApp } from "@/lib/catalog/model";
 
 interface Props {
   artifacts: CatalogApp["releases"][number]["artifacts"];
@@ -63,7 +63,7 @@ const messages = {
 </div>
 
 <script>
-  import { isMobileDevice, normalizeArchitecture } from "@/lib/architecture";
+  import { isMobileDevice, normalizeArchitecture } from "@/lib/site/architecture";
 
   interface Artifact {
     architecture: string;

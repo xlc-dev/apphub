@@ -5,7 +5,7 @@ import {
   findDwarfsSectionHeaders,
   findSquashfsSuperblocks,
   inspectAppImage,
-} from "#catalog/appimage";
+} from "#pipeline/appimage";
 
 function appImage() {
   const data = Buffer.alloc(512);

@@ -3,9 +3,9 @@ import AppCollection from "@/components/AppCollection.astro";
 import Page from "@/components/ui/Page.astro";
 import PageHeader from "@/components/ui/PageHeader.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import type { CatalogAppSummary } from "@/lib/catalog-model";
-import { getUpdatedApps } from "@/lib/catalog-queries";
-import { formatVersion } from "@/lib/format";
+import type { CatalogAppSummary } from "@/lib/catalog/model";
+import { getUpdatedApps } from "@/lib/catalog/queries";
+import { formatVersion } from "@/lib/site/format";
 
 interface Props {
   page?: number;

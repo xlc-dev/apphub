@@ -3,8 +3,8 @@ import { readFile } from "node:fs/promises";
 
 import type { z } from "zod";
 
-import { githubMediaMapSchema, githubPublicationSchema } from "#catalog/github-publication";
-import { writeJsonAtomic } from "#scripts/files";
+import { writeJsonAtomic } from "#pipeline/files";
+import { githubMediaMapSchema, githubPublicationSchema } from "#pipeline/github-publication";
 import {
   type GitHubClientOptions,
   githubHeaders,

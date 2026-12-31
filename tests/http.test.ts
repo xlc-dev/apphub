@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { assertPublicUrl, pinnedLookup, readResponse, safeFetch } from "#catalog/http";
+import { assertPublicUrl, pinnedLookup, readResponse, safeFetch } from "#pipeline/http";
 import {
   collectPages,
   defaultJsonSizeLimit,
   getJson,
   releaseListJsonSizeLimit,
-} from "#scripts/releases/http";
+} from "#pipeline/releases/http";
 
 test("collects every page", async () => {
   const pages = [[1, 2], [3]];

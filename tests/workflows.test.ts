@@ -75,7 +75,7 @@ test("the AnyLinux importer proposes manifests without generated state", async (
   assert.match(workflow, /git push --force origin "\$branch"/);
   assert.doesNotMatch(workflow, /git push[^\n]*\bmain\b/);
   assert.match(workflow, /APPHUB_IMPORT_FAILURE_LOG/);
-  assert.match(workflow, /generate-catalog\.ts "\$slug" > "\$log" 2>&1/);
+  assert.match(workflow, /scripts\/catalog\/generate\.ts "\$slug" > "\$log" 2>&1/);
   assert.match(workflow, /No import report was written/);
 
   const authConfigured = workflow.indexOf("gh auth setup-git");
@@ -113,7 +113,7 @@ test("changed applications use the public GitHub token", async () => {
   assert.ok(refresh !== -1 && validate > refresh);
   assert.match(
     workflow.slice(refresh, validate),
-    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: sh scripts\/generate-changed-apps\.sh/,
+    /GITHUB_TOKEN: \$\{\{ secrets\.PUBLIC_GITHUB_TOKEN \}\}\n\s+run: sh scripts\/catalog\/generate-changed-apps\.sh/,
   );
 });
 

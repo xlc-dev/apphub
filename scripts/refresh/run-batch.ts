@@ -1,16 +1,16 @@
 import { createHash } from "node:crypto";
 import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 
-import { refreshPlanSchema } from "#catalog/refresh-plan";
+import { generateCatalog } from "#pipeline/generate";
+import { refreshPlanSchema } from "#pipeline/refresh-plan";
 import {
   type Artifact,
   artifactInspectionSchema,
   catalogProvenanceSchema,
   releaseLockSchema,
   storedGeneratedMediaSchema,
-} from "#catalog/schema";
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { generateCatalog } from "#scripts/generate-catalog";
+} from "#pipeline/schema";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
 
 const batchValue = process.env.APPHUB_REFRESH_BATCH;
 const resultPath = process.env.APPHUB_REFRESH_RESULT;

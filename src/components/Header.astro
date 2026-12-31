@@ -4,7 +4,7 @@ import { Image } from "astro:assets";
 import Icon from "@/components/Icon.astro";
 import ThemeSelect from "@/components/ThemeSelect.astro";
 import Link from "@/components/ui/Link.astro";
-import { routePath, sitePath } from "@/lib/paths";
+import { routePath, sitePath } from "@/lib/site/paths";
 
 const path = routePath(Astro.url.pathname);
 const logo = sitePath("/logo.svg");

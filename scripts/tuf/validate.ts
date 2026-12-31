@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readApps } from "#catalog/storage";
-import { createTrustedCatalog, trustedCatalogSchema } from "#catalog/tuf/catalog";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
+import { trustedCatalogContracts } from "#pipeline/tuf/catalogs";
 import {
   canonicalJson,
   signedEnvelopeSchema,
@@ -14,8 +14,8 @@ import {
   tufTimestampSchema,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
+} from "#pipeline/tuf/metadata";
+import { readRevokedHashes } from "#pipeline/tuf/revocations";
 
 const generated = new URL("../../.generated/tuf/", import.meta.url);
 const trust = new URL("../../trust/", import.meta.url);
@@ -62,24 +62,29 @@ verifyTarget(targetsBytes, targetsDescription);
 const targetsEnvelope = signedEnvelopeSchema.parse(JSON.parse(targetsBytes.toString("utf8")));
 const targets = tufTargetsSchema.parse(verifyTufRole(root, "targets", targetsEnvelope, { now }));
 
-const catalogDescription = targets.targets["catalog.json"];
-if (!catalogDescription) {
-  throw new Error("targets does not describe catalog.json");
-}
-const catalogBytes = await readFile(
-  new URL(`${catalogDescription.hashes.sha256}.catalog.json`, generated),
-);
-verifyTarget(catalogBytes, catalogDescription);
-const catalog = trustedCatalogSchema.parse(JSON.parse(catalogBytes.toString("utf8")));
-const expected = createTrustedCatalog(
-  await readApps(),
-  await readCatalogSnapshot(),
-  undefined,
-  await readRevokedHashes(),
-);
+const expectedTargets = trustedCatalogContracts.map(({ target }) => target).sort();
+assert.deepEqual(Object.keys(targets.targets).sort(), expectedTargets);
 
-assert.equal(
-  canonicalJson(catalog),
-  canonicalJson(expected),
-  "signed catalog differs from source state",
-);
+const entries = await readApps();
+const snapshotState = await readCatalogSnapshot();
+const revoked = await readRevokedHashes();
+
+for (const contract of trustedCatalogContracts) {
+  const description = targets.targets[contract.target];
+  if (!description) {
+    throw new Error(`targets does not describe ${contract.target}`);
+  }
+
+  const catalogBytes = await readFile(
+    new URL(`${description.hashes.sha256}.${contract.target}`, generated),
+  );
+  verifyTarget(catalogBytes, description);
+  const catalog = contract.schema.parse(JSON.parse(catalogBytes.toString("utf8")));
+  const expected = contract.create(entries, snapshotState, undefined, revoked);
+
+  assert.equal(
+    canonicalJson(catalog),
+    canonicalJson(expected),
+    `signed catalog ${contract.target} differs from source state`,
+  );
+}

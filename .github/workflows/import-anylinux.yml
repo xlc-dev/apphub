@@ -73,7 +73,7 @@ jobs:
             slug=$(basename "$path" .json)
             log="/tmp/apphub-generate-$slug.log"
 
-            if node scripts/generate-catalog.ts "$slug" > "$log" 2>&1; then
+            if node scripts/catalog/generate.ts "$slug" > "$log" 2>&1; then
               continue
             fi
 

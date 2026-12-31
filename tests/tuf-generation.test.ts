@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { generateKeyPairSync } from "node:crypto";
 import { test } from "node:test";
 
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readApps } from "#catalog/storage";
-import { createTrustedCatalog } from "#catalog/tuf/catalog";
-import { createTufMetadata } from "#catalog/tuf/generation";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
+import { trustedCatalogContracts } from "#pipeline/tuf/catalogs";
+import { createTufMetadata } from "#pipeline/tuf/generation";
 import {
   hashTarget,
   signTuf,
@@ -13,8 +13,8 @@ import {
   tufRootSchema,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
-import { readRevokedHashes } from "#catalog/tuf/revocations";
+} from "#pipeline/tuf/metadata";
+import { readRevokedHashes } from "#pipeline/tuf/revocations";
 
 function privateKey() {
   return generateKeyPairSync("ed25519").privateKey.export({ type: "pkcs8", format: "pem" });
@@ -72,17 +72,21 @@ test(
     verifyTufRole(root, "snapshot", metadata.snapshot, { now });
     verifyTufRole(root, "targets", metadata.targets, { now });
 
-    const catalogBytes = Buffer.from(`${JSON.stringify(metadata.catalog, null, 2)}\n`);
-    verifyTarget(catalogBytes, metadata.targets.signed.targets["catalog.json"]!);
-    assert.ok(metadata.catalog.apps.length > 0);
-    assert.ok(
-      metadata.catalog.apps.every((app) =>
-        app.release?.artifacts.every(
-          (item) => !item.installable || app.status === "current" || app.status === "stale",
+    for (const { target, value } of metadata.catalogs) {
+      const catalogBytes = Buffer.from(`${JSON.stringify(value, null, 2)}\n`);
+      const targetDescription = metadata.targets.signed.targets[target]!;
+
+      verifyTarget(catalogBytes, targetDescription);
+      assert.ok(value.apps.length > 0);
+      assert.ok(
+        value.apps.every((app) =>
+          app.release?.artifacts.every(
+            (item) => !item.installable || app.status === "current" || app.status === "stale",
+          ),
         ),
-      ),
-    );
-    assert.deepEqual(hashTarget(catalogBytes), metadata.targets.signed.targets["catalog.json"]);
+      );
+      assert.deepEqual(hashTarget(catalogBytes), targetDescription);
+    }
   },
 );
 
@@ -98,13 +102,15 @@ test(
       {},
       new Date(),
     );
-    const expected = createTrustedCatalog(
-      await readApps(),
-      await readCatalogSnapshot(),
-      undefined,
-      await readRevokedHashes(),
-    );
+    const entries = await readApps();
+    const snapshot = await readCatalogSnapshot();
+    const revoked = await readRevokedHashes();
 
-    assert.deepEqual(metadata.catalog, expected);
+    for (const contract of trustedCatalogContracts) {
+      const expected = contract.create(entries, snapshot, undefined, revoked);
+      const generated = metadata.catalogs.find(({ target }) => target === contract.target)?.value;
+
+      assert.deepEqual(generated, expected);
+    }
   },
 );

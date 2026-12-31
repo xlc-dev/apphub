@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { maximumFilesystemRules, sandboxV1Schema } from "#catalog/sandbox-v1";
+import { maximumFilesystemRules, sandboxV1Schema } from "#pipeline/sandbox-v1";
 
 const base = {
   network: "none",

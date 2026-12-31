@@ -1,7 +1,8 @@
 # Catalog signing
 
-AppHub uses a small TUF repository under `/api/v1/tuf/`. The root role is offline. Targets,
-snapshot, timestamp, and revocation roles use separate Ed25519 keys.
+AppHub uses a small TUF repository under `/tuf/`. The legacy `/api/v1/tuf/` path serves the same
+files. The root role is offline. Targets, snapshot, timestamp, and revocation roles use separate
+Ed25519 keys.
 
 Two documents are long-lived and independently signed, so they are kept in version control:
 `trust/root.json` and `trust/revocations.json`. The generated chain (`timestamp.json`,
@@ -13,10 +14,12 @@ replaced on every publication.
 On a trusted offline machine, run:
 
 ```sh
-pnpm run create-tuf-root -- /absolute/offline/private-directory
+pnpm run create-tuf-root -- ../apphub-keys
 ```
 
-The command refuses to place private keys inside the checkout. It creates:
+Paths may be absolute, relative to the current working directory, or start with `~/`. The command
+resolves symlinks, refuses to place private keys inside the checkout, and fails if
+`trust/root.json` or `trust/revocations.json` already exists. It creates:
 
 - `trust/root.json`, containing the self-signed public root.
 - `trust/revocations.json`, containing the initial empty revocation state.
@@ -40,17 +43,19 @@ invalid signatures fail the workflow.
 
 ## Publication
 
-Every successful refresh writes a signed catalog target, versioned targets and snapshot metadata,
-and a short-lived timestamp. All files are committed under `.generated/tuf/` and served by the
-static Pages build. Validation follows the complete timestamp to snapshot to targets to catalog hash
-chain and compares the signed catalog with the reviewed source state before publication.
+Each publication writes signed targets metadata, versioned snapshot metadata, and a short-lived
+timestamp. The targets document names `catalog.json` and `catalog-v2.json`, both generated from the
+same reviewed source state. The files are content-addressed under `.generated/tuf/` and served at
+`/tuf/`, with `/api/v1/tuf/` as a legacy alias. Validation follows the complete timestamp to snapshot
+to targets to catalog hash chain and compares each catalog with its expected projection.
 
 Targets expire after 30 days, snapshot after 7, and timestamp after 2. Every publication renews all
 three, so a repository that stops refreshing stops offering installs to clients that enforce expiry.
 
-The signed catalog includes only the current release record. Each artifact entry includes its URL,
-architecture, size, SHA-256, inspection evidence, and `installable` decision. The surrounding app
-entry binds that decision to the publisher identity, complete sandbox policy, and lifecycle status.
+Each signed catalog lists only the current release. Every artifact entry records its URL,
+architecture, size, SHA-256, inspection evidence, and `installable` flag. The app entry around it
+ties that decision to the publisher identity, the full sandbox policy, and the app's lifecycle
+status. [Versioning](versioning.md) defines which apps and sandbox shape each catalog publishes.
 
 ## Revocation
 
@@ -72,9 +77,9 @@ and there is no un-revoke path.
 
 The signed file is committed to `trust/revocations.json`, so the raw GitHub copy at
 `https://raw.githubusercontent.com/xlc-dev/apphub/main/trust/revocations.json` updates as soon as the
-workflow commits. The site serves the same signed file at `/api/v1/tuf/revocations.json` after the
-next deployment. Either copy is valid when its signature, version, expiry, and content pass the
-client checks.
+workflow commits. The site serves the same signed file at `/tuf/revocations.json` after the next
+deployment, with `/api/v1/tuf/revocations.json` as a legacy alias. Either copy is valid when its
+signature, version, expiry, and content pass the client checks.
 
 A revocation applies to the app, not only to the hash. When any artifact of the latest release is
 revoked, the app's status becomes `revoked` and every artifact of that release becomes
@@ -96,3 +101,22 @@ old and new root roles. AppHub's verifier enforces both thresholds. Online role 
 publishing such a root update, replacing the corresponding Actions secret, and generating fresh
 metadata with the new key. Never delete the previous offline root material until clients have
 accepted the replacement root.
+
+Place the new role PEMs in a separate directory outside the repository and run:
+
+```sh
+pnpm run rotate-tuf-keys -- ../apphub-keys ../apphub-next-keys targets snapshot timestamp
+```
+
+Paths may be absolute, relative to the current working directory, or start with `~/`, and must
+resolve outside the repository. The current directory must contain the current root key. The next
+directory must contain
+`<role>.private.pem` for every listed role. Rotating `root` requires both the current and next root
+keys and replaces the root role with the new key. Rotating `revocations` also re-signs
+`trust/revocations.json` with the new key while preserving the revocation list. The command writes
+`trust/root.json` and, when needed, `trust/revocations.json` after verifying the old and new root
+thresholds. If `trust/revocations.json` has expired, either rotate the `revocations` role or renew
+revocations first, because an expired revocation document cannot be carried forward. Replace the
+corresponding Actions secret for every rotated role. Run
+`pnpm run generate-tuf` when `targets`, `snapshot`, or `timestamp` changed, then run
+`pnpm run validate-tuf` before publishing. The root key stays offline and is never stored in Actions.

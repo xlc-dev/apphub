@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { parseDescription, readAppstreamXml } from "#catalog/appstream";
-import { readFlathubAppstream } from "#catalog/flathub";
+import { parseDescription, readAppstreamXml } from "#pipeline/appstream";
+import { readFlathubAppstream } from "#pipeline/flathub";
 
 describe("AppStream metadata", () => {
   test("preserves supported description structure", () => {

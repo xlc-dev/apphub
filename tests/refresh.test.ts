@@ -9,7 +9,7 @@ import {
   isStale,
   refreshFailed,
   refreshSucceeded,
-} from "#catalog/refresh";
+} from "#pipeline/refresh";
 
 const successAt = "2026-08-01T00:00:00Z";
 

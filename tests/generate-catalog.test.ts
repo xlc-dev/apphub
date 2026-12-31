@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { validateRequestedSlugs } from "#scripts/generate-catalog";
+import { validateRequestedSlugs } from "#pipeline/generate";
 
 test("accepts removal of a requested slug that has generated state", () => {
   validateRequestedSlugs(new Map([["kept", "org.example.Kept"]]), new Set(["removed"]), [

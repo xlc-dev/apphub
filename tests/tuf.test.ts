@@ -10,7 +10,7 @@ import {
   verifyRootUpdate,
   verifyTarget,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
+} from "#pipeline/tuf/metadata";
 
 function privateKey() {
   return generateKeyPairSync("ed25519").privateKey.export({ type: "pkcs8", format: "pem" });
@@ -75,6 +75,14 @@ test("TUF target verification rejects changed bytes", () => {
   const trusted = new TextEncoder().encode("trusted");
   const changed = new TextEncoder().encode("changed");
   assert.throws(() => verifyTarget(changed, hashTarget(trusted)), /mismatch/);
+});
+
+test("TUF keys reject non-Ed25519 private keys", () => {
+  const rsa = generateKeyPairSync("ec", { namedCurve: "prime256v1" })
+    .privateKey.export({ type: "pkcs8", format: "pem" })
+    .toString();
+
+  assert.throws(() => tufKeyFromPrivate(rsa), /must be Ed25519/);
 });
 
 test("root rotation requires the old and new root keys", () => {

@@ -1,8 +1,8 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 
-import { getSearchIndexShards } from "#lib/search-index";
-import { searchIndexScope } from "#lib/search-index-format";
-import { getCategories } from "@/lib/catalog-queries";
+import { searchIndexScope } from "#lib/search/format";
+import { getSearchIndexShards } from "#lib/search/index";
+import { getCategories } from "@/lib/catalog/queries";
 
 interface ShardProps {
   [key: string]: unknown;

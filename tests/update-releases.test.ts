@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import type { App, ReleaseLock } from "#catalog/schema";
-import { forgeSourceReleases } from "#scripts/releases/forge";
-import { gitlabSourceReleases } from "#scripts/releases/gitlab";
+import { forgeSourceReleases } from "#pipeline/releases/forge";
+import { gitlabSourceReleases } from "#pipeline/releases/gitlab";
+import type { App, ReleaseLock } from "#pipeline/schema";
 
 const app = {
   id: "org.example.App",

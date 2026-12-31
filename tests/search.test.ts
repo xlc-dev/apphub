@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { describe, test } from "node:test";
 
+import { isSearchIndexManifest, searchIndexShardUrl, splitSearchIndex } from "#lib/search/format";
 import {
   type SearchIndexEntry,
   appInterface,
@@ -14,12 +15,7 @@ import {
   matchesSearch,
   searchCardSelectors,
   searchPage,
-} from "#lib/search";
-import {
-  isSearchIndexManifest,
-  searchIndexShardUrl,
-  splitSearchIndex,
-} from "#lib/search-index-format";
+} from "#lib/search/query";
 
 test("category search loads its category shard", async () => {
   const source = await readFile("src/client/catalog-search.ts", "utf8");
@@ -65,6 +61,7 @@ function entry(name: string, value: string): SearchIndexEntry {
     audio: "none",
     process: "isolated",
     devices: ["gpu"],
+    capabilities: {},
     icon: { url: `${name}.webp` },
     value,
   };
@@ -87,6 +84,7 @@ describe("catalog search", () => {
     process: [],
     host: [],
     device: [],
+    capabilities: {},
   };
 
   test("splits the search index into bounded shards", () => {
@@ -234,6 +232,28 @@ describe("catalog search", () => {
     assert.equal(
       matchesCatalogFilters({ ...candidate, devices: ["none"] }, { ...filters, device: ["none"] }),
       true,
+    );
+  });
+
+  test("matches additional capability fields without fixed filter entries", () => {
+    const candidate = {
+      ...entry("One", "editor"),
+      capabilities: { bluetooth: ["full"], notifications: ["false"] },
+    };
+
+    assert.equal(
+      matchesCatalogFilters(candidate, {
+        ...filters,
+        capabilities: { bluetooth: ["full"], notifications: ["false"] },
+      }),
+      true,
+    );
+    assert.equal(
+      matchesCatalogFilters(candidate, {
+        ...filters,
+        capabilities: { bluetooth: ["none"] },
+      }),
+      false,
     );
   });
 

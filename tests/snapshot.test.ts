@@ -4,8 +4,8 @@ import { tmpdir } from "node:os";
 import { test } from "node:test";
 import { pathToFileURL } from "node:url";
 
-import { calculateCatalogRevision } from "#catalog/snapshot";
-import { writeCatalogSnapshot } from "#scripts/write-snapshot";
+import { calculateCatalogRevision } from "#pipeline/snapshot";
+import { writeCatalogSnapshot } from "#pipeline/snapshot";
 
 async function fixture() {
   const path = await mkdtemp(`${tmpdir()}/apphub-snapshot-`);

@@ -4,8 +4,8 @@ import { Image } from "astro:assets";
 import Icon from "@/components/Icon.astro";
 import SourceBadge from "@/components/SourceBadge.astro";
 import CardLink from "@/components/ui/CardLink.astro";
-import type { CatalogAppSummary } from "@/lib/catalog-model";
-import { categoryName } from "@/lib/categories";
+import { categoryName } from "@/lib/catalog/categories";
+import type { CatalogAppSummary } from "@/lib/catalog/model";
 
 type CardApp = Pick<
   CatalogAppSummary,

@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { safeFetch } from "#catalog/http";
-import { ProviderRateLimitError, scheduleRequest } from "#catalog/network";
-import { getJsonConditional } from "#scripts/releases/http";
+import { safeFetch } from "#pipeline/http";
+import { ProviderRateLimitError, scheduleRequest } from "#pipeline/network";
+import { getJsonConditional } from "#pipeline/releases/http";
 
 describe("refresh HTTP", () => {
   test("sends saved validators and accepts an unchanged response", async () => {

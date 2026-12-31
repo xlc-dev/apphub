@@ -1,14 +1,14 @@
 import { readFile } from "node:fs/promises";
 
+import { writeJsonAtomic } from "#pipeline/files";
 import {
   signTuf,
   signedEnvelopeSchema,
   tufRevocationsSchema,
   tufRootSchema,
   verifyTufRole,
-} from "#catalog/tuf/metadata";
-import { appendRevocation } from "#catalog/tuf/revocations";
-import { writeJsonAtomic } from "#scripts/files";
+} from "#pipeline/tuf/metadata";
+import { appendRevocation } from "#pipeline/tuf/revocations";
 
 const rootPath = new URL("../../trust/root.json", import.meta.url);
 const publishedPath = new URL("../../trust/revocations.json", import.meta.url);

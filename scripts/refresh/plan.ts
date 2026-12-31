@@ -1,9 +1,9 @@
 import { appendFile, writeFile } from "node:fs/promises";
 
-import { needsArtifactInspection } from "#catalog/artifacts";
-import { isRefreshDue, refreshEveryHours } from "#catalog/refresh";
-import { createRefreshPlan } from "#catalog/refresh-plan";
-import { readApps } from "#catalog/storage";
+import { needsArtifactInspection } from "#pipeline/artifacts";
+import { isRefreshDue, refreshEveryHours } from "#pipeline/refresh";
+import { createRefreshPlan } from "#pipeline/refresh-plan";
+import { readApps } from "#pipeline/storage";
 
 const force = process.env.FORCE_REFRESH === "1";
 const now = new Date();

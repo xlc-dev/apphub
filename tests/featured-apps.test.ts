@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { featuredApps } from "#lib/featured-apps";
+import { featuredApps } from "#lib/catalog/featured-apps";
 
 const week = new Date("2026-08-24T12:00:00Z");
 

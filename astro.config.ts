@@ -1,5 +1,3 @@
-import { fileURLToPath } from "node:url";
-
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
 
@@ -31,10 +29,5 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
-    resolve: {
-      alias: {
-        "#media-loader": fileURLToPath(new URL("./src/lib/media-loader.ts", import.meta.url)),
-      },
-    },
   },
 });

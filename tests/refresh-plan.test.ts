@@ -5,7 +5,7 @@ import {
   createRefreshPlan,
   maximumRefreshBatchSize,
   validateRefreshResults,
-} from "#catalog/refresh-plan";
+} from "#pipeline/refresh-plan";
 
 test("refresh planning creates deterministic batches of at most 50 apps", () => {
   const slugs = Array.from({ length: 4000 }, (_, index) => `app-${String(index).padStart(4, "0")}`);

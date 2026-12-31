@@ -5,14 +5,14 @@ import { pathToFileURL } from "node:url";
 
 import { z } from "zod";
 
-import { refreshPlanSchema, validateRefreshResults } from "#catalog/refresh-plan";
+import { refreshPlanSchema, validateRefreshResults } from "#pipeline/refresh-plan";
 import {
   architectureSchema,
   artifactInspectionSchema,
   storedGeneratedMediaSchema,
-} from "#catalog/schema";
-import { readCatalogSnapshot } from "#catalog/snapshot";
-import { readApps } from "#catalog/storage";
+} from "#pipeline/schema";
+import { readCatalogSnapshot } from "#pipeline/snapshot";
+import { readApps } from "#pipeline/storage";
 
 const hash = z.string().regex(/^[a-f0-9]{64}$/);
 const resultSchema = z

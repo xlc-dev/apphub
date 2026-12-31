@@ -110,7 +110,7 @@ const id = `${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-carousel`;
 </Section>
 
 <script>
-  import { connectCarousel } from "@/lib/carousel";
+  import { connectCarousel } from "@/lib/site/carousel";
 
   function initializeCarousels() {
     for (const carousel of document.querySelectorAll<HTMLElement>("[data-carousel]")) {

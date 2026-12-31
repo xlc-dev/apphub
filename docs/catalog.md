@@ -279,10 +279,10 @@ authenticated by its TLS certificate. A release can have at most ten files. Each
 
 ## Sandbox policy
 
-The sandbox policy lists the host access an app needs. AppHub publishes it, while installers and
-runtimes enforce it. Start with the denied defaults in the template and grant only required access.
-Filesystem rules name one of the XDG locations or a `~/` home-relative or absolute folder path. See
-[Sandbox v1](sandbox.md) for every field and the runtime rules.
+The sandbox policy lists the host access an app needs. AppHub publishes the policy. Installers and
+runtimes enforce it. Start with the denied defaults in the template and grant only what the app
+needs. A manifest without `sandbox.version` uses a v1 policy. `"version": 1` is also accepted.
+[Sandbox v1](sandbox.md) covers all fields and runtime rules.
 
 ## Listing identity
 

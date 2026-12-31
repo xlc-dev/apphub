@@ -1,7 +1,7 @@
 ---
 import type { GetStaticPaths } from "astro";
 
-import { getCategories } from "@/lib/catalog-queries";
+import { getCategories } from "@/lib/catalog/queries";
 import CatalogPage from "@/views/CatalogPage.astro";
 
 export const getStaticPaths = (async () =>

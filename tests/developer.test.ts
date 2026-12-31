@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { developerUrl } from "#catalog/developer";
+import { developerUrl } from "#pipeline/developer";
 
 describe("developer URLs", () => {
   test("links to the repository namespace on supported forges", () => {

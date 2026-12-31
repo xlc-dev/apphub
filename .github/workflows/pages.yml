@@ -53,7 +53,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.before }}
           GITHUB_TOKEN: ${{ secrets.PUBLIC_GITHUB_TOKEN }}
-        run: sh scripts/generate-changed-apps.sh "$BASE_SHA"
+        run: sh scripts/catalog/generate-changed-apps.sh "$BASE_SHA"
 
       - name: Validate generated catalog
         run: pnpm run validate:catalog
@@ -78,7 +78,7 @@ jobs:
         run: pnpm run publish-github-media
 
       - name: Write published snapshot
-        run: node scripts/write-snapshot.ts
+        run: node scripts/catalog/write-snapshot.ts
 
       - name: Generate signed catalog
         env:

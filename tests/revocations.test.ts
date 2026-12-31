@@ -11,8 +11,8 @@ import {
   signedEnvelopeSchema,
   tufKeyFromPrivate,
   tufRevocationsSchema,
-} from "#catalog/tuf/metadata";
-import { appendRevocation, readRevokedHashes } from "#catalog/tuf/revocations";
+} from "#pipeline/tuf/metadata";
+import { appendRevocation, readRevokedHashes } from "#pipeline/tuf/revocations";
 
 function privateKey() {
   return generateKeyPairSync("ed25519").privateKey.export({ type: "pkcs8", format: "pem" });
