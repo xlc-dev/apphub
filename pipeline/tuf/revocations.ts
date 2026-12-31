@@ -42,7 +42,7 @@ async function optionalJson(path: URL) {
 }
 
 export async function readRevokedHashes(
-  directory = new URL("../trust/", import.meta.url),
+  directory = new URL("../../trust/", import.meta.url),
   now = new Date(),
 ) {
   const [rootValue, revocationsValue] = await Promise.all([
