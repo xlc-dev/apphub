@@ -257,6 +257,51 @@ describe("catalog search", () => {
     );
   });
 
+  test("ranks direct name matches ahead of other matches", () => {
+    const index = [
+      entry("Alpha Notes", "note editor text"),
+      entry("Zeta", "notes tool"),
+      entry("Note", "notes app"),
+      entry("Notepad", "notes app"),
+      entry("Beta Note Taker", "notes app"),
+    ];
+
+    assert.deepEqual(
+      searchPage(index, "note", filters, 1).apps.map(({ name }) => name),
+      ["Note", "Notepad", "Alpha Notes", "Beta Note Taker", "Zeta"],
+    );
+  });
+
+  test("ranks multi-term name matches ahead of other matches", () => {
+    const index = [
+      entry("Alpha", "plain text note editor"),
+      entry("Note Editor", "note editor suite"),
+      entry("Beta", "note taking editor"),
+    ];
+
+    assert.deepEqual(
+      searchPage(index, "editor note", filters, 1).apps.map(({ name }) => name),
+      ["Note Editor", "Alpha", "Beta"],
+    );
+  });
+
+  test("ranks matches across pages before paginating", () => {
+    const index = [
+      entry("Alpha", "note editor"),
+      entry("Beta", "note editor"),
+      entry("Note", "note editor"),
+    ];
+
+    assert.deepEqual(
+      searchPage(index, "note", filters, 1, 2).apps.map(({ name }) => name),
+      ["Note", "Alpha"],
+    );
+    assert.deepEqual(
+      searchPage(index, "note", filters, 2, 2).apps.map(({ name }) => name),
+      ["Beta"],
+    );
+  });
+
   test("paginates filtered results", () => {
     const index = [
       entry("One", "editor text"),

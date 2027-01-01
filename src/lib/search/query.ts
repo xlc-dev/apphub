@@ -138,6 +138,31 @@ export function matchesSearch(value: string, query: string) {
   return terms[0] === "" || terms.every((term) => value.includes(term));
 }
 
+export function searchRelevance(app: Pick<SearchIndexEntry, "name" | "summary">, query: string) {
+  const normalized = query.trim().toLowerCase();
+
+  if (normalized === "") {
+    return 0;
+  }
+
+  const name = app.name.toLowerCase();
+
+  if (name === normalized) {
+    return 0;
+  }
+  if (name.startsWith(normalized)) {
+    return 1;
+  }
+  if (normalized.split(/\s+/).every((term) => name.includes(term))) {
+    return 2;
+  }
+  if (app.summary.toLowerCase().includes(normalized)) {
+    return 3;
+  }
+
+  return 4;
+}
+
 export function directFilesystemAccess(
   rules: Array<{ access: "read-only" | "read-write" }>,
 ): DirectFilesystemAccess {
@@ -241,9 +266,11 @@ export function searchPage(
   requestedPage: number,
   pageSize = catalogPageSize,
 ) {
-  const matches = index.filter(
-    (app) => matchesSearch(app.value, query) && matchesCatalogFilters(app, filters),
-  );
+  const matches = index
+    .map((app, position) => ({ app, position, relevance: searchRelevance(app, query) }))
+    .filter(({ app }) => matchesSearch(app.value, query) && matchesCatalogFilters(app, filters))
+    .sort((left, right) => left.relevance - right.relevance || left.position - right.position)
+    .map(({ app }) => app);
   const state = paginationState(matches.length, requestedPage, pageSize);
 
   return {
