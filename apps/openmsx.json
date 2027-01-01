@@ -1,0 +1,46 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "org.openmsx.openMSX"
+  },
+  "addedAt": "2027-01-01",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/openMSX-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "wayland-or-x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "home",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu", "input", "camera", "usb", "serial", "optical"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.mpris.MediaPlayer2.org.openmsx.openMSX",
+          "access": "own"
+        },
+        {
+          "name": "org.openmsx.openMSX",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    },
+    "version": 1
+  }
+}

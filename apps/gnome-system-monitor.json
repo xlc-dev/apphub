@@ -74,11 +74,11 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/gnome-system-monitor.png",
       "screenshots": [
         {
-          "caption": "GNOME System Monitor interface screenshot 1",
+          "caption": "GNOME System Monitor Processes tab displaying active tasks and resource usage",
           "source": "https://static.gnome.org/catalog/app-screenshot/org.gnome.SystemMonitor/Processes.png"
         },
         {
-          "caption": "GNOME System Monitor interface screenshot 2",
+          "caption": "GNOME System Monitor Resources tab graphing CPU, memory, and network activity",
           "source": "https://static.gnome.org/catalog/app-screenshot/org.gnome.SystemMonitor/Resources.png"
         }
       ]
@@ -112,6 +112,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

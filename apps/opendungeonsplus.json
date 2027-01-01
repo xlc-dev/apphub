@@ -1,0 +1,41 @@
+{
+  "appstream": {
+    "type": "flathub",
+    "id": "io.github.tomluchowski.OpenDungeonsPlus"
+  },
+  "addedAt": "2027-01-01",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "pkgforge-dev/OpenDungeonsPlus-AppImage"
+  },
+  "sandbox": {
+    "network": "full",
+    "display": "x11",
+    "audio": "full",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "io.github.tomluchowski.OpenDungeonsPlus",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.io.github.tomluchowski.OpenDungeonsPlus",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "none",
+      "rules": []
+    },
+    "version": 1
+  }
+}

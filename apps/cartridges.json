@@ -68,7 +68,7 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/cartridges.png",
       "screenshots": [
         {
-          "caption": "Cartridges interface screenshot 1",
+          "caption": "Cartridges game library showing imported Steam games with cover art",
           "source": "https://codeberg.org/kramo/cartridges/raw/branch/main/data/screenshots/1.png"
         }
       ]
@@ -107,6 +107,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

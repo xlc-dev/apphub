@@ -71,11 +71,11 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/featherpad.png",
       "screenshots": [
         {
-          "caption": "FeatherPad interface screenshot 1",
+          "caption": "FeatherPad tabbed editor displaying C++ source code with syntax highlighting",
           "source": "https://raw.githubusercontent.com/tsujan/FeatherPad/master/screenshots/Tabs.png"
         },
         {
-          "caption": "FeatherPad interface screenshot 2",
+          "caption": "FeatherPad editor with open document side pane and syntax highlighting",
           "source": "https://raw.githubusercontent.com/tsujan/FeatherPad/master/screenshots/Side-Pane.png"
         }
       ]
@@ -118,6 +118,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

@@ -85,11 +85,11 @@
       "screenshots": [
         {
           "caption": "GPU-T main window displaying GPU specifications and telemetry in dark mode",
-          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_dark.png#gh-dark-mode-only"
+          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_dark.png"
         },
         {
           "caption": "GPU-T main window displaying GPU specifications and telemetry in light mode",
-          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_light_v2.png#gh-light-mode-only"
+          "source": "https://raw.githubusercontent.com/lseurttyuu/GPU-T/main/docs/readme/gpu_t_main_screenshot_light_v2.png"
         }
       ]
     }
@@ -121,6 +121,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

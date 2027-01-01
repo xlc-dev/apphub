@@ -84,16 +84,12 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/dorion.png",
       "screenshots": [
         {
-          "caption": "Dorion interface overview and theme customizer",
-          "source": "https://github.com/SpikeHD/Dorion/assets/25207995/eb603f1f-f633-4913-a25e-1316b495a08a"
-        },
-        {
-          "caption": "Dorion client settings and configuration menu",
-          "source": "https://github.com/user-attachments/assets/a3364e03-7de2-4293-8cd7-cf655e99546f"
-        },
-        {
-          "caption": "Dorion chat interface and plugin management",
+          "caption": "Dorion chat interface displaying servers, channels, and message history",
           "source": "https://github.com/SpikeHD/Dorion/assets/25207995/c73a2333-31fb-404a-9489-5e1b1f8cfa54"
+        },
+        {
+          "caption": "Dorion performance settings menu with cache, startup, and blur options",
+          "source": "https://github.com/user-attachments/assets/a3364e03-7de2-4293-8cd7-cf655e99546f"
         }
       ]
     }
@@ -140,6 +136,7 @@
           "access": "talk"
         }
       ]
-    }
+    },
+    "version": 1
   }
 }

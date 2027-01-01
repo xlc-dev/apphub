@@ -82,12 +82,12 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/awakened-poe-trade.png",
       "screenshots": [
         {
-          "caption": "Awakened PoE Trade interface screenshot 1",
-          "source": "https://i.imgur.com/2XL5Wl8.png"
+          "caption": "In-game price check overlay showing item modifiers and market listings",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/awakened-poe-trade/currency-price-check.webp"
         },
         {
-          "caption": "Awakened PoE Trade interface screenshot 2",
-          "source": "https://i.imgur.com/MATqhv7.png"
+          "caption": "Unique item price check overlay showing stat filters and trade listings",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/awakened-poe-trade/unique-item-price-check.webp"
         }
       ]
     }
@@ -129,6 +129,7 @@
           "access": "talk"
         }
       ]
-    }
+    },
+    "version": 1
   }
 }
