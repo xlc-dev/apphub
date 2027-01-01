@@ -2,18 +2,18 @@
   "appId": "io.github.samueru_sama.polybar_appimage_polybar",
   "releases": [
     {
-      "version": "3.7.2.r29.gf99e0b1c-1@2026-11-01_1793504711",
-      "publishedAt": "2026-11-01T03:45:12Z",
-      "page": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711",
-      "releaseId": "430345268",
+      "version": "3.7.2.r29.gf99e0b1c-1@2027-01-01_1798779382",
+      "publishedAt": "2027-01-01T04:56:24Z",
+      "page": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382",
+      "releaseId": "506140979",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "polybar-3.7.2.r29.gf99e0b1c-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-x86_64.AppImage",
-          "assetId": "697242147",
-          "size": 17506778,
-          "sha256": "78b1f33c014a669201e9392e9351028009467f4944928ccd3b93bcea8dc1fc57",
+          "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-x86_64.AppImage",
+          "assetId": "981912383",
+          "size": 17118886,
+          "sha256": "5240f2beddd4b28dcf940536ada56ed77c6c4b29b87b9141beb9900e13689685",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 15999762
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 11676,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711"
+            "sourceUrl": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382"
           }
         },
         {
           "architecture": "aarch64",
           "name": "polybar-3.7.2.r29.gf99e0b1c-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-aarch64.AppImage",
-          "assetId": "697242146",
-          "size": 17300727,
-          "sha256": "2a9ed9faf0af665e6013e5806cda2c514c83ec8ab4bb8c9aa9c0fc75883ab4c3",
+          "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-aarch64.AppImage",
+          "assetId": "981912389",
+          "size": 16904911,
+          "sha256": "97bd51984cdf86c31c1ec72890ea096c84272df5e4b72301c3c46c073902a895",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 15922679
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 11677,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711"
+            "sourceUrl": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/tag/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382"
           }
         }
       ]

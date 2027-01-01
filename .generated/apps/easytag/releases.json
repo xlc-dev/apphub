@@ -2,18 +2,18 @@
   "appId": "org.gnome.EasyTAG",
   "releases": [
     {
-      "version": "2.4.3-19@2026-12-02_1796196558",
-      "publishedAt": "2026-12-02T07:29:20Z",
-      "page": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-02_1796196558",
-      "releaseId": "465951503",
+      "version": "2.4.3-19@2026-12-31_1798729286",
+      "publishedAt": "2026-12-31T15:01:27Z",
+      "page": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-31_1798729286",
+      "releaseId": "505496861",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
-          "assetId": "821130223",
-          "size": 19803833,
-          "sha256": "3766f2495c5e332d0fb8714708b52796b367ccb74a7c9dcdefebe130bca40e82",
+          "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-31_1798729286/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
+          "assetId": "978647900",
+          "size": 20410964,
+          "sha256": "55a96dd6e3a2c52030b7e263dcbb8a4524b7800baccc8f1d052f3f1450f7ab93",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 18505,
+              "bytesUsed": 18543,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-02_1796196558"
+            "sourceUrl": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-31_1798729286"
           }
         },
         {
           "architecture": "aarch64",
           "name": "EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
-          "assetId": "821130222",
-          "size": 19166178,
-          "sha256": "493def959876f53245fec7454a17d86ade6fd143f84bdc6cb514cf529ee70efb",
+          "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-31_1798729286/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
+          "assetId": "978647896",
+          "size": 19769315,
+          "sha256": "81b41b4911b23cb884c7679c8c97e8a7debaa86bb6b5881957ff6bd97a4f11fd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 18507,
+              "bytesUsed": 18545,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-02_1796196558"
+            "sourceUrl": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/tag/2.4.3-19%402026-12-31_1798729286"
           }
         }
       ]

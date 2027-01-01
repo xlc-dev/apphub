@@ -2,19 +2,19 @@
   "appId": "io.github.gnacho.Scribe",
   "releases": [
     {
-      "version": "v0.4.1",
-      "publishedAt": "2026-12-27T11:40:21Z",
-      "page": "https://github.com/gnacho/scribe/releases/tag/v0.4.1",
-      "notes": "In the Flatpak a document reaches Scribe through the document portal, which hands it over as a lone file in a directory of its own. The folder the document actually lives in does not come with it, so the images next to it cannot be read. Scribe used to blame itself for that: adding an image failed with \"Could not save the image\" when it was the sandbox refusing the `mkdir`.\n\nThis release closes that path.\n\nThank you [@pivica](https://github.com/pivica), who wrote the folder access feature and sent it as a pull request, and who also caught that a new tab stayed blank in a narrow window.\n\n### Added\n\n- **Access to the document's folder, offered when it is needed** (#316, sent as #323). A bar offers to allow access through the system's folder dialog. The allowed folders are remembered, so the question comes once per folder and not once per document. The portal never reveals the real path, so the folder is recognised by the document's name, size and dates inside it. An image that this access still cannot show says so in its place.\n\n### Fixed\n\n- **A document opened without its folder says why it has no images** (#318).\n- **Saving no longer invents a sibling path the user cannot reach** (#321): given a name without a Markdown extension, Scribe wrote to a path it built next to the one the save dialog had granted. Inside a sandbox that path does not have to exist, and worse, it does not have to fail.\n- **A new tab shows its text at once in a narrow window** (#325): the view waited for margins that never change there, so only the two second safety timer showed it.\n\n### Changed\n\n- **The Flatpak manifest in this repository matches the one users install** (#315). The two `--filesystem` grants Flathub does not give are gone; keeping them only hid the portal path while testing locally.\n\n### Internal\n\n- **The scroll tests run on a GTK that carries the fix** (#322, #310). They skip on the GTK 4.14.5 of ubuntu-24.04, which left the whole point of #265 checked by nobody, so the same set runs again on fedora:latest with GTK 4.24, the order of GTK users actually have.\n\n---\n\nPackages for Debian, Fedora and the AppImage are attached below, and the Flatpak follows on Flathub.\n\n**Full changelog**: https://github.com/gnacho/scribe/compare/v0.4.0...v0.4.1",
-      "releaseId": "499486525",
+      "version": "v0.4.2",
+      "publishedAt": "2027-01-01T07:33:11Z",
+      "page": "https://github.com/gnacho/scribe/releases/tag/v0.4.2",
+      "notes": "Scribe now speaks twelve languages, and the snapshots it keeps of unsaved\ndocuments are private to the user who wrote them.\n\n### Added\n\n- **The interface in twelve languages** (#328, #329): besides English and\n  Spanish, Scribe is now in German, French, Italian, Brazilian Portuguese,\n  Russian, Simplified Chinese, Japanese, Dutch, Polish, Czech and Swedish. It\n  follows the system language. In Japanese and Chinese the access keys sit on a\n  Latin letter in parentheses, as in the rest of GNOME, so Alt can reach them.\n  The Flatpak, deb, rpm, AppImage and `make install` all ship every language.\n\n### Security\n\n- **Recovery snapshots are no longer readable by other accounts** (#330, #331,\n  #332, #333): the snapshots of unsaved documents were written with the default\n  umask, so on most systems the directory was `755` and every snapshot `644`.\n  They hold text the user chose not to save yet, in a place they never picked.\n  The directory is now `0700` and each snapshot `0600` from the moment it is\n  created. Snapshots and directories left by earlier versions are tightened\n  when Scribe starts, even if nothing is ever saved.",
+      "releaseId": "506237636",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Scribe-0.4.1-x86_64.AppImage",
-          "url": "https://github.com/gnacho/scribe/releases/download/v0.4.1/Scribe-0.4.1-x86_64.AppImage",
-          "assetId": "951951802",
-          "size": 33425912,
-          "sha256": "4526da4af4531c4fe83e649db14c99ef5067affd7c03494d6c9ec7420677f919",
+          "name": "Scribe-0.4.2-x86_64.AppImage",
+          "url": "https://github.com/gnacho/scribe/releases/download/v0.4.2/Scribe-0.4.2-x86_64.AppImage",
+          "assetId": "982482515",
+          "size": 33466872,
+          "sha256": "58adfc52ea682430fa12ddfeb39ebe0631ac178e1895e56ea0f2b332c8861e01",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -29,13 +29,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 944632,
-              "bytesUsed": 32480274,
-              "inodes": 140,
+              "bytesUsed": 32522072,
+              "inodes": 173,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/gnacho/scribe/releases/tag/v0.4.1"
+            "sourceUrl": "https://github.com/gnacho/scribe/releases/tag/v0.4.2"
           }
         }
       ]

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "revision": "2f1f831dc0135b0d2dd4e79581d9c5ff371cfccdd5757d033a56139a1098a649",
-  "generatedAt": "2026-12-31T12:07:29.360Z",
+  "revision": "9d89b2d7a02899f017cb42fc8f5b3fe53add26d36e18aa7022988f67c62a3bf0",
+  "generatedAt": "2027-01-01T12:29:41.162Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -10035,14 +10035,14 @@
         }
       },
       "release": {
-        "version": "2.4.3-19@2026-12-02_1796196558",
-        "publishedAt": "2026-12-02T07:29:20Z",
+        "version": "2.4.3-19@2026-12-31_1798729286",
+        "publishedAt": "2026-12-31T15:01:27Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
-            "size": 19803833,
-            "sha256": "3766f2495c5e332d0fb8714708b52796b367ccb74a7c9dcdefebe130bca40e82",
+            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-31_1798729286/EasyTAG-2.4.3-19-anylinux-x86_64.AppImage",
+            "size": 20410964,
+            "sha256": "55a96dd6e3a2c52030b7e263dcbb8a4524b7800baccc8f1d052f3f1450f7ab93",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -10051,7 +10051,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 18505,
+                "bytesUsed": 18543,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -10060,9 +10060,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-02_1796196558/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
-            "size": 19166178,
-            "sha256": "493def959876f53245fec7454a17d86ade6fd143f84bdc6cb514cf529ee70efb",
+            "url": "https://github.com/pkgforge-dev/EasyTAG-AppImage/releases/download/2.4.3-19%402026-12-31_1798729286/EasyTAG-2.4.3-19-anylinux-aarch64.AppImage",
+            "size": 19769315,
+            "sha256": "81b41b4911b23cb884c7679c8c97e8a7debaa86bb6b5881957ff6bd97a4f11fd",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -10071,7 +10071,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 18507,
+                "bytesUsed": 18545,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -11706,14 +11706,14 @@
         }
       },
       "release": {
-        "version": "162.0.2@2026-12-23_1798037306",
-        "publishedAt": "2026-12-23T14:48:27Z",
+        "version": "162.0.2@2027-01-01_1798780210",
+        "publishedAt": "2027-01-01T05:10:11Z",
         "artifacts": [
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-aarch64.AppImage",
-            "size": 192806228,
-            "sha256": "70482f361400f88a9cf6fdb7eca4659c4297005d91f198e0786acd28890df01a",
+            "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402027-01-01_1798780210/Firefox-162.0.2-anylinux-aarch64.AppImage",
+            "size": 193013694,
+            "sha256": "93d8b4331a49aeb1ba85115b41e13bc678ba4a62b61ab4e2ba02d1a77baf7ea0",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -11731,9 +11731,9 @@
           },
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-x86_64.AppImage",
-            "size": 207956194,
-            "sha256": "eb20112d8c7ed05d326d0a5f87b58fab3980ed1f1eb3978db95858ff732714d2",
+            "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402027-01-01_1798780210/Firefox-162.0.2-anylinux-x86_64.AppImage",
+            "size": 208185726,
+            "sha256": "f16151b47ae59a8580e2093c55f92a78c2970deec6a693992a79b62794c20a68",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -21993,41 +21993,45 @@
         }
       },
       "release": {
-        "version": "1.32.1@2026-11-01_1793502446",
-        "publishedAt": "2026-11-01T03:07:27Z",
+        "version": "1.32.1@2027-01-01_1798778047",
+        "publishedAt": "2027-01-01T04:34:09Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/mednafen-AppImage/releases/download/1.32.1%402026-11-01_1793502446/Mednafen_Emulator-1.32.1-anylinux-x86_64.AppImage",
-            "size": 24603612,
-            "sha256": "b7bd4bada8d84d9789ee3c7f341c032727691ca76c73f29124340112a37201f4",
+            "url": "https://github.com/pkgforge-dev/mednafen-AppImage/releases/download/1.32.1%402027-01-01_1798778047/Mednafen_Emulator-1.32.1-anylinux-x86_64.AppImage",
+            "size": 22790111,
+            "sha256": "7b1abc084eff8948820a990407ec8cb5d29b11432fbf2017ab9897d71214f876",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 23096596
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 31620,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/mednafen-AppImage/releases/download/1.32.1%402026-11-01_1793502446/Mednafen_Emulator-1.32.1-anylinux-aarch64.AppImage",
-            "size": 22876038,
-            "sha256": "78f11bb7b90fd00353077fabb51651c60a07d9aab4643fa552f12fa566a4df6c",
+            "url": "https://github.com/pkgforge-dev/mednafen-AppImage/releases/download/1.32.1%402027-01-01_1798778047/Mednafen_Emulator-1.32.1-anylinux-aarch64.AppImage",
+            "size": 21356992,
+            "sha256": "2ef8cdaf06f388890561e76c7659b0f9e7ccc4f501c44bab8ebe385d8d2ab2b3",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 21497990
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 31622,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -23603,14 +23607,14 @@
         }
       },
       "release": {
-        "version": "3.23.4-1@2026-12-02_1796197102",
-        "publishedAt": "2026-12-02T07:38:24Z",
+        "version": "3.23.5-1@2026-12-31_1798729678",
+        "publishedAt": "2026-12-31T15:08:00Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.4-1%402026-12-02_1796197102/nomacs-3.23.4-1-anylinux-x86_64.AppImage",
-            "size": 62288159,
-            "sha256": "365d84367b2577f0e7cdd00a9ad217ae9aee851a4ba94d597b0220c19d8008ca",
+            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402026-12-31_1798729678/nomacs-3.23.5-1-anylinux-x86_64.AppImage",
+            "size": 62667728,
+            "sha256": "a0eaf17a7cbd5e0d9bb1a8df7a814e8833ede34017fefdef8a65186658876767",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -23619,7 +23623,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 2155,
+                "bytesUsed": 2190,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -23628,9 +23632,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.4-1%402026-12-02_1796197102/nomacs-3.23.4-1-anylinux-aarch64.AppImage",
-            "size": 48606572,
-            "sha256": "84075c05f54aa30bbacce81952d174fb590c25d69029dafa6c00d58f13176d2b",
+            "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402026-12-31_1798729678/nomacs-3.23.5-1-anylinux-aarch64.AppImage",
+            "size": 48730203,
+            "sha256": "dc642ac78946f903403a949c0fbce1097c7bc1008800bfa766541dc84eeca522",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -23639,7 +23643,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 2153,
+                "bytesUsed": 2189,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -27338,41 +27342,45 @@
         }
       },
       "release": {
-        "version": "3.7.2.r29.gf99e0b1c-1@2026-11-01_1793504711",
-        "publishedAt": "2026-11-01T03:45:12Z",
+        "version": "3.7.2.r29.gf99e0b1c-1@2027-01-01_1798779382",
+        "publishedAt": "2027-01-01T04:56:24Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-x86_64.AppImage",
-            "size": 17506778,
-            "sha256": "78b1f33c014a669201e9392e9351028009467f4944928ccd3b93bcea8dc1fc57",
+            "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-x86_64.AppImage",
+            "size": 17118886,
+            "sha256": "5240f2beddd4b28dcf940536ada56ed77c6c4b29b87b9141beb9900e13689685",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 62,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1507016,
-                "bytesUsed": 15999762
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 11676,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402026-11-01_1793504711/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-aarch64.AppImage",
-            "size": 17300727,
-            "sha256": "2a9ed9faf0af665e6013e5806cda2c514c83ec8ab4bb8c9aa9c0fc75883ab4c3",
+            "url": "https://github.com/pkgforge-dev/Polybar-AppImage/releases/download/3.7.2.r29.gf99e0b1c-1%402027-01-01_1798779382/polybar-3.7.2.r29.gf99e0b1c-1-anylinux-aarch64.AppImage",
+            "size": 16904911,
+            "sha256": "97bd51984cdf86c31c1ec72890ea096c84272df5e4b72301c3c46c073902a895",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
               "elfClass": 64,
               "elfMachine": 183,
               "archive": {
-                "format": "dwarfs",
-                "offset": 1378048,
-                "bytesUsed": 15922679
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 11677,
+                "inodes": 4,
+                "blockSize": 131072
               }
             },
             "installable": true
@@ -27919,14 +27927,14 @@
         }
       },
       "release": {
-        "version": "0.5.1-2@2026-12-22_1797964786",
-        "publishedAt": "2026-12-22T18:39:48Z",
+        "version": "0.6.0@2026-12-31_1798740903",
+        "publishedAt": "2026-12-31T18:15:05Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.5.1-2%402026-12-22_1797964786/QuantumLauncher-0.5.1-2-anylinux-x86_64.AppImage",
-            "size": 30535361,
-            "sha256": "28771fb8e18d2d67ac0e4f21a21b354f10604cfa12710348338af5c226d1705e",
+            "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.6.0%402026-12-31_1798740903/QuantumLauncher-0.6.0-anylinux-x86_64.AppImage",
+            "size": 32380408,
+            "sha256": "ff312a686499a6bb55d37b7d2fe89a84a880e2d5beb86f49cb05e207c3d37994",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -27935,7 +27943,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1500392,
-                "bytesUsed": 20366,
+                "bytesUsed": 20422,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -27944,9 +27952,9 @@
           },
           {
             "architecture": "aarch64",
-            "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.5.1-2%402026-12-22_1797964786/QuantumLauncher-0.5.1-2-anylinux-aarch64.AppImage",
-            "size": 31387987,
-            "sha256": "11b78ffed79c446e1d3ca5e046ff7126d487ced1a896478a0a456d811515dd59",
+            "url": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced/releases/download/0.6.0%402026-12-31_1798740903/QuantumLauncher-0.6.0-anylinux-aarch64.AppImage",
+            "size": 33241269,
+            "sha256": "d14bc63dbbb5b5d5ed90d1aa761de947210deab411056df62784ac06a339e132",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -27955,7 +27963,7 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 1373592,
-                "bytesUsed": 20367,
+                "bytesUsed": 20423,
                 "inodes": 4,
                 "blockSize": 131072
               }
@@ -29414,14 +29422,14 @@
         }
       },
       "release": {
-        "version": "v0.4.1",
-        "publishedAt": "2026-12-27T11:40:21Z",
+        "version": "v0.4.2",
+        "publishedAt": "2027-01-01T07:33:11Z",
         "artifacts": [
           {
             "architecture": "x86_64",
-            "url": "https://github.com/gnacho/scribe/releases/download/v0.4.1/Scribe-0.4.1-x86_64.AppImage",
-            "size": 33425912,
-            "sha256": "4526da4af4531c4fe83e649db14c99ef5067affd7c03494d6c9ec7420677f919",
+            "url": "https://github.com/gnacho/scribe/releases/download/v0.4.2/Scribe-0.4.2-x86_64.AppImage",
+            "size": 33466872,
+            "sha256": "58adfc52ea682430fa12ddfeb39ebe0631ac178e1895e56ea0f2b332c8861e01",
             "inspection": {
               "format": "appimage",
               "runtimeType": 2,
@@ -29430,8 +29438,8 @@
               "archive": {
                 "format": "squashfs",
                 "offset": 944632,
-                "bytesUsed": 32480274,
-                "inodes": 140,
+                "bytesUsed": 32522072,
+                "inodes": 173,
                 "blockSize": 131072
               }
             },

@@ -2,18 +2,18 @@
   "appId": "org.mozilla.firefox",
   "releases": [
     {
-      "version": "162.0.2@2026-12-23_1798037306",
-      "publishedAt": "2026-12-23T14:48:27Z",
-      "page": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306",
-      "releaseId": "494744217",
+      "version": "162.0.2@2027-01-01_1798780210",
+      "publishedAt": "2027-01-01T05:10:11Z",
+      "page": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402027-01-01_1798780210",
+      "releaseId": "506149468",
       "artifacts": [
         {
           "architecture": "aarch64",
           "name": "Firefox-162.0.2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-aarch64.AppImage",
-          "assetId": "928601062",
-          "size": 192806228,
-          "sha256": "70482f361400f88a9cf6fdb7eca4659c4297005d91f198e0786acd28890df01a",
+          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402027-01-01_1798780210/Firefox-162.0.2-anylinux-aarch64.AppImage",
+          "assetId": "981963122",
+          "size": 193013694,
+          "sha256": "93d8b4331a49aeb1ba85115b41e13bc678ba4a62b61ab4e2ba02d1a77baf7ea0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306"
+            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402027-01-01_1798780210"
           }
         },
         {
           "architecture": "x86_64",
           "name": "Firefox-162.0.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402026-12-23_1798037306/Firefox-162.0.2-anylinux-x86_64.AppImage",
-          "assetId": "928601073",
-          "size": 207956194,
-          "sha256": "eb20112d8c7ed05d326d0a5f87b58fab3980ed1f1eb3978db95858ff732714d2",
+          "url": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/download/162.0.2%402027-01-01_1798780210/Firefox-162.0.2-anylinux-x86_64.AppImage",
+          "assetId": "981963119",
+          "size": 208185726,
+          "sha256": "f16151b47ae59a8580e2093c55f92a78c2970deec6a693992a79b62794c20a68",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402026-12-23_1798037306"
+            "sourceUrl": "https://github.com/pkgforge-dev/Firefox-AppImage/releases/tag/162.0.2%402027-01-01_1798780210"
           }
         }
       ]
