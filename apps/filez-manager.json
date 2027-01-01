@@ -1,0 +1,67 @@
+{
+  "appstream": {
+    "type": "url",
+    "id": "com.gitlab.lzzed07.FileZManager",
+    "url": "https://gitlab.com/lzzed07/filez-manager/-/raw/main/packaging/com.gitlab.lzzed07.FileZManager.metainfo.xml?ref_type=heads",
+    "media": {
+      "icon": "https://gitlab.com/lzzed07/filez-manager/-/raw/main/packaging/hicolor/256x256/apps/filez-manager.png?ref_type=heads"
+    }
+  },
+  "addedAt": "2026-12-30",
+  "origin": {
+    "type": "third-party"
+  },
+  "releaseSource": {
+    "type": "github",
+    "repository": "lordzed/filez-manager",
+    "tags": "v*"
+  },
+  "sandbox": {
+    "network": "full",
+    "audio": "full",
+    "display": "wayland-or-x11",
+    "processes": "isolated",
+    "ipc": false,
+    "filesystem": [
+      {
+        "location": "downloads",
+        "access": "read-write"
+      }
+    ],
+    "devices": ["gpu"],
+    "sessionBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "com.gitlab.lzzed07.FileZManager",
+          "access": "own"
+        },
+        {
+          "name": "org.freedesktop.Notifications",
+          "access": "talk"
+        },
+        {
+          "name": "org.kde.StatusNotifierWatcher",
+          "access": "talk"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.FileZManager",
+          "access": "own"
+        },
+        {
+          "name": "org.mpris.MediaPlayer2.com.gitlab.lzzed07.FileZManager",
+          "access": "own"
+        }
+      ]
+    },
+    "systemBus": {
+      "access": "filtered",
+      "rules": [
+        {
+          "name": "org.freedesktop.login1",
+          "access": "talk"
+        }
+      ]
+    }
+  }
+}
