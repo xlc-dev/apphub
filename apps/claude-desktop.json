@@ -85,10 +85,6 @@
         {
           "caption": "Claude Desktop chat workspace interface",
           "source": "https://raw.githubusercontent.com/aaddrick/claude-desktop-debian/main/docs/images/claude-desktop-screenshot1.png"
-        },
-        {
-          "caption": "Claude Desktop conversation and settings view",
-          "source": "https://raw.githubusercontent.com/aaddrick/claude-desktop-debian/main/docs/images/claude-desktop-screenshot2.png"
         }
       ]
     }
@@ -155,6 +151,7 @@
           "access": "talk"
         }
       ]
-    }
+    },
+    "version": 1
   }
 }

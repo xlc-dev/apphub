@@ -75,10 +75,6 @@
         {
           "caption": "PhotoGIMP application window showing the Photoshop-style layout",
           "source": "https://raw.githubusercontent.com/Diolinux/PhotoGIMP/master/screenshots/photogimp_3_-_diolinux.png"
-        },
-        {
-          "caption": "PhotoGIMP custom startup splash screen",
-          "source": "https://raw.githubusercontent.com/Diolinux/PhotoGIMP/master/.config/GIMP/3.0/splashes/splash-screen-2025-v2.png"
         }
       ]
     }
@@ -115,6 +111,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

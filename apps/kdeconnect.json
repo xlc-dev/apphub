@@ -90,8 +90,8 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/kdeconnect.png",
       "screenshots": [
         {
-          "caption": "KDE Connect window showing remembered devices sidebar, host settings button, and mobile app store links",
-          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/kdeconnect/main-window.webp"
+          "caption": "KDE Connect settings window showing paired devices and available plugins",
+          "source": "https://cdn.kde.org/screenshots/kdeconnect/kcm.png"
         }
       ]
     }
@@ -154,6 +154,7 @@
           "access": "talk"
         }
       ]
-    }
+    },
+    "version": 1
   }
 }

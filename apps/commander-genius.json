@@ -74,8 +74,8 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/commander-genius.png",
       "screenshots": [
         {
-          "caption": "Commander Genius startup screen displaying the No games detected notice with instructions to add or download games",
-          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/commander-genius/first-run.webp"
+          "caption": "Commander Genius running Commander Keen 4 in four-player multiplayer",
+          "source": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/screenshots/commander-genius/keen4-multiplayer.webp"
         }
       ]
     }
@@ -103,6 +103,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }

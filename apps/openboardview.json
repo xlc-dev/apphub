@@ -80,11 +80,11 @@
       "icon": "https://raw.githubusercontent.com/pkgforge-dev/Anylinux-Metadata/main/icons/openboardview.png",
       "screenshots": [
         {
-          "caption": "OpenBoardView interface screenshot 1",
+          "caption": "OpenBoardView circuit board layout showing pins, traces, and highlighted net",
           "source": "https://raw.githubusercontent.com/OpenBoardView/OpenBoardView/master/asset/screenshot.png"
         },
         {
-          "caption": "OpenBoardView interface screenshot 2",
+          "caption": "OpenBoardView PCB schematic view displaying pads, outlines, and component locations",
           "source": "https://raw.githubusercontent.com/OpenBoardView/OpenBoardView/master/asset/screenshot-halo.png"
         }
       ]
@@ -131,6 +131,7 @@
     "systemBus": {
       "access": "none",
       "rules": []
-    }
+    },
+    "version": 1
   }
 }
