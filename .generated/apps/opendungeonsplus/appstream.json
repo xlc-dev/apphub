@@ -1,0 +1,84 @@
+{
+  "id": "io.github.tomluchowski.OpenDungeonsPlus",
+  "name": "OpenDungeonsPlus",
+  "summary": "manage Creatures and Dungeons in the style of Dungeon Keeper",
+  "description": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "a better fork of Opendungeons : with enhanced editor and tile - geometry distortions"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "Feel free to say what do you think about new Fog of War system --- please contact me via Discord."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "The up to now console commands are in the package cheats. For example to call command fps with argument 30 type cheats.fps(30) APRIL 2023: Now with build-in PYTHON support in game console FEBRUARY 2023: Improved Combat Pit a.k.a Arena JANUARY 2023: Now with improved prison chamber."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NOTE: On some linux distros ( like OpenSuse) it might require the command \" xhost +local: \" as regular user to run, before the command \"flatpak run io.github.tomluchowski.OpenDungeonsPlus\" . The game REQUIRES the graphic option 'Separate Shading Objects' to be enabled."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "NOTE 2 : DO NOT mark dynamic shadows options as this is a future feature and won't work anywhere, it would only crash the game."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "type": "text",
+          "value": "OpenDungeons is an open source, real time strategy game sharing game elements with the Dungeon Keeper series and Evil Genius. Players build an underground dungeon which is inhabited by creatures. Players fight each other for control of the underground by indirectly commanding their creatures, directly casting spells in combat, and luring enemies into sinister traps."
+        }
+      ]
+    }
+  ],
+  "projectLicense": "GPL-3.0",
+  "developer": {
+    "name": "Thomas Luchowski",
+    "url": "https://discord.gg/K2JPXuchZV"
+  },
+  "homepage": "https://discord.gg/K2JPXuchZV",
+  "links": {
+    "bugtracker": "https://github.com/flathub/io.github.tomluchowski.OpenDungeonsPlus/issues",
+    "help": "https://discord.gg/K2JPXuchZV"
+  },
+  "contentRating": {
+    "label": "Early Childhood",
+    "minimumAge": 3
+  },
+  "keywords": [
+    "Dungeons",
+    "Strategy",
+    "Sim"
+  ],
+  "categories": [
+    "Game",
+    "StrategyGame"
+  ]
+}

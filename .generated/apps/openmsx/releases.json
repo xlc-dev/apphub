@@ -1,0 +1,103 @@
+{
+  "appId": "org.openmsx.openMSX",
+  "releases": [
+    {
+      "version": "22.0@2026-12-30_1798626855",
+      "publishedAt": "2026-12-30T10:34:17Z",
+      "page": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/tag/22.0%402026-12-30_1798626855",
+      "releaseId": "503770014",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "openMSX-22.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-x86_64.AppImage",
+          "assetId": "971016312",
+          "size": 27698809,
+          "sha256": "2504d683aa4b2d78eeb72773091321d3e17368d6148e72291d38e40908451016",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 23004,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/tag/22.0%402026-12-30_1798626855"
+          }
+        },
+        {
+          "architecture": "aarch64",
+          "name": "openMSX-22.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-aarch64.AppImage",
+          "assetId": "971016319",
+          "size": 26557103,
+          "sha256": "921cad185796574c4e6322e84a7c56a34811d6040141e189bb3de971cff39e33",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 183,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 23005,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/tag/22.0%402026-12-30_1798626855"
+          }
+        },
+        {
+          "architecture": "riscv64",
+          "name": "openMSX-22.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-riscv64.AppImage",
+          "assetId": "971016317",
+          "size": 25126030,
+          "sha256": "e0af09297632c8623b5fcef695148e98211cad4ff393c061c119fd6165af409e",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 243,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 23005,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/tag/22.0%402026-12-30_1798626855"
+          }
+        }
+      ]
+    }
+  ]
+}

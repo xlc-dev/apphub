@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "revision": "9d89b2d7a02899f017cb42fc8f5b3fe53add26d36e18aa7022988f67c62a3bf0",
-  "generatedAt": "2027-01-01T12:29:41.162Z",
+  "version": 1,
+  "revision": "fe9485ef4282afb3c322a7524a3946b52c0b5d8b33bf3dbce063c3b5aa7f8520",
+  "generatedAt": "2027-01-01T17:17:29.220Z",
   "apps": [
     {
       "id": "win.linuxping.git.12to11",
@@ -12,8 +12,7 @@
         "evidence": "https://github.com/pkgforge-dev/12to11-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f18f30f6280fb1cb5e7be8a644d725517adf3028c35913c0a2f28874cab050f2",
+        "sha256": "95d9c88a3e8c8324b8fa9833357950f634af3696dae50ef661a644354c849a66",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -86,8 +85,7 @@
         "evidence": "https://github.com/pkgforge-dev/AAAAXY-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e46d4709226709642fa4c1a1e529c0beafe393509a21fdb7b1809e4bd0406940",
+        "sha256": "c83ae872595241cd8c7c5de47d64885a4604b78d9a16904acae682975ab2f364",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -178,8 +176,7 @@
         "evidence": "https://github.com/pkgforge-dev/ABDownloadManager-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "6603d029712d434ce243fcd1349b247e604df4866ae7ef1644945c4d95eb48b5",
+        "sha256": "7482141a5b89035eea9ccbe4ca72e05b549da0a0a063303a71addb8e6635c696",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -274,8 +271,7 @@
         "evidence": "https://github.com/pkgforge-dev/Abaddon-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d93091ef60f57fd45493521291c997420f2ba9f3d336ee8c9ddaf84e56fe2e38",
+        "sha256": "40a49896d4220daf7cd164a69b03d7a5eb678e04db9515ec46c35c75fa13c141",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -381,8 +377,7 @@
         "evidence": "https://github.com/actualbudget/actual"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "acfcc6dac1262792f368af2332f365c69eca40d5468e4394e79af48f3b74beaf",
+        "sha256": "3fd77bcdd5d8e69ef89e4b983a4337f23b58ccde43a5fedd3f0fa007bec413ab",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -469,8 +464,7 @@
         "evidence": "https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a2555266d46f9547fc3b89f71ecfb6d169dfb26db08900848a1baf91d397d4e1",
+        "sha256": "6e1b17a876d2588f785ecdc9609272c7ee943b9c65170ad8fe7f92336dda971e",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -532,8 +526,7 @@
         "evidence": "https://github.com/pkgforge-dev/Aerofoil-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "80267eb1ae67bc6ffc4a43c80bec0bc7aa7cee5d2766379baffe05ada13c3ea2",
+        "sha256": "32304c654886b9b7b2daee340978535b2d868823799aab90af75fdc6d3e8237f",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -624,8 +617,7 @@
         "evidence": "https://github.com/pkgforge-dev/Akhenaten-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f2b06c3b8c1c902a8187bcb6cf7b8b3b95f6cb11728bbc5737ffc648dafc9fe7",
+        "sha256": "b7a993cd4cd44fd155994616b813cf5bf501276120c895542efcd7858b7629f0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -716,8 +708,7 @@
         "evidence": "https://github.com/meypod/al-quran"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "adabbd66c6ebd7bf85d4b1ee65d9ec5406a6ee65f74979ffac4f7fa6b0268d87",
+        "sha256": "be0c3b71dc1f2b88efa1670bdb892df6445a399250940a0a81086ad0f1830e33",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -779,8 +770,7 @@
         "evidence": "https://github.com/pkgforge-dev/alacritty-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "961bc02210e8871e9a062cc527e4f32331501ad3d109b122023624995d2c49aa",
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -862,8 +852,7 @@
         "evidence": "https://github.com/rn0x/altaqwaa-desktop"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "6dc562d5956f49568bf8fd6ed28f944b3b6ca3643857f0e3da8397e3248e36b5",
+        "sha256": "e3d32dc96a60f854ae5e8464ed2cbca7473be2fd4fd62f67e91191f157aae1b4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -933,8 +922,7 @@
         "evidence": "https://github.com/Shikakiben/AM-GUI"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b575041e08e8c20c560cf0d9eec988f2e500cae8b16cf0f6256c45a536667730",
+        "sha256": "223e24cfb48cfaacaf9b3adc2080c28de959f13d5d9c28b2d4e345f102b63312",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1047,8 +1035,7 @@
         "evidence": "https://github.com/pkgforge-dev/Amarok-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b14cf90fd64b4f5a6e04f9ce13d1c7a53a6199b496c4d1abf27fe87ce9eae0c3",
+        "sha256": "62e9f24816d8960bbd5979a4bf63ab17dda3ae78b1ec26cbd85b1ae0d26ccc04",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1191,8 +1178,7 @@
         "evidence": "https://github.com/pkgforge-dev/Amiberry-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a163bc69decb6b141d18b29f7523bd83b9dfb6dccbf79f1ba1941e08d62586a8",
+        "sha256": "65cde2361529e9e62146abb89e28f5fc2ab2d25e3edd82121df012c6e0a8c75c",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1292,8 +1278,7 @@
         "evidence": "https://github.com/OrangeDrangon/android-messages-desktop"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f3a3e23635d791b01431ca68003fe5771399c65fb374b07e1237671e82938529",
+        "sha256": "1e099da589954b544d1abf0b599020c500624ba49455640e352dac529fcd90f1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1383,8 +1368,7 @@
         "evidence": "https://github.com/pkgforge-dev/android-tools-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "81be2e98ce4c06c0545d2d7a0f32eef036f0ba28cec72d65ab57a9816a657654",
+        "sha256": "69b4c27f24822cec71708cbb7d29bf0b80d58841133d2c76da053ab8f0e363c7",
         "policy": {
           "network": "full",
           "display": "none",
@@ -1446,8 +1430,7 @@
         "evidence": "https://github.com/pkgforge-dev/android_translation_layer-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c3b0cf2b035f1e8f42eed51bb04ae8d84c6c4953e6638e4e659d95afd1511809",
+        "sha256": "78f68c58d69232346dc2f1a3b23b0a9f6a6ba19f18bd38e8c18a03ae7a098b2f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1547,8 +1530,7 @@
         "evidence": "https://github.com/pkgforge-dev/anki-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e95ec3bb063edd006f6e2ea5a9f1c8a92a075fefd3e73411574e047b7a6b7274",
+        "sha256": "1142b73a75ea6b8deb5b2ca494d01520c4ad0bb6aebafa9665bbe9bd60729d93",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1646,8 +1628,7 @@
         "evidence": "https://github.com/morfredus/ant-renamer-qt"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f09ef34d46a4647a35831162db71aa10f7edc3f62fc817f1e34b645a66205a3d",
+        "sha256": "a987ead865ddb006a88e6fae7555a81c5f7f408be718263a7156d72aacf154a8",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -1721,8 +1702,7 @@
         "evidence": "https://github.com/pkgforge-dev/Antigravity-IDE-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8a79bdc7e0b0718e67340757da16464ed23b50ae79364f69e1e1bace85795f2b",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1830,8 +1810,7 @@
         "evidence": "https://github.com/pkgforge-dev/Antigravity-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8a79bdc7e0b0718e67340757da16464ed23b50ae79364f69e1e1bace85795f2b",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -1939,8 +1918,7 @@
         "evidence": "https://github.com/anyproto/anytype-ts"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "40e95c09dabb4703c8cc69bdddeb3c43dcf315d19c82b1e5f19bed2f59a2f139",
+        "sha256": "e8a7f2d54ee2af43edc785c5f90bd4462734f20e07cbc66ec47077167df96ead",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2014,8 +1992,7 @@
         "evidence": "https://github.com/kem-a/AppManager"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "416786c942c24e4c994fb527a745368867a12275dc236458d5288cf1d99d835b",
+        "sha256": "d6e8598afbd3554da9342b9af3677debba1fe66c03ea26b00c60dedf42914753",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2106,8 +2083,7 @@
         "evidence": "https://github.com/pkgforge-dev/ares-emu-appimage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "22763fbb32ed5ad29ffaec20e0a8b6b5e608b9cf72da1039ba162130887bdd97",
+        "sha256": "af8417acf7427e6d9d98853d45884d1066c14b1cb18dca9d257ae30a91fa8f61",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -2207,8 +2183,7 @@
         "evidence": "https://github.com/pkgforge-dev/Audacious-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c67e2831c59f9bd39412c75022b166e866741aaa87fac5ffde81b12c17872cd2",
+        "sha256": "fc71d729813ca07813c6481e2eada4853614822f5c5eec2d5e12c6d4eb270120",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2331,8 +2306,7 @@
         "evidence": "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3acf7a02907bf5e23d79db10e6d4595bc2883ccbc6f411be412709539bd6efe7",
+        "sha256": "12d5428753e29d33805c94cd5afe58b263b077f261457eb88f3d310e30540c8d",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -2435,8 +2409,7 @@
         "evidence": "https://github.com/pkgforge-dev/Audio-Sharing-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "adc9b806421df5ae953199d2def7ce3a98aa246182dfddc0e18c5a8760a0296a",
+        "sha256": "0d65e494a24f25b48a4e2e443f2c211ff24dc9b1b1046c672de3fd1156376946",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2522,8 +2495,7 @@
         "evidence": "https://github.com/pkgforge-dev/Augustus-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fa03652a50a5fb69cb08160dc891ca668dffdec4809b6673f0b486b44cad97c2",
+        "sha256": "a7398a2446c2ea93132125770e8fea32f57cda46579621867dcad35816b024a6",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -2629,8 +2601,7 @@
         "evidence": "https://github.com/pkgforge-dev/Authenticator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -2707,8 +2678,7 @@
         "evidence": "https://github.com/pkgforge-dev/Awakened-POE-Trade-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4d59d1f3973b8e8e54a9917bded3538d3f72b1e497e92a6dddc8fd524ebce2c7",
+        "sha256": "3ab61da698637916fa2bb291cb2175a027ed4754d7f96a0472aa305026a0f7ef",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -2779,8 +2749,7 @@
         "evidence": "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d33ee651b5919fe7bfca161d3007aa477c63320c57e753e77ac02ddc9f6e2199",
+        "sha256": "a0137ee83e929d6338ebbca9f44d6a5f727e61e151801aa1737a6dcda343d7a5",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -2896,8 +2865,7 @@
         "evidence": "https://github.com/pkgforge-dev/BanjoRecomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -2975,8 +2943,7 @@
         "evidence": "https://github.com/pkgforge-dev/BasiliskII-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b72892f0688b8801069761bd0064a4a30f46f5ca84ad86d2cad54df63d2cc47b",
+        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3053,8 +3020,7 @@
         "evidence": "https://github.com/tazihad/bengal-download-manager"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c6100b2aaca8798f8e103bc1db14140cce7ace94eae93b7236de6604a8b594a9",
+        "sha256": "2d9c56ab8859b3ac601db573dfc9b303d7e598197a8a73b88b6a0fdeb997c2b4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3165,8 +3131,7 @@
         "evidence": "https://github.com/pkgforge-dev/BetterMediaInfo-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "cb27fb084a5644222a68f23c3450467b55a49c38e512e306b7141dbc15ffa10d",
+        "sha256": "50cc5e5561df02270d4bc7460f1e2ff830261e31a1a7c0bc015599c8502aafcd",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -3234,8 +3199,7 @@
         "evidence": "https://github.com/pkgforge-dev/BibleTime-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "cea1c5776efd8cafe4db303f91354b7fd520b8f6d1b623237ea23b7c78d78085",
+        "sha256": "49b875fbf16dd01d94e64d9dd6668d0cf2c86d280c820647a13b4a24dc867c0b",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3349,8 +3313,7 @@
         "evidence": "https://github.com/pkgforge-dev/BigPEmu-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b926d5cb7fee1014c299c22a389adce5ff6e0d515071942ac7cd9df1ab74d8ed",
+        "sha256": "6c0260f11b5f048bf3928c5ea014f2c704e8d32e5f1bd82c73e220f297ed5325",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3446,8 +3409,7 @@
         "evidence": "https://github.com/bitwarden/clients"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b919314f1287797036d54328cf0b8e3ee60e9709de751aab6c91ac35c793a07b",
+        "sha256": "3e33f31c2eb0bf21dc1561ffe9eeaf3bb5a3fc71ffcbfe458f12aeb9174e0733",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3551,8 +3513,7 @@
         "evidence": "https://github.com/pkgforge-dev/Blender-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ba7691c74e68db9296e1c79289535c1472be9168a84fae1db1775a6431e9f810",
+        "sha256": "d960529a1d25e73c3ef626931e613bc2fbbfa2eb4b753668b63ba225db04710d",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3627,8 +3588,7 @@
         "evidence": "https://github.com/JannisX11/blockbench"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b2d301921b91032e0ff345fa2565b36d92394b110fd0fe758e377de213958c76",
+        "sha256": "51919c0497401ab18123ad48ca2dea18c9774349854d05d3069852f104f6368d",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -3731,8 +3691,7 @@
         "evidence": "https://github.com/pkgforge-dev/BM64Recomp-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -3810,8 +3769,7 @@
         "evidence": "https://github.com/pkgforge-dev/BMHeroRecomp-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -3889,8 +3847,7 @@
         "evidence": "https://github.com/pkgforge-dev/Brave-Origin-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0f5d4f80e2e8d09a7e85301fff3e20f1269b640c6838b44bfb89e04e750e61f9",
+        "sha256": "e00b5fdab196af0773cd49729165d3ea57aa3894d380c2ff90bbd91643d399d2",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4007,8 +3964,7 @@
         "evidence": "https://github.com/pkgforge-dev/Bulky-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "64d8021daacbaadf81ed8c44cacc76c9259cebac04d0147939c8927984f98657",
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -4090,8 +4046,7 @@
         "evidence": "https://github.com/pkgforge-dev/C-Dogs_SDL-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4342ba78887244f421c55ef9db5b93b44c1b30c6da24766c14087a9c3cff350f",
+        "sha256": "e88ca664f5ddf8edbf08514a53297d2cba8cdad884159760480028fcb833f1c9",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4197,8 +4152,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "da4092e0fcc88c260f68e19de6f4b2a5bdf55a316168b63e8ba32ee1db61ad79",
+        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4275,8 +4229,7 @@
         "evidence": "https://github.com/pkgforge-dev/Candle-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "368e2e04e87b228c11906335a68bbdb14fde00ed472457499d7b5e9ed4b39130",
+        "sha256": "5ea5abafe020d14d908f3c89005f68a9b5dd1e52a0c31945b6cae9dc6690c0ce",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -4359,8 +4312,7 @@
         "evidence": "https://github.com/Link4Electronics/Carpocalypse2"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372eee6b21acdbfb5ad0dc25c0b4a3a06cdb15da032dad1d483b1c935f7c28c2",
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4439,8 +4391,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cartridges-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "54562b024edc73b40ae45b49ffba73fdac63b67c18a3408b492d6c27387288fd",
+        "sha256": "85b0e918851bd7acc97289982b81c5ff565256bfcee92d3230d4fa2f0f2c7148",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4527,8 +4478,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -4606,8 +4556,7 @@
         "evidence": "https://github.com/pkgforge-dev/CatacombGL-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -4705,8 +4654,7 @@
         "evidence": "https://github.com/pkgforge-dev/Catfish-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "511383ebcb32aafed3f7a4272478a0f121e596135c98b8ff1700d26ce7709dcf",
+        "sha256": "9e3dc0227f4053912949b45048c008f6045a2bd752a31d5289abe2d08bfb301d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -4801,8 +4749,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cemu-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "2dc5e09d19f2307df3504e2a1056a6fbb03ea6ad29d564b2be155ca4d005d8f9",
+        "sha256": "3b758503bb5513945cd174826f65ff554c400d1801a2cc5b78d7d7bc9da1f81e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -4898,8 +4845,7 @@
         "evidence": "https://github.com/pkgforge-dev/ChatGPT-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b9af8fc3e5158d142c58a9355d9f32913641e38c04b09b113dd196941b43bf15",
+        "sha256": "0e76d95e2970d790bd75386c1fd624d4a08c4023b3eb95c79356be1a42bc58e1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5012,8 +4958,7 @@
         "evidence": "https://github.com/pkgforge-dev/ChiPass-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "405a3adaa7c1ad8888c1de7f3d076e9b0d3984fdefabc3e0260a06ef1170a3ec",
+        "sha256": "ea73b39c488e95456272636d26f37913f2de1fb881f7c8fd4725ff178f57a04e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5136,8 +5081,7 @@
         "evidence": "https://github.com/pkgforge-dev/Chocolate-Stunts-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -5215,8 +5159,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cine-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0c9601c6a853656ea20d97635abe7e6e8ef82df3582801411a03b75014f38426",
+        "sha256": "87e6ee1d675041d26d733a174dd97f7dbbf38d6f93996ba18245767ae0f4f982",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5302,8 +5245,7 @@
         "evidence": "https://github.com/pkgforge-dev/Clapper-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "34047ede787672ee9d13bacc54fd5168369582cf94732aa4e5ede495cabf4bbb",
+        "sha256": "1f05078409ce531e91afb4e85267cdf401f955a1dee19f0b52342acdf0caeb67",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5399,8 +5341,7 @@
         "evidence": "https://github.com/pkgforge-dev/ClassicImageViewer-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4e92d25262c2fbe02ae1e826dce4a1180ce16130e9a22daefcba65075f3e6423",
+        "sha256": "5ad32be1f87580d0446466e1b318dbc5a35b26f9841be395cc618bae3c0c4756",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -5496,8 +5437,7 @@
         "evidence": "https://github.com/pkgforge-dev/ClassiCube-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5595,8 +5535,7 @@
         "evidence": "https://github.com/pkgforge-dev/claude-code-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e00e3fe1173d414b3ced23eed7bce9d6d872e294ce8612d25d766aeddf02f80e",
+        "sha256": "d8a2927019ee3c85fcd8c6d1f6fd901419ab396fcd3a702573b344b3fb41b58b",
         "policy": {
           "network": "full",
           "display": "none",
@@ -5676,8 +5615,7 @@
         "evidence": "https://github.com/pkgforge-dev/Claude-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ac656e7f6c7d5d015215457a7c7925cfd3e80248128446c13be8b8aa0ac1c125",
+        "sha256": "a078cf4dcf5900e7177747e64748d98f15169cac78f475ac3a5013c05fe84020",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5794,8 +5732,7 @@
         "evidence": "https://github.com/pkgforge-dev/Claws-Mail-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a228167f75923ec55136ba3cb83f1a7d7c89f41c7afc9ac6e06dc48f48d0e6d4",
+        "sha256": "8d9c5de0fe4453616ca9db2d8035e935a42aee6e1009acf7b9f7bdd8db890620",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -5884,8 +5821,7 @@
         "evidence": "https://github.com/pkgforge-dev/Clementine-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "6cae101358eab0cdc4deb45eba8fc9af4aa618ec9c002e4902bf21235a399eae",
+        "sha256": "3e568fd54018986c5dead53e337991a33ff5253381aadc8bb10a414855421d49",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -6016,8 +5952,7 @@
         "evidence": "https://github.com/trb346/cli-chess"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "20fa8d041811e45dd3269c75230ced0609cd3c17cfc1ea0af5c0f6d8f827a9ae",
+        "sha256": "1bd68101cc61d5722205f0f68a031fed2bee708fdc0bbaad2446c7831235b92d",
         "policy": {
           "network": "full",
           "display": "none",
@@ -6088,8 +6023,7 @@
         "evidence": "https://github.com/pkgforge-dev/CLK-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6163,8 +6097,7 @@
         "evidence": "https://github.com/pkgforge-dev/CloneHero-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3453f6589bf2e30f92454f8fc6907f457a535867a09b8bebf8e84701de001589",
+        "sha256": "478e8bf8e07e925525687cf17426dc2e122c07f165c6a5de80b920f347a46a70",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -6233,8 +6166,7 @@
         "evidence": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6312,8 +6244,7 @@
         "evidence": "https://github.com/pkgforge-dev/CollaboraOffice-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3ca3b84e8b5d288ba09d7d92398fb8865c9db1e037c018a52d520d38c05ae1c5",
+        "sha256": "21ce1d23666ffb771e80854f19dcd97f7cc96f883ea22805cbe4fdbd73e4fc51",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -6407,8 +6338,7 @@
         "evidence": "https://github.com/pkgforge-dev/Collision-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6485,8 +6415,7 @@
         "evidence": "https://github.com/pkgforge-dev/Commander-Genius-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6564,8 +6493,7 @@
         "evidence": "https://github.com/pkgforge-dev/Constrict-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d38056332e59b7e13a7e28643e00f79d13fcc018a1f3ca05e070d7288abeaf9b",
+        "sha256": "06795e1a5ba2677cc6ff0109f4eacb6bb2a495b3606f45627bc21914ff38e231",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6647,8 +6575,7 @@
         "evidence": "https://github.com/pkgforge-dev/contour-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "69c53a6196762ddfc3034352ad2ebc8f7060d8743af27fc9ae6dd2704816de8b",
+        "sha256": "fbee9024d27c1c993e0f44d29da2f568049007be60630cd9242d6ec5801b80a3",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6754,8 +6681,7 @@
         "evidence": "https://github.com/pkgforge-dev/Convey-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "794d2f16afa6848d5bda3444fa9259f65cc1f950430ada7bfcca51d58b84d516",
+        "sha256": "f090edc0b67fd76f645f1611f73bba9230655f13629dda5fd5e5204a2ddde985",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -6891,8 +6817,7 @@
         "evidence": "https://github.com/pkgforge-dev/CopyQ-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d9162b57e40ac056f860d2f66338e6e34f2f12aa10af65f1f25c45e2dc804acd",
+        "sha256": "2c87cd2a20fb567c48a12722463694f1ed831039e6792420400acd12d0013f89",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -6998,8 +6923,7 @@
         "evidence": "https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "cb243b52b94897d8b2c526d00a653a1369beafbb54177cd9589907cf700a1f24",
+        "sha256": "d7245de8e41f0e129691464c8ba601c6e1715002ceffc97b41c0dfc7e5051016",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -7110,8 +7034,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cromite-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0f5d4f80e2e8d09a7e85301fff3e20f1269b640c6838b44bfb89e04e750e61f9",
+        "sha256": "e00b5fdab196af0773cd49729165d3ea57aa3894d380c2ff90bbd91643d399d2",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -7208,8 +7131,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cuberite-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "20fa8d041811e45dd3269c75230ced0609cd3c17cfc1ea0af5c0f6d8f827a9ae",
+        "sha256": "1bd68101cc61d5722205f0f68a031fed2bee708fdc0bbaad2446c7831235b92d",
         "policy": {
           "network": "full",
           "display": "none",
@@ -7284,8 +7206,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cubyz-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -7363,8 +7284,7 @@
         "evidence": "https://github.com/pkgforge-dev/cursor-cli-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e00e3fe1173d414b3ced23eed7bce9d6d872e294ce8612d25d766aeddf02f80e",
+        "sha256": "d8a2927019ee3c85fcd8c6d1f6fd901419ab396fcd3a702573b344b3fb41b58b",
         "policy": {
           "network": "full",
           "display": "none",
@@ -7440,8 +7360,7 @@
         "evidence": "https://github.com/pkgforge-dev/Cursor-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "03c56dc17180260ee4233ab2fe7d4307c5f5366ba92a8fb8b382452b0fd7a087",
+        "sha256": "0ccde07b90dd728956ca512a733591ab75b42623c8409a84cfd0928cb9cb5a81",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -7545,8 +7464,7 @@
         "evidence": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -7604,8 +7522,7 @@
         "evidence": "https://github.com/pkgforge-dev/DeaDBeeF-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "284a415da379d3bf830715cbf52666a520b26374f5d85c8646694706362316f4",
+        "sha256": "043798043a4905c1b681bcde3b3b4859ce2750c1611b652e237768b6456d0445",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -7706,8 +7623,7 @@
         "evidence": "https://github.com/pkgforge-dev/DeckCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c5256586a20fdcbe84dff52b91cb08603a3cf633245230bbac833d96ad819d9f",
+        "sha256": "af198a03fe52a9137613257f4ee75e182e3e6506c3849bae6950b335f1d4e59a",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -7789,8 +7705,7 @@
         "evidence": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8dddfe2d314e3ed3782118bacf7cbc1e35fc08f556aabd274fb66ff86689efa5",
+        "sha256": "9c83e88c49c13f226b42f595f84f16c14da790435462c42c221dc7c191601d8d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -7856,8 +7771,7 @@
         "evidence": "https://github.com/pkgforge-dev/Defold-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e681a275799d7ad81296d1e463a00fbe587aba7620a5205979c2d6263b13e43d",
+        "sha256": "2bf11779cff458daae37be4ea7d5211457f1fe6a2ee03a8f4252d41194450112",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -7917,8 +7831,7 @@
         "evidence": "https://github.com/pkgforge-dev/Denise-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -7996,8 +7909,7 @@
         "evidence": "https://github.com/pkgforge-dev/DesignCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ab0079cde9b4b6c3b279a73bf73f96bc536a4d47d5c71d745b9ce3512ecf833a",
+        "sha256": "059dea456eadc9378b0e84f7b19b1679decc17765217e52c0b32591fde66ae1f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8084,8 +7996,7 @@
         "evidence": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8ae37593da66341fcd9f9f8101f76de1bc415a3f3d9cf92ee48ac203244930e3",
+        "sha256": "333f90a4a300df9945898672490a7081a04ec2bc3da4f304276c61d7b324db5d",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8176,8 +8087,7 @@
         "evidence": "https://github.com/pkgforge-dev/Devin-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8a79bdc7e0b0718e67340757da16464ed23b50ae79364f69e1e1bace85795f2b",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8265,8 +8175,7 @@
         "evidence": "https://github.com/pkgforge-dev/dhewm3-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0788e3bb96b0c37014800f4340a3db391f20c57ba123d5b852bb10440108638a",
+        "sha256": "6bb2ac088e0dd606ea9689ca6b2b07929f29878881a3d0ece1edfae09e6881be",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8377,8 +8286,7 @@
         "evidence": "https://github.com/pkgforge-dev/DiffPDF-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a5e06f31304b86fcbd79321e54467314dcb3e55cd5375a06acb4e82cef9d05f3",
+        "sha256": "f88dcd95da9cf4d291f22abf059aca67b9704946f8fc5e58f7f3ded41b38e5ed",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -8478,8 +8386,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dillo-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7fbda70bc7ecf4ae15b606435b4bf2ec26b328e87fe9c5402e992a34c089c7fb",
+        "sha256": "dd777cf0d80658ed240e373d30f2e96c8056037be1d4e1b5be84b771b15586ee",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8566,8 +8473,7 @@
         "evidence": "https://github.com/pkgforge-dev/DingusPPC-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -8645,8 +8551,7 @@
         "evidence": "https://github.com/pkgforge-dev/Discord-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "01f553dbc43e903a890d63dd4bb9f71729a76a67a128d90c930c5fc7ed773a35",
+        "sha256": "fa2528fb1a58d3df6ca2208cdf4e4a104b8604fbeb87be9761b2e5b8799bbadf",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8737,8 +8642,7 @@
         "evidence": "https://github.com/pkgforge-dev/distrobox-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e00e3fe1173d414b3ced23eed7bce9d6d872e294ce8612d25d766aeddf02f80e",
+        "sha256": "d8a2927019ee3c85fcd8c6d1f6fd901419ab396fcd3a702573b344b3fb41b58b",
         "policy": {
           "network": "full",
           "display": "none",
@@ -8818,8 +8722,7 @@
         "evidence": "https://github.com/pkgforge-dev/DNZHRecomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -8897,8 +8800,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dolphin-emu-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "2a45a353bb151441c5ac05328cb3eb208b1883885e7bb40d371f4233f5d53aa3",
+        "sha256": "17d3d62afbcb3cc2bcecb031941292905c3b3dc22b3f27ab429e973e95b5cbc9",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -8982,8 +8884,7 @@
         "evidence": "https://github.com/pkgforge-dev/DonkeyKong64Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9061,8 +8962,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dorion-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "623aeb089c21115c9c3004b812a26472f8de5afff8ddeab8aee4a7f47bb747ee",
+        "sha256": "9762961369a2e339365edbbfd1e4c2f2953166ecfef0e6a413eb867191fc671e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -9159,8 +9059,7 @@
         "evidence": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -9238,8 +9137,7 @@
         "evidence": "https://github.com/pkgforge-dev/DOSBox-X-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d0c060b7c7df1f9c67f8c3e2ab1638d1f3eadbde8f3b87b3fc3679b900f832bf",
+        "sha256": "88db134241e737ed4700fac759d495dac52fed7457a5c35ea0344ae381cb0015",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -9335,8 +9233,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dr-Robotniks-Ring-Racers-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a95d0547b22a131bebf5027aad5c027e16338dccbd4a1dcc4a7aba169b02b4b9",
+        "sha256": "4f8799750d822f4e47a0a89d6d04eedd350c7381304904247481bff652f093c4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -9441,8 +9338,7 @@
         "evidence": "https://github.com/pkgforge-dev/DREAMM-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9516,8 +9412,7 @@
         "evidence": "https://github.com/pkgforge-dev/Drum-Machine-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ffa9230f5eec1ede1f5c1991952c8899547bfaf31d84234b666ccaa54267237a",
+        "sha256": "ded90b8a9090ea58afe0845a66c4094c18e4e46724d56fc323b136518c089203",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9603,8 +9498,7 @@
         "evidence": "https://github.com/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -9678,8 +9572,7 @@
         "evidence": "https://github.com/pkgforge-dev/dunst-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3c5474944a968f2728500d33146125fbfb4977a87688b8c7a925ff370f4c9949",
+        "sha256": "cf667f381628cdbdf0cd57cd3c4103567e4fda4eaa5ff9b4b331980575ca0261",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9761,8 +9654,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dwarf-Fortress-Legacy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9818,8 +9710,7 @@
         "evidence": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9897,8 +9788,7 @@
         "evidence": "https://github.com/pkgforge-dev/EasyEffects-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3865f9432b0da728d4474eda05ff6c491659b9949b5947ef7b660294e8d635c3",
+        "sha256": "06926505547661e2188f55c5c3b1d48802de07ef9a443e47612997c572ca8b3c",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -9996,8 +9886,7 @@
         "evidence": "https://github.com/pkgforge-dev/EasyTAG-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3adbf9dce8bfd6b84616c55d858a98d27f4aa7819c438523f1c61478223d22bf",
+        "sha256": "c4ebd5aa90bf8ffe307b3b59e7d1355984b0d034a039d84b30b95b17da4e5d17",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -10090,8 +9979,7 @@
         "evidence": "https://github.com/pkgforge-dev/ECWolf-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -10189,8 +10077,7 @@
         "evidence": "https://github.com/pkgforge-dev/EffectCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "15db4234e77a5b5e177338f860007bc1acfbc3fbdd0c923dab8eb52fe4d885a1",
+        "sha256": "150abd4123fa80865d95507c58eac7585bf464fd6da4d74c2c88088fe16e3464",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -10272,8 +10159,7 @@
         "evidence": "https://github.com/pkgforge-dev/Elastic-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9cd47abdcb044a73488506b2fdee4dff327a4c524acc470e21f06c352a55907",
+        "sha256": "e8f748a1f2ecaa1b1a5a6cbaf662778ff8e8e2e6eef64a43d9160e91ea6d83e7",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -10355,8 +10241,7 @@
         "evidence": "https://github.com/pkgforge-dev/Element-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "75b4b871060376ca3057bcd6f647719038248f5dafe8b196cfce6c47645b53dc",
+        "sha256": "2e7b67492fda7bdfa1ec989e38d8c649a126ae4bef3befdbbcc0397bcb059232",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -10454,8 +10339,7 @@
         "evidence": "https://github.com/pkgforge-dev/Emacs-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372fb14addd98f54298924784fe762c0f94feccb781e201556de452655c67326",
+        "sha256": "a9a19e395326bd95ab3775d03d52ea86fc2e1ae2abda3f48dae8f8d1e8af3fcc",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -10552,8 +10436,7 @@
         "evidence": "https://github.com/pkgforge-dev/ePSXe-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ed9bb382786ea6a522e6497d59f6be218ffe1b09650d14ab1dd15838a0de7905",
+        "sha256": "53ca724df094f88d3038f2172f015967d15813a545ca8773df9f20562eda5b2d",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -10609,8 +10492,7 @@
         "evidence": "https://github.com/pkgforge-dev/ETLegacy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "55022e558b1fd89e3eecdde475a020c4806409f84060749cb2044a5440550ae2",
+        "sha256": "9b95c6de8978e530ae1c3b83cd17e81930693c92af2912b75131cd7694815927",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -10696,8 +10578,7 @@
         "evidence": "https://github.com/pkgforge-dev/Extension-Manager-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5f27cecb6dae0c8b9b4e39d4fd91a80c93a9d2895bdff56bc36324cabce18b99",
+        "sha256": "1adffba6a25928745d8bec9e6a7c0c6f7d27433ea1d2e016441160de9c2e0ea0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -10787,8 +10668,7 @@
         "evidence": "https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -10866,8 +10746,7 @@
         "evidence": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d8da9e7052a66898ac94c1d203fb893fb75da20756029013a79666c791dcef2b",
+        "sha256": "554ad938bf648419eba2f02a4800a703196f397e759a1216cf8e56c33d6714f4",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -10954,8 +10833,7 @@
         "evidence": "https://github.com/pkgforge-dev/Exult-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "432d7483e5e624f2970fa4597cad7d8a165e7d606dbac448ef553af35351e9b5",
+        "sha256": "10db7960a5ae697550fc836d501533e6250b8b53e081a8624135dcd69add5482",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -11061,8 +10939,7 @@
         "evidence": "https://github.com/pkgforge-dev/Eyedropper-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -11139,8 +11016,7 @@
         "evidence": "https://github.com/pkgforge-dev/Fabother-World-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -11218,8 +11094,7 @@
         "evidence": "https://github.com/Faugus/faugus-launcher"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "297736bfb6222da10207def3e466cf848cf8defcbd496258d3946bdde6646901",
+        "sha256": "6f115b1b084889fca2a6ed8dd3a0d5b06ba55857792e01802dab56e02632ed0f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -11303,8 +11178,7 @@
         "evidence": "https://github.com/pkgforge-dev/FeatherPad-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7a303123d55183ceb0a9246ac07526520b3564c40b0c22768b8b0048c254a3d0",
+        "sha256": "7ff93d4a70d50414d0c8d536aa6e8f3c238ca95818cfc96399bd261173aaf2b0",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -11395,8 +11269,7 @@
         "evidence": "https://github.com/pkgforge-dev/ffmpeg-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5c0b74e17e86621b46fbd524234484a9f3f1918b611fd9299f2b619f02a88529",
+        "sha256": "cd14b59089157fc6d66eefdc17901495f4f9b0d225082d949794b32cbcf9a066",
         "policy": {
           "network": "full",
           "display": "none",
@@ -11478,8 +11351,7 @@
         "evidence": "https://github.com/pkgforge-dev/Filelight-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "045838f47c5bf3a5a620e803721169d0dd3ed51a9b7eaf467a11a9a917c877e3",
+        "sha256": "3ea5bdda916dd7359fa82f68a3b1305de11baf3e186b1e6740ccb7f573f2fe6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -11573,8 +11445,7 @@
         "evidence": "https://github.com/pkgforge-dev/FilmCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "15db4234e77a5b5e177338f860007bc1acfbc3fbdd0c923dab8eb52fe4d885a1",
+        "sha256": "150abd4123fa80865d95507c58eac7585bf464fd6da4d74c2c88088fe16e3464",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -11656,8 +11527,7 @@
         "evidence": "https://github.com/pkgforge-dev/Firefox-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c0fbacce1ab4c892789b9b584c6a9a71ce8d9a41251f21a24474bf8c658937aa",
+        "sha256": "201985818e2c762f1e8d7cf548e49bc6629e98d111e0c4e992bbac8a66ab6e14",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -11761,8 +11631,7 @@
         "evidence": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "833554e723a2cff191e4d396c557aaef45e11dcfe0c68efece63ead382ae2ab5",
+        "sha256": "22d34e4e2e1103a674792dc9948a83b06f93cae2c16c960ccdc2cbb860010d75",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -11861,8 +11730,7 @@
         "evidence": "https://github.com/pkgforge-dev/Flashrom-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8217a3d165fc5c007eeb661b26599e2d2103d18f0d369521d5ee3f565acffa43",
+        "sha256": "a7c335b26305c945468f4a30cd8375d9bedc28dfa9cc98ad3a4771ac7f69e644",
         "policy": {
           "network": "none",
           "display": "none",
@@ -11945,8 +11813,7 @@
         "evidence": "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "cecbf573ad81b2b8a8953e7f51c9d289dd0b4ba9eeaf0bfe36ea99c29539383f",
+        "sha256": "595e4cb03e60a7b161983e1b9f31ec4be2274396e30e2e566e16c4c14197cda8",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -12046,8 +11913,7 @@
         "evidence": "https://github.com/pkgforge-dev/foobar2000-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "91d4259500e2061ce358645d9e103bd5581080accc25929ded558ad1edda7d22",
+        "sha256": "aa93655e26dea43819b98d103c3886f4d7c53e663e013161ca17f81c2d42857d",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -12112,8 +11978,7 @@
         "evidence": "https://github.com/pkgforge-dev/foot-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "57943c31d03ed9c9063674bb9872ee318dc1955fb66a9fb7ef04a14d82132520",
+        "sha256": "177163e0dcf0abc3329f5a13ad7c898e51f9d7ff896166b7e686817a63ee492b",
         "policy": {
           "network": "none",
           "display": "wayland",
@@ -12199,8 +12064,7 @@
         "evidence": "https://github.com/fooyin/fooyin"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5505ebaf237f75f55ac252184f949d87ac21fc635222d8d5dc6197a27ef502b5",
+        "sha256": "32da0e3ea0b1e330a5046ee22cce60f75cc1bc0cd1753cdf026a82917a73cf15",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -12320,8 +12184,7 @@
         "evidence": "https://github.com/pkgforge-dev/freac-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "9a96af2b09217b9496b3dfb16b119771d271eb733a87840aaf6cd7160561575a",
+        "sha256": "5c0305eee6a826e2f9287ddaf2521c06f829296e2a7fcbe929007e9b38a78cb5",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -12417,8 +12280,7 @@
         "evidence": "https://github.com/FreeCAD/FreeCAD"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "303bb78e7b074bfbb670fe91822d24b73402d76c3da5dd88859de6000c8bb27d",
+        "sha256": "beed0707a9652853b6a5e1d5d20f79bdbe577e201071b06ed607fc33348d2b62",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -12530,8 +12392,7 @@
         "evidence": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c78793138590b70a3496c34d514c1ced457ae2d7f3e03c2ae561f9123021f4be",
+        "sha256": "35e009616e160461c8007fd54aef99bbd034d075d3035be4b12b873457d3ec8e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -12637,8 +12498,7 @@
         "evidence": "https://github.com/pkgforge-dev/Fretboard-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7428a6dd9c7dcd6004c33498054a96c23c342176554936f9a11d5723892af706",
+        "sha256": "340b180e14380b72199c724fada5795a18660beef5bf89ea73c8f425c22e6977",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -12720,8 +12580,7 @@
         "evidence": "https://github.com/pkgforge-dev/FS-UAE-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "631d5342f8c21034aa9e2e9b785281e8cd06c137cb5bb6ce10336aea458c40fe",
+        "sha256": "0d8ef249b74e9f0e20d26117b4b83279a581adb1c8cc2a69c635d54f166639f1",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -12829,8 +12688,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gapless-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "42d0afa0a07e8a43f6ac799e1f9b699011bda245d469217ad44a9c4d4afeef77",
+        "sha256": "0fd61b85e1449cb63740cb55a1db549403e7a473b26c565a69e0414d0e2c6372",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -12912,8 +12770,7 @@
         "evidence": "https://github.com/pkgforge-dev/Galculator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13022,8 +12879,7 @@
         "evidence": "https://github.com/pkgforge-dev/gamescope-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3f219de928c077022e5ca4a88dd478a51510c08e6c23b6afadb5d076b16c7fd3",
+        "sha256": "679137775cdcd8052de3fd23145f066de3f62ca89581eab8b96cb09b7729b4ad",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13101,8 +12957,7 @@
         "evidence": "https://github.com/pkgforge-dev/GCAP2025-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "38ea3ab6382bda8e2659754d03d0a189029584e52e482433cf4685a2ceeca5c2",
+        "sha256": "7af59426cacf7ad7420eb2512ba9dd3f609aaf8c48ac363ddfb15b746087fd00",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -13183,8 +13038,7 @@
         "evidence": "https://github.com/pkgforge-dev/GCAP2026-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d3ee2b49fd83ed55340bfb563337a505e623a5cda98514f5bb73e3ef7d625536",
+        "sha256": "a10ca679689293fd89f53b52c8193e2b6e42144546238d1922a27adfd1bd2991",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -13265,8 +13119,7 @@
         "evidence": "https://github.com/pkgforge-dev/GCstar-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "aa02c639887279db9af9df2c0dfdce83c2181d493c2d433b37e254bbfc79c91e",
+        "sha256": "296966ff341f5ff4389138c65d9c429868ebd118cc3d6b44f81e2b47ef094e3d",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -13344,8 +13197,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gear-Lever-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ce6e329ea09f64c27305f42f6f0999c966c1e08737749c4ecd0424d2dd782930",
+        "sha256": "72f2f48ea220fa3663dcbff8342ab7d20131cde62232c411260c7a819ab1ae78",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -13428,8 +13280,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gearboy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13507,8 +13358,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gearcoleco-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13586,8 +13436,7 @@
         "evidence": "https://github.com/pkgforge-dev/Geargrafx-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13665,8 +13514,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gearlynx-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13744,8 +13592,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gearsystem-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -13823,8 +13670,7 @@
         "evidence": "https://github.com/pkgforge-dev/Geartowns-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372eee6b21acdbfb5ad0dc25c0b4a3a06cdb15da032dad1d483b1c935f7c28c2",
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -13907,8 +13753,7 @@
         "evidence": "https://github.com/pkgforge-dev/Ghidra-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f39cd681d33a4261946be6a29ee276f7bfb503a3c3e47902b6cba5ac7035c4cc",
+        "sha256": "bae2b425c661eedfd16a4353b35cbf135cf8a71830f9812fd6254c457366439f",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -13979,8 +13824,7 @@
         "evidence": "https://github.com/pkgforge-dev/Ghostscript-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -14060,8 +13904,7 @@
         "evidence": "https://github.com/pkgforge-dev/ghostty-appimage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "961bc02210e8871e9a062cc527e4f32331501ad3d109b122023624995d2c49aa",
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -14139,8 +13982,7 @@
         "evidence": "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "524d68c11622c8279536c207231c3669dd3cae410fd544e3606b9254e912f596",
+        "sha256": "987f6be7796e23998dd11d51befddb07bdbed84ebf95a1eb455f3961dea71d2e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -14227,8 +14069,7 @@
         "evidence": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4332fbb0605aabfcf2e054e053ee10fce9db36da654ddd33278f873e240c2744",
+        "sha256": "7310c07ffeba907611b6e6fb72f2965272e72837074d7f022d4a92bff6575b55",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -14332,8 +14173,7 @@
         "evidence": "https://github.com/pkgforge-dev/Glypha-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -14411,8 +14251,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f6da8bdc36e62fc050934374bb393251ccd0f8f1f33456b05c4c660c83945c1b",
+        "sha256": "2092d9c0a85da19b1757301e45f2697b745bdf60721f36fabf3756077ffffcce",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -14494,8 +14333,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gnome-Web-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5e61423cd4864b2c3568a55b822358897de5c4c454e8ae3088a909b4a4d1c78e",
+        "sha256": "69aeb6d3d4b30d443ca599a4a93c8fcbbc0c2c4a6f7fbc64ea16d5928e634417",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -14587,8 +14425,7 @@
         "evidence": "https://github.com/pkgforge-dev/GNU-FreeDink-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -14666,8 +14503,7 @@
         "evidence": "https://github.com/pkgforge-dev/GNU-Octave-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "88229aa5d2cf8c6674e824f609d3108a587b4fd5d156a013a9b81e7f03ff0baf",
+        "sha256": "9b6a026f78cc3068f89ce6e07a50ae7c3cfaacd29ad933bc1deb0a7a403ccc96",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -14798,8 +14634,7 @@
         "evidence": "https://github.com/pkgforge-dev/Godot-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "39f473bc2e714b058916440382f970b96974ccfddb238b5e151730037a3ebd12",
+        "sha256": "3fb638bfdd6ef3239a93528fff935aa7571442dfca6652cf2def6b5fa88e8c82",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -14907,8 +14742,7 @@
         "evidence": "https://github.com/pkgforge-dev/GoldenDict-ng-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d8c63cdddcfca03dc7caf8edf84798bd81729748861b6418873f48050bc85e44",
+        "sha256": "7c181d8d7c7c96dc9b7f5d27895576a9deb08a925504ec96e494022d376aaead",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -15014,8 +14848,7 @@
         "evidence": "https://github.com/pkgforge-dev/goose-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8a79bdc7e0b0718e67340757da16464ed23b50ae79364f69e1e1bace85795f2b",
+        "sha256": "38b0d59509718efff53956e8e7006de23d00e8bea50f677a966a1844fd87cffc",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15123,8 +14956,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gopher64-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b959e3f96efb41ed81ac0122d2b53aa975087932af752289df9f6be88f22b37c",
+        "sha256": "991b22d7f63f6b1b49a2b21d4f265f164195116b7989a93494aa7c064f71d5ac",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15215,8 +15047,7 @@
         "evidence": "https://github.com/benjamimgois/goverlay"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "618d917fcb273f160a7f334499674cb176f28c90a667a7e0c32517b4e5fb43eb",
+        "sha256": "165dee9c5f594f6ee6c9c54125b96650813f7373591bc627e5f75cf157dda7ef",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15319,8 +15150,7 @@
         "evidence": "https://github.com/pkgforge-dev/gPodder-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "227ae2dbbe39a0d79e90b01ef116129f893bb5a85af8ddfbd612125b29da7c0e",
+        "sha256": "f8418bfd267eadc31a3719b69a0b24b5dce13c241490d0a0d9750b68b8fd9bf6",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15413,8 +15243,7 @@
         "evidence": "https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "996570a84c67e8f72ed246520b57eabed810df39b6a3ab5d00f548d44ef749dd",
+        "sha256": "55a98b91525194a27262ce9d6c62b5909b43c0ba4c9a45ed4ad299e0ab6952d1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15530,8 +15359,7 @@
         "evidence": "https://github.com/lseurttyuu/GPU-T"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -15586,8 +15414,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gradia-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8d7b27bc0ccec34ac1aa9ea2286213dc47a366aea92d14503282356f155da92b",
+        "sha256": "8a704061fa3f75e5bc3789bdb239a1cce025d2d507c189a9ab056805c2bbbd99",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15707,8 +15534,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gram-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "961bc02210e8871e9a062cc527e4f32331501ad3d109b122023624995d2c49aa",
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15790,8 +15616,7 @@
         "evidence": "https://github.com/pkgforge-dev/Graphs-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d8dab7262423f0bf319ab3661ef6dd4b6a6750089fd0d3951f420ef23094a58a",
+        "sha256": "d9f61f21e4279bc4055766c9a4c9c5f44629f048137f4c12020a5cd6d7ae6b62",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -15873,8 +15698,7 @@
         "evidence": "https://github.com/pkgforge-dev/GridCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ab0079cde9b4b6c3b279a73bf73f96bc536a4d47d5c71d745b9ce3512ecf833a",
+        "sha256": "059dea456eadc9378b0e84f7b19b1679decc17765217e52c0b32591fde66ae1f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -15961,8 +15785,7 @@
         "evidence": "https://github.com/pkgforge-dev/gThumb-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7b0cabfc23d01326f563e66da59f03e40644012a7774403a0a6e78faeea2e63e",
+        "sha256": "b04beb3f80ac410e7f261ec09ef4ffc12bd0984940f12b78c3ed52b4693d819f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -16061,8 +15884,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gwenview-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "1e18369f58868622468d1bf0f7f748ded61d7c9fe5052ef0f99558d7a31c8a4c",
+        "sha256": "54553e1c9b77d627864d8bdde36a7919c83641dfd96cc9ad85bf921178598c32",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -16169,8 +15991,7 @@
         "evidence": "https://github.com/pkgforge-dev/halloy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a466fd460d854470aaf5e9ceda6f71255afa51317685c052d06772050d0732be",
+        "sha256": "0a6118693e5940e99b103af25f12619ea2db3fb50bd88dc221e66a69316a8e81",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -16240,8 +16061,7 @@
         "evidence": "https://github.com/pkgforge-dev/Haruna-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "1305cc2c29caa0f7966981f811b75ecbeab014918697abb2617f0919be31cff2",
+        "sha256": "f3a1bca02b52855f3d866b39331fd2ac647312580d56899be89ced58851f7e1a",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -16360,8 +16180,7 @@
         "evidence": "https://github.com/pkgforge-dev/Hatari-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "57de7203b62146106a938933545eae72df43e17453ced79217caf820d9f169fd",
+        "sha256": "4255e37d1441839f19f13b07a4662e07ad2a7f1245ceae952b958e9adf893e8d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -16477,8 +16296,7 @@
         "evidence": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0f5d4f80e2e8d09a7e85301fff3e20f1269b640c6838b44bfb89e04e750e61f9",
+        "sha256": "e00b5fdab196af0773cd49729165d3ea57aa3894d380c2ff90bbd91643d399d2",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -16595,8 +16413,7 @@
         "evidence": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "71d146e4dcf18e922072668d32c822a046c9bb1ff4f8b3f61f7ea43687e40802",
+        "sha256": "5d79bea16dea00ea850b5c595e1605b8df142bab79116dbf044825a4e0e18e30",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -16685,8 +16502,7 @@
         "evidence": "https://github.com/pkgforge-dev/htop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ed4454447aa05b13f10f12cd096dd66fb0e6282318081a774641bfaea1a3635b",
+        "sha256": "66a1967c68f8f020295a6aa7eabdb61f4a53fb0b62d32094eb7fc9d9a18211a9",
         "policy": {
           "network": "none",
           "display": "none",
@@ -16761,8 +16577,7 @@
         "evidence": "https://github.com/pkgforge-dev/Identity-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c438ac1dc892feb940443f7797fb0bd015b5e23abb71e5fe0f0ce63b050c0a69",
+        "sha256": "3201d51272a7800cd036fc4886703169d86a9801a0aca3a5e89e4aa7df0ed4e1",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -16839,8 +16654,7 @@
         "evidence": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4e06517c173fdda1f89b9d24c38afba5676472990b04a406b13fe12b46c4876c",
+        "sha256": "fe03fa2e1372c7b035d7275157d4d0639cce604f36c54d01366d2e7fed4a2e31",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -16949,8 +16763,7 @@
         "evidence": "https://github.com/pkgforge-dev/ImageMagick-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -17030,8 +16843,7 @@
         "evidence": "https://github.com/pkgforge-dev/img2pdf-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -17111,8 +16923,7 @@
         "evidence": "https://github.com/pkgforge-dev/Impression-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a6d4ddda918a6423528d2f4afcdcc1ca26ac4ee328f1f8c9e55af61479342be0",
+        "sha256": "f16ecb862b03a8aebb3d94fc873afad859fc94306e60f90ed5dccc80ffb70dba",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -17204,8 +17015,7 @@
         "evidence": "https://github.com/pkgforge-dev/innoextract-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -17305,8 +17115,7 @@
         "evidence": "https://github.com/interstellar-app/interstellar"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e15b4711a8d960ef31ab7bbb614ae702958a1d8f18a580298a52edb3a64d8be3",
+        "sha256": "b2bc0bdcab4a4cf140e149bb603113748ac08047eea0bc14796e3315806549d8",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -17388,8 +17197,7 @@
         "evidence": "https://github.com/pkgforge-dev/ioquake3-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e91921ce806730459b73b37ea766f4c936429652ad6630aee5f64d981bbe4485",
+        "sha256": "dbc44614459059756649374fcc5b856bc509d9e8dcbf5114c2023661c1640a7b",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -17480,8 +17288,7 @@
         "evidence": "https://github.com/pkgforge-dev/IRPF2025-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "05395533790c0ede133616bd416225c51b980509469647f446d52d81f4b1da10",
+        "sha256": "54bdf8a39363de8b5068d1fb458fa34f07f7f080e9c85de9013990640b5b30f7",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -17562,8 +17369,7 @@
         "evidence": "https://github.com/pkgforge-dev/IRPF2026-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "284edf5fc2365c8c608a36522c486838791fcc80c49959de4433ba2f5844a76a",
+        "sha256": "a8b69af0e3d7c03c338d682c67e023fb8a7360da0225174d274635e77635567d",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -17644,8 +17450,7 @@
         "evidence": "https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -17723,8 +17528,7 @@
         "evidence": "https://github.com/pkgforge-dev/ITGmania-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a98aded069471d17ff2ad80145ed1bd70d287c20a4b5c267e143a27a6f59e06d",
+        "sha256": "3e28b362762af85973560236c90a951c5d879ab56890ad0c0ef3abf71ebf0f46",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -17803,8 +17607,7 @@
         "evidence": "https://github.com/pkgforge-dev/ITR2025-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "97bc73b61f4ddcfe3cbe888ce2c19d9f62e43fd3d88948167e04d5140bd5fcf5",
+        "sha256": "f2665374b609b94ba3a049dfeabb27435f67ceb93b084905efd65bce39aa5612",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -17882,8 +17685,7 @@
         "evidence": "https://github.com/pkgforge-dev/ITR2026-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "97bc73b61f4ddcfe3cbe888ce2c19d9f62e43fd3d88948167e04d5140bd5fcf5",
+        "sha256": "f2665374b609b94ba3a049dfeabb27435f67ceb93b084905efd65bce39aa5612",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -17961,8 +17763,7 @@
         "evidence": "https://github.com/pkgforge-dev/Joplin-Desktop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "722ef59ef8719c3fc7109a29eb2b288f002107ad7ffb96a0b6ef9b37f62d703e",
+        "sha256": "a5d69025748a316752b7cd5cd737b8926bdc036091a0672a2a8d813091b1292a",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18042,8 +17843,7 @@
         "evidence": "https://github.com/pkgforge-dev/kaffeine-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3840251587e7bcb1342dfe83a2fa2a1e622c0c911129617a62b26f30121cf7df",
+        "sha256": "39d73920949e54676e608af10f178179bd1b8be76e58a7d3fa79e5990cb086d4",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -18167,8 +17967,7 @@
         "evidence": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "faa5cf38b77d40f0741bc2664b3cfed94f39419f26b4eadfcaf7ec8867c5831d",
+        "sha256": "12bacb574aeaa018ccb1a01482a1c9d189c629c5782a4e7b879a78e95a1e19c4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18275,8 +18074,7 @@
         "evidence": "https://github.com/pkgforge-dev/KBlocks-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "20f1f121b4e9b3956975390576b5f31ce7b521b7297b51b471cd8d17637dcf2a",
+        "sha256": "ac1a6ae2e2803ba410be26875ea33b3bb2e6417fc82e5d0667c9a223831e9af2",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -18374,8 +18172,7 @@
         "evidence": "https://github.com/pkgforge-dev/KCalc-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "715069de8db399ee67dac589c1397e0ade1949cc34f653cac482e14ee89212c2",
+        "sha256": "437deec27bbc119bf9dd0b59752a0431d47cff3a5c58c49620400870c2080b59",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -18469,8 +18266,7 @@
         "evidence": "https://github.com/pkgforge-dev/KDE-Partition-Manager-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8672d24f9fe1fbfc9fb36d17bcd03a4413467db856153ced7e4d99ca103e0919",
+        "sha256": "ff44b516a00e55933f4b7f886b53e85f5d306f52e8e35d5f3a4f92440a3d02ca",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -18556,8 +18352,7 @@
         "evidence": "https://github.com/pkgforge-dev/kdeconnect-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a7461ce7100cc4e76029ff2c7e766f8afe9627137ebfbf59646ce03d597b3e75",
+        "sha256": "84bc4ce80a43d1c183e66c87deaa05422ecea37c0951be68e1709a27b4677231",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18669,8 +18464,7 @@
         "evidence": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a2a4ac47d181ca05461fd43e6f68ce2e4f38c601ea7ed7d36b8ceb28c0620c92",
+        "sha256": "da1e189edb5b5ae12693586769f90197dff142150b82836931363b245050033d",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18782,8 +18576,7 @@
         "evidence": "https://github.com/pkgforge-dev/KeePassXC-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c792f9a6e70e57a61f07b4dbc9ccbacca0deebd0e04b79ec94a2174ad2faf5b2",
+        "sha256": "635c9efca9a6d9f9b76c00ae10edbb52e9ab03a115b17bb2ffa5ae0de0e17256",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18923,8 +18716,7 @@
         "evidence": "https://github.com/pkgforge-dev/KeeperFX-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372eee6b21acdbfb5ad0dc25c0b4a3a06cdb15da032dad1d483b1c935f7c28c2",
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -18987,8 +18779,7 @@
         "evidence": "https://github.com/pkgforge-dev/Kega-Fusion-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "6109c7b711e05f67315bc836f93e78ac22f213b8df8262eb5a4cba5cea147fe5",
+        "sha256": "1e542c66024793ddaca7c14dbe4c16b276ce86611eb3afddd6b03f3740d34279",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -19062,8 +18853,7 @@
         "evidence": "https://github.com/pkgforge-dev/Keypunch-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e4e097cdb4bcabd1c42529ce241cc3075aa48ab01ef6442168e8bf45877fb46a",
+        "sha256": "fcca2e815bf1f3407310d3d6420e5ee0665e6c57af057e0a3b47ef5efa15d2c2",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -19145,8 +18935,7 @@
         "evidence": "https://github.com/pkgforge-dev/Kid3-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "74ceee3bed88bb81bfe3f8cdc25a1b93a9d88fc59a1565c785abc0cb7a997d77",
+        "sha256": "a5d0da90c72c1e4747f15842e05305bfc97fddb6b80966a98f72fc27c02999be",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -19257,8 +19046,7 @@
         "evidence": "https://github.com/kem-a/kiwi-weather"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4eae5cfba8b85e9ce49b078664cec5aad961e47cba9c35a58175dc777057575d",
+        "sha256": "4ba33aa9f7c03bebc8d9cf0da8dc5dd6ab05601165c4bfcd6601277276553769",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -19365,8 +19153,7 @@
         "evidence": "https://github.com/pkgforge-dev/KMahjongg-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0257330ce6a96abd6e957e7bfc17b79fd9341ffe5bbb94af3c0b136a05921f8c",
+        "sha256": "598fd670d7c3ecb734d9064124e91c9855037310f4813d07719f1d71f3b6b837",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -19460,8 +19247,7 @@
         "evidence": "https://github.com/pkgforge-dev/KMines-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fa0825f0a6998997b4a13c4d2017bc3f5d935b61a8c2825f2ce64269b59b2d1d",
+        "sha256": "d85a1c3ab4de72c69733bfd088e19cbc5ca0b28c1b2a960af04d338b90529ab8",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -19555,8 +19341,7 @@
         "evidence": "https://github.com/pkgforge-dev/Knights-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c4c82038d905bf8c5f9988e88c3144af0fb4e3e040f3d3e076ace8ac3b2bda7d",
+        "sha256": "c6ddef2a35106d7718df59e7506dac28b7008d51377748d3a154a5e0199394b8",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -19654,8 +19439,7 @@
         "evidence": "https://github.com/pkgforge-dev/KolourPaint-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5e59b8e420af529b0300c54fc41f078b4b20a2157d743e7e039e20bf80903e0a",
+        "sha256": "4d5b3ce86c73e9f2ed27a25990b3941ec943acf950b88258d28976f2c7789c33",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -19754,8 +19538,7 @@
         "evidence": "https://github.com/pkgforge-dev/KPatience-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fc115e35dc330232dfcb5f4b481670adf4b512b314ea2dfdbee9f6b57cd041ff",
+        "sha256": "b2c1ade0d82974466880ab59ec8d065bdc8752fbefc21ef32884122fabb89730",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -19853,8 +19636,7 @@
         "evidence": "https://github.com/pkgforge-dev/Krita-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "76256e989b916770802faa0bb24035b30e198afa942838fff5d4963562ca11d4",
+        "sha256": "d51c8cc836eac2eed2b1aa937ef01cc6827d8a8396be31752c57e7d6ac1db036",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -19953,8 +19735,7 @@
         "evidence": "https://github.com/pkgforge-dev/Kronos-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20032,8 +19813,7 @@
         "evidence": "https://github.com/pkgforge-dev/KStars-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "93ece92aa27c00553bca915c019a5b22fcff0f3ff2c9c7194eb02495b2e2260e",
+        "sha256": "37827f4f6c12445deb13eef0996bd49ee363a0384561c1ff1740378b94f8e064",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20149,8 +19929,7 @@
         "evidence": "https://github.com/pkgforge-dev/KTorrent-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e8b31cea22b127827559ed6e31009aa5b3ec1a416ebbece303666b453f0b51bc",
+        "sha256": "8f86b4c44f5f15392e4972c6fd2e80365229ad00be808192e6473726125504a3",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20257,8 +20036,7 @@
         "evidence": "https://github.com/pkgforge-dev/KTouch-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0bfe8a16edc4f49df4eca8efbfbb2f986b21dd2010446b4eb4a49cfcb570ca2e",
+        "sha256": "ff8f519b7d713a497d0e31eaea5a33c2cdea25a6776ac08a19141e7536d41608",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -20352,8 +20130,7 @@
         "evidence": "https://github.com/pkgforge-dev/KytyPS5-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fcb58615cb5a43139890cbf7c804778e65a4ed459c33c9cc7a5e0321721e4e71",
+        "sha256": "3605c05337a3920fdeb36d438c5631fe297036cb5c417330b35d9cbabcdc0542",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -20416,8 +20193,7 @@
         "evidence": "https://github.com/pkgforge-dev/ladybird-appimage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5d294585602a999f7caeae3557efd1cc0187be271278532260761f3bf6fcd235",
+        "sha256": "54f98212eb1b6f4bdf20ed9159fe388ec65734c752a85ec7d3781313e97d8371",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20513,8 +20289,7 @@
         "evidence": "https://github.com/LBALab/lba2-classic-community"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -20588,8 +20363,7 @@
         "evidence": "https://github.com/pkgforge-dev/Libation-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4cad808fe2aed2e901abfd397717958fae4f36cf4b65f04a8e62c5e71a8d5466",
+        "sha256": "5546dd3c453ca0dd0c405871deefa42fd1bfa580549aa7cdd19632ebe3a4e430",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20651,8 +20425,7 @@
         "evidence": "https://github.com/pkgforge-dev/LibreCAD-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -20729,8 +20502,7 @@
         "evidence": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "962864571a793158f55ee65228fddc3dd8a23b8425d5d2f5ee261271f70f983d",
+        "sha256": "4935f1e65af2e48ba92c2439c9dfb314570c01cade32a697a4178f9417b2b81b",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20829,8 +20601,7 @@
         "evidence": "https://github.com/pkgforge-dev/LightCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0df5031be0173c4eed1a4243bfe1cf10f32058c34e32af81ea318393aefccb8d",
+        "sha256": "d9bdfa47d03163a20cf7ca86c37a32936c081345a44ca81937d7590b2155a911",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -20912,8 +20683,7 @@
         "evidence": "https://github.com/pkgforge-dev/LightZone-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d4085cc5e3d91900d893d5b06e1aabe4126c98655701d6e37fa52ac6d365c3a2",
+        "sha256": "e130ba3860004e54b680efbe22c85649f736d4bccd53525fcd44f7a864232339",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -20996,8 +20766,7 @@
         "evidence": "https://github.com/pkgforge-dev/LinuxToys-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "961bc02210e8871e9a062cc527e4f32331501ad3d109b122023624995d2c49aa",
+        "sha256": "39988b6a2517db4343a96d5fe4dc5c5179aed50da3436e33b0ae765f18500dd4",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21075,8 +20844,7 @@
         "evidence": "https://github.com/pkgforge-dev/LMMS-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "912e53cf969b668c2704dc5d163a6e6d807e64c1df44805374512014edcabc6f",
+        "sha256": "bf5e2e676bab5ea0a4fe4d3f2be709f1d67d747d883a1fd01e24e1cc530ea4bc",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -21179,8 +20947,7 @@
         "evidence": "https://github.com/pkgforge-dev/LocalSend-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "70239b9581421d89de99fbe1a64cd0ca6575a7e3c0ae7cd2a27850b65eb27063",
+        "sha256": "cfcc464113cfceb1648f205bb6e8673597ef739442977fbd68e603738c2f1fd0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21262,8 +21029,7 @@
         "evidence": "https://github.com/pkgforge-dev/Lollypop-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d160c0b7c61c08494cca1d3048155564c86da3bb665554abaa6c5582d993b91c",
+        "sha256": "9725ead2b81ce504c925079e74766c333d5b302eed490b2a10ec98251d7f048e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21366,8 +21132,7 @@
         "evidence": "https://github.com/pkgforge-dev/Luanti-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "2af385473572b79d29c2ed14bea0e092337f43bdca8642cf117c27e6124e6a49",
+        "sha256": "2084ec5660fa7d57df9d5477a59aba2b207b203cf49daf4f3bccec43fec86e75",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21458,8 +21223,7 @@
         "evidence": "https://github.com/pkgforge-dev/MAME-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "20a407686693c2319b7c944dc3d95dc8529ad90aa591fe99afc3f756b6a2406e",
+        "sha256": "0aecb84ff993e4eb31c13b953f13f6dc280656a2b8ee69b2d3f5728b5ebac7b0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21567,8 +21331,7 @@
         "evidence": "https://github.com/pkgforge-dev/ManiaDrive-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -21624,8 +21387,7 @@
         "evidence": "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -21703,8 +21465,7 @@
         "evidence": "https://github.com/pkgforge-dev/masterkey-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "9738ab9ca39fe454cd2f696a65d5d8eeb8dad7d1552cad181b2fd4788dae40a7",
+        "sha256": "d5b4b04b149e57ab496467d91847dace6ca56750aa554f6cb5933ec2b8af8d72",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -21786,8 +21547,7 @@
         "evidence": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "03b4650b240ec683b3c7236fd39dcf6c9ef3041b43dafefc6f061d6c51a7c769",
+        "sha256": "dffb4d3ab9f7afae77692323299dcf498fd06f8406a508a71bc5e0357ed455b7",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -21865,8 +21625,7 @@
         "evidence": "https://github.com/pkgforge-dev/Media-Downloader-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fc79c12d32cb13814fb2a484dcb3f932ab545ab19697c69bc5f771a14defa86f",
+        "sha256": "6887dafbc74afd3206e3222a325c7f8a9f1d66d31026c4e5f62ebaded3c7ea1b",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -21969,8 +21728,7 @@
         "evidence": "https://github.com/pkgforge-dev/mednafen-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22048,8 +21806,7 @@
         "evidence": "https://github.com/pkgforge-dev/MegaMan64Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -22127,8 +21884,7 @@
         "evidence": "https://github.com/pkgforge-dev/melonDS-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5718af11242849f55f9f2fced593a78c038ca7b7fdfb880428b06c798c6a2379",
+        "sha256": "db2b019f7a23d64320427a1491cc6fb6e6cad6dadfcc531f911a9a7784f30efa",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22236,8 +21992,7 @@
         "evidence": "https://github.com/pkgforge-dev/MESA-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5ed11fd6b932c73f89467482c52d7701dae921f69e45316cf2d9baefd6a13ac5",
+        "sha256": "084ed9b7ea3c1f5f0a313813d1068cf83c5e2a61079e6fa69079897583fb0d49",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22319,8 +22074,7 @@
         "evidence": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "192d52b8f3ec15f47ccf73b0a269b0c97a8550676fee71a35ed6e8cb098e426c",
+        "sha256": "ff6492090a59f42b7c7b88e1287b4db3ac934916fdf8229307f8ec58b78b9cb9",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22436,8 +22190,7 @@
         "evidence": "https://github.com/pkgforge-dev/Mixxx-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "bf9241ea8f40edac5c8334200f09c27d4265bef3f2e2b30b8ecc6f6d7229c897",
+        "sha256": "81d46936d3db8b7f2e8406ab68c53c218f6a01ca79d823e880fe46dbbe7fd6e6",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22549,8 +22302,7 @@
         "evidence": "https://github.com/pkgforge-dev/Mousai-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b72892f0688b8801069761bd0064a4a30f46f5ca84ad86d2cad54df63d2cc47b",
+        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22627,8 +22379,7 @@
         "evidence": "https://github.com/pkgforge-dev/mpv-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "9736317e27d62aaa6428b83823c129726f4eb5b8543e1401e532cef8d92466a2",
+        "sha256": "84f95337b2e3b9976552fc60ca63dd5eda4551e55aa91690ae6c927cd1249a22",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22740,8 +22491,7 @@
         "evidence": "https://github.com/pkgforge-dev/NBlood-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22839,8 +22589,7 @@
         "evidence": "https://github.com/pkgforge-dev/NeoChat-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "68e5f252f5735deb1abf380da3c40b9b9b07827e41ff2783443964adcdcb0a2e",
+        "sha256": "c6d688f5107e23a0cee3f4e3cafebe6ac16f98457da7e3aaed6e5defd8b5526f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -22962,8 +22711,7 @@
         "evidence": "https://github.com/pkgforge-dev/Neovim-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "226427ae3f6745fc78c2a0dfa6ab1c3771ed3755f95a43555345b84cec2a6392",
+        "sha256": "ed681fb93966a7b7e87764590e32c35483ca4cf0a965488944ace9702a5bb9d7",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -23052,8 +22800,7 @@
         "evidence": "https://github.com/pkgforge-dev/NetHack-X11-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "71d146e4dcf18e922072668d32c822a046c9bb1ff4f8b3f61f7ea43687e40802",
+        "sha256": "5d79bea16dea00ea850b5c595e1605b8df142bab79116dbf044825a4e0e18e30",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -23128,8 +22875,7 @@
         "evidence": "https://github.com/pkgforge-dev/Neverball-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3f7e9ae49ecf7ec983bb26156c559ce673dbd6f0b9cf8e5b0eb381b67b2fd6e1",
+        "sha256": "211e82a5fb5a60bfaa8b232bfde1fb8a80ef5e707e47c81ea89e1016208e6a53",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23235,8 +22981,7 @@
         "evidence": "https://github.com/pkgforge-dev/NewPipe-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f4ca73bc315361776a56ac765c757a5e8766a7af4a69feb24c21074681663706",
+        "sha256": "61c7b1c5787a055b9eec17cbf3bd135312b6287c721c7325ba2a881d103b5f5b",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -23322,8 +23067,7 @@
         "evidence": "https://github.com/pkgforge-dev/NewsFlash-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "da4092e0fcc88c260f68e19de6f4b2a5bdf55a316168b63e8ba32ee1db61ad79",
+        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -23400,8 +23144,7 @@
         "evidence": "https://github.com/pkgforge-dev/NFSIISE-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23475,8 +23218,7 @@
         "evidence": "https://github.com/pkgforge-dev/Nitrogen-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f634f3dd45b7a172554b0d9645c216e875a7502e3a1d8ef59f329ff468deec74",
+        "sha256": "fd350651e1cde20644d23bbfe8d48d3fda0edc52b9f4d67495a3e1921dcbb0dc",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -23554,8 +23296,7 @@
         "evidence": "https://github.com/pkgforge-dev/Nomacs-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ba892f1d6d9336d00fdac3c026d234c7990e836f4378e0d2098a696de456c12c",
+        "sha256": "113f1212e0d059edcffc9a7a0fa79633d2c12e0b52485165a4afd4cd2f89593f",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23662,8 +23403,7 @@
         "evidence": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d4dbb576582d6b2da56d4a23bd78457576f1d0c040d2bb9f57b935bf3ed18002",
+        "sha256": "4841ca8a3ace55200cbb90ae2889a3c1880fac21326e07c80e9422a47b47c823",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23726,8 +23466,7 @@
         "evidence": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23805,8 +23544,7 @@
         "evidence": "https://github.com/pkgforge-dev/NSCB-Desktop-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "64d8021daacbaadf81ed8c44cacc76c9259cebac04d0147939c8927984f98657",
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -23884,8 +23622,7 @@
         "evidence": "https://github.com/pkgforge-dev/NSZ-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -23965,8 +23702,7 @@
         "evidence": "https://github.com/pkgforge-dev/Nugget-Doom-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -24064,8 +23800,7 @@
         "evidence": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -24143,8 +23878,7 @@
         "evidence": "https://github.com/pkgforge-dev/OBS-Studio-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "1345aa31f2c3e225310073705f110562f00347fa62a69d522645814b8e619cbd",
+        "sha256": "405eaa6e24c8fd04f5075ba515684c541a80a23c5685fbff5351530aa5125954",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -24240,8 +23974,7 @@
         "evidence": "https://github.com/obsidianmd/obsidian-releases"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "916e251f738f52fa82c06d9bdd9d3e23c653c6fdf93167443d2a997bc12d113e",
+        "sha256": "f80c24508d431f7e3abef563e59429fba24a22a3f4f9a0e9eb7f7f707d1fe65f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -24369,8 +24102,7 @@
         "evidence": "https://github.com/pkgforge-dev/OCRmyPDF-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e88051ccdc2cce99a84b90fff5e8eff79bc3594fc981869cf6257db703e8ebb5",
+        "sha256": "17dec50915d015b301bcb808784b69e0ebd5255d2ec7ea5eadcaa7f74d36d6b7",
         "policy": {
           "network": "none",
           "display": "none",
@@ -24450,8 +24182,7 @@
         "evidence": "https://github.com/pkgforge-dev/Odamex-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "81bdc35bd90621a896b6a987fade15f8c5921110ced76ceba7c11bc0a2752821",
+        "sha256": "037bdf4fbc30e1fc5d7ae0727498cbc655e1fbdba942fab2b3eafdb83e37a584",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -24561,8 +24292,7 @@
         "evidence": "https://github.com/ONLYOFFICE/DesktopEditors"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ce644c13dc7509f2033fb78274facec39035b1be029f07e24a1220daff87c4ae",
+        "sha256": "6dd9e449c593910a075f8d610fb948d5a7e0f2381f4e7ffb3eb41ba1ddc5e951",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -24666,8 +24396,7 @@
         "evidence": "https://github.com/pkgforge-dev/opencoduo-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372eee6b21acdbfb5ad0dc25c0b4a3a06cdb15da032dad1d483b1c935f7c28c2",
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -24730,8 +24459,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenBoardView-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d17febea6daf701945b857da90f9a7b7d5fca519d933e1b198b4bd01e698f872",
+        "sha256": "4c4a38c3a0ae33412a1886a0b80a1ce4740f28204a8570b77fd8997531cdd2b8",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -24846,8 +24574,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenClaw-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -24921,8 +24648,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenCMR2-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fcb58615cb5a43139890cbf7c804778e65a4ed459c33c9cc7a5e0321721e4e71",
+        "sha256": "3605c05337a3920fdeb36d438c5631fe297036cb5c417330b35d9cbabcdc0542",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25005,8 +24731,7 @@
         "evidence": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "191b46daed624123a5474488e00bad6b3dfebf2d77148e952f6e49ddffad776e",
+        "sha256": "a80994eb968004237d2e1221b2e2c22757746792febf25136efb96f642ec2b08",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -25097,6 +24822,72 @@
       }
     },
     {
+      "id": "io.github.tomluchowski.OpenDungeonsPlus",
+      "slug": "opendungeonsplus",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1217525844\",\"configuredUrl\":\"https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage"
+      },
+      "sandbox": {
+        "sha256": "e311f929e5a4385fe918e9a5a3257688c284e457e119fe32a61aa2b4cfc72cc2",
+        "policy": {
+          "network": "full",
+          "display": "x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [],
+          "devices": [
+            "gpu"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "io.github.tomluchowski.OpenDungeonsPlus",
+                "access": "own"
+              },
+              {
+                "name": "org.mpris.MediaPlayer2.io.github.tomluchowski.OpenDungeonsPlus",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "cc2c81810@2026-12-22_1797965334",
+        "publishedAt": "2026-12-22T18:48:55Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage/releases/download/cc2c81810%402026-12-22_1797965334/OpenDungeonsPlus-cc2c81810-anylinux-x86_64.AppImage",
+            "size": 246903105,
+            "sha256": "f8d7af347102526e2d6b777afba7e0242fa03be79aeaa6fe20b9818e479f98c1",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 13351,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.try.opengothic",
       "slug": "opengothic",
       "status": "current",
@@ -25105,8 +24896,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenGothic-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25184,8 +24974,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenJazz-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25283,8 +25072,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenKeeper-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "fcb58615cb5a43139890cbf7c804778e65a4ed459c33c9cc7a5e0321721e4e71",
+        "sha256": "3605c05337a3920fdeb36d438c5631fe297036cb5c417330b35d9cbabcdc0542",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25367,8 +25155,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenLara-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25466,8 +25253,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenLoco-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25565,8 +25351,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -25656,6 +25441,122 @@
       }
     },
     {
+      "id": "org.openmsx.openMSX",
+      "slug": "openmsx",
+      "status": "current",
+      "publisher": {
+        "identity": "{\"provider\":\"github\",\"ownerId\":\"189202376\",\"projectId\":\"1163807273\",\"configuredUrl\":\"https://github.com/pkgforge-dev/openMSX-AppImage\"}",
+        "evidence": "https://github.com/pkgforge-dev/openMSX-AppImage"
+      },
+      "sandbox": {
+        "sha256": "c3053e1d26061a0211643f50aba3cb41587a676252db1c150ed57b654034929b",
+        "policy": {
+          "network": "full",
+          "display": "wayland-or-x11",
+          "audio": "full",
+          "processes": "isolated",
+          "ipc": false,
+          "filesystem": [
+            {
+              "location": "home",
+              "access": "read-write"
+            }
+          ],
+          "devices": [
+            "gpu",
+            "input",
+            "camera",
+            "usb",
+            "serial",
+            "optical"
+          ],
+          "sessionBus": {
+            "access": "filtered",
+            "rules": [
+              {
+                "name": "org.mpris.MediaPlayer2.org.openmsx.openMSX",
+                "access": "own"
+              },
+              {
+                "name": "org.openmsx.openMSX",
+                "access": "own"
+              }
+            ]
+          },
+          "systemBus": {
+            "access": "none",
+            "rules": []
+          }
+        }
+      },
+      "release": {
+        "version": "22.0@2026-12-30_1798626855",
+        "publishedAt": "2026-12-30T10:34:17Z",
+        "artifacts": [
+          {
+            "architecture": "x86_64",
+            "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-x86_64.AppImage",
+            "size": 27698809,
+            "sha256": "2504d683aa4b2d78eeb72773091321d3e17368d6148e72291d38e40908451016",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 62,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1500392,
+                "bytesUsed": 23004,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "aarch64",
+            "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-aarch64.AppImage",
+            "size": 26557103,
+            "sha256": "921cad185796574c4e6322e84a7c56a34811d6040141e189bb3de971cff39e33",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 183,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1373592,
+                "bytesUsed": 23005,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          },
+          {
+            "architecture": "riscv64",
+            "url": "https://github.com/pkgforge-dev/openMSX-AppImage/releases/download/22.0%402026-12-30_1798626855/openMSX-22.0-anylinux-riscv64.AppImage",
+            "size": 25126030,
+            "sha256": "e0af09297632c8623b5fcef695148e98211cad4ff393c061c119fd6165af409e",
+            "inspection": {
+              "format": "appimage",
+              "runtimeType": 2,
+              "elfClass": 64,
+              "elfMachine": 243,
+              "archive": {
+                "format": "squashfs",
+                "offset": 1507328,
+                "bytesUsed": 23005,
+                "inodes": 4,
+                "blockSize": 131072
+              }
+            },
+            "installable": true
+          }
+        ]
+      }
+    },
+    {
       "id": "io.github.corepunch.open_realm",
       "slug": "openrealm",
       "status": "current",
@@ -25664,8 +25565,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenRealm-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "372eee6b21acdbfb5ad0dc25c0b4a3a06cdb15da032dad1d483b1c935f7c28c2",
+        "sha256": "17d55024955f8623707f4bea7d8eea06a2c82f5b85bded7b42c06a00c1cf546f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -25748,8 +25648,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenSnitch-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "39ffce56d00a0ccc784b2c29e9d6dc93a7e5a101c7d72cac154b7ed39a1f2021",
+        "sha256": "5202f6710bc34464097f116da1396704531ec2b240ce1aba1fe72e16832b5a81",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -25844,8 +25743,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenSWE1R-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -25919,8 +25817,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenTESArena-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26018,8 +25915,7 @@
         "evidence": "https://github.com/OpenTubeX/OpenTubeX"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0cd28401fef89ac715dab6df1e80f68c0b6deaf98cd025ff017ac76441d30c02",
+        "sha256": "7d8be6c3b672f2db4b66a451721946026e87d790526056b1c530536ed0ff4a55",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -26139,8 +26035,7 @@
         "evidence": "https://github.com/pkgforge-dev/OpenTyrian2000-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26238,8 +26133,7 @@
         "evidence": "https://github.com/pkgforge-dev/Oxicord-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "20fa8d041811e45dd3269c75230ced0609cd3c17cfc1ea0af5c0f6d8f827a9ae",
+        "sha256": "1bd68101cc61d5722205f0f68a031fed2bee708fdc0bbaad2446c7831235b92d",
         "policy": {
           "network": "full",
           "display": "none",
@@ -26310,8 +26204,7 @@
         "evidence": "https://github.com/pkgforge-dev/Patchy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4e92d25262c2fbe02ae1e826dce4a1180ce16130e9a22daefcba65075f3e6423",
+        "sha256": "5ad32be1f87580d0446466e1b318dbc5a35b26f9841be395cc618bae3c0c4756",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26393,8 +26286,7 @@
         "evidence": "https://github.com/pkgforge-dev/Pattypan-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ed20ca916a1baea0ade2b27b5f0ce8c955a7324c798c3765223aebe45efd67e9",
+        "sha256": "d475c8fb52847383cbeaa980eaf120b31a97cea7311018f6aa959e2af1246787",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -26454,8 +26346,7 @@
         "evidence": "https://github.com/pkgforge-dev/PCExhumed-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -26553,8 +26444,7 @@
         "evidence": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26632,8 +26522,7 @@
         "evidence": "https://github.com/pkgforge-dev/PdfCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ab0079cde9b4b6c3b279a73bf73f96bc536a4d47d5c71d745b9ce3512ecf833a",
+        "sha256": "059dea456eadc9378b0e84f7b19b1679decc17765217e52c0b32591fde66ae1f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -26720,8 +26609,7 @@
         "evidence": "https://github.com/pkgforge-dev/PhotoCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7c40239f475a93796c996f43a94e61bc81c82a61894a14c44cc4c2a827b43035",
+        "sha256": "da773dd545f9c3f11e3a4e8ac0c10e22cf5d014b478a6367372559dd2db2557e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -26808,8 +26696,7 @@
         "evidence": "https://github.com/pkgforge-dev/Piglit-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "64d8021daacbaadf81ed8c44cacc76c9259cebac04d0147939c8927984f98657",
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26911,8 +26798,7 @@
         "evidence": "https://github.com/pkgforge-dev/Pinta-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -26969,8 +26855,7 @@
         "evidence": "https://github.com/pkgforge-dev/Pixelpulse2-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8c2ee603e44b1d912e289e3d4246febe81411a0b9849ced0bef965407e2b610c",
+        "sha256": "b65786d2edbc6c61a5c16e8523b09045a19d91e7bae754a545d4171e227d8269",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -27049,8 +26934,7 @@
         "evidence": "https://github.com/pkgforge-dev/Planify-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "6e34a70ca58d5016ed592a045567d5475356da002d652014ee7f8077f94f0b7d",
+        "sha256": "3d6ab6b3006c937a9fa7f7841a1e2d15ea099effec7629535d0ec2964dc77f40",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -27169,8 +27053,7 @@
         "evidence": "https://github.com/pkgforge-dev/playerctl-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5348016f429c71591e06302b8456b5197186c8893b2e348b60420d3daa5ae200",
+        "sha256": "bd413326f83b30348ed3a2896e18c2696c61dd2ac915d3f853ac711bbccac3d5",
         "policy": {
           "network": "none",
           "display": "none",
@@ -27241,8 +27124,7 @@
         "evidence": "https://github.com/pkgforge-dev/Plus42-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -27319,8 +27201,7 @@
         "evidence": "https://github.com/pkgforge-dev/Polybar-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "5d7aa184271420b598bd6947bf120aa5eeb117e34cbfa854e7578a8f719d469e",
+        "sha256": "d802e64b8b5c8abe8b841e4f0aff94d92d12557399d73d0c3dbe7badf3417630",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -27397,8 +27278,7 @@
         "evidence": "https://github.com/pkgforge-dev/Powermanga-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "1242aee1eb2756cef783cfc6907daa80adf0faf25b4a93b9985f93d0072f4bf7",
+        "sha256": "0313fd03dec204b63be458597734368979bc207ed07b10d91eba9aabc1a08fb6",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -27476,8 +27356,7 @@
         "evidence": "https://github.com/pkgforge-dev/Prey2006-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -27555,8 +27434,7 @@
         "evidence": "https://github.com/pkgforge-dev/qarma-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "00856ade064ad301cf3ea74c33b390b00da4e89347d66e4b137d0238e70b298c",
+        "sha256": "4b93af5b0464c95e3d4b6a713445602cfbc668a1394336ce03e1385143c2f9ef",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -27638,8 +27516,7 @@
         "evidence": "https://github.com/pkgforge-dev/QEMU-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d794d280d49cfb9a5d11b97c530a40f55be2ed9038d73e180fe3b2a62bb1bd6f",
+        "sha256": "fcb7d4b81ecee95eca0f40f87af913a4d1073d001fa77e1eb3ef76bacdb32a67",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -27723,8 +27600,7 @@
         "evidence": "https://github.com/pkgforge-dev/Qimgv-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "73876f84ac779db39a2669419e11e54dc09d8f1f3fff2c672da64c0b10e0f300",
+        "sha256": "7ee46a73b2963c70112b191d943e67fdc0d02f75217f2c0c1d9cdc88b4213ae2",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -27806,8 +27682,7 @@
         "evidence": "https://github.com/pkgforge-dev/QTerminal-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ca932ff2a1c6d2ce72a45fa78eefe9dcd94e570f93537b9e7155aff40f09a62c",
+        "sha256": "0dc73996a8dc093f6b9afa7f163469a504c7c12d7681569dca4e022e1d2f55f9",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -27898,8 +27773,7 @@
         "evidence": "https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "468da74b6257cf360755f088b87b7efa8b082a7d04736eb885a7b179efbec151",
+        "sha256": "51273df5b6b2506096f066c97f2259efb6a273a9025ab2ab432be25f581a1e96",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -27982,8 +27856,7 @@
         "evidence": "https://github.com/pkgforge-dev/Quickshell-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0367e1737af66092d1ec0ba9abd8996cd8ab00a486eae80e749c603eb79ce9c5",
+        "sha256": "8976e54f977abcfacc8efc7b9e061986f0dbcde4855e31ba7ff90d41702a0265",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -28082,8 +27955,7 @@
         "evidence": "https://github.com/pkgforge-dev/Raptor-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28181,8 +28053,7 @@
         "evidence": "https://github.com/pkgforge-dev/Rednukem-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -28280,8 +28151,7 @@
         "evidence": "https://github.com/pkgforge-dev/REDRIVER2-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28339,8 +28209,7 @@
         "evidence": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -28398,8 +28267,7 @@
         "evidence": "https://github.com/pkgforge-dev/Riseup-VPN-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "39ffce56d00a0ccc784b2c29e9d6dc93a7e5a101c7d72cac154b7ed39a1f2021",
+        "sha256": "5202f6710bc34464097f116da1396704531ec2b240ce1aba1fe72e16832b5a81",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -28494,8 +28362,7 @@
         "evidence": "https://github.com/pkgforge-dev/Rnote-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "bb19992fc7e23373ce361e3b456261f31209e982341b460e5547855ac49adc54",
+        "sha256": "1982fc06019410e4b80a6b05b5ef370c0a6ca87fd24fa046ae8cb4e84dab56ab",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28573,8 +28440,7 @@
         "evidence": "https://github.com/pkgforge-dev/rofi-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0a91d40d907ca05206541b71c812b25599c6ab8deaee4cda7c933655246b2d59",
+        "sha256": "7b8f98e9431f1fdbb8fab4ba6af30f63f8ed6399ed2eee768cf6b98484a64ca8",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28651,8 +28517,7 @@
         "evidence": "https://github.com/pkgforge-dev/ROLLER-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28750,8 +28615,7 @@
         "evidence": "https://github.com/pkgforge-dev/rquickshare-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c817f180bb0136b5142e34f05a327b43ccf43d3b901961ff1048456a0e809281",
+        "sha256": "e9c093d812ae968c8b09db5efc7d4cd659aa4a6ce99b100e37b804aa494bc3ca",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -28827,8 +28691,7 @@
         "evidence": "https://github.com/pkgforge-dev/RSDKv3-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28906,8 +28769,7 @@
         "evidence": "https://github.com/pkgforge-dev/RSDKv4-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -28985,8 +28847,7 @@
         "evidence": "https://github.com/pkgforge-dev/RVGL-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29064,8 +28925,7 @@
         "evidence": "https://github.com/pkgforge-dev/SACDExtractGUI-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "4258b3744dd300ddc0f36c3dc2e01ac162f6ace01c34fb1301305d37660e2357",
+        "sha256": "2dc372bbc4b6d74bc85f53a15808adf1cadb19a240e311bb539a8412a39935c7",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -29147,8 +29007,7 @@
         "evidence": "https://github.com/pkgforge-dev/Sanicball-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29204,8 +29063,7 @@
         "evidence": "https://github.com/pkgforge-dev/Satty-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c94a3a455f75fa120ea6d128e4ce4a8c5488547764258fa1917f4113a283140f",
+        "sha256": "3f174c43ce9ba6f692bb789d9f6945e92e3f8211f0afbc569d700419db64a4f7",
         "policy": {
           "network": "none",
           "display": "wayland",
@@ -29287,8 +29145,7 @@
         "evidence": "https://github.com/pkgforge-dev/scrcpy-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "3982f58e012c28d1096672ac51e6e7f43a5fbdb2cba72be7b3519077c2cca544",
+        "sha256": "43bf6747b3c1285dc7f62648238d53199ed1be1fe3d1a4dc868dbf42610d07b7",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29368,8 +29225,7 @@
         "evidence": "https://github.com/gnacho/scribe"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "16124f30e551977f70fb1affcdead1413ca0dc4ad93817fa00c4ecfd62ca8158",
+        "sha256": "61883af0f639ed17bebb6e7d3867285887c6b1be89a5abea4577eaf691f300d1",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -29457,8 +29313,7 @@
         "evidence": "https://github.com/pkgforge-dev/SDLPoP-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -29536,8 +29391,7 @@
         "evidence": "https://github.com/pkgforge-dev/servo-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d93091ef60f57fd45493521291c997420f2ba9f3d336ee8c9ddaf84e56fe2e38",
+        "sha256": "40a49896d4220daf7cd164a69b03d7a5eb678e04db9515ec46c35c75fa13c141",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29609,8 +29463,7 @@
         "evidence": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c438ac1dc892feb940443f7797fb0bd015b5e23abb71e5fe0f0ce63b050c0a69",
+        "sha256": "3201d51272a7800cd036fc4886703169d86a9801a0aca3a5e89e4aa7df0ed4e1",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -29687,8 +29540,7 @@
         "evidence": "https://github.com/pkgforge-dev/SheepShaver-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b72892f0688b8801069761bd0064a4a30f46f5ca84ad86d2cad54df63d2cc47b",
+        "sha256": "8808e5670fca0d0dad4011c9c251f77aa140f128f58078f95889428b6b9cd012",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29765,8 +29617,7 @@
         "evidence": "https://github.com/pkgforge-dev/Shiru-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0a43231ac2c3384deca925a0f26e91609eb0c5ee5ee109bac9ad9b60e2ab6ddd",
+        "sha256": "78f99514e288ba6a7ce1930ff0411f1ef16490f15aabb55a4ea674afbf6107f9",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -29831,8 +29682,7 @@
         "evidence": "https://github.com/pkgforge-dev/Simitone-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -29890,8 +29740,7 @@
         "evidence": "https://github.com/pkgforge-dev/SkyEmu-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -29969,8 +29818,7 @@
         "evidence": "https://github.com/pkgforge-dev/SnowboardKids2Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -30048,8 +29896,7 @@
         "evidence": "https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -30127,8 +29974,7 @@
         "evidence": "https://github.com/pkgforge-dev/SRB2-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30206,8 +30052,7 @@
         "evidence": "https://github.com/pkgforge-dev/sound-space-plus-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30263,8 +30108,7 @@
         "evidence": "https://github.com/pkgforge-dev/SoundCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "97349068db25d8701deb149bd93678b36513d9e64fcca0946cf6a070e6caf088",
+        "sha256": "24729f80a83317b39e03c7534321ca781143dee6d6543212105afc97f2545870",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30347,8 +30191,7 @@
         "evidence": "https://github.com/pkgforge-dev/st-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b0effd8e947e300482e19d8306e852e79efaf1e66d0849b9773bace83cf1bc4a",
+        "sha256": "a4984dfe2dcf6e887978e8a4c613027ae6ad68473c63e9463ccd0df605667cd8",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -30406,8 +30249,7 @@
         "evidence": "https://github.com/pkgforge-dev/Starfox64Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -30485,8 +30327,7 @@
         "evidence": "https://github.com/pkgforge-dev/Starship-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d883faf6533dfd003be1513acafd9a9bed87975bc7fb5ae4845c0ef4301d6395",
+        "sha256": "c0d28db3e51c018a545cd85a66e4e7c0005d28c915eb7a0d83d472febea17c13",
         "policy": {
           "network": "none",
           "display": "none",
@@ -30566,8 +30407,7 @@
         "evidence": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "a35c1a4cd26a3dd935991f54201cc4cbacef74dcab0ad436f8e596d109e4a8eb",
+        "sha256": "04183e36622129e3b061f572b4241f159912a05bb66dcf42f8f5af69c573a4e7",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30633,8 +30473,7 @@
         "evidence": "https://github.com/stoatchat/for-desktop"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "0edf16f136657929c6b58271b6517f2c58ecefea7ea09b30dca06327c88406ee",
+        "sha256": "475e2cc8aa93cb489e432340e12f7872454929b460c5aca8ede137d17833ea15",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30747,8 +30586,7 @@
         "evidence": "https://github.com/pkgforge-dev/Streamlink-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "226f2f95c15a8b1afe79b3c24441bd3610e34f9d2b74d6933f8aceb0d2ce8cd9",
+        "sha256": "9cd987742e4e66da16a111048e92845b8d4824c031ab2da7fba261d643e9a01e",
         "policy": {
           "network": "full",
           "display": "none",
@@ -30832,8 +30670,7 @@
         "evidence": "https://github.com/pkgforge-dev/Supermariowar-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -30911,8 +30748,7 @@
         "evidence": "https://github.com/kem-a/switchcraft"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "bdb0445e973e9b00157326ac8400762d505b36aedd9c505367c38422bb73586f",
+        "sha256": "e0354589046db1beb8d1343bc43f2629edbf2bcd281ff5a0db2906368d3c6602",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31011,8 +30847,7 @@
         "evidence": "https://github.com/pkgforge-dev/Syncthing-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c1693e926900535a7fdb1978edd69aa86bcd580b811a3736f3d0a85dc58046dc",
+        "sha256": "5ac6fc7bd60a33e9bb6889427bfede2ef570884209c2c1367b0c14950f75e96b",
         "policy": {
           "network": "full",
           "display": "none",
@@ -31097,8 +30932,7 @@
         "evidence": "https://github.com/pkgforge-dev/tachoparser-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "51f258eb28ab1931a5eef63d693e10639200d5f8657d7a7820d1b5a6d52233bc",
+        "sha256": "f8ed1703d814b70e9759f627640b24d8ee2099af30947fbaa09dfa5daa765382",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31184,8 +31018,7 @@
         "evidence": "https://github.com/IsmaelMartinez/teams-for-linux"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "40feb38d9b6d4b0f3e5ae1a135410f3663438e258782c22d592523056233a907",
+        "sha256": "6fd1aa3679237383529930b768054279d9c129abecd770a4d8b9f27930f88eba",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -31331,8 +31164,7 @@
         "evidence": "https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31409,8 +31241,7 @@
         "evidence": "https://github.com/pkgforge-dev/Themix-GUI-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "64d8021daacbaadf81ed8c44cacc76c9259cebac04d0147939c8927984f98657",
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31492,8 +31323,7 @@
         "evidence": "https://github.com/pkgforge-dev/TouchHLE-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "1242aee1eb2756cef783cfc6907daa80adf0faf25b4a93b9985f93d0072f4bf7",
+        "sha256": "0313fd03dec204b63be458597734368979bc207ed07b10d91eba9aabc1a08fb6",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -31571,8 +31401,7 @@
         "evidence": "https://github.com/pkgforge-dev/uad-ng-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "32ff63cbf3c110f29b429c8effc05657e4aa93c16ce8b69c8578a4aa95e5cd47",
+        "sha256": "234929b4b5cda6ca49bb7a7e1012d769c55b97e59b2920e6cc4d6d6b98d8d8da",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31630,8 +31459,7 @@
         "evidence": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31687,8 +31515,7 @@
         "evidence": "https://github.com/pkgforge-dev/VectorCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "7c40239f475a93796c996f43a94e61bc81c82a61894a14c44cc4c2a827b43035",
+        "sha256": "da773dd545f9c3f11e3a4e8ac0c10e22cf5d014b478a6367372559dd2db2557e",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -31775,8 +31602,7 @@
         "evidence": "https://github.com/pkgforge-dev/VeraCrypt-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "9bd8452768328753dbee4ae31c593a358145ab42f10dca730a0d14127492edd3",
+        "sha256": "3b76dbdd6913bc37c896890fb542a6403fd446c1307db0c42f8c9006675f91aa",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31848,8 +31674,7 @@
         "evidence": "https://github.com/pkgforge-dev/Vibeprint-Studio-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "bf497ce35b35fc2ad5de2a77c8a95d4ed445623a1d7ba87d3536106fa62e3484",
+        "sha256": "c536eaba68eb9a2659733a9ef67cbe9f63582dd4732c73d60212d6ee11bea9d9",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -31931,8 +31756,7 @@
         "evidence": "https://github.com/pkgforge-dev/Video-Trimmer-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "c438ac1dc892feb940443f7797fb0bd015b5e23abb71e5fe0f0ce63b050c0a69",
+        "sha256": "3201d51272a7800cd036fc4886703169d86a9801a0aca3a5e89e4aa7df0ed4e1",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -32009,8 +31833,7 @@
         "evidence": "https://github.com/pkgforge-dev/VypressChat-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e3883d1f0da427de1fed14d56ac8309f8ab5a51ace9adb855778be6f8f282ad7",
+        "sha256": "9b32fcff65bcd8d7ec40d6b5fefeca2bb3287511dfcfffe79d033455ea6f1306",
         "policy": {
           "network": "full",
           "display": "x11",
@@ -32070,8 +31893,7 @@
         "evidence": "https://github.com/pkgforge-dev/Warp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "da4092e0fcc88c260f68e19de6f4b2a5bdf55a316168b63e8ba32ee1db61ad79",
+        "sha256": "f58ad73ff687b99b6b059892e452aba5044f9eb2f958fe1f50fa2e3f687267b1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -32148,8 +31970,7 @@
         "evidence": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "dcff766762201c4ca4a1c940c3259afcb5380b760172399f4d6ca6d8b681afbf",
+        "sha256": "082ae614c5e297a0f61af1d960fb154c5d66ace06e243c1b78189a7f088adb46",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -32236,8 +32057,7 @@
         "evidence": "https://github.com/pkgforge-dev/WhatsDesk-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "b9af8fc3e5158d142c58a9355d9f32913641e38c04b09b113dd196941b43bf15",
+        "sha256": "0e76d95e2970d790bd75386c1fd624d4a08c4023b3eb95c79356be1a42bc58e1",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -32350,8 +32170,7 @@
         "evidence": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -32429,8 +32248,7 @@
         "evidence": "https://github.com/pkgforge-dev/WordCraft-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "ab0079cde9b4b6c3b279a73bf73f96bc536a4d47d5c71d745b9ce3512ecf833a",
+        "sha256": "059dea456eadc9378b0e84f7b19b1679decc17765217e52c0b32591fde66ae1f",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -32517,8 +32335,7 @@
         "evidence": "https://github.com/pkgforge-dev/xclock-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "71d146e4dcf18e922072668d32c822a046c9bb1ff4f8b3f61f7ea43687e40802",
+        "sha256": "5d79bea16dea00ea850b5c595e1605b8df142bab79116dbf044825a4e0e18e30",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -32593,8 +32410,7 @@
         "evidence": "https://github.com/pkgforge-dev/Xed-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "64d8021daacbaadf81ed8c44cacc76c9259cebac04d0147939c8927984f98657",
+        "sha256": "512a7acc4bd888e843b7a3c65dd9b6b8c2a3eb7fa1faa7e60cf8f8580c95446e",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -32676,8 +32492,7 @@
         "evidence": "https://github.com/pkgforge-dev/xenia-canary-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -32735,8 +32550,7 @@
         "evidence": "https://github.com/pkgforge-dev/Xepub-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "e5628c415c6217f8ace6767e959841b829d637e0a30096723a7591da23886a22",
+        "sha256": "73f80d9aed30bc830f03c5d55c2af96be1c0ba72fbedf075856f61daaf6508e9",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -32818,8 +32632,7 @@
         "evidence": "https://github.com/pkgforge-dev/xeyes-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "71d146e4dcf18e922072668d32c822a046c9bb1ff4f8b3f61f7ea43687e40802",
+        "sha256": "5d79bea16dea00ea850b5c595e1605b8df142bab79116dbf044825a4e0e18e30",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -32890,8 +32703,7 @@
         "evidence": "https://github.com/pkgforge-dev/xoreos-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -32969,8 +32781,7 @@
         "evidence": "https://github.com/pkgforge-dev/Xreader-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "46e3db771c6878700bbdb69315a15637011794a5d6853cca97e309d97189c590",
+        "sha256": "8de7b41cd25ecea7e8a562126eca43a2367faddbd4bc2e8e82caf7ebd42a9f15",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -33081,8 +32892,7 @@
         "evidence": "https://github.com/pkgforge-dev/Xsnow-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "71d146e4dcf18e922072668d32c822a046c9bb1ff4f8b3f61f7ea43687e40802",
+        "sha256": "5d79bea16dea00ea850b5c595e1605b8df142bab79116dbf044825a4e0e18e30",
         "policy": {
           "network": "none",
           "display": "x11",
@@ -33157,8 +32967,7 @@
         "evidence": "https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -33276,8 +33085,7 @@
         "evidence": "https://github.com/pkgforge-dev/yt-dlp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "8fad7f6789e05b055d0f9c09462236601c970f0649e0a0d55513c934a0fbe623",
+        "sha256": "0e0e72570fefebe6695da494030c226c37934df169ac95fd9b3b95aa6825fae7",
         "policy": {
           "network": "full",
           "display": "none",
@@ -33357,8 +33165,7 @@
         "evidence": "https://github.com/pkgforge-dev/Zelda64Recomp-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "f9d23d72a468fdfc2af39386702ca47e80d083298ddda0c9ca894e8cc49322b7",
+        "sha256": "b4cddf2787084ff5eb467796875bfb14a29fca1cd1a737803742382f0d90945a",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -33436,8 +33243,7 @@
         "evidence": "https://github.com/zen-browser/desktop"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "42e32c7fd9af6c77221620051c90d64a9a1a9c5d5e8db159e54024155b9f409f",
+        "sha256": "e1cc1127df47fd6c3f7bd4d25e57940b000d03fa6b2af1532b5a9b3be66d3da0",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -33537,8 +33343,7 @@
         "evidence": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "480581305fcbeb3d1258c6faacc4d111d5658a25f0577adc9667a9b44c7a2c7e",
+        "sha256": "17cb506e71ff0f209ad236675c330d9da577a33f90ecea2c31c0df0cdac88d6d",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",
@@ -33611,8 +33416,7 @@
         "evidence": "https://github.com/pkgforge-dev/Zod-Engine-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "260cf7fb1b5827a1ed54cdf35677d1c4b72dda9770286273c7e4ef3ae4d4f8a9",
+        "sha256": "75700eb65083af085ba23e7b97953ab3d00aa4ef75216caae63c2dab2cc00dde",
         "policy": {
           "network": "full",
           "display": "wayland-or-x11",
@@ -33686,8 +33490,7 @@
         "evidence": "https://github.com/pkgforge-dev/Zrythm-AppImage"
       },
       "sandbox": {
-        "version": 1,
-        "sha256": "d4dbb576582d6b2da56d4a23bd78457576f1d0c040d2bb9f57b935bf3ed18002",
+        "sha256": "4841ca8a3ace55200cbb90ae2889a3c1880fac21326e07c80e9422a47b47c823",
         "policy": {
           "network": "none",
           "display": "wayland-or-x11",

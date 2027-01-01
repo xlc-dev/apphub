@@ -1,0 +1,43 @@
+{
+  "appId": "io.github.tomluchowski.OpenDungeonsPlus",
+  "releases": [
+    {
+      "version": "cc2c81810@2026-12-22_1797965334",
+      "publishedAt": "2026-12-22T18:48:55Z",
+      "page": "https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage/releases/tag/cc2c81810%402026-12-22_1797965334",
+      "releaseId": "493356012",
+      "artifacts": [
+        {
+          "architecture": "x86_64",
+          "name": "OpenDungeonsPlus-cc2c81810-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage/releases/download/cc2c81810%402026-12-22_1797965334/OpenDungeonsPlus-cc2c81810-anylinux-x86_64.AppImage",
+          "assetId": "923327883",
+          "size": 246903105,
+          "sha256": "f8d7af347102526e2d6b777afba7e0242fa03be79aeaa6fe20b9818e479f98c1",
+          "capabilities": {
+            "runtimeType": 2,
+            "fuse": false,
+            "zsync": true,
+            "anylinux": true
+          },
+          "inspection": {
+            "format": "appimage",
+            "runtimeType": 2,
+            "elfClass": 64,
+            "elfMachine": 62,
+            "archive": {
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 13351,
+              "inodes": 4,
+              "blockSize": 131072
+            }
+          },
+          "checksumEvidence": {
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenDungeonsPlus-AppImage/releases/tag/cc2c81810%402026-12-22_1797965334"
+          }
+        }
+      ]
+    }
+  ]
+}
