@@ -2,18 +2,18 @@
   "appId": "io.github.drhelius.gearlynx",
   "releases": [
     {
-      "version": "1.2.42@2026-12-22_1797965456",
-      "publishedAt": "2026-12-22T18:50:57Z",
-      "page": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.42%402026-12-22_1797965456",
-      "releaseId": "493358692",
+      "version": "1.2.44@2027-01-01_1798843049",
+      "publishedAt": "2027-01-01T22:37:31Z",
+      "page": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.44%402027-01-01_1798843049",
+      "releaseId": "506980709",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Gearlynx-1.2.42-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.42%402026-12-22_1797965456/Gearlynx-1.2.42-anylinux-x86_64.AppImage",
-          "assetId": "923337220",
-          "size": 19497138,
-          "sha256": "3016b61f77c20c2983578bce5f19aa1699752a8d0456860297f200d16c45fb06",
+          "name": "Gearlynx-1.2.44-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.44%402027-01-01_1798843049/Gearlynx-1.2.44-anylinux-x86_64.AppImage",
+          "assetId": "986268843",
+          "size": 19708516,
+          "sha256": "edfdd92bb4969a54bc2c0d94ba3433ac92ebbd2fe9f2ca7d87776027a1a1b013",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 22949,
+              "bytesUsed": 22913,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.42%402026-12-22_1797965456"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.44%402027-01-01_1798843049"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Gearlynx-1.2.42-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.42%402026-12-22_1797965456/Gearlynx-1.2.42-anylinux-aarch64.AppImage",
-          "assetId": "923337225",
-          "size": 18848231,
-          "sha256": "791f41a4cc1f747d69e194f15973ec12b3d7736a392360c7386d711c6d89f97b",
+          "name": "Gearlynx-1.2.44-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/download/1.2.44%402027-01-01_1798843049/Gearlynx-1.2.44-anylinux-aarch64.AppImage",
+          "assetId": "986268842",
+          "size": 19035127,
+          "sha256": "b54aaffab6b5085fe8ba397b1b88f59131d426718441d1c20ca6d4f8c9aeb4bc",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 22950,
+              "bytesUsed": 22914,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.42%402026-12-22_1797965456"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gearlynx-AppImage/releases/tag/1.2.44%402027-01-01_1798843049"
           }
         }
       ]

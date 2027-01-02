@@ -2,18 +2,18 @@
   "appId": "io.github.arnoansems.catacombgl",
   "releases": [
     {
-      "version": "0.5.7-beta@2026-12-22_1797966519",
-      "publishedAt": "2026-12-22T19:08:40Z",
-      "page": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/0.5.7-beta%402026-12-22_1797966519",
-      "releaseId": "493382203",
+      "version": "1.0.0@2027-01-01_1798844263",
+      "publishedAt": "2027-01-01T22:57:44Z",
+      "page": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/1.0.0%402027-01-01_1798844263",
+      "releaseId": "506997278",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "CatacombGL-0.5.7-beta-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-22_1797966519/CatacombGL-0.5.7-beta-anylinux-x86_64.AppImage",
-          "assetId": "923418112",
-          "size": 18277454,
-          "sha256": "877b2f40145b6635ae108c91c1e5f92e16119be6ee467eea03edf186331c1cb3",
+          "name": "CatacombGL-1.0.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/1.0.0%402027-01-01_1798844263/CatacombGL-1.0.0-anylinux-x86_64.AppImage",
+          "assetId": "986347002",
+          "size": 18409310,
+          "sha256": "8c653f5915fe92635e01bcad3d08ca5b988b7a8698088051d338a13e60611850",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1771,
+              "bytesUsed": 1802,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/0.5.7-beta%402026-12-22_1797966519"
+            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/1.0.0%402027-01-01_1798844263"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "CatacombGL-0.5.7-beta-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-22_1797966519/CatacombGL-0.5.7-beta-anylinux-aarch64.AppImage",
-          "assetId": "923418104",
-          "size": 17680317,
-          "sha256": "4574b46fa5b37eabcd6d0d3be951b96489e4de536073f5dd567120afc2c93de3",
+          "name": "CatacombGL-1.0.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/1.0.0%402027-01-01_1798844263/CatacombGL-1.0.0-anylinux-aarch64.AppImage",
+          "assetId": "986347001",
+          "size": 17789180,
+          "sha256": "9885a0ecb4057caf95007e5bba88decc9eb013135f82f7ea844b2041955a51ab",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,22 +58,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1772,
+              "bytesUsed": 1803,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/0.5.7-beta%402026-12-22_1797966519"
+            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/1.0.0%402027-01-01_1798844263"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "CatacombGL-0.5.7-beta-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/0.5.7-beta%402026-12-22_1797966519/CatacombGL-0.5.7-beta-anylinux-riscv64.AppImage",
-          "assetId": "923418107",
-          "size": 15876172,
-          "sha256": "9970b9656c398c2c8d4a487d61493d0d1a9a647ad44de96a8aa9f2fcf2f07d5f",
+          "name": "CatacombGL-1.0.0-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/download/1.0.0%402027-01-01_1798844263/CatacombGL-1.0.0-anylinux-riscv64.AppImage",
+          "assetId": "986347005",
+          "size": 15992898,
+          "sha256": "4a5a25fa67f32d80274c722b90feaf6b31a780788a0da73fa2f6ff8b1fb991a4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -88,13 +88,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1507328,
-              "bytesUsed": 1772,
+              "bytesUsed": 1803,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/0.5.7-beta%402026-12-22_1797966519"
+            "sourceUrl": "https://github.com/pkgforge-dev/CatacombGL-AppImage/releases/tag/1.0.0%402027-01-01_1798844263"
           }
         }
       ]

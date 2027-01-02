@@ -2,18 +2,18 @@
   "appId": "org.contourterminal.Contour",
   "releases": [
     {
-      "version": "0.8.0.9335-1@2026-12-22_1797965023",
-      "publishedAt": "2026-12-22T18:43:45Z",
-      "page": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023",
-      "releaseId": "493349370",
+      "version": "0.7.0.8982-2@2027-01-01_1798843198",
+      "publishedAt": "2027-01-01T22:39:59Z",
+      "page": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.7.0.8982-2%402027-01-01_1798843198",
+      "releaseId": "506982669",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
-          "assetId": "923305269",
-          "size": 51221984,
-          "sha256": "4d1efc397b53579f98730481e8045a965ce439eab8e660b317d6b88a1f1724a9",
+          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.7.0.8982-2%402027-01-01_1798843198/Contour-0.8.0.9335-1-anylinux-x86_64.AppImage",
+          "assetId": "986278179",
+          "size": 51330801,
+          "sha256": "00bbe4542b0c5e5acfd5952053ca33f909cf8a3d71ede55aa26b5fa620f97c9b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 48600,
+              "bytesUsed": 48637,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023"
+            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.7.0.8982-2%402027-01-01_1798843198"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.8.0.9335-1%402026-12-22_1797965023/Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
-          "assetId": "923305268",
-          "size": 50714726,
-          "sha256": "4edfd98d143635baa4815d13aa7825efec5a1fa7ed0e2cbb4ed35e43f4f2de06",
+          "url": "https://github.com/pkgforge-dev/contour-AppImage/releases/download/0.7.0.8982-2%402027-01-01_1798843198/Contour-0.7.0.8982-2-anylinux-aarch64.AppImage",
+          "assetId": "986278177",
+          "size": 50781425,
+          "sha256": "f8bb41e072e8f15a559a6d6e7cffa0875724576b47868ca1bde60311fdd1065b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 48600,
+              "bytesUsed": 48637,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.8.0.9335-1%402026-12-22_1797965023"
+            "sourceUrl": "https://github.com/pkgforge-dev/contour-AppImage/releases/tag/0.7.0.8982-2%402027-01-01_1798843198"
           }
         }
       ]

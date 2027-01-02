@@ -2,18 +2,18 @@
   "appId": "org.kde.kmahjongg",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-22_1797965301",
-      "publishedAt": "2026-12-22T18:48:23Z",
-      "page": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301",
-      "releaseId": "493355286",
+      "version": "26.12.0-1@2027-01-01_1798843646",
+      "publishedAt": "2027-01-01T22:47:27Z",
+      "page": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843646",
+      "releaseId": "506988947",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "KMahjongg-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923325558",
-          "size": 56687714,
-          "sha256": "92a5874d7c8995014052006dd0358f09a4a2505a1f7a8d354c2cd08a0abb6077",
+          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402027-01-01_1798843646/KMahjongg-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986307742",
+          "size": 56810578,
+          "sha256": "d927fb00af258d3a48611f557ea0abc70d549e9f6bb513b2e1953636460383aa",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 19213,
+              "bytesUsed": 19251,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301"
+            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843646"
           }
         },
         {
           "architecture": "aarch64",
           "name": "KMahjongg-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402026-12-22_1797965301/KMahjongg-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923325567",
-          "size": 56745508,
-          "sha256": "bf95dccb8e6440c46f7d8cd4a9a4a411e7b4d240fb5fdf4375dff7a23feba8ca",
+          "url": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/download/26.12.0-1%402027-01-01_1798843646/KMahjongg-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986307741",
+          "size": 56908423,
+          "sha256": "5121767d65a149ab931bad531a339ecfecbecb1b2026f982ea6255df86e54d91",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 19214,
+              "bytesUsed": 19252,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965301"
+            "sourceUrl": "https://github.com/pkgforge-dev/KMahjongg-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843646"
           }
         }
       ]

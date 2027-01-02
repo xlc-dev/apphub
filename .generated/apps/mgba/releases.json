@@ -2,18 +2,18 @@
   "appId": "io.mgba.mGBA",
   "releases": [
     {
-      "version": "0.10.5-5@2026-12-22_1797965545",
-      "publishedAt": "2026-12-22T18:52:27Z",
-      "page": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545",
-      "releaseId": "493360814",
+      "version": "0.11.0-1@2027-01-01_1798843923",
+      "publishedAt": "2027-01-01T22:52:05Z",
+      "page": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.11.0-1%402027-01-01_1798843923",
+      "releaseId": "506992872",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "mGBA-0.10.5-5-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-x86_64.AppImage",
-          "assetId": "923343953",
-          "size": 63861553,
-          "sha256": "c3a57e5e688d14a1a3bc9c2ec5a339df8b92ac197ef6efc3382d4c21a63486eb",
+          "name": "mGBA-0.11.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.11.0-1%402027-01-01_1798843923/mGBA-0.11.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986325236",
+          "size": 74649844,
+          "sha256": "41684abb0dbc62337a0812826bd76cafc92b21ce1022d1fb7b96d1b4deed2233",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 44191,
+              "bytesUsed": 44229,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545"
+            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.11.0-1%402027-01-01_1798843923"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "mGBA-0.10.5-5-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-22_1797965545/mGBA-0.10.5-5-anylinux-aarch64.AppImage",
-          "assetId": "923343945",
-          "size": 62373488,
-          "sha256": "bf62639d2b6bf713cd606f6effd28594885a90f26893653127532a9f04c4dfaa",
+          "name": "mGBA-0.11.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.11.0-1%402027-01-01_1798843923/mGBA-0.11.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986325235",
+          "size": 74294017,
+          "sha256": "4c22037c2486318e6b0a42f30935889d21d4060a2a1e7e15c8ef646561c6636a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 44192,
+              "bytesUsed": 44230,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.10.5-5%402026-12-22_1797965545"
+            "sourceUrl": "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/tag/0.11.0-1%402027-01-01_1798843923"
           }
         }
       ]

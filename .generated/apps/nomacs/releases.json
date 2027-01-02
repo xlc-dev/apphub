@@ -2,18 +2,18 @@
   "appId": "org.nomacs.ImageLounge",
   "releases": [
     {
-      "version": "3.23.5-1@2026-12-31_1798729678",
-      "publishedAt": "2026-12-31T15:08:00Z",
-      "page": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402026-12-31_1798729678",
-      "releaseId": "505503623",
+      "version": "3.23.5-1@2027-01-01_1798843074",
+      "publishedAt": "2027-01-01T22:37:56Z",
+      "page": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402027-01-01_1798843074",
+      "releaseId": "506981054",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "nomacs-3.23.5-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402026-12-31_1798729678/nomacs-3.23.5-1-anylinux-x86_64.AppImage",
-          "assetId": "978678420",
-          "size": 62667728,
-          "sha256": "a0eaf17a7cbd5e0d9bb1a8df7a814e8833ede34017fefdef8a65186658876767",
+          "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402027-01-01_1798843074/nomacs-3.23.5-1-anylinux-x86_64.AppImage",
+          "assetId": "986270443",
+          "size": 62670825,
+          "sha256": "19f0ebcf1c35e4cfaeab8837907197470797bf25a4350e8ca8ccb710a2fbac70",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402026-12-31_1798729678"
+            "sourceUrl": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402027-01-01_1798843074"
           }
         },
         {
           "architecture": "aarch64",
           "name": "nomacs-3.23.5-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402026-12-31_1798729678/nomacs-3.23.5-1-anylinux-aarch64.AppImage",
-          "assetId": "978678421",
-          "size": 48730203,
-          "sha256": "dc642ac78946f903403a949c0fbce1097c7bc1008800bfa766541dc84eeca522",
+          "url": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/download/3.23.5-1%402027-01-01_1798843074/nomacs-3.23.5-1-anylinux-aarch64.AppImage",
+          "assetId": "986270442",
+          "size": 48741062,
+          "sha256": "09cd2e5073df9990e70debe887ae97049c5ea967366c043272ef44bd8b87ef0f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402026-12-31_1798729678"
+            "sourceUrl": "https://github.com/pkgforge-dev/Nomacs-AppImage/releases/tag/3.23.5-1%402027-01-01_1798843074"
           }
         }
       ]

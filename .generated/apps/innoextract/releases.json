@@ -2,18 +2,18 @@
   "appId": "io.github.dscharrer.innoextract",
   "releases": [
     {
-      "version": "1.9-18@2026-12-30_1798623382",
-      "publishedAt": "2026-12-30T09:36:23Z",
-      "page": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382",
-      "releaseId": "503706034",
+      "version": "1.9-18@2027-01-01_1798844212",
+      "publishedAt": "2027-01-01T22:56:53Z",
+      "page": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402027-01-01_1798844212",
+      "releaseId": "506996638",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "innoextract-1.9-18-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-x86_64.AppImage",
-          "assetId": "970744001",
-          "size": 6374979,
-          "sha256": "f69e54d85099714efe7112ed051a6b0c9f57973868d270913389be38ef14a3a0",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402027-01-01_1798844212/innoextract-1.9-18-anylinux-x86_64.AppImage",
+          "assetId": "986343925",
+          "size": 6373528,
+          "sha256": "a304678208ed9233308ef30809ce908160051453b36be3d547e0236fe02c38fd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402027-01-01_1798844212"
           }
         },
         {
           "architecture": "aarch64",
           "name": "innoextract-1.9-18-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-aarch64.AppImage",
-          "assetId": "970744007",
-          "size": 5890964,
-          "sha256": "d56183044917919231a0bd3e289f1c6c12ace161dbffaa701952f91fc858ad89",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402027-01-01_1798844212/innoextract-1.9-18-anylinux-aarch64.AppImage",
+          "assetId": "986343929",
+          "size": 5891804,
+          "sha256": "d892226392871b19b1fa7268aea8681218877c63d8402124d4c32c97bd2c7342",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402027-01-01_1798844212"
           }
         },
         {
           "architecture": "riscv64",
           "name": "innoextract-1.9-18-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402026-12-30_1798623382/innoextract-1.9-18-anylinux-riscv64.AppImage",
-          "assetId": "970744010",
-          "size": 6307213,
-          "sha256": "f260c7ae16d842e72e9d39722879d9dced578e3950d1a01a964d29e2e3b6c617",
+          "url": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/download/1.9-18%402027-01-01_1798844212/innoextract-1.9-18-anylinux-riscv64.AppImage",
+          "assetId": "986343927",
+          "size": 6290805,
+          "sha256": "e1a5502996149d79e036feabe5b47e0f860986bd0dbbb51f6eba03d68e903813",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402026-12-30_1798623382"
+            "sourceUrl": "https://github.com/pkgforge-dev/innoextract-AppImage/releases/tag/1.9-18%402027-01-01_1798844212"
           }
         }
       ]

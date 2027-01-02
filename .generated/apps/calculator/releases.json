@@ -2,18 +2,18 @@
   "appId": "org.gnome.Calculator",
   "releases": [
     {
-      "version": "51.1-1@2026-12-22_1797954452",
-      "publishedAt": "2026-12-22T15:47:34Z",
-      "page": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402026-12-22_1797954452",
-      "releaseId": "493105138",
+      "version": "51.1-1@2027-01-01_1798841999",
+      "publishedAt": "2027-01-01T22:20:01Z",
+      "page": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402027-01-01_1798841999",
+      "releaseId": "506966461",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Calculator-51.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-22_1797954452/Calculator-51.1-1-anylinux-x86_64.AppImage",
-          "assetId": "922462680",
-          "size": 34353987,
-          "sha256": "2dda28c550f611af5c20c6edb97ed3c13c1879f2714772bc7b829f0349b658cd",
+          "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402027-01-01_1798841999/Calculator-51.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986195962",
+          "size": 34730477,
+          "sha256": "6bca2b247cf88de77141e0e60adbd33ece3bb41c9ee5fccd8fa7a4710db039d1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 8120,
+              "bytesUsed": 8161,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402026-12-22_1797954452"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402027-01-01_1798841999"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Calculator-51.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402026-12-22_1797954452/Calculator-51.1-1-anylinux-aarch64.AppImage",
-          "assetId": "922462671",
-          "size": 34074358,
-          "sha256": "859a986457f0774d5d6b0adca953cdebd72a72b48d46c5ae3ce77418e68430e9",
+          "url": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/download/51.1-1%402027-01-01_1798841999/Calculator-51.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986195966",
+          "size": 34434895,
+          "sha256": "95014b2cee1b097252af3f568465be41fcab48caf91c3e415bd9631ff04beda8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 8120,
+              "bytesUsed": 8160,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402026-12-22_1797954452"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gnome-Calculator-AppImage/releases/tag/51.1-1%402027-01-01_1798841999"
           }
         }
       ]

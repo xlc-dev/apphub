@@ -2,18 +2,18 @@
   "appId": "info.bibletime.BibleTime",
   "releases": [
     {
-      "version": "3.2.0-3@2026-12-30_1798618000",
-      "publishedAt": "2026-12-30T08:06:42Z",
-      "page": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000",
-      "releaseId": "503610707",
+      "version": "3.2.0-3@2027-01-01_1798842066",
+      "publishedAt": "2027-01-01T22:21:08Z",
+      "page": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402027-01-01_1798842066",
+      "releaseId": "506967377",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
-          "assetId": "970326026",
-          "size": 83860789,
-          "sha256": "9fa1672189170e0f40b9c6b7442ce684156be92cef41e35846955cd84ac6b50c",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402027-01-01_1798842066/BibleTime-3.2.0-3-anylinux-x86_64.AppImage",
+          "assetId": "986200811",
+          "size": 83872514,
+          "sha256": "475c66fb4c4eca9a11458f2bda67afc3757e0dc86a7c711bbf8a6c938f8dc361",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402027-01-01_1798842066"
           }
         },
         {
           "architecture": "aarch64",
           "name": "BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
-          "assetId": "970326024",
-          "size": 78938734,
-          "sha256": "f4738fae329d593544a3ba4224b0cf2154d7b07c9db5802bc1ed71c417504700",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402027-01-01_1798842066/BibleTime-3.2.0-3-anylinux-aarch64.AppImage",
+          "assetId": "986200812",
+          "size": 78946342,
+          "sha256": "c6920109421e0c241ed7089fa7adc82fa9c024f5d8b44802f0aa25da1a72a313",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402027-01-01_1798842066"
           }
         },
         {
           "architecture": "riscv64",
           "name": "BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402026-12-30_1798618000/BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
-          "assetId": "970326019",
-          "size": 84652499,
-          "sha256": "35b788102b360e044e4b398804ef95704542070a6d5ae58dd39fe1652bc19dee",
+          "url": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/download/3.2.0-3%402027-01-01_1798842066/BibleTime-3.2.0-3-anylinux-riscv64.AppImage",
+          "assetId": "986200813",
+          "size": 84652936,
+          "sha256": "c5a4263f4c193aba5afbc2b5955faee79398df23a767ccb7aa5d126c5932093d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402026-12-30_1798618000"
+            "sourceUrl": "https://github.com/pkgforge-dev/BibleTime-AppImage/releases/tag/3.2.0-3%402027-01-01_1798842066"
           }
         }
       ]

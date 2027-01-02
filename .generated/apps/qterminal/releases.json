@@ -2,18 +2,18 @@
   "appId": "io.github.lxqt.qterminal",
   "releases": [
     {
-      "version": "2.5.0-1@2026-12-22_1797964733",
-      "publishedAt": "2026-12-22T18:38:55Z",
-      "page": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402026-12-22_1797964733",
-      "releaseId": "493343271",
+      "version": "2.5.0-1@2027-01-01_1798842415",
+      "publishedAt": "2027-01-01T22:26:56Z",
+      "page": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402027-01-01_1798842415",
+      "releaseId": "506971936",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "QTerminal-2.5.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/download/2.5.0-1%402026-12-22_1797964733/QTerminal-2.5.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923282767",
-          "size": 30815616,
-          "sha256": "04375f751ede057576debf691f04efa64129bfba6befe93bf5679c491c873328",
+          "url": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/download/2.5.0-1%402027-01-01_1798842415/QTerminal-2.5.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986225557",
+          "size": 30869507,
+          "sha256": "e5c2e599db23f77e2fc3181e17c848e6a27a046d38b082393bef02ca21ab56f6",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4657,
+              "bytesUsed": 4696,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402026-12-22_1797964733"
+            "sourceUrl": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402027-01-01_1798842415"
           }
         },
         {
           "architecture": "aarch64",
           "name": "QTerminal-2.5.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/download/2.5.0-1%402026-12-22_1797964733/QTerminal-2.5.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923282769",
-          "size": 31021553,
-          "sha256": "f71f2a1c72ef7d3ff8ff603709299e96ce2071bd774acfb1e05d1aa81c7eca72",
+          "url": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/download/2.5.0-1%402027-01-01_1798842415/QTerminal-2.5.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986225546",
+          "size": 31062686,
+          "sha256": "455bee38d803c066ef624a023ccfa707ae604ef01cee4bc88e6132a90b1ac88b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 4658,
+              "bytesUsed": 4696,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402026-12-22_1797964733"
+            "sourceUrl": "https://github.com/pkgforge-dev/QTerminal-AppImage/releases/tag/2.5.0-1%402027-01-01_1798842415"
           }
         }
       ]

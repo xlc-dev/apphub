@@ -2,18 +2,18 @@
   "appId": "org.kde.knights",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-22_1797965749",
-      "publishedAt": "2026-12-22T18:55:51Z",
-      "page": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965749",
-      "releaseId": "493365373",
+      "version": "26.12.0-1@2027-01-01_1798843669",
+      "publishedAt": "2027-01-01T22:47:51Z",
+      "page": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843669",
+      "releaseId": "506989309",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Knights-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923359884",
-          "size": 65067227,
-          "sha256": "c5a2fc212a154445e72f9025946f086870ba601c8bbd33a554cf4df66b456c72",
+          "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402027-01-01_1798843669/Knights-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986309201",
+          "size": 65209547,
+          "sha256": "24f59c905e2cbc9e3f8c6909a4da29afc1f58310a7e7dee5b8aa411ca8eff96d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 8397,
+              "bytesUsed": 8434,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965749"
+            "sourceUrl": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843669"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Knights-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402026-12-22_1797965749/Knights-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923359881",
-          "size": 65050197,
-          "sha256": "67d28fe7c470d1bbd5b0461935d06b72a3c3410b9d4bd49525d4ea947a03d325",
+          "url": "https://github.com/pkgforge-dev/Knights-AppImage/releases/download/26.12.0-1%402027-01-01_1798843669/Knights-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986309203",
+          "size": 65194633,
+          "sha256": "947486f47e9ebc6a2b77ba03ab80420ca70117754d4b2a01953bc9c6f121fe89",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 8398,
+              "bytesUsed": 8435,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965749"
+            "sourceUrl": "https://github.com/pkgforge-dev/Knights-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843669"
           }
         }
       ]

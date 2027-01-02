@@ -2,18 +2,18 @@
   "appId": "com.dosbox_x.DOSBox-X",
   "releases": [
     {
-      "version": "2026.12.01@2026-12-22_1797965708",
-      "publishedAt": "2026-12-22T18:55:10Z",
-      "page": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2026.12.01%402026-12-22_1797965708",
-      "releaseId": "493364528",
+      "version": "2027.01.01@2027-01-01_1798843132",
+      "publishedAt": "2027-01-01T22:38:53Z",
+      "page": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2027.01.01%402027-01-01_1798843132",
+      "releaseId": "506981793",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "DOSBox-X-2026.12.01-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-22_1797965708/DOSBox-X-2026.12.01-anylinux-x86_64.AppImage",
-          "assetId": "923356665",
-          "size": 75691458,
-          "sha256": "00a4500c0b0da5fbd768ccd81bd3e43d6c78be186dbe874fa2aceabff231f602",
+          "name": "DOSBox-X-2027.01.01-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2027.01.01%402027-01-01_1798843132/DOSBox-X-2027.01.01-anylinux-x86_64.AppImage",
+          "assetId": "986274174",
+          "size": 75757297,
+          "sha256": "ba35715a4f42c0801d24b52951768e5d040d93e5d82dc0e40f17a65a25b71612",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4351,
+              "bytesUsed": 4393,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2026.12.01%402026-12-22_1797965708"
+            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2027.01.01%402027-01-01_1798843132"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "DOSBox-X-2026.12.01-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2026.12.01%402026-12-22_1797965708/DOSBox-X-2026.12.01-anylinux-aarch64.AppImage",
-          "assetId": "923356658",
-          "size": 72673504,
-          "sha256": "9ecf878739ad79ef748a923b0e0fac853f96bf5930349e91fade47896dd9f0f3",
+          "name": "DOSBox-X-2027.01.01-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/download/2027.01.01%402027-01-01_1798843132/DOSBox-X-2027.01.01-anylinux-aarch64.AppImage",
+          "assetId": "986274166",
+          "size": 72696871,
+          "sha256": "736063e326ce97ec485a88ee7868083c75f797ad808c75ab62ac9dcc984f6190",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 4352,
+              "bytesUsed": 4394,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2026.12.01%402026-12-22_1797965708"
+            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases/tag/2027.01.01%402027-01-01_1798843132"
           }
         }
       ]

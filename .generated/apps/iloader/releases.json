@@ -2,18 +2,18 @@
   "appId": "io.github.nab138.iloader",
   "releases": [
     {
-      "version": "v2.4.5@2026-12-22_1797964745",
-      "publishedAt": "2026-12-22T18:39:06Z",
-      "page": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745",
-      "releaseId": "493343467",
+      "version": "v2.4.9@2027-01-01_1798841890",
+      "publishedAt": "2027-01-01T22:18:11Z",
+      "page": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.9%402027-01-01_1798841890",
+      "releaseId": "506965071",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "iloader-v2.4.5-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.5%402026-12-22_1797964745/iloader-v2.4.5-anylinux-x86_64.AppImage",
-          "assetId": "923283521",
-          "size": 103663500,
-          "sha256": "dd2846e5d59b9a6c11dc567f109236e734aa0140afd924c5063b6675ed0f249b",
+          "name": "iloader-v2.4.9-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.9%402027-01-01_1798841890/iloader-v2.4.9-anylinux-x86_64.AppImage",
+          "assetId": "986189419",
+          "size": 104624339,
+          "sha256": "5ebcf0973bbe16cb352a5d4b710443d454038f7f309ce3b299a6937b61bdc409",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2630,
+              "bytesUsed": 2670,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745"
+            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.9%402027-01-01_1798841890"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "iloader-v2.4.5-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.5%402026-12-22_1797964745/iloader-v2.4.5-anylinux-aarch64.AppImage",
-          "assetId": "923283519",
-          "size": 106773798,
-          "sha256": "ffdf0e11c09b42a6ea38d93dd590db288bc6cf3e6edb6cb69192ee0140594cea",
+          "name": "iloader-v2.4.9-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/download/v2.4.9%402027-01-01_1798841890/iloader-v2.4.9-anylinux-aarch64.AppImage",
+          "assetId": "986189417",
+          "size": 107584057,
+          "sha256": "ab528556c74ccef9f54bf9d0b8c36c24b70bc8d3ba30d79f4c2c918ba0f67e27",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2633,
+              "bytesUsed": 2674,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.5%402026-12-22_1797964745"
+            "sourceUrl": "https://github.com/pkgforge-dev/iloader-AppImage-Enhanced/releases/tag/v2.4.9%402027-01-01_1798841890"
           }
         }
       ]

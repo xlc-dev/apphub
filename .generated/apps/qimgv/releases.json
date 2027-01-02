@@ -2,18 +2,18 @@
   "appId": "io.github.easymodo.qimgv",
   "releases": [
     {
-      "version": "v1.0.2@2026-12-22_1797965841",
-      "publishedAt": "2026-12-22T18:57:22Z",
-      "page": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402026-12-22_1797965841",
-      "releaseId": "493367459",
+      "version": "v1.0.2@2027-01-01_1798842440",
+      "publishedAt": "2027-01-01T22:27:21Z",
+      "page": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402027-01-01_1798842440",
+      "releaseId": "506972264",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "qimgv-v1.0.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/download/v1.0.2%402026-12-22_1797965841/qimgv-v1.0.2-anylinux-x86_64.AppImage",
-          "assetId": "923367846",
-          "size": 93950563,
-          "sha256": "2f0e947662a8a0e1d2328432ced70e6f09d6c90597ad82207331db08430bee6c",
+          "url": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/download/v1.0.2%402027-01-01_1798842440/qimgv-v1.0.2-anylinux-x86_64.AppImage",
+          "assetId": "986227256",
+          "size": 94621669,
+          "sha256": "e07ca2f87c8ed48ce248fa2d06fa885e951c758c38745e1521dfb4201b71b03d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 930,
+              "bytesUsed": 965,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402026-12-22_1797965841"
+            "sourceUrl": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402027-01-01_1798842440"
           }
         },
         {
           "architecture": "aarch64",
           "name": "qimgv-v1.0.2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/download/v1.0.2%402026-12-22_1797965841/qimgv-v1.0.2-anylinux-aarch64.AppImage",
-          "assetId": "923367852",
-          "size": 79408913,
-          "sha256": "dbcfac7e64356552d99e71ca6d7571bbf68b31c9464a60687a8ee888865a659f",
+          "url": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/download/v1.0.2%402027-01-01_1798842440/qimgv-v1.0.2-anylinux-aarch64.AppImage",
+          "assetId": "986227259",
+          "size": 79845812,
+          "sha256": "6d994a489d13e5d427efef1cceca2efc442c58a3fe3f3b4dae1a99bb4d901619",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 928,
+              "bytesUsed": 964,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402026-12-22_1797965841"
+            "sourceUrl": "https://github.com/pkgforge-dev/Qimgv-AppImage/releases/tag/v1.0.2%402027-01-01_1798842440"
           }
         }
       ]

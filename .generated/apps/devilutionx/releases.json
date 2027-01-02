@@ -2,18 +2,18 @@
   "appId": "org.diasurgical.DevilutionX",
   "releases": [
     {
-      "version": "1.5.5@2026-12-22_1797965195",
-      "publishedAt": "2026-12-22T18:46:37Z",
-      "page": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195",
-      "releaseId": "493352993",
+      "version": "1.5.6@2027-01-01_1798843353",
+      "publishedAt": "2027-01-01T22:42:34Z",
+      "page": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.6%402027-01-01_1798843353",
+      "releaseId": "506984736",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "DevilutionX-1.5.5-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-x86_64.AppImage",
-          "assetId": "923317631",
-          "size": 25002213,
-          "sha256": "52ae5e50582f1b3985333c2b2b99fbef890880a8d46436b637ee1f443b0800e5",
+          "name": "DevilutionX-1.5.6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.6%402027-01-01_1798843353/DevilutionX-1.5.6-anylinux-x86_64.AppImage",
+          "assetId": "986288415",
+          "size": 25052085,
+          "sha256": "3025fd425f1e81c2f7794788edcdcc74f63cec61494de57ed69480daf15f524b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 41295,
+              "bytesUsed": 41334,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195"
+            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.6%402027-01-01_1798843353"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "DevilutionX-1.5.5-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.5%402026-12-22_1797965195/DevilutionX-1.5.5-anylinux-aarch64.AppImage",
-          "assetId": "923317632",
-          "size": 24133044,
-          "sha256": "4461a0b9b828260238edad8aff692e41a0f543f6b28507fd6d48b417dd263bed",
+          "name": "DevilutionX-1.5.6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/download/1.5.6%402027-01-01_1798843353/DevilutionX-1.5.6-anylinux-aarch64.AppImage",
+          "assetId": "986288412",
+          "size": 24175434,
+          "sha256": "33e1efc0f0661ca997e3473a24f3399b049042cfdc3656e63d3eb22f8b68c459",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 41295,
+              "bytesUsed": 41335,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.5%402026-12-22_1797965195"
+            "sourceUrl": "https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced/releases/tag/1.5.6%402027-01-01_1798843353"
           }
         }
       ]

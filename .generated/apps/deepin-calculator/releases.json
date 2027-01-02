@@ -2,18 +2,18 @@
   "appId": "org.deepin.calculator",
   "releases": [
     {
-      "version": "6.6.1-1@2026-12-22_1797965825",
-      "publishedAt": "2026-12-22T18:57:06Z",
-      "page": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/tag/6.6.1-1%402026-12-22_1797965825",
-      "releaseId": "493367091",
+      "version": "6.6.1-1@2027-01-01_1798843884",
+      "publishedAt": "2027-01-01T22:51:25Z",
+      "page": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/tag/6.6.1-1%402027-01-01_1798843884",
+      "releaseId": "506992358",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Deepin_Calculator-6.6.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/download/6.6.1-1%402026-12-22_1797965825/Deepin_Calculator-6.6.1-1-anylinux-x86_64.AppImage",
-          "assetId": "923366458",
-          "size": 35369510,
-          "sha256": "214ec421db349122898b598938b6d08df66151afc89a8b854b52a8b6243ac0ee",
+          "url": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/download/6.6.1-1%402027-01-01_1798843884/Deepin_Calculator-6.6.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986322710",
+          "size": 35463703,
+          "sha256": "4d72200f95331af23bd9bda13e8da54296740c42f2dc0336e5d2b46506c14ce3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4069,
+              "bytesUsed": 4104,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/tag/6.6.1-1%402026-12-22_1797965825"
+            "sourceUrl": "https://github.com/pkgforge-dev/Deepin-Calculator-AppImage/releases/tag/6.6.1-1%402027-01-01_1798843884"
           }
         }
       ]

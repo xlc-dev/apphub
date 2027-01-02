@@ -2,18 +2,18 @@
   "appId": "org.kde.kid3",
   "releases": [
     {
-      "version": "3.10.2-1@2026-12-22_1797965378",
-      "publishedAt": "2026-12-22T18:49:39Z",
-      "page": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402026-12-22_1797965378",
-      "releaseId": "493356972",
+      "version": "3.10.2-1@2027-01-01_1798842737",
+      "publishedAt": "2027-01-01T22:32:18Z",
+      "page": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402027-01-01_1798842737",
+      "releaseId": "506976470",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Kid3-3.10.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402026-12-22_1797965378/Kid3-3.10.2-1-anylinux-x86_64.AppImage",
-          "assetId": "923331061",
-          "size": 84271356,
-          "sha256": "74bb1b344c1f7a3c93e3b5081b7b6cc052baf7e4b1ec394e06e6f785bcaa42c5",
+          "url": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402027-01-01_1798842737/Kid3-3.10.2-1-anylinux-x86_64.AppImage",
+          "assetId": "986248768",
+          "size": 84396397,
+          "sha256": "6597a9799cb0c220bee032df7b25464f55cc685784e4a526b008c48252cc12c8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 13111,
+              "bytesUsed": 13149,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402026-12-22_1797965378"
+            "sourceUrl": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402027-01-01_1798842737"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Kid3-3.10.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402026-12-22_1797965378/Kid3-3.10.2-1-anylinux-aarch64.AppImage",
-          "assetId": "923331064",
-          "size": 85230676,
-          "sha256": "04bd520ce1f4c033ce9c89a06d5d080c3f8ec2a7de609bed37b1958026ab96cf",
+          "url": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/download/3.10.2-1%402027-01-01_1798842737/Kid3-3.10.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986248767",
+          "size": 85271924,
+          "sha256": "c6c8acc4b485cb32801ae8b14b6c174f2ff0439a34a71e5f3e7bb91f8242cf5a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 13112,
+              "bytesUsed": 13150,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402026-12-22_1797965378"
+            "sourceUrl": "https://github.com/pkgforge-dev/Kid3-AppImage/releases/tag/3.10.2-1%402027-01-01_1798842737"
           }
         }
       ]

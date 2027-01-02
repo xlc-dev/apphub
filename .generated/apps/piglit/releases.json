@@ -2,18 +2,18 @@
   "appId": "org.freedesktop.gitlab.piglit",
   "releases": [
     {
-      "version": "82007ed17@2026-12-30_1798637190",
-      "publishedAt": "2026-12-30T13:26:31Z",
-      "page": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/82007ed17%402026-12-30_1798637190",
-      "releaseId": "503968470",
+      "version": "ef051996b@2027-01-01_1798842117",
+      "publishedAt": "2027-01-01T22:21:59Z",
+      "page": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/ef051996b%402027-01-01_1798842117",
+      "releaseId": "506968045",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Piglit-82007ed17-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/82007ed17%402026-12-30_1798637190/Piglit-82007ed17-anylinux-x86_64.AppImage",
-          "assetId": "971850050",
-          "size": 52881576,
-          "sha256": "4931e9b4273509b69f64b0d759660412cb9a64a8b329a1b859719e7ea2af39d7",
+          "name": "Piglit-ef051996b-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/ef051996b%402027-01-01_1798842117/Piglit-ef051996b-anylinux-x86_64.AppImage",
+          "assetId": "986204181",
+          "size": 52880280,
+          "sha256": "cc81d21b7d94fec74f3b88816c705d99be14168ecd209c04e1487589afb9c00c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/82007ed17%402026-12-30_1798637190"
+            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/ef051996b%402027-01-01_1798842117"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Piglit-82007ed17-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/82007ed17%402026-12-30_1798637190/Piglit-82007ed17-anylinux-aarch64.AppImage",
-          "assetId": "971850069",
-          "size": 50591120,
-          "sha256": "b91f988091f1be7e99c80cb1e944658df66ff7fca99485e46212bf74cceccbc6",
+          "name": "Piglit-ef051996b-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/ef051996b%402027-01-01_1798842117/Piglit-ef051996b-anylinux-aarch64.AppImage",
+          "assetId": "986204178",
+          "size": 50592971,
+          "sha256": "619344b85fc4d280dac14fc49d198df22fe4f7136b21d62ea279e496d191286c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/82007ed17%402026-12-30_1798637190"
+            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/ef051996b%402027-01-01_1798842117"
           }
         },
         {
           "architecture": "ppc64le",
-          "name": "Piglit-82007ed17-anylinux-ppc64le.AppImage",
-          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/82007ed17%402026-12-30_1798637190/Piglit-82007ed17-anylinux-ppc64le.AppImage",
-          "assetId": "971850054",
-          "size": 53167313,
-          "sha256": "4ef4e9a76fa4ac1a4fbd463ecd7169e94847c305889114edeafee55dbea786af",
+          "name": "Piglit-ef051996b-anylinux-ppc64le.AppImage",
+          "url": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/download/ef051996b%402027-01-01_1798842117/Piglit-ef051996b-anylinux-ppc64le.AppImage",
+          "assetId": "986204176",
+          "size": 53151231,
+          "sha256": "931187bb8aba196daa878b5c5498b1ce412d75bf154d3228280d9a524a5ce2ee",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/82007ed17%402026-12-30_1798637190"
+            "sourceUrl": "https://github.com/pkgforge-dev/Piglit-AppImage/releases/tag/ef051996b%402027-01-01_1798842117"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "win.linuxping.git.12to11",
   "releases": [
     {
-      "version": "1.0.0.r1.g9d4d9fd-1@2026-11-01_1793557699",
-      "publishedAt": "2026-11-01T18:28:21Z",
-      "page": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699",
-      "releaseId": "430772725",
+      "version": "1.0.0.r4.g808ed7f-1@2027-01-01_1798843425",
+      "publishedAt": "2027-01-01T22:43:46Z",
+      "page": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425",
+      "releaseId": "506985791",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "12to11-1.0.0.r1.g9d4d9fd-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-x86_64.AppImage",
-          "assetId": "699152996",
-          "size": 15990935,
-          "sha256": "b0289a9eb353b23fa030098fb769d8a6e3f354fc37784d7a56190923b5853600",
+          "name": "12to11-1.0.0.r4.g808ed7f-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425/12to11-1.0.0.r4.g808ed7f-1-anylinux-x86_64.AppImage",
+          "assetId": "986293035",
+          "size": 15568300,
+          "sha256": "0ece13d1b93925e2814e20f5b5ce8d218eac75df90108276ff127a52f84afa2f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 14483919
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 573,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699"
+            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "12to11-1.0.0.r1.g9d4d9fd-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699/12to11-1.0.0.r1.g9d4d9fd-1-anylinux-aarch64.AppImage",
-          "assetId": "699152991",
-          "size": 15172880,
-          "sha256": "798072ce9420fd6f9ad951441ef70a3e002e84c7f253c75ae2f5107e0bc5e452",
+          "name": "12to11-1.0.0.r4.g808ed7f-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/12to11-AppImage/releases/download/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425/12to11-1.0.0.r4.g808ed7f-1-anylinux-aarch64.AppImage",
+          "assetId": "986293032",
+          "size": 15028317,
+          "sha256": "561306d6e866145dec9027dde7866001e0cb69cbfcfd3e382ad5c3e656340d50",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 13794832
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 572,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r1.g9d4d9fd-1%402026-11-01_1793557699"
+            "sourceUrl": "https://github.com/pkgforge-dev/12to11-AppImage/releases/tag/1.0.0.r4.g808ed7f-1%402027-01-01_1798843425"
           }
         }
       ]

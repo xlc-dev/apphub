@@ -2,18 +2,18 @@
   "appId": "io.github.sethrobinson.patchy",
   "releases": [
     {
-      "version": "v1.60@2026-12-22_1797965814",
-      "publishedAt": "2026-12-22T18:56:57Z",
-      "page": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814",
-      "releaseId": "493366873",
+      "version": "v1.65@2027-01-01_1798843815",
+      "publishedAt": "2027-01-01T22:50:17Z",
+      "page": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.65%402027-01-01_1798843815",
+      "releaseId": "506991378",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Patchy-v1.60-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.60%402026-12-22_1797965814/Patchy-v1.60-anylinux-x86_64.AppImage",
-          "assetId": "923365649",
-          "size": 118312178,
-          "sha256": "46f63403f99b4c4f50d738720a1050a472e2316aa5886b42fdd849629c8a7913",
+          "name": "Patchy-v1.65-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.65%402027-01-01_1798843815/Patchy-v1.65-anylinux-x86_64.AppImage",
+          "assetId": "986318330",
+          "size": 118993318,
+          "sha256": "8670e3f84960c858039e7ad80bf1c383d97266cbbd9d675313caafa6d0073453",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 6049,
+              "bytesUsed": 6197,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814"
+            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.65%402027-01-01_1798843815"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Patchy-v1.60-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.60%402026-12-22_1797965814/Patchy-v1.60-anylinux-aarch64.AppImage",
-          "assetId": "923365644",
-          "size": 110347884,
-          "sha256": "9facd9b7bfe5f2509c0915109d60a879749555c74893e8d4070d260b05488d26",
+          "name": "Patchy-v1.65-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/download/v1.65%402027-01-01_1798843815/Patchy-v1.65-anylinux-aarch64.AppImage",
+          "assetId": "986318331",
+          "size": 111049358,
+          "sha256": "a728f791c93763797dfce2a831d4feb7c9a9e08621227d379cdc6c7e315cf7e9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 6048,
+              "bytesUsed": 6197,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.60%402026-12-22_1797965814"
+            "sourceUrl": "https://github.com/pkgforge-dev/Patchy-AppImage/releases/tag/v1.65%402027-01-01_1798843815"
           }
         }
       ]

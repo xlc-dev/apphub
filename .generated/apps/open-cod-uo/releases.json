@@ -2,18 +2,18 @@
   "appId": "io.github.opencoduo.coduomp",
   "releases": [
     {
-      "version": "8@2026-12-22_1797965712",
-      "publishedAt": "2026-12-22T18:55:13Z",
-      "page": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/tag/8%402026-12-22_1797965712",
-      "releaseId": "493364593",
+      "version": "8@2027-01-01_1798842913",
+      "publishedAt": "2027-01-01T22:35:14Z",
+      "page": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/tag/8%402027-01-01_1798842913",
+      "releaseId": "506978955",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Open_CoD_UO-8-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/download/8%402026-12-22_1797965712/Open_CoD_UO-8-anylinux-x86_64.AppImage",
-          "assetId": "923356884",
-          "size": 30664506,
-          "sha256": "5a709b8d04ca827a9c1746e83b066c9deada938f2891b40f3878a39af4512709",
+          "url": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/download/8%402027-01-01_1798842913/Open_CoD_UO-8-anylinux-x86_64.AppImage",
+          "assetId": "986260701",
+          "size": 30908319,
+          "sha256": "c4719f7772bbf0b765dc5cc2688064dc41718baeb5693da8f11c2faf0b81fc1f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 52963,
+              "bytesUsed": 53000,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/tag/8%402026-12-22_1797965712"
+            "sourceUrl": "https://github.com/pkgforge-dev/opencoduo-AppImage/releases/tag/8%402027-01-01_1798842913"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "com.cursor.cursor_cli",
   "releases": [
     {
-      "version": "2026.05.24.1.dda726e-1@2026-07-22_1784721360",
-      "publishedAt": "2026-07-22T11:56:01Z",
-      "page": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.05.24.1.dda726e-1%402026-07-22_1784721360",
-      "releaseId": "357985090",
+      "version": "2026.12.23.1.045d656-2@2027-01-01_1798843279",
+      "publishedAt": "2027-01-01T22:41:21Z",
+      "page": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.12.23.1.045d656-2%402027-01-01_1798843279",
+      "releaseId": "506983754",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "cursor-agent-2026.05.24.1.dda726e-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.05.24.1.dda726e-1%402026-07-22_1784721360/cursor-agent-2026.05.24.1.dda726e-1-anylinux-x86_64.AppImage",
-          "assetId": "485903983",
-          "size": 43511316,
-          "sha256": "73a9feea76197c5023e35ae4147346268159464cf4bb09edc5d6730a006d455d",
+          "name": "cursor-agent-2026.12.23.1.045d656-2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.12.23.1.045d656-2%402027-01-01_1798843279/cursor-agent-2026.12.23.1.045d656-2-anylinux-x86_64.AppImage",
+          "assetId": "986283898",
+          "size": 96483503,
+          "sha256": "b5f45074c7d1622e2e31901a575d004c0ad35140e014e380a4452b718fc80fd6",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1454544,
-              "bytesUsed": 42056772
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 68757,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.05.24.1.dda726e-1%402026-07-22_1784721360"
+            "sourceUrl": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.12.23.1.045d656-2%402027-01-01_1798843279"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "cursor-agent-2026.05.24.1.dda726e-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.05.24.1.dda726e-1%402026-07-22_1784721360/cursor-agent-2026.05.24.1.dda726e-1-anylinux-aarch64.AppImage",
-          "assetId": "485903982",
-          "size": 44440889,
-          "sha256": "66e4d380e5e08489a49d7e7854c341b5ee377b0b7a42ceba7163f2bbae159dec",
+          "name": "cursor-agent-2026.12.23.1.045d656-2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/download/2026.12.23.1.045d656-2%402027-01-01_1798843279/cursor-agent-2026.12.23.1.045d656-2-anylinux-aarch64.AppImage",
+          "assetId": "986283897",
+          "size": 94110687,
+          "sha256": "988106cc0df41e45929e05b7f5a1d626f959d860c07a6195bd03ca2e0c64dd88",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1327144,
-              "bytesUsed": 43113745
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 68758,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.05.24.1.dda726e-1%402026-07-22_1784721360"
+            "sourceUrl": "https://github.com/pkgforge-dev/cursor-cli-AppImage/releases/tag/2026.12.23.1.045d656-2%402027-01-01_1798843279"
           }
         }
       ]

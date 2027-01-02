@@ -2,18 +2,18 @@
   "appId": "org.mixxx.Mixxx",
   "releases": [
     {
-      "version": "2.5.7-1@2026-12-30_1798619026",
-      "publishedAt": "2026-12-30T08:23:47Z",
-      "page": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402026-12-30_1798619026",
-      "releaseId": "503628194",
+      "version": "2.5.7-1@2027-01-01_1798844128",
+      "publishedAt": "2027-01-01T22:55:30Z",
+      "page": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402027-01-01_1798844128",
+      "releaseId": "506995528",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Mixxx-2.5.7-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.7-1%402026-12-30_1798619026/Mixxx-2.5.7-1-anylinux-x86_64.AppImage",
-          "assetId": "970405504",
-          "size": 85398571,
-          "sha256": "134d4e04581b591c7b9ebbe6d02d08825afcf5151239789be1be9dfc0e3516c8",
+          "name": "Mixxx-2.6.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.7-1%402027-01-01_1798844128/Mixxx-2.6.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986338769",
+          "size": 83416960,
+          "sha256": "2e8c53570bd6ada40ff762d3c3484614704b52c6fd05c8c71754a571effe8b69",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402026-12-30_1798619026"
+            "sourceUrl": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402027-01-01_1798844128"
           }
         },
         {
           "architecture": "riscv64",
-          "name": "Mixxx-2.5.7-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.7-1%402026-12-30_1798619026/Mixxx-2.5.7-1-anylinux-riscv64.AppImage",
-          "assetId": "970405505",
-          "size": 106874168,
-          "sha256": "b981d3fe8fa0744b8451f7156876765fd05c9a32104758137de621d89ca2c381",
+          "name": "Mixxx-2.6.1-1-anylinux-riscv64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/download/2.5.7-1%402027-01-01_1798844128/Mixxx-2.6.1-1-anylinux-riscv64.AppImage",
+          "assetId": "986338770",
+          "size": 105211639,
+          "sha256": "f8824246341715e7c5e67320de1abaafb65db8d2ad3c7b9ac1760d6f21909e33",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1507328,
-              "bytesUsed": 8932,
+              "bytesUsed": 8930,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402026-12-30_1798619026"
+            "sourceUrl": "https://github.com/pkgforge-dev/Mixxx-AppImage/releases/tag/2.5.7-1%402027-01-01_1798844128"
           }
         }
       ]

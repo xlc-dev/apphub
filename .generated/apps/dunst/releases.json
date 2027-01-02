@@ -2,18 +2,18 @@
   "appId": "io.github.samueru_sama.dunst_appimage_dunst",
   "releases": [
     {
-      "version": "1.13.2-3@2026-12-22_1797965883",
-      "publishedAt": "2026-12-22T18:58:05Z",
-      "page": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402026-12-22_1797965883",
-      "releaseId": "493368381",
+      "version": "1.13.2-3@2027-01-01_1798842929",
+      "publishedAt": "2027-01-01T22:35:30Z",
+      "page": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402027-01-01_1798842929",
+      "releaseId": "506979158",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "dunst-1.13.2-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402026-12-22_1797965883/dunst-1.13.2-3-anylinux-x86_64.AppImage",
-          "assetId": "923371177",
-          "size": 12500819,
-          "sha256": "1bd15798e10ca12f142b4ed305f3113ae6e3bc44ae14c516a581cfe6d695cca9",
+          "url": "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402027-01-01_1798842929/dunst-1.13.2-3-anylinux-x86_64.AppImage",
+          "assetId": "986261703",
+          "size": 13408442,
+          "sha256": "0ed1265926a44705607fbbf8291650cc205b7d41dbc5308da597013705c25408",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 525,
+              "bytesUsed": 561,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402026-12-22_1797965883"
+            "sourceUrl": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402027-01-01_1798842929"
           }
         },
         {
           "architecture": "aarch64",
           "name": "dunst-1.13.2-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402026-12-22_1797965883/dunst-1.13.2-3-anylinux-aarch64.AppImage",
-          "assetId": "923371180",
-          "size": 11912687,
-          "sha256": "3e7dd2130164c618420ab74efbf32b2bcca035f95939f9cb8b410f12b8e393ca",
+          "url": "https://github.com/pkgforge-dev/dunst-AppImage/releases/download/1.13.2-3%402027-01-01_1798842929/dunst-1.13.2-3-anylinux-aarch64.AppImage",
+          "assetId": "986261696",
+          "size": 12819899,
+          "sha256": "c4628f63a0712ebe3db3fa80bd2cf4c7ff157396590c9d7a629748fca984d045",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 522,
+              "bytesUsed": 560,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402026-12-22_1797965883"
+            "sourceUrl": "https://github.com/pkgforge-dev/dunst-AppImage/releases/tag/1.13.2-3%402027-01-01_1798842929"
           }
         }
       ]

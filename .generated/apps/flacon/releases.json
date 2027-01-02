@@ -2,18 +2,18 @@
   "appId": "com.github.Flacon",
   "releases": [
     {
-      "version": "13.0.2@2026-12-30_1798621240",
-      "publishedAt": "2026-12-30T09:00:41Z",
-      "page": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-12-30_1798621240",
-      "releaseId": "503666608",
+      "version": "13.0.2@2027-01-01_1798842573",
+      "publishedAt": "2027-01-01T22:29:34Z",
+      "page": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402027-01-01_1798842573",
+      "releaseId": "506974075",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Flacon-13.0.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-12-30_1798621240/Flacon-13.0.2-anylinux-x86_64.AppImage",
-          "assetId": "970575993",
-          "size": 42697640,
-          "sha256": "e6fd3b5b87db6f7fc177f577cd5feee1f4e2bde0a9b8e9ca21e147eb8fc34220",
+          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402027-01-01_1798842573/Flacon-13.0.2-anylinux-x86_64.AppImage",
+          "assetId": "986236704",
+          "size": 42696633,
+          "sha256": "c44ebd52324acce7ac7faea042ae9eb51ba65321fcd5f169ec1afe9622283b91",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-12-30_1798621240"
+            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402027-01-01_1798842573"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Flacon-13.0.2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402026-12-30_1798621240/Flacon-13.0.2-anylinux-aarch64.AppImage",
-          "assetId": "970575997",
-          "size": 42472569,
-          "sha256": "5c6a34686ca223924390a1644be701e9a1770d0bb0a648040e1232ce499dfc1a",
+          "url": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/download/13.0.2%402027-01-01_1798842573/Flacon-13.0.2-anylinux-aarch64.AppImage",
+          "assetId": "986236707",
+          "size": 42475519,
+          "sha256": "d9882eb9afb65e851d603798016a30b560547952634beb8dee2092e2988693f4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402026-12-30_1798621240"
+            "sourceUrl": "https://github.com/pkgforge-dev/Flacon-AppImage-Enhanced/releases/tag/13.0.2%402027-01-01_1798842573"
           }
         }
       ]

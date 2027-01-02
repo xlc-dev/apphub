@@ -2,18 +2,18 @@
   "appId": "org.chipass.ChiPass",
   "releases": [
     {
-      "version": "2026.11.2@2026-12-22_1797965608",
-      "publishedAt": "2026-12-22T18:53:29Z",
-      "page": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402026-12-22_1797965608",
-      "releaseId": "493362238",
+      "version": "2026.11.2@2027-01-01_1798843480",
+      "publishedAt": "2027-01-01T22:44:41Z",
+      "page": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402027-01-01_1798843480",
+      "releaseId": "506986618",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "ChiPass-2026.11.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402026-12-22_1797965608/ChiPass-2026.11.2-anylinux-x86_64.AppImage",
-          "assetId": "923348527",
-          "size": 45580252,
-          "sha256": "b43770d2573c0d72a616403a232c495ee1f4ec976557b6634f146434e20aff18",
+          "url": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402027-01-01_1798843480/ChiPass-2026.11.2-anylinux-x86_64.AppImage",
+          "assetId": "986296831",
+          "size": 45614635,
+          "sha256": "d4fcbc61179f0a76fddfd3e2a82689b5d75a9a98119d9f59ff738057f72e6eee",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 8733,
+              "bytesUsed": 8773,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402026-12-22_1797965608"
+            "sourceUrl": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402027-01-01_1798843480"
           }
         },
         {
           "architecture": "aarch64",
           "name": "ChiPass-2026.11.2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402026-12-22_1797965608/ChiPass-2026.11.2-anylinux-aarch64.AppImage",
-          "assetId": "923348528",
-          "size": 45856440,
-          "sha256": "feeb395ed4855f1429909e3b5e2cae497ea234e83a6f2ab852481f652fd83b00",
+          "url": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/download/2026.11.2%402027-01-01_1798843480/ChiPass-2026.11.2-anylinux-aarch64.AppImage",
+          "assetId": "986296837",
+          "size": 45829083,
+          "sha256": "d769386e163c623a9e2892dcb65ecafe4e674986e7f3744380a53dbd0e6ebaa5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 8733,
+              "bytesUsed": 8772,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402026-12-22_1797965608"
+            "sourceUrl": "https://github.com/pkgforge-dev/ChiPass-AppImage/releases/tag/2026.11.2%402027-01-01_1798843480"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "org.kde.ktorrent",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-22_1797965475",
-      "publishedAt": "2026-12-22T18:51:17Z",
-      "page": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965475",
-      "releaseId": "493359130",
+      "version": "26.12.0-1@2027-01-01_1798843384",
+      "publishedAt": "2027-01-01T22:43:05Z",
+      "page": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843384",
+      "releaseId": "506985167",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "KTorrent-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402026-12-22_1797965475/KTorrent-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923338688",
-          "size": 167929744,
-          "sha256": "48bbf598cdd445483d0bf756c7f007265c65b9a229c16b833dae6421c1cef8e3",
+          "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402027-01-01_1798843384/KTorrent-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986290314",
+          "size": 168109275,
+          "sha256": "0ffbd437eea560b8ca0cde17aa0e363404c1291fcbac55098666a46b722b5e1d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 8519,
+              "bytesUsed": 8557,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965475"
+            "sourceUrl": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843384"
           }
         },
         {
           "architecture": "aarch64",
           "name": "KTorrent-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402026-12-22_1797965475/KTorrent-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923338686",
-          "size": 162288416,
-          "sha256": "846dc5c161834d811dd57faeea3a82dc8a5a5123c6aeac6f2ec536f57525e657",
+          "url": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/download/26.12.0-1%402027-01-01_1798843384/KTorrent-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986290308",
+          "size": 162409097,
+          "sha256": "e32e81915da5b6a052d756c4a3f70b1e4fd5afcf7cbcb2faf014032f7cf41fb2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 8520,
+              "bytesUsed": 8558,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965475"
+            "sourceUrl": "https://github.com/pkgforge-dev/KTorrent-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843384"
           }
         }
       ]

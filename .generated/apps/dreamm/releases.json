@@ -2,18 +2,18 @@
   "appId": "com.aarongiles.dreamm.dreamm",
   "releases": [
     {
-      "version": "4.0@2026-11-01_1793550310",
-      "publishedAt": "2026-11-01T16:25:12Z",
-      "page": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310",
-      "releaseId": "430703749",
+      "version": "4.0@2027-01-01_1798827692",
+      "publishedAt": "2027-01-01T18:21:33Z",
+      "page": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402027-01-01_1798827692",
+      "releaseId": "506764367",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "DREAMM-4.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-x86_64.AppImage",
-          "assetId": "698848003",
-          "size": 46197539,
-          "sha256": "80256e0d5083444bf0e643780a1a5d3de1f3da2b5a29b9d3e91cead22f818577",
+          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402027-01-01_1798827692/DREAMM-4.0-anylinux-x86_64.AppImage",
+          "assetId": "985195570",
+          "size": 44497595,
+          "sha256": "a8fd63ae0f357da212e502d25e844c027254b2ce184507b746072e1c76a9885f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 44690523
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 17840,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310"
+            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402027-01-01_1798827692"
           }
         },
         {
           "architecture": "aarch64",
           "name": "DREAMM-4.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402026-11-01_1793550310/DREAMM-4.0-anylinux-aarch64.AppImage",
-          "assetId": "698847999",
-          "size": 45086222,
-          "sha256": "1717882b0c0de57d8781fd1710eb49978951e808b8a43129a8c56bca36e7253a",
+          "url": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/download/4.0%402027-01-01_1798827692/DREAMM-4.0-anylinux-aarch64.AppImage",
+          "assetId": "985195575",
+          "size": 43889578,
+          "sha256": "2cf90d88f2788ce5cf2b84d6f24e3171efebfdbe6ca665d1de2fb364530ab410",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 43708174
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 17841,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402026-11-01_1793550310"
+            "sourceUrl": "https://github.com/pkgforge-dev/DREAMM-AppImage/releases/tag/4.0%402027-01-01_1798827692"
           }
         }
       ]

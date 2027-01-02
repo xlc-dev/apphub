@@ -2,18 +2,18 @@
   "appId": "ai.opencode.opencode",
   "releases": [
     {
-      "version": "v2.7.0@2026-12-29_1798558742",
-      "publishedAt": "2026-12-29T15:39:04Z",
-      "page": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742",
-      "releaseId": "502611858",
+      "version": "v2.7.0@2027-01-01_1798842948",
+      "publishedAt": "2027-01-01T22:35:50Z",
+      "page": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402027-01-01_1798842948",
+      "releaseId": "506979386",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenCode-v2.7.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-x86_64.AppImage",
-          "assetId": "965928526",
-          "size": 188934659,
-          "sha256": "8569298f3a94bd1a47f274cddfdcc5b8a2c1a71b14271acdbe2204c546eb876b",
+          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402027-01-01_1798842948/OpenCode-v2.7.0-anylinux-x86_64.AppImage",
+          "assetId": "986262874",
+          "size": 190978907,
+          "sha256": "5223371d1e4581e75b7d6dbfb43b7dd14e4d5a76daf222aa4b12b7e782b9dfde",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742"
+            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402027-01-01_1798842948"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenCode-v2.7.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402026-12-29_1798558742/OpenCode-v2.7.0-anylinux-aarch64.AppImage",
-          "assetId": "965928523",
-          "size": 186675262,
-          "sha256": "02add240c826dcd3460f0c49c955418ae505473f043a5108c53f85c7f6e28287",
+          "url": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/download/v2.7.0%402027-01-01_1798842948/OpenCode-v2.7.0-anylinux-aarch64.AppImage",
+          "assetId": "986262878",
+          "size": 186685767,
+          "sha256": "3fa0fa8d87b517f128bc606f20667107a659a3f3fa6faf2bd9b4ba20105d170f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402026-12-29_1798558742"
+            "sourceUrl": "https://github.com/pkgforge-dev/opencode-AppImage-Enhanced/releases/tag/v2.7.0%402027-01-01_1798842948"
           }
         }
       ]

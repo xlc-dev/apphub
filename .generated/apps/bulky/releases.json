@@ -2,18 +2,18 @@
   "appId": "io.github.linuxmint.bulky",
   "releases": [
     {
-      "version": "4.2-1@2026-12-22_1797954999",
-      "publishedAt": "2026-12-22T15:56:40Z",
-      "page": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402026-12-22_1797954999",
-      "releaseId": "493119119",
+      "version": "4.2-1@2027-01-01_1798842988",
+      "publishedAt": "2027-01-01T22:36:29Z",
+      "page": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402027-01-01_1798842988",
+      "releaseId": "506979908",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Bulky-4.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402026-12-22_1797954999/Bulky-4.2-1-anylinux-x86_64.AppImage",
-          "assetId": "922505720",
-          "size": 31203389,
-          "sha256": "e5a16003e8d0c0616acbdda26c17d8a0fd91f5b69ae9f7cf7a444577e074764b",
+          "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402027-01-01_1798842988/Bulky-4.2-1-anylinux-x86_64.AppImage",
+          "assetId": "986265096",
+          "size": 31550793,
+          "sha256": "bfa4c73cd9a46f55b66497e9defa0b41330aee8b1bee6f58b46a11ad340499bf",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 6944,
+              "bytesUsed": 6980,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402026-12-22_1797954999"
+            "sourceUrl": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402027-01-01_1798842988"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Bulky-4.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402026-12-22_1797954999/Bulky-4.2-1-anylinux-aarch64.AppImage",
-          "assetId": "922505723",
-          "size": 31014422,
-          "sha256": "a631ca6a73a2cc3d1d04ff2622e9a9a6bf7178cde2d8dc9d5c72e35ca68a87d7",
+          "url": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/download/4.2-1%402027-01-01_1798842988/Bulky-4.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986265101",
+          "size": 31325873,
+          "sha256": "f091ceb5a8130f6ef60b0bcbfe7332137e45fea890607f9134945e0e5a24666d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 6944,
+              "bytesUsed": 6979,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402026-12-22_1797954999"
+            "sourceUrl": "https://github.com/pkgforge-dev/Bulky-AppImage/releases/tag/4.2-1%402027-01-01_1798842988"
           }
         }
       ]

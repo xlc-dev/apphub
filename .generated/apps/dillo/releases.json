@@ -2,18 +2,18 @@
   "appId": "io.github.dillo_browser.dillo",
   "releases": [
     {
-      "version": "3.3.0-2@2026-12-23_1798037186",
-      "publishedAt": "2026-12-23T14:46:28Z",
-      "page": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402026-12-23_1798037186",
-      "releaseId": "494741380",
+      "version": "3.3.0-2@2027-01-01_1798843952",
+      "publishedAt": "2027-01-01T22:52:33Z",
+      "page": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402027-01-01_1798843952",
+      "releaseId": "506993264",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Dillo-3.3.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-2%402026-12-23_1798037186/Dillo-3.3.0-2-anylinux-x86_64.AppImage",
-          "assetId": "928592261",
-          "size": 13789620,
-          "sha256": "5a93957b5c3fcbc755668891de531f33e55b130c0cdc40be922124333abbd8fa",
+          "url": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-2%402027-01-01_1798843952/Dillo-3.3.0-2-anylinux-x86_64.AppImage",
+          "assetId": "986327110",
+          "size": 14450744,
+          "sha256": "60396eb432fae2bd5649b115fdf9bcd11976b79e8cb5a0d0d14833d3bed453c5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402026-12-23_1798037186"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402027-01-01_1798843952"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Dillo-3.3.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-2%402026-12-23_1798037186/Dillo-3.3.0-2-anylinux-aarch64.AppImage",
-          "assetId": "928592268",
-          "size": 13584893,
-          "sha256": "04be2892cfa6889ef349247aa7a1efcee3b1dc532b1610d5b369e8e679eb969f",
+          "url": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/download/3.3.0-2%402027-01-01_1798843952/Dillo-3.3.0-2-anylinux-aarch64.AppImage",
+          "assetId": "986327109",
+          "size": 14235418,
+          "sha256": "f3835a4fffdffd92b568f7d6047a5193ef4e38d07f60db2776b225f11a8b9b96",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402026-12-23_1798037186"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dillo-AppImage/releases/tag/3.3.0-2%402027-01-01_1798843952"
           }
         }
       ]

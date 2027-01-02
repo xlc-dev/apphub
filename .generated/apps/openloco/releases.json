@@ -2,18 +2,18 @@
   "appId": "io.github.openloco.openloco",
   "releases": [
     {
-      "version": "26.12@2026-12-22_1797965399",
-      "publishedAt": "2026-12-22T18:50:00Z",
-      "page": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402026-12-22_1797965399",
-      "releaseId": "493357433",
+      "version": "26.12@2027-01-01_1798843101",
+      "publishedAt": "2027-01-01T22:38:22Z",
+      "page": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402027-01-01_1798843101",
+      "releaseId": "506981414",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenLoco-26.12-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402026-12-22_1797965399/OpenLoco-26.12-anylinux-x86_64.AppImage",
-          "assetId": "923332678",
-          "size": 34749486,
-          "sha256": "02b5d82a762181173352ffc2faa67e4e8cfc4cd63fd62284366b9f4d17ae5ef8",
+          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402027-01-01_1798843101/OpenLoco-26.12-anylinux-x86_64.AppImage",
+          "assetId": "986272050",
+          "size": 34798165,
+          "sha256": "01df077dcb969cf96dd5c8a8c9eb8170a8e98309d06960bc4b04d259b7cc0cde",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 32025,
+              "bytesUsed": 32064,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402026-12-22_1797965399"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402027-01-01_1798843101"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenLoco-26.12-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402026-12-22_1797965399/OpenLoco-26.12-anylinux-aarch64.AppImage",
-          "assetId": "923332670",
-          "size": 33980489,
-          "sha256": "84d29d151159454a641eb77f5b202dd9f0a393d65cd7ffe5869f9335ef179720",
+          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402027-01-01_1798843101/OpenLoco-26.12-anylinux-aarch64.AppImage",
+          "assetId": "986272051",
+          "size": 34020847,
+          "sha256": "a5b25320aba53105eb86db98e4d4db98ca6892160443a9b1637be863da9d7d24",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,22 +58,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 32026,
+              "bytesUsed": 32064,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402026-12-22_1797965399"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402027-01-01_1798843101"
           }
         },
         {
           "architecture": "riscv64",
           "name": "OpenLoco-26.12-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402026-12-22_1797965399/OpenLoco-26.12-anylinux-riscv64.AppImage",
-          "assetId": "923332672",
-          "size": 32040985,
-          "sha256": "d2d16f7dbe4cd1aec8ecc6ea6a9bd6c2b26e0e548eccb01f9a98ceb749556145",
+          "url": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/download/26.12%402027-01-01_1798843101/OpenLoco-26.12-anylinux-riscv64.AppImage",
+          "assetId": "986272049",
+          "size": 32259607,
+          "sha256": "e944d94161531cde176bacff0093a5ceb9dc970ed93452c1ed8c357456c60d68",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -88,13 +88,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1507328,
-              "bytesUsed": 32026,
+              "bytesUsed": 32064,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402026-12-22_1797965399"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenLoco-AppImage/releases/tag/26.12%402027-01-01_1798843101"
           }
         }
       ]

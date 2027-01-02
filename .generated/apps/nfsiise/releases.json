@@ -2,18 +2,18 @@
   "appId": "io.github.zaps166.nfsiise",
   "releases": [
     {
-      "version": "fde04b571@2026-11-01_1793557011",
-      "publishedAt": "2026-11-01T18:16:53Z",
-      "page": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011",
-      "releaseId": "430766538",
+      "version": "fde04b571@2027-01-01_1798841848",
+      "publishedAt": "2027-01-01T22:17:29Z",
+      "page": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402027-01-01_1798841848",
+      "releaseId": "506964513",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage",
-          "assetId": "699124352",
-          "size": 20127210,
-          "sha256": "4307452797ea8118fc52a7123affcdc46b6fbe88ab775c0f30e6930fc380a269",
+          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402027-01-01_1798841848/Need_For_Speed_II_SE-fde04b571-anylinux-x86_64.AppImage",
+          "assetId": "986186806",
+          "size": 18834159,
+          "sha256": "b3a470346d76387360c7cbb4791662091f9b14a851caea465ffdb20bf9dc7378",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 18620194
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 1049,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011"
+            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402027-01-01_1798841848"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402026-11-01_1793557011/Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage",
-          "assetId": "699124353",
-          "size": 19336823,
-          "sha256": "887c35916c8cb4942cd285709c2dedd5f1d1776f8371673a9e3fda38194e5712",
+          "url": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/download/fde04b571%402027-01-01_1798841848/Need_For_Speed_II_SE-fde04b571-anylinux-aarch64.AppImage",
+          "assetId": "986186803",
+          "size": 18376248,
+          "sha256": "6309c1ebf36daddb9b1931ffc82ceadec11db682fed4229011d2a4a6b6ffe027",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 17958775
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 1049,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402026-11-01_1793557011"
+            "sourceUrl": "https://github.com/pkgforge-dev/NFSIISE-AppImage/releases/tag/fde04b571%402027-01-01_1798841848"
           }
         }
       ]

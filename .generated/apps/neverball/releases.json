@@ -2,18 +2,18 @@
   "appId": "org.neverball.Neverball",
   "releases": [
     {
-      "version": "1.6.0@2026-12-22_1797965208",
-      "publishedAt": "2026-12-22T18:46:50Z",
-      "page": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208",
-      "releaseId": "493353294",
+      "version": "1.6.0@2027-01-01_1798843365",
+      "publishedAt": "2027-01-01T22:42:46Z",
+      "page": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402027-01-01_1798843365",
+      "releaseId": "506984910",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Neverball-1.6.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-x86_64.AppImage",
-          "assetId": "923318671",
-          "size": 77629758,
-          "sha256": "f5e9fd77c9923310e3c07370abe547606ae253fb4f1d375a2477128002f53d99",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402027-01-01_1798843365/Neverball-1.6.0-anylinux-x86_64.AppImage",
+          "assetId": "986289191",
+          "size": 76984544,
+          "sha256": "14b3f2a7f8efd145135d5303cfc927b7ca41fc92ab985d472c7c9a997a6bbfe5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 20628,
+              "bytesUsed": 20600,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402027-01-01_1798843365"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Neverball-1.6.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-aarch64.AppImage",
-          "assetId": "923318669",
-          "size": 76938074,
-          "sha256": "08d672bbf64c26e9ecb23bcb4d15725c3657e148dece50f12341fb36f62d4178",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402027-01-01_1798843365/Neverball-1.6.0-anylinux-aarch64.AppImage",
+          "assetId": "986289200",
+          "size": 76302517,
+          "sha256": "6ec1c1dfd8fc0376d6f4a513fec600fc580f9e263bd8c2f84fb3983a78075eb7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,22 +58,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 20630,
+              "bytesUsed": 20601,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402027-01-01_1798843365"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Neverball-1.6.0-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402026-12-22_1797965208/Neverball-1.6.0-anylinux-riscv64.AppImage",
-          "assetId": "923318673",
-          "size": 75066369,
-          "sha256": "36b7344a664c0fd71d1d2e90d618758882473ee16e195a6b5a8093028c211914",
+          "url": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/download/1.6.0%402027-01-01_1798843365/Neverball-1.6.0-anylinux-riscv64.AppImage",
+          "assetId": "986289201",
+          "size": 74417585,
+          "sha256": "17a4f734272b114155771f00073a2545a17ae98ca93919a318bcc872580ca621",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -88,13 +88,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1507328,
-              "bytesUsed": 20630,
+              "bytesUsed": 20601,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402026-12-22_1797965208"
+            "sourceUrl": "https://github.com/pkgforge-dev/Neverball-AppImage/releases/tag/1.6.0%402027-01-01_1798843365"
           }
         }
       ]

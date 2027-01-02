@@ -2,18 +2,18 @@
   "appId": "org.xfce.gitlab.catfish",
   "releases": [
     {
-      "version": "4.20.1-2@2026-12-22_1797955879",
-      "publishedAt": "2026-12-22T16:11:21Z",
-      "page": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-22_1797955879",
-      "releaseId": "493141418",
+      "version": "4.20.2-1@2027-01-01_1798842360",
+      "publishedAt": "2027-01-01T22:26:01Z",
+      "page": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.2-1%402027-01-01_1798842360",
+      "releaseId": "506971230",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-22_1797955879/Catfish_File_Search-4.20.1-2-anylinux-x86_64.AppImage",
-          "assetId": "922578118",
-          "size": 31284732,
-          "sha256": "b53399449253ab814ec2a169fb33803677f85ca1d0812a4b5f0d09211a201a69",
+          "name": "Catfish_File_Search-4.20.2-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.2-1%402027-01-01_1798842360/Catfish_File_Search-4.20.2-1-anylinux-x86_64.AppImage",
+          "assetId": "986221300",
+          "size": 31690503,
+          "sha256": "407d05cda348f2bb433d0d5652a1ccff53eb5e0d93bd24b58af984c6636a23a7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10288,
+              "bytesUsed": 10812,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-22_1797955879"
+            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.2-1%402027-01-01_1798842360"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.1-2%402026-12-22_1797955879/Catfish_File_Search-4.20.1-2-anylinux-aarch64.AppImage",
-          "assetId": "922578127",
-          "size": 31095373,
-          "sha256": "e08f5440ac1c277ed4b62a5331ef44f7d8c059b8bc568ab841c4630c902b8f68",
+          "name": "Catfish_File_Search-4.20.2-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/download/4.20.2-1%402027-01-01_1798842360/Catfish_File_Search-4.20.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986221305",
+          "size": 31453745,
+          "sha256": "94fc3c9b60ce730c53d96b4b1883a183e73b055b0c93dbe8bad69393d753929e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 10288,
+              "bytesUsed": 10813,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.1-2%402026-12-22_1797955879"
+            "sourceUrl": "https://github.com/pkgforge-dev/Catfish-AppImage/releases/tag/4.20.2-1%402027-01-01_1798842360"
           }
         }
       ]

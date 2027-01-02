@@ -2,18 +2,18 @@
   "appId": "io.github.itgmania.itgmania",
   "releases": [
     {
-      "version": "1.3.0@2026-12-22_1797965358",
-      "publishedAt": "2026-12-22T18:49:19Z",
-      "page": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402026-12-22_1797965358",
-      "releaseId": "493356522",
+      "version": "1.3.0@2027-01-01_1798843302",
+      "publishedAt": "2027-01-01T22:41:43Z",
+      "page": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402027-01-01_1798843302",
+      "releaseId": "506984054",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "ITGmania-1.3.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/download/1.3.0%402026-12-22_1797965358/ITGmania-1.3.0-anylinux-x86_64.AppImage",
-          "assetId": "923329532",
-          "size": 166088129,
-          "sha256": "36773fc42ebd060982e20a4594020fcf996ab4b576258ff8c77bb58f5b1e6ae7",
+          "url": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/download/1.3.0%402027-01-01_1798843302/ITGmania-1.3.0-anylinux-x86_64.AppImage",
+          "assetId": "986285208",
+          "size": 166370870,
+          "sha256": "71f972c9758627673cae3c2f8ccaa26a457a1981003bc8a9956a2e9f8bc4a032",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4042,
+              "bytesUsed": 4087,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402026-12-22_1797965358"
+            "sourceUrl": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402027-01-01_1798843302"
           }
         },
         {
           "architecture": "aarch64",
           "name": "ITGmania-1.3.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/download/1.3.0%402026-12-22_1797965358/ITGmania-1.3.0-anylinux-aarch64.AppImage",
-          "assetId": "923329534",
-          "size": 164920682,
-          "sha256": "4bd26450419f1d732d55ade7bb533ce21df0ef26274d311b840631cd62c70ff3",
+          "url": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/download/1.3.0%402027-01-01_1798843302/ITGmania-1.3.0-anylinux-aarch64.AppImage",
+          "assetId": "986285207",
+          "size": 165194567,
+          "sha256": "7f827f08cc8952807072c1c53614466a247e84909314a7d17299e0359021609d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 4043,
+              "bytesUsed": 4088,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402026-12-22_1797965358"
+            "sourceUrl": "https://github.com/pkgforge-dev/ITGmania-AppImage/releases/tag/1.3.0%402027-01-01_1798843302"
           }
         }
       ]

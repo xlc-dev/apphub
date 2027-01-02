@@ -2,18 +2,18 @@
   "appId": "org.kde.kblocks",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-22_1797965286",
-      "publishedAt": "2026-12-22T18:48:08Z",
-      "page": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965286",
-      "releaseId": "493354957",
+      "version": "26.12.0-1@2027-01-01_1798842600",
+      "publishedAt": "2027-01-01T22:30:02Z",
+      "page": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842600",
+      "releaseId": "506974485",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "KBlocks-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923324524",
-          "size": 56848612,
-          "sha256": "b692f5615751e08c98c6a9a1ef92cc66fd521e2b1c5d93c646b1c5aff52002da",
+          "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402027-01-01_1798842600/KBlocks-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986238969",
+          "size": 56949173,
+          "sha256": "f77097242233b7be2d5fdc93b2818aaefeebc8451d944ed73236e384c790e5d3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 6645,
+              "bytesUsed": 6679,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965286"
+            "sourceUrl": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842600"
           }
         },
         {
           "architecture": "aarch64",
           "name": "KBlocks-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402026-12-22_1797965286/KBlocks-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923324507",
-          "size": 56875536,
-          "sha256": "44caedc21141e173105d623162e1b5c9099019ffa2b3257e977d8e6c0129ea0f",
+          "url": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/download/26.12.0-1%402027-01-01_1798842600/KBlocks-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986238974",
+          "size": 56997838,
+          "sha256": "ff4629c661e47d82ecee48dea371f8ff69c085a8dbf544de808c07e6bf6f6cad",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 6644,
+              "bytesUsed": 6680,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965286"
+            "sourceUrl": "https://github.com/pkgforge-dev/KBlocks-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842600"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.mhogomchungu.media-downloader",
   "releases": [
     {
-      "version": "5.6.9@2026-12-22_1797964693",
-      "publishedAt": "2026-12-22T18:38:15Z",
-      "page": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402026-12-22_1797964693",
-      "releaseId": "493342489",
+      "version": "5.6.9@2027-01-01_1798841531",
+      "publishedAt": "2027-01-01T22:12:13Z",
+      "page": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402027-01-01_1798841531",
+      "releaseId": "506960211",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Media_Downloader-5.6.9-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402026-12-22_1797964693/Media_Downloader-5.6.9-anylinux-x86_64.AppImage",
-          "assetId": "923279952",
-          "size": 71200533,
-          "sha256": "3caad4ff86221b3015d7e40be9fd9ab6262114efb5646bf536f9c8cd2840032e",
+          "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402027-01-01_1798841531/Media_Downloader-5.6.9-anylinux-x86_64.AppImage",
+          "assetId": "986166689",
+          "size": 71307577,
+          "sha256": "e6286b78df7dedba2c173969124424ae6e075dcf964a0057579b1b8099b9e612",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 21676,
+              "bytesUsed": 21710,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402026-12-22_1797964693"
+            "sourceUrl": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402027-01-01_1798841531"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Media_Downloader-5.6.9-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402026-12-22_1797964693/Media_Downloader-5.6.9-anylinux-aarch64.AppImage",
-          "assetId": "923279957",
-          "size": 68177081,
-          "sha256": "612df56a08ad208da96db9a0104b38cb3e292168b74dc29913676ca8c355abd2",
+          "url": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/download/5.6.9%402027-01-01_1798841531/Media_Downloader-5.6.9-anylinux-aarch64.AppImage",
+          "assetId": "986166686",
+          "size": 68213792,
+          "sha256": "42c40dbb8c2221ad6168a5cb67bfd04f95b657edd18c9be119682178e8de218a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 21676,
+              "bytesUsed": 21710,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402026-12-22_1797964693"
+            "sourceUrl": "https://github.com/pkgforge-dev/Media-Downloader-AppImage/releases/tag/5.6.9%402027-01-01_1798841531"
           }
         }
       ]

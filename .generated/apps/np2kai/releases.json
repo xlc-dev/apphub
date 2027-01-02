@@ -2,18 +2,18 @@
   "appId": "io.github.azo234.np2kai",
   "releases": [
     {
-      "version": "5939e0c6d@2026-12-22_1797965622",
-      "publishedAt": "2026-12-22T18:53:43Z",
-      "page": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622",
-      "releaseId": "493362558",
+      "version": "5939e0c6d@2027-01-01_1798843723",
+      "publishedAt": "2027-01-01T22:48:44Z",
+      "page": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402027-01-01_1798843723",
+      "releaseId": "506990083",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Neko_Project_II_kai-5939e0c6d-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402026-12-22_1797965622/Neko_Project_II_kai-5939e0c6d-anylinux-x86_64.AppImage",
-          "assetId": "923349740",
-          "size": 35421913,
-          "sha256": "389f0df10924fb8d4620af2996bdd8eebc1440387bf2d0658e5e0102ffb73707",
+          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402027-01-01_1798843723/Neko_Project_II_kai-5939e0c6d-anylinux-x86_64.AppImage",
+          "assetId": "986312469",
+          "size": 35695475,
+          "sha256": "f5bf85e0074a3a5f9e469bfdf8a5237aaf1dc50a9170045576e0562e73105c22",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 9264,
+              "bytesUsed": 9306,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622"
+            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402027-01-01_1798843723"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Neko_Project_II_kai-5939e0c6d-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402026-12-22_1797965622/Neko_Project_II_kai-5939e0c6d-anylinux-aarch64.AppImage",
-          "assetId": "923349739",
-          "size": 34603634,
-          "sha256": "313428e3ec8d1c71f065819432ec6748196e4fcaf172473187ad896cbce3c6b8",
+          "url": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/download/5939e0c6d%402027-01-01_1798843723/Neko_Project_II_kai-5939e0c6d-anylinux-aarch64.AppImage",
+          "assetId": "986312472",
+          "size": 34881140,
+          "sha256": "596224bae06ec5a89caec53ed4d02378f7ac255da6c2a02ddfaf699aaba34798",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 9265,
+              "bytesUsed": 9306,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402026-12-22_1797965622"
+            "sourceUrl": "https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage/releases/tag/5939e0c6d%402027-01-01_1798843723"
           }
         }
       ]

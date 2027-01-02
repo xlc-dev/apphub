@@ -2,18 +2,18 @@
   "appId": "io.github.interkarma.daggerfall_unity",
   "releases": [
     {
-      "version": "1.1.1@2026-12-22_1797965908",
-      "publishedAt": "2026-12-22T18:58:30Z",
-      "page": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402026-12-22_1797965908",
-      "releaseId": "493368896",
+      "version": "1.1.1@2027-01-01_1798842610",
+      "publishedAt": "2027-01-01T22:30:11Z",
+      "page": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402027-01-01_1798842610",
+      "releaseId": "506974620",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Daggerfall-1.1.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/download/1.1.1%402026-12-22_1797965908/Daggerfall-1.1.1-anylinux-x86_64.AppImage",
-          "assetId": "923372971",
-          "size": 152111327,
-          "sha256": "de02a17f50bef86de937efb3955f3f0a3084e64c4beb669fb2f9bc6f990720e4",
+          "url": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/download/1.1.1%402027-01-01_1798842610/Daggerfall-1.1.1-anylinux-x86_64.AppImage",
+          "assetId": "986239706",
+          "size": 152172549,
+          "sha256": "693aba2482369b0686bc21c8a64aabddfb5e03f74185b80a7b2758ad47c6899f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 70712,
+              "bytesUsed": 70765,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402026-12-22_1797965908"
+            "sourceUrl": "https://github.com/pkgforge-dev/Daggerfall-Unity-AppImage/releases/tag/1.1.1%402027-01-01_1798842610"
           }
         }
       ]

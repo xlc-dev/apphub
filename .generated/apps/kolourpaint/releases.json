@@ -2,18 +2,18 @@
   "appId": "org.kde.kolourpaint",
   "releases": [
     {
-      "version": "26.08.3-1@2026-12-02_1796197130",
-      "publishedAt": "2026-12-02T07:38:52Z",
-      "page": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.08.3-1%402026-12-02_1796197130",
-      "releaseId": "465959913",
+      "version": "26.12.0-1@2027-01-01_1798843524",
+      "publishedAt": "2027-01-01T22:45:25Z",
+      "page": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843524",
+      "releaseId": "506987239",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "KolourPaint-26.08.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.08.3-1%402026-12-02_1796197130/KolourPaint-26.08.3-1-anylinux-x86_64.AppImage",
-          "assetId": "821161426",
-          "size": 60165284,
-          "sha256": "c10f70c4c3d42508c80000f8ba047711101b6556e382a530a29d39b3d96ab832",
+          "name": "KolourPaint-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.12.0-1%402027-01-01_1798843524/KolourPaint-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986299866",
+          "size": 60384713,
+          "sha256": "357bff127187b9b40555020de0adea31c29611735ad91c0527f51e32e794d81b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10906,
+              "bytesUsed": 10935,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.08.3-1%402026-12-02_1796197130"
+            "sourceUrl": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843524"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "KolourPaint-26.08.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.08.3-1%402026-12-02_1796197130/KolourPaint-26.08.3-1-anylinux-aarch64.AppImage",
-          "assetId": "821161431",
-          "size": 59672237,
-          "sha256": "e1e2d3429dc87b267dc1aed1649622b50dbb68cb6129bcbdad678a5c4db93958",
+          "name": "KolourPaint-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/download/26.12.0-1%402027-01-01_1798843524/KolourPaint-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986299859",
+          "size": 59905441,
+          "sha256": "56b9c014d020b1fcd88abd6b86c6b920c3d9e09ea7a076dc4d085a856697aaf7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 10906,
+              "bytesUsed": 10935,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.08.3-1%402026-12-02_1796197130"
+            "sourceUrl": "https://github.com/pkgforge-dev/KolourPaint-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843524"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.clownacy.clownmdemu_frontend_clownmdemu",
   "releases": [
     {
-      "version": "1.6.13.1@2026-12-22_1797964725",
-      "publishedAt": "2026-12-22T18:38:47Z",
-      "page": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402026-12-22_1797964725",
-      "releaseId": "493343120",
+      "version": "1.6.13.1@2027-01-01_1798842502",
+      "publishedAt": "2027-01-01T22:28:24Z",
+      "page": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402027-01-01_1798842502",
+      "releaseId": "506973065",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "ClownMDEmu-1.6.13.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402026-12-22_1797964725/ClownMDEmu-1.6.13.1-anylinux-x86_64.AppImage",
-          "assetId": "923282238",
-          "size": 22369864,
-          "sha256": "580fd1a9b28af814bb9238aaab2933d5545f11d0bf968d0d4be3a8174e1f176c",
+          "url": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402027-01-01_1798842502/ClownMDEmu-1.6.13.1-anylinux-x86_64.AppImage",
+          "assetId": "986231786",
+          "size": 22429010,
+          "sha256": "ef8472f08c11f469e538d67f58512d9277e5f8c4b2d446e94b15703cab19933e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2371,
+              "bytesUsed": 2408,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402026-12-22_1797964725"
+            "sourceUrl": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402027-01-01_1798842502"
           }
         },
         {
           "architecture": "aarch64",
           "name": "ClownMDEmu-1.6.13.1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402026-12-22_1797964725/ClownMDEmu-1.6.13.1-anylinux-aarch64.AppImage",
-          "assetId": "923282239",
-          "size": 21750918,
-          "sha256": "17768470b6211e6711550fc7033f16b21e5e57d2ef88f3c6b768a6e7585de958",
+          "url": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/download/1.6.13.1%402027-01-01_1798842502/ClownMDEmu-1.6.13.1-anylinux-aarch64.AppImage",
+          "assetId": "986231785",
+          "size": 21844020,
+          "sha256": "113fb11bdd5b46baf0d7fd672ac8e3e65560b3db1f58e3eff2366042d5757134",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2370,
+              "bytesUsed": 2405,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402026-12-22_1797964725"
+            "sourceUrl": "https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced/releases/tag/1.6.13.1%402027-01-01_1798842502"
           }
         }
       ]

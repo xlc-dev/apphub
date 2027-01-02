@@ -2,18 +2,18 @@
   "appId": "io.github.satty_org.satty",
   "releases": [
     {
-      "version": "0.23.0-1@2026-12-22_1797965430",
-      "publishedAt": "2026-12-22T18:50:32Z",
-      "page": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430",
-      "releaseId": "493358146",
+      "version": "0.23.1-1@2027-01-01_1798844000",
+      "publishedAt": "2027-01-01T22:53:22Z",
+      "page": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.1-1%402027-01-01_1798844000",
+      "releaseId": "506993877",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Satty-0.23.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-22_1797965430/Satty-0.23.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923335298",
-          "size": 24737842,
-          "sha256": "f54ec38de71485222cef4d1739b9141df91fbc8e6e630d05587a4f13e8d99b9a",
+          "name": "Satty-0.23.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.1-1%402027-01-01_1798844000/Satty-0.23.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986330423",
+          "size": 25094682,
+          "sha256": "7ffcea0972645413a74d4f4d045250e18af84f642533af5d60d0f0182a1b2f6e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2291,
+              "bytesUsed": 2333,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430"
+            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.1-1%402027-01-01_1798844000"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Satty-0.23.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.0-1%402026-12-22_1797965430/Satty-0.23.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923335295",
-          "size": 24166844,
-          "sha256": "3d2a227905924949a0d1ca93945fc71939e7527839054c6685e853f06d31233f",
+          "name": "Satty-0.23.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Satty-AppImage/releases/download/0.23.1-1%402027-01-01_1798844000/Satty-0.23.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986330422",
+          "size": 24529922,
+          "sha256": "d83467ab4622bf0464d3ea229f01b0a8f0a7c6b1c462c3e1028b18c3fc0a5a21",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2292,
+              "bytesUsed": 2333,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.0-1%402026-12-22_1797965430"
+            "sourceUrl": "https://github.com/pkgforge-dev/Satty-AppImage/releases/tag/0.23.1-1%402027-01-01_1798844000"
           }
         }
       ]

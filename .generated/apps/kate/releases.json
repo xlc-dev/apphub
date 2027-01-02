@@ -2,18 +2,18 @@
   "appId": "org.kde.kate",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-23_1797991698",
-      "publishedAt": "2026-12-23T02:08:20Z",
-      "page": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402026-12-23_1797991698",
-      "releaseId": "493889826",
+      "version": "26.12.0-1@2027-01-01_1798842508",
+      "publishedAt": "2027-01-01T22:28:29Z",
+      "page": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402027-01-01_1798842508",
+      "releaseId": "506973128",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Kate-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402026-12-23_1797991698/Kate-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "925185588",
-          "size": 69948905,
-          "sha256": "26d29586e5ce825f3f31a289cef0f129a105691d629a64984d36cc13b43eb67b",
+          "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402027-01-01_1798842508/Kate-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986232116",
+          "size": 70096787,
+          "sha256": "2c156acbfd3f95370383f5910f092913b9b17325d4895f037785fd5ae50754b4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 6793,
+              "bytesUsed": 6833,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402026-12-23_1797991698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402027-01-01_1798842508"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Kate-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402026-12-23_1797991698/Kate-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "925185586",
-          "size": 69982111,
-          "sha256": "64e6a88202e0738e612151acd60b785cd18e3c6292d1eeaf268d2ed72f8d2b93",
+          "url": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/download/26.12.0-1%402027-01-01_1798842508/Kate-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986232117",
+          "size": 70208124,
+          "sha256": "0716d56a62c1ec615ab50c3e3fe189a669ff60f8815aac19d770bbc8ff5366c9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 6793,
+              "bytesUsed": 6833,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402026-12-23_1797991698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Kate-AppImage-Enhanced/releases/tag/26.12.0-1%402027-01-01_1798842508"
           }
         }
       ]

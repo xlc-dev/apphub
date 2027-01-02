@@ -2,18 +2,18 @@
   "appId": "com.obsproject.Studio",
   "releases": [
     {
-      "version": "33.0.3-1@2026-12-22_1797964803",
-      "publishedAt": "2026-12-22T18:40:05Z",
-      "page": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.0.3-1%402026-12-22_1797964803",
-      "releaseId": "493344699",
+      "version": "33.1.0-1@2027-01-01_1798842377",
+      "publishedAt": "2027-01-01T22:26:19Z",
+      "page": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.1.0-1%402027-01-01_1798842377",
+      "releaseId": "506971458",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.3-1%402026-12-22_1797964803/OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage",
-          "assetId": "923287815",
-          "size": 242277176,
-          "sha256": "0862c411ad8af185c7a9a9a94a25f73d8cbf574eb958c2b3f7257f296e3e37bc",
+          "name": "OBS_Studio-33.1.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.1.0-1%402027-01-01_1798842377/OBS_Studio-33.1.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986222633",
+          "size": 242777316,
+          "sha256": "aa785440a38d4b009e5b7bd0808e479afbd57049152bb3b73b8c1857a0ead57b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 50290,
+              "bytesUsed": 50327,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.0.3-1%402026-12-22_1797964803"
+            "sourceUrl": "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/tag/33.1.0-1%402027-01-01_1798842377"
           }
         }
       ]

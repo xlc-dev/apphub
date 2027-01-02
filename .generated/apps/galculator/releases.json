@@ -2,18 +2,18 @@
   "appId": "io.github.galculator.galculator",
   "releases": [
     {
-      "version": "v2.1.4@2026-11-01_1793557698",
-      "publishedAt": "2026-11-01T18:28:19Z",
-      "page": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402026-11-01_1793557698",
-      "releaseId": "430772701",
+      "version": "v2.1.4@2027-01-01_1798843912",
+      "publishedAt": "2027-01-01T22:51:54Z",
+      "page": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402027-01-01_1798843912",
+      "releaseId": "506992745",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Galculator-v2.1.4-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-x86_64.AppImage",
-          "assetId": "699152905",
-          "size": 17426033,
-          "sha256": "0363f8b0aee52156de7c2e1a029940c70f3ea907096a62b8f855435562066c63",
+          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402027-01-01_1798843912/Galculator-v2.1.4-anylinux-x86_64.AppImage",
+          "assetId": "986324587",
+          "size": 17933325,
+          "sha256": "2125b5804041ca7606847904a6695723123be182e70d0b4bd840533960c89feb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 15919017
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 3072,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402026-11-01_1793557698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402027-01-01_1798843912"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Galculator-v2.1.4-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-aarch64.AppImage",
-          "assetId": "699152921",
-          "size": 16822055,
-          "sha256": "ee197efac62dd1f56fcb12b6522bb45c7d76a4dfb055a0765682816bf9d5baa2",
+          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402027-01-01_1798843912/Galculator-v2.1.4-anylinux-aarch64.AppImage",
+          "assetId": "986324605",
+          "size": 17310936,
+          "sha256": "36f5190f614279b3e767810b8a8d5a7f1dcdb9ba168378ab2ec9306c451c8ddd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 15444007
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 3072,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402026-11-01_1793557698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402027-01-01_1798843912"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Galculator-v2.1.4-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-riscv64.AppImage",
-          "assetId": "699152904",
-          "size": 19679321,
-          "sha256": "5e17105efd3d4ab7ac72021875271abc13d840d52dedb45a4e5526c96d954c50",
+          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402027-01-01_1798843912/Galculator-v2.1.4-anylinux-riscv64.AppImage",
+          "assetId": "986324594",
+          "size": 19612305,
+          "sha256": "ef5287b4169e9e968b2af117bbb1fb8b072ab50825164a974ca95a59d5c31218",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,22 +86,24 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 18147809
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 3072,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402026-11-01_1793557698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402027-01-01_1798843912"
           }
         },
         {
           "architecture": "ppc64le",
           "name": "Galculator-v2.1.4-anylinux-ppc64le.AppImage",
-          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402026-11-01_1793557698/Galculator-v2.1.4-anylinux-ppc64le.AppImage",
-          "assetId": "699152906",
-          "size": 20230027,
-          "sha256": "1d5130164ccb432ea507c111b3686e3355a5f41ce6bbbf78c7bbde1bd77cc111",
+          "url": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/download/v2.1.4%402027-01-01_1798843912/Galculator-v2.1.4-anylinux-ppc64le.AppImage",
+          "assetId": "986324606",
+          "size": 21103207,
+          "sha256": "4b13e2ed3f8624cd4b76cda8f8bbe0ede69af05a9c2c9c3bc4bb9e0b08bf4f45",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -110,13 +116,15 @@
             "elfClass": 64,
             "elfMachine": 21,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1740232,
-              "bytesUsed": 18489795
+              "format": "squashfs",
+              "offset": 1732152,
+              "bytesUsed": 3072,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402026-11-01_1793557698"
+            "sourceUrl": "https://github.com/pkgforge-dev/Galculator-AppImage/releases/tag/v2.1.4%402027-01-01_1798843912"
           }
         }
       ]

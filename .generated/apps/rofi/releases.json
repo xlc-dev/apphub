@@ -2,18 +2,18 @@
   "appId": "io.github.samueru_sama.rofi_appimage_rofi",
   "releases": [
     {
-      "version": "c68ff75@2026-12-22_1797965521",
-      "publishedAt": "2026-12-22T18:52:03Z",
-      "page": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521",
-      "releaseId": "493360323",
+      "version": "6c2580b@2027-01-01_1798843801",
+      "publishedAt": "2027-01-01T22:50:03Z",
+      "page": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/6c2580b%402027-01-01_1798843801",
+      "releaseId": "506991198",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "rofi-c68ff75-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-x86_64.AppImage",
-          "assetId": "923342215",
-          "size": 13669347,
-          "sha256": "90190f40321234609c84fd743708636ed49071ccfc8a0091878dc8edad964e2d",
+          "name": "rofi-6c2580b-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/6c2580b%402027-01-01_1798843801/rofi-6c2580b-anylinux-x86_64.AppImage",
+          "assetId": "986317368",
+          "size": 14009830,
+          "sha256": "8246ea3730ee7aaca10189d9cd7dca9a90443f16ba1a11589fce9f1c3031424c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2641,
+              "bytesUsed": 2683,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521"
+            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/6c2580b%402027-01-01_1798843801"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "rofi-c68ff75-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/c68ff75%402026-12-22_1797965521/rofi-c68ff75-anylinux-aarch64.AppImage",
-          "assetId": "923342213",
-          "size": 13091829,
-          "sha256": "133f3211ac68752fb8089b8bdf46adfef57c6dd0e291c155c36d9b79f5b8cf21",
+          "name": "rofi-6c2580b-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/rofi-AppImage/releases/download/6c2580b%402027-01-01_1798843801/rofi-6c2580b-anylinux-aarch64.AppImage",
+          "assetId": "986317364",
+          "size": 13430827,
+          "sha256": "8021a401b6413cb0a0434ad55fb1fb372a795db6404bf0ebe63308b7f1a1f3af",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2640,
+              "bytesUsed": 2682,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/c68ff75%402026-12-22_1797965521"
+            "sourceUrl": "https://github.com/pkgforge-dev/rofi-AppImage/releases/tag/6c2580b%402027-01-01_1798843801"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.samueru_sama.android_tools_appimage",
   "releases": [
     {
-      "version": "37.0.3@2026-12-22_1797961389",
-      "publishedAt": "2026-12-22T17:43:11Z",
-      "page": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402026-12-22_1797961389",
-      "releaseId": "493270316",
+      "version": "37.0.3@2027-01-01_1798842578",
+      "publishedAt": "2027-01-01T22:29:40Z",
+      "page": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402027-01-01_1798842578",
+      "releaseId": "506974162",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Android_Tools-37.0.3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/download/37.0.3%402026-12-22_1797961389/Android_Tools-37.0.3-anylinux-x86_64.AppImage",
-          "assetId": "923021396",
-          "size": 10122369,
-          "sha256": "fdad99b214893d880504edfcbabddbc4c47f3dfe21aa36e1d75a8b8ba86da058",
+          "url": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/download/37.0.3%402027-01-01_1798842578/Android_Tools-37.0.3-anylinux-x86_64.AppImage",
+          "assetId": "986237192",
+          "size": 10122263,
+          "sha256": "d615235fbfeaa089ec2c8952a0e62bf3b8fc45094887ecb4e32a700f1e50e3b6",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10451,
+              "bytesUsed": 10487,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402026-12-22_1797961389"
+            "sourceUrl": "https://github.com/pkgforge-dev/android-tools-AppImage/releases/tag/37.0.3%402027-01-01_1798842578"
           }
         }
       ]

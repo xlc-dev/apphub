@@ -2,18 +2,18 @@
   "appId": "org.kde.haruna",
   "releases": [
     {
-      "version": "1.9.1-1@2026-12-22_1797965837",
-      "publishedAt": "2026-12-22T18:57:18Z",
-      "page": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402026-12-22_1797965837",
-      "releaseId": "493367354",
+      "version": "1.9.1-1@2027-01-01_1798844173",
+      "publishedAt": "2027-01-01T22:56:14Z",
+      "page": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402027-01-01_1798844173",
+      "releaseId": "506996131",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Haruna-1.9.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402026-12-22_1797965837/Haruna-1.9.1-1-anylinux-x86_64.AppImage",
-          "assetId": "923367507",
-          "size": 99187868,
-          "sha256": "813856611ee566f2c7c70707205a06fa1958935e81ecce6592002c353fa53606",
+          "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402027-01-01_1798844173/Haruna-1.9.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986341488",
+          "size": 99449208,
+          "sha256": "ec116a887900956cf0b9f2f8408bff3a549895a377d14378ed20768fea388771",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4454,
+              "bytesUsed": 4489,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402026-12-22_1797965837"
+            "sourceUrl": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402027-01-01_1798844173"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Haruna-1.9.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402026-12-22_1797965837/Haruna-1.9.1-1-anylinux-aarch64.AppImage",
-          "assetId": "923367508",
-          "size": 98216836,
-          "sha256": "ebf639dad8c45522d9e18b1200997888ed330d364b7bbe8c3736e00f16298dc5",
+          "url": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/download/1.9.1-1%402027-01-01_1798844173/Haruna-1.9.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986341487",
+          "size": 98495228,
+          "sha256": "5b914f972b97e9438a8b01d101e254aa7ec9804bcc26d7c7c4ba17ed66f734cd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 4454,
+              "bytesUsed": 4487,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402026-12-22_1797965837"
+            "sourceUrl": "https://github.com/pkgforge-dev/Haruna-AppImage/releases/tag/1.9.1-1%402027-01-01_1798844173"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "org.tuxfamily.hatari",
   "releases": [
     {
-      "version": "2.6.1-1@2026-12-30_1798623322",
-      "publishedAt": "2026-12-30T09:35:23Z",
-      "page": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-12-30_1798623322",
-      "releaseId": "503704891",
+      "version": "2.6.1-1@2027-01-01_1798837051",
+      "publishedAt": "2027-01-01T20:57:32Z",
+      "page": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402027-01-01_1798837051",
+      "releaseId": "506898362",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Hatari-2.6.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-12-30_1798623322/Hatari-2.6.1-1-anylinux-x86_64.AppImage",
-          "assetId": "970739274",
-          "size": 23226608,
-          "sha256": "e45ade01fed070c9706ebd1493d1c5a3b24b2cbc9daf5d66aa7b718e54d5b854",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402027-01-01_1798837051/Hatari-2.6.1-1-anylinux-x86_64.AppImage",
+          "assetId": "985859614",
+          "size": 23217034,
+          "sha256": "a5ff9724aeef86f974c7c1b769a91f8e5a806913fd7a2b149c085d05f13de0e8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-12-30_1798623322"
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402027-01-01_1798837051"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Hatari-2.6.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-12-30_1798623322/Hatari-2.6.1-1-anylinux-aarch64.AppImage",
-          "assetId": "970739270",
-          "size": 20907081,
-          "sha256": "e645c4d3860efdd396bff20553eb158b26d52b398822e4c88269b8852238f3a2",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402027-01-01_1798837051/Hatari-2.6.1-1-anylinux-aarch64.AppImage",
+          "assetId": "985859617",
+          "size": 21017223,
+          "sha256": "8dd83de3d339b9f85ff61622d0e030c9cd4a8594a51b9f144a6c91736433bd16",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-12-30_1798623322"
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402027-01-01_1798837051"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Hatari-2.6.1-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402026-12-30_1798623322/Hatari-2.6.1-1-anylinux-riscv64.AppImage",
-          "assetId": "970739276",
-          "size": 21656439,
-          "sha256": "7907bd55d89c734129a93225767dc2675706e7e0fe1c19a8d21583998d6615a4",
+          "url": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/download/2.6.1-1%402027-01-01_1798837051/Hatari-2.6.1-1-anylinux-riscv64.AppImage",
+          "assetId": "985859619",
+          "size": 21631489,
+          "sha256": "2be372ac4566d11ed12f24eb284a232a33a63acea045b5e9142c40f89abd2f89",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402026-12-30_1798623322"
+            "sourceUrl": "https://github.com/pkgforge-dev/Hatari-AppImage/releases/tag/2.6.1-1%402027-01-01_1798837051"
           }
         }
       ]

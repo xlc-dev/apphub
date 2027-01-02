@@ -2,18 +2,18 @@
   "appId": "com.github.wwmm.easyeffects",
   "releases": [
     {
-      "version": "8.3.3@2026-12-22_1797965240",
-      "publishedAt": "2026-12-22T18:47:22Z",
-      "page": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.3.3%402026-12-22_1797965240",
-      "releaseId": "493353987",
+      "version": "8.4.0@2027-01-01_1798842824",
+      "publishedAt": "2027-01-01T22:33:45Z",
+      "page": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.4.0%402027-01-01_1798842824",
+      "releaseId": "506977684",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Easy_Effects-8.3.3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.3.3%402026-12-22_1797965240/Easy_Effects-8.3.3-anylinux-x86_64.AppImage",
-          "assetId": "923321110",
-          "size": 139715649,
-          "sha256": "a804170aaa9ccb7f81590adab26161d146ab54772a6d39325f1bee154df4a330",
+          "name": "Easy_Effects-8.4.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.4.0%402027-01-01_1798842824/Easy_Effects-8.4.0-anylinux-x86_64.AppImage",
+          "assetId": "986254651",
+          "size": 140171479,
+          "sha256": "f108c579d2ee3ccde4dfbafff1f4cfae71b19ef97398cc47b75a0f950a546888",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1235,
+              "bytesUsed": 1261,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.3.3%402026-12-22_1797965240"
+            "sourceUrl": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.4.0%402027-01-01_1798842824"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Easy_Effects-8.3.3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.3.3%402026-12-22_1797965240/Easy_Effects-8.3.3-anylinux-aarch64.AppImage",
-          "assetId": "923321111",
-          "size": 137368744,
-          "sha256": "e02413af3e09f91591de8b1d332a2e94d7ad7c5629f169384d8b2812a5e9ea00",
+          "name": "Easy_Effects-8.4.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/download/8.4.0%402027-01-01_1798842824/Easy_Effects-8.4.0-anylinux-aarch64.AppImage",
+          "assetId": "986254649",
+          "size": 137780850,
+          "sha256": "89037d55989cd57dc16b8d963af36441fd291377214ad8ab59c4180b4df6ddd0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1235,
+              "bytesUsed": 1261,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.3.3%402026-12-22_1797965240"
+            "sourceUrl": "https://github.com/pkgforge-dev/EasyEffects-AppImage/releases/tag/8.4.0%402027-01-01_1798842824"
           }
         }
       ]

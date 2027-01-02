@@ -2,18 +2,18 @@
   "appId": "net.sourceforge.denise",
   "releases": [
     {
-      "version": "3.0@2026-12-22_1797964489",
-      "publishedAt": "2026-12-22T18:34:50Z",
-      "page": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402026-12-22_1797964489",
-      "releaseId": "493338098",
+      "version": "3.0@2027-01-01_1798842319",
+      "publishedAt": "2027-01-01T22:25:21Z",
+      "page": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402027-01-01_1798842319",
+      "releaseId": "506970722",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Denise-3.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402026-12-22_1797964489/Denise-3.0-anylinux-x86_64.AppImage",
-          "assetId": "923264691",
-          "size": 46039562,
-          "sha256": "4ec56b74bb6b37b706d5b7a6159cd78be9ee8bf5cd9d25baaf2ca08e964256c8",
+          "url": "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402027-01-01_1798842319/Denise-3.0-anylinux-x86_64.AppImage",
+          "assetId": "986218275",
+          "size": 46292091,
+          "sha256": "1a5ab947cb31193cf67433f5f7edecbeae49a42e6f7933f344f6c5b2f0e89ad9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 26833,
+              "bytesUsed": 26870,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402026-12-22_1797964489"
+            "sourceUrl": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402027-01-01_1798842319"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Denise-3.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402026-12-22_1797964489/Denise-3.0-anylinux-aarch64.AppImage",
-          "assetId": "923264689",
-          "size": 44938838,
-          "sha256": "a6f314599593b7b7e7cfe12219beaafdac027ce521cacb5021538f8aa61987c8",
+          "url": "https://github.com/pkgforge-dev/Denise-AppImage/releases/download/3.0%402027-01-01_1798842319/Denise-3.0-anylinux-aarch64.AppImage",
+          "assetId": "986218277",
+          "size": 45213269,
+          "sha256": "134ba3cd2df62a08c46deeee0d44789431cd799c64b61a14158313bd88449715",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 26834,
+              "bytesUsed": 26871,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402026-12-22_1797964489"
+            "sourceUrl": "https://github.com/pkgforge-dev/Denise-AppImage/releases/tag/3.0%402027-01-01_1798842319"
           }
         }
       ]

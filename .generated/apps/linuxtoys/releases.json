@@ -2,18 +2,18 @@
   "appId": "io.github.psygreg.linuxtoys",
   "releases": [
     {
-      "version": "7.4.3-1@2026-10-01_1790876308",
-      "publishedAt": "2026-10-01T17:38:30Z",
-      "page": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.4.3-1%402026-10-01_1790876308",
-      "releaseId": "401203160",
+      "version": "7.2026.1205.0-1@2027-01-01_1798843927",
+      "publishedAt": "2027-01-01T22:52:08Z",
+      "page": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.2026.1205.0-1%402027-01-01_1798843927",
+      "releaseId": "506992915",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "LinuxToys-7.4.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.4.3-1%402026-10-01_1790876308/LinuxToys-7.4.3-1-anylinux-x86_64.AppImage",
-          "assetId": "603782826",
-          "size": 45971168,
-          "sha256": "ede37740c3542fe7a7f8bfa4976ef7726110754622b85217c7fa6adf00d6a6b3",
+          "name": "LinuxToys-7.2026.1205.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.2026.1205.0-1%402027-01-01_1798843927/LinuxToys-7.2026.1205.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986325430",
+          "size": 50895430,
+          "sha256": "47e227a19b795983e634596d88ff3339b1bafebb035227635a34e3a459d7ba28",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 44464152
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 10735,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.4.3-1%402026-10-01_1790876308"
+            "sourceUrl": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.2026.1205.0-1%402027-01-01_1798843927"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "LinuxToys-7.4.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.4.3-1%402026-10-01_1790876308/LinuxToys-7.4.3-1-anylinux-aarch64.AppImage",
-          "assetId": "603782827",
-          "size": 44723316,
-          "sha256": "e5db1d4be63f6939bcefe14d8f9ee6f81cc0d1310ab068cc479ac6a411b6ef54",
+          "name": "LinuxToys-7.2026.1205.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/download/7.2026.1205.0-1%402027-01-01_1798843927/LinuxToys-7.2026.1205.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986325426",
+          "size": 49917632,
+          "sha256": "55d1f6fafb041c791044bbe78fe6cc28fe9f0cc075a26c6a23941d7931cfedf8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 43345268
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 10735,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.4.3-1%402026-10-01_1790876308"
+            "sourceUrl": "https://github.com/pkgforge-dev/LinuxToys-AppImage/releases/tag/7.2026.1205.0-1%402027-01-01_1798843927"
           }
         }
       ]

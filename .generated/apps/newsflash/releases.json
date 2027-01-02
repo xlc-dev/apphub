@@ -2,18 +2,18 @@
   "appId": "io.gitlab.news_flash.NewsFlash",
   "releases": [
     {
-      "version": "6.0.2-1@2026-12-22_1797961412",
-      "publishedAt": "2026-12-22T17:43:33Z",
-      "page": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.0.2-1%402026-12-22_1797961412",
-      "releaseId": "493270772",
+      "version": "6.1.0-1@2027-01-01_1798841906",
+      "publishedAt": "2027-01-01T22:18:27Z",
+      "page": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.1.0-1%402027-01-01_1798841906",
+      "releaseId": "506965269",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Newsflash-6.1.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.0.2-1%402026-12-22_1797961412/Newsflash-6.1.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923023117",
-          "size": 123047549,
-          "sha256": "411514339938e3cb5a93db408b93dbbda52dc2fe489ae328c22a2532a6fc6929",
+          "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402027-01-01_1798841906/Newsflash-6.1.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986190392",
+          "size": 122643170,
+          "sha256": "be92bf393dc2e0b37ccf54b3acc8520a988d9b47ea9db122227e398b53b56e5d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 5981,
+              "bytesUsed": 6019,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.0.2-1%402026-12-22_1797961412"
+            "sourceUrl": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.1.0-1%402027-01-01_1798841906"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Newsflash-6.0.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.0.2-1%402026-12-22_1797961412/Newsflash-6.0.2-1-anylinux-aarch64.AppImage",
-          "assetId": "923023127",
-          "size": 115391890,
-          "sha256": "b066a3c368f4b1dc630801c7a38b425cd0de9c40a66595ce8c4749fa76205910",
+          "url": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/6.1.0-1%402027-01-01_1798841906/Newsflash-6.0.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986190391",
+          "size": 115003793,
+          "sha256": "3aaa884db6284ecb6e950f45456003eba3e297f073719dbd8b62e92911bf4d10",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 5966,
+              "bytesUsed": 6004,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.0.2-1%402026-12-22_1797961412"
+            "sourceUrl": "https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/tag/6.1.0-1%402027-01-01_1798841906"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.grumpycoders.pcsx_redux",
   "releases": [
     {
-      "version": "4c467106a@2026-12-22_1797965168",
-      "publishedAt": "2026-12-22T18:46:09Z",
-      "page": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168",
-      "releaseId": "493352364",
+      "version": "b87213dca@2027-01-01_1798842245",
+      "publishedAt": "2027-01-01T22:24:07Z",
+      "page": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/b87213dca%402027-01-01_1798842245",
+      "releaseId": "506969776",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "PCSX-Redux-4c467106a-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-x86_64.AppImage",
-          "assetId": "923315663",
-          "size": 68436230,
-          "sha256": "da0fce570b5ee6efa26c74872cccbe1126fe9afdd660aea16f202dc713923152",
+          "name": "PCSX-Redux-b87213dca-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/b87213dca%402027-01-01_1798842245/PCSX-Redux-b87213dca-anylinux-x86_64.AppImage",
+          "assetId": "986213178",
+          "size": 68978393,
+          "sha256": "c41601428112533f34a7be902e6a74a6b0c008fd66befd0a34401869b2817115",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 22563,
+              "bytesUsed": 22599,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168"
+            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/b87213dca%402027-01-01_1798842245"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "PCSX-Redux-4c467106a-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/4c467106a%402026-12-22_1797965168/PCSX-Redux-4c467106a-anylinux-aarch64.AppImage",
-          "assetId": "923315669",
-          "size": 66756853,
-          "sha256": "e3c67304fdb80c00ef7a19a66d03ef73985066b5568e0a21d676898a6cc4114a",
+          "name": "PCSX-Redux-b87213dca-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/download/b87213dca%402027-01-01_1798842245/PCSX-Redux-b87213dca-anylinux-aarch64.AppImage",
+          "assetId": "986213177",
+          "size": 67247077,
+          "sha256": "125a2e3d538a9867dc341b4263c2ae4b89ef0a593e60f6465887ae03720a2977",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 22564,
+              "bytesUsed": 22600,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/4c467106a%402026-12-22_1797965168"
+            "sourceUrl": "https://github.com/pkgforge-dev/PCSX-Redux-AppImage-Enhanced/releases/tag/b87213dca%402027-01-01_1798842245"
           }
         }
       ]

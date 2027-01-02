@@ -2,18 +2,18 @@
   "appId": "io.freetubeapp.FreeTube",
   "releases": [
     {
-      "version": "0.26.1-beta@2026-12-22_1797965679",
-      "publishedAt": "2026-12-22T18:54:40Z",
-      "page": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402026-12-22_1797965679",
-      "releaseId": "493363873",
+      "version": "0.26.1-beta@2027-01-01_1798843496",
+      "publishedAt": "2027-01-01T22:44:57Z",
+      "page": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402027-01-01_1798843496",
+      "releaseId": "506986826",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "FreeTube-0.26.1-beta-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402026-12-22_1797965679/FreeTube-0.26.1-beta-anylinux-x86_64.AppImage",
-          "assetId": "923354161",
-          "size": 135705652,
-          "sha256": "63af9ae98459e826fd8c9e3e24cb5895e684f1db3b2344162417d5b528343b3c",
+          "url": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402027-01-01_1798843496/FreeTube-0.26.1-beta-anylinux-x86_64.AppImage",
+          "assetId": "986297933",
+          "size": 135976699,
+          "sha256": "887e1d3968026bc56fd0c153c9052915ff09355800589ff956b96bc30d8f6593",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1108,
+              "bytesUsed": 1144,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402026-12-22_1797965679"
+            "sourceUrl": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402027-01-01_1798843496"
           }
         },
         {
           "architecture": "aarch64",
           "name": "FreeTube-0.26.1-beta-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402026-12-22_1797965679/FreeTube-0.26.1-beta-anylinux-aarch64.AppImage",
-          "assetId": "923354141",
-          "size": 135739291,
-          "sha256": "3295b0442ea9d4b6b9ddc435641e125529894b160d3f9e4d2946ceab73eebaaa",
+          "url": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/download/0.26.1-beta%402027-01-01_1798843496/FreeTube-0.26.1-beta-anylinux-aarch64.AppImage",
+          "assetId": "986297936",
+          "size": 135966473,
+          "sha256": "7d35b80c687693ed0a76eae3df210540b198edd4df08da8e2dbbcc53c13f57ca",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1109,
+              "bytesUsed": 1144,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402026-12-22_1797965679"
+            "sourceUrl": "https://github.com/pkgforge-dev/FreeTube-Appimage-Enhanced/releases/tag/0.26.1-beta%402027-01-01_1798843496"
           }
         }
       ]

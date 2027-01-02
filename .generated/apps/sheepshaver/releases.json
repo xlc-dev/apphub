@@ -2,18 +2,18 @@
   "appId": "io.github.korkman.macemu_appimage_builder_sheepshaver",
   "releases": [
     {
-      "version": "983210661@2026-12-22_1797964834",
-      "publishedAt": "2026-12-22T18:40:36Z",
-      "page": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834",
-      "releaseId": "493345349",
+      "version": "108782704@2027-01-01_1798842891",
+      "publishedAt": "2027-01-01T22:34:52Z",
+      "page": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/108782704%402027-01-01_1798842891",
+      "releaseId": "506978631",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "SheepShaver-983210661-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-x86_64.AppImage",
-          "assetId": "923290435",
-          "size": 29299313,
-          "sha256": "b5452a15c0ee936a898ef8ec2ebd5feee1ce6a459f91beaa70de9bb64e5230f9",
+          "name": "SheepShaver-108782704-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/108782704%402027-01-01_1798842891/SheepShaver-108782704-anylinux-x86_64.AppImage",
+          "assetId": "986259361",
+          "size": 29565915,
+          "sha256": "cc87b2fa8444064c810aeba66d99e60a71b6a18caa689e26691653d37b62b91a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10109,
+              "bytesUsed": 10148,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834"
+            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/108782704%402027-01-01_1798842891"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "SheepShaver-983210661-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/983210661%402026-12-22_1797964834/SheepShaver-983210661-anylinux-aarch64.AppImage",
-          "assetId": "923290426",
-          "size": 28575001,
-          "sha256": "a8a348d1e9f95c574eedea904261af51b791368effbd40dd0b2e83307866fac0",
+          "name": "SheepShaver-108782704-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/download/108782704%402027-01-01_1798842891/SheepShaver-108782704-anylinux-aarch64.AppImage",
+          "assetId": "986259360",
+          "size": 28856637,
+          "sha256": "2c3273ea6d712ed8a07512c36ac2547f148b444a111b6b245cc93547e128ad17",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 10109,
+              "bytesUsed": 10148,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/983210661%402026-12-22_1797964834"
+            "sourceUrl": "https://github.com/pkgforge-dev/SheepShaver-AppImage/releases/tag/108782704%402027-01-01_1798842891"
           }
         }
       ]

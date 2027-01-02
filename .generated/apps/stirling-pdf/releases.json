@@ -2,18 +2,18 @@
   "appId": "io.github.stirling_tools.stirling_pdf",
   "releases": [
     {
-      "version": "v3.6.2@2026-12-22_1797964815",
-      "publishedAt": "2026-12-22T18:40:17Z",
-      "page": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.6.2%402026-12-22_1797964815",
-      "releaseId": "493344937",
+      "version": "v3.6.3@2027-01-01_1798842328",
+      "publishedAt": "2027-01-01T22:25:30Z",
+      "page": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.6.3%402027-01-01_1798842328",
+      "releaseId": "506970841",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Stirling-PDF-v3.6.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/download/v3.6.2%402026-12-22_1797964815/Stirling-PDF-v3.6.2-anylinux-x86_64.AppImage",
-          "assetId": "923288920",
-          "size": 317319524,
-          "sha256": "37218421360ef06ba2d76729ded342f45ca95cdb18a7f41821fa6cb3c4093dd0",
+          "name": "Stirling-PDF-v3.6.3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/download/v3.6.3%402027-01-01_1798842328/Stirling-PDF-v3.6.3-anylinux-x86_64.AppImage",
+          "assetId": "986218949",
+          "size": 334312399,
+          "sha256": "d2703eb97cf284045ce2441fcba7ff9b11a9018d7217d35104ff391eab68ec5b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 15405,
+              "bytesUsed": 15442,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.6.2%402026-12-22_1797964815"
+            "sourceUrl": "https://github.com/pkgforge-dev/Stirling-PDF-AppImage/releases/tag/v3.6.3%402027-01-01_1798842328"
           }
         }
       ]

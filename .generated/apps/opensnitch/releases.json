@@ -2,18 +2,18 @@
   "appId": "io.github.evilsocket.opensnitch",
   "releases": [
     {
-      "version": "1.8.0@2026-12-22_1797965603",
-      "publishedAt": "2026-12-22T18:53:25Z",
-      "page": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603",
-      "releaseId": "493362141",
+      "version": "1.8.0@2027-01-01_1798841932",
+      "publishedAt": "2027-01-01T22:18:53Z",
+      "page": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402027-01-01_1798841932",
+      "releaseId": "506965603",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenSnitch-1.8.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-22_1797965603/OpenSnitch-1.8.0-anylinux-x86_64.AppImage",
-          "assetId": "923348165",
-          "size": 54330564,
-          "sha256": "20589b74668ffd8b9d0a6463f05ef0693bd352ec758a3fd510911f52ba9d931a",
+          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402027-01-01_1798841932/OpenSnitch-1.8.0-anylinux-x86_64.AppImage",
+          "assetId": "986192017",
+          "size": 54403333,
+          "sha256": "27d710786e6917a9769eaa413b7c53c0ceeb6ba91f6738367a90e393a04ec841",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 3349,
+              "bytesUsed": 3391,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402027-01-01_1798841932"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenSnitch-1.8.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402026-12-22_1797965603/OpenSnitch-1.8.0-anylinux-aarch64.AppImage",
-          "assetId": "923348164",
-          "size": 54104699,
-          "sha256": "56e6bace9983f083daa365202f42d48e682723cb4c4101d6a7e4d0351aca0fb0",
+          "url": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/download/1.8.0%402027-01-01_1798841932/OpenSnitch-1.8.0-anylinux-aarch64.AppImage",
+          "assetId": "986192016",
+          "size": 54148955,
+          "sha256": "ee212a0057d5908ef3d86fe5114e7e433931938a8d2a7f66f07ceb9313f49628",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 3350,
+              "bytesUsed": 3392,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402026-12-22_1797965603"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenSnitch-AppImage/releases/tag/1.8.0%402027-01-01_1798841932"
           }
         }
       ]

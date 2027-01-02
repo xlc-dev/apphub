@@ -2,18 +2,18 @@
   "appId": "io.github.outfoxxed.quickshell",
   "releases": [
     {
-      "version": "0.3.2-1@2026-12-22_1797965856",
-      "publishedAt": "2026-12-22T18:57:38Z",
-      "page": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856",
-      "releaseId": "493367796",
+      "version": "0.3.2-1@2027-01-01_1798843883",
+      "publishedAt": "2027-01-01T22:51:25Z",
+      "page": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402027-01-01_1798843883",
+      "releaseId": "506992348",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "quickshell-0.3.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-22_1797965856/quickshell-0.3.2-1-anylinux-x86_64.AppImage",
-          "assetId": "923369185",
-          "size": 52028903,
-          "sha256": "75f4c5268db18111d9b6694e81736cd771f598891516470b8c7f95195bcbf925",
+          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402027-01-01_1798843883/quickshell-0.3.2-1-anylinux-x86_64.AppImage",
+          "assetId": "986322670",
+          "size": 52081078,
+          "sha256": "616343c80f49981a6286022f816696188ec5a4671883f53e9fe1c5fda0f00d56",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1320,
+              "bytesUsed": 1358,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856"
+            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402027-01-01_1798843883"
           }
         },
         {
           "architecture": "aarch64",
           "name": "quickshell-0.3.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402026-12-22_1797965856/quickshell-0.3.2-1-anylinux-aarch64.AppImage",
-          "assetId": "923369192",
-          "size": 52281223,
-          "sha256": "eae1876fcb618500b8e238f059d4c257d26ef543583c0549644c407154403a5a",
+          "url": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/download/0.3.2-1%402027-01-01_1798843883/quickshell-0.3.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986322669",
+          "size": 52323015,
+          "sha256": "655608236cfae561b2c4e240075f06ac72f8f13804f116d1bac44a4bf145e977",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1318,
+              "bytesUsed": 1358,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402026-12-22_1797965856"
+            "sourceUrl": "https://github.com/pkgforge-dev/Quickshell-AppImage/releases/tag/0.3.2-1%402027-01-01_1798843883"
           }
         }
       ]

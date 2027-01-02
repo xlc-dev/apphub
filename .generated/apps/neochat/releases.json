@@ -2,18 +2,18 @@
   "appId": "org.kde.neochat",
   "releases": [
     {
-      "version": "26.12.0-1@2026-12-22_1797965023",
-      "publishedAt": "2026-12-22T18:43:44Z",
-      "page": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965023",
-      "releaseId": "493349361",
+      "version": "26.12.0-1@2027-01-01_1798843509",
+      "publishedAt": "2027-01-01T22:45:10Z",
+      "page": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843509",
+      "releaseId": "506987036",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "NeoChat-26.12.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402026-12-22_1797965023/NeoChat-26.12.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923305226",
-          "size": 176862824,
-          "sha256": "45feaec61c081fde7ae638adab7ff5966ae8eee9f2f7a5bda46cb4074be30ef6",
+          "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402027-01-01_1798843509/NeoChat-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986298898",
+          "size": 176998453,
+          "sha256": "451d86b204dadc5e5b9e6c9b30a7e2f1f6d1b849604ee23a79ece9af68eaf05e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2977,
+              "bytesUsed": 3017,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965023"
+            "sourceUrl": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843509"
           }
         },
         {
           "architecture": "aarch64",
           "name": "NeoChat-26.12.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402026-12-22_1797965023/NeoChat-26.12.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923305227",
-          "size": 171225533,
-          "sha256": "ddd028d8f38124e4432335776751d6c4fcedb32813e6bd4daeb6858a83526179",
+          "url": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/download/26.12.0-1%402027-01-01_1798843509/NeoChat-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986298905",
+          "size": 171395095,
+          "sha256": "83c2f22376b831b33f3058c9f61c29d3419f896f8962f8bb721000c65ffa00e6",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2977,
+              "bytesUsed": 3016,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402026-12-22_1797965023"
+            "sourceUrl": "https://github.com/pkgforge-dev/NeoChat-AppImage/releases/tag/26.12.0-1%402027-01-01_1798843509"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "net.donnybeelo.Convey",
   "releases": [
     {
-      "version": "51.0@2026-12-22_1797966015",
-      "publishedAt": "2026-12-22T19:00:17Z",
-      "page": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.0%402026-12-22_1797966015",
-      "releaseId": "493371239",
+      "version": "51.1-1@2027-01-01_1798843473",
+      "publishedAt": "2027-01-01T22:44:35Z",
+      "page": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.1-1%402027-01-01_1798843473",
+      "releaseId": "506986534",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Convey-51.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Convey-AppImage/releases/download/51.0%402026-12-22_1797966015/Convey-51.0-anylinux-x86_64.AppImage",
-          "assetId": "923380822",
-          "size": 116153123,
-          "sha256": "a79c47d5e07e93adf8a3beea9ee0c73612cda7bbf1e64346dfd3f006c35e60e5",
+          "name": "Convey-51.1-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Convey-AppImage/releases/download/51.1-1%402027-01-01_1798843473/Convey-51.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986296433",
+          "size": 116854804,
+          "sha256": "26d6196042c1b01cf0ab6ab3860f384f338a08b54ed927c65bae230534e496bb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 7174,
+              "bytesUsed": 7213,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.0%402026-12-22_1797966015"
+            "sourceUrl": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.1-1%402027-01-01_1798843473"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Convey-51.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Convey-AppImage/releases/download/51.0%402026-12-22_1797966015/Convey-51.0-anylinux-aarch64.AppImage",
-          "assetId": "923380819",
-          "size": 118796752,
-          "sha256": "41d04c7507a41db8c0593248eccb8a312cf26dcd6180fba11b95d3ba3c6e0968",
+          "name": "Convey-51.1-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Convey-AppImage/releases/download/51.1-1%402027-01-01_1798843473/Convey-51.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986296432",
+          "size": 119221516,
+          "sha256": "c16240dfd615c351c64361c414d2e0db26049915c5e03c0fbd7cd6e3a4af50de",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 7173,
+              "bytesUsed": 7212,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.0%402026-12-22_1797966015"
+            "sourceUrl": "https://github.com/pkgforge-dev/Convey-AppImage/releases/tag/51.1-1%402027-01-01_1798843473"
           }
         }
       ]

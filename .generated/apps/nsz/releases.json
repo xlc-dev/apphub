@@ -2,18 +2,18 @@
   "appId": "io.github.nicoboss.nsz",
   "releases": [
     {
-      "version": "5.0.0-2@2026-12-22_1797965120",
-      "publishedAt": "2026-12-22T18:45:21Z",
-      "page": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402026-12-22_1797965120",
-      "releaseId": "493351342",
+      "version": "5.0.0-2@2027-01-01_1798843947",
+      "publishedAt": "2027-01-01T22:52:29Z",
+      "page": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402027-01-01_1798843947",
+      "releaseId": "506993209",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "NSZ-5.0.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402026-12-22_1797965120/NSZ-5.0.0-2-anylinux-x86_64.AppImage",
-          "assetId": "923312123",
-          "size": 47677184,
-          "sha256": "10798180f4de371f9fc4dbc0345db7ae73e32591e8c4773499f49869cfdbe2fd",
+          "url": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402027-01-01_1798843947/NSZ-5.0.0-2-anylinux-x86_64.AppImage",
+          "assetId": "986326766",
+          "size": 47703980,
+          "sha256": "5b9988ac4b114eedda74b87a25c550b10c85bf9d24462a25ee932f500659a402",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 526,
+              "bytesUsed": 562,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402026-12-22_1797965120"
+            "sourceUrl": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402027-01-01_1798843947"
           }
         },
         {
           "architecture": "aarch64",
           "name": "NSZ-5.0.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402026-12-22_1797965120/NSZ-5.0.0-2-anylinux-aarch64.AppImage",
-          "assetId": "923312137",
-          "size": 44122365,
-          "sha256": "0b178a1402703ab07c381c2f8e41d7e4ffe1f8598b42a529ec66a45bac577d8b",
+          "url": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/download/5.0.0-2%402027-01-01_1798843947/NSZ-5.0.0-2-anylinux-aarch64.AppImage",
+          "assetId": "986326763",
+          "size": 44157760,
+          "sha256": "009728b7b221a5c9595450a40600cbd3fe136258b70d374b40a2b582b7d3301f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 524,
+              "bytesUsed": 561,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402026-12-22_1797965120"
+            "sourceUrl": "https://github.com/pkgforge-dev/NSZ-AppImage/releases/tag/5.0.0-2%402027-01-01_1798843947"
           }
         }
       ]

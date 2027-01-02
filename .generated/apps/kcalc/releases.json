@@ -2,18 +2,18 @@
   "appId": "org.kde.kcalc",
   "releases": [
     {
-      "version": "26.08.3-1@2026-12-02_1796190013",
-      "publishedAt": "2026-12-02T05:40:14Z",
-      "page": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.08.3-1%402026-12-02_1796190013",
-      "releaseId": "465864953",
+      "version": "26.12.0-1@2027-01-01_1798842593",
+      "publishedAt": "2027-01-01T22:29:55Z",
+      "page": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842593",
+      "releaseId": "506974375",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "KCalc-26.08.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.08.3-1%402026-12-02_1796190013/KCalc-26.08.3-1-anylinux-x86_64.AppImage",
-          "assetId": "820802301",
-          "size": 31041389,
-          "sha256": "316f8db4e47cc356c81138ee14a37d176aa571db59eef393d56e0540931fa331",
+          "name": "KCalc-26.12.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.12.0-1%402027-01-01_1798842593/KCalc-26.12.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986238344",
+          "size": 31146007,
+          "sha256": "7743b0df5d04ef80301af1a20d6588d6a59b42d45755c50be49290d9edce7bcd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 11836,
+              "bytesUsed": 11867,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.08.3-1%402026-12-02_1796190013"
+            "sourceUrl": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842593"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "KCalc-26.08.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.08.3-1%402026-12-02_1796190013/KCalc-26.08.3-1-anylinux-aarch64.AppImage",
-          "assetId": "820802304",
-          "size": 30519985,
-          "sha256": "551bbfd6e30d9c2f41e95eaa1b47f4fd8781f62d17429545256bfeef238b18b4",
+          "name": "KCalc-26.12.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/download/26.12.0-1%402027-01-01_1798842593/KCalc-26.12.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986238342",
+          "size": 30609746,
+          "sha256": "7557cd0e5f3253543747700297ef16ea6a5b44dbb208a0a23ae0b5e357e11463",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 11836,
+              "bytesUsed": 11867,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.08.3-1%402026-12-02_1796190013"
+            "sourceUrl": "https://github.com/pkgforge-dev/KCalc-AppImage/releases/tag/26.12.0-1%402027-01-01_1798842593"
           }
         }
       ]

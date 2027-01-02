@@ -2,18 +2,18 @@
   "appId": "com.gitlab.guillermop.MasterKey",
   "releases": [
     {
-      "version": "v1.10.0@2026-12-22_1797965453",
-      "publishedAt": "2026-12-22T18:50:55Z",
-      "page": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453",
-      "releaseId": "493358651",
+      "version": "v1.10.0@2027-01-01_1798843567",
+      "publishedAt": "2027-01-01T22:46:08Z",
+      "page": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402027-01-01_1798843567",
+      "releaseId": "506987841",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Master_Key-v1.10.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-x86_64.AppImage",
-          "assetId": "923337067",
-          "size": 37780206,
-          "sha256": "0d7a288e2b493dba7b2edcc847449daea2b46681a6c0d10f4a4b58763f3cf9a5",
+          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402027-01-01_1798843567/Master_Key-v1.10.0-anylinux-x86_64.AppImage",
+          "assetId": "986302885",
+          "size": 38142545,
+          "sha256": "12afc94d071503343ea9d750eba5ada8b2f8ac039d779a6cc4ab2047698988b0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2441,
+              "bytesUsed": 2479,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453"
+            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402027-01-01_1798843567"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Master_Key-v1.10.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402026-12-22_1797965453/Master_Key-v1.10.0-anylinux-aarch64.AppImage",
-          "assetId": "923337059",
-          "size": 37266782,
-          "sha256": "fc08d3fc7cc4c3fe0b554163ccf6c10145701e4be68069c1c051dbd0a71d4614",
+          "url": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/download/v1.10.0%402027-01-01_1798843567/Master_Key-v1.10.0-anylinux-aarch64.AppImage",
+          "assetId": "986302888",
+          "size": 37534408,
+          "sha256": "5d3bf3a2f0272aa3f2f3648eebc3180bc3af6ff4a4083aa1233fe77dc24ca614",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2441,
+              "bytesUsed": 2478,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402026-12-22_1797965453"
+            "sourceUrl": "https://github.com/pkgforge-dev/masterkey-AppImage/releases/tag/v1.10.0%402027-01-01_1798843567"
           }
         }
       ]

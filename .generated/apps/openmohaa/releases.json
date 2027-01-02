@@ -2,18 +2,18 @@
   "appId": "org.openmoh.openmohaa",
   "releases": [
     {
-      "version": "a2f340195@2026-12-30_1798625681",
-      "publishedAt": "2026-12-30T10:14:42Z",
-      "page": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402026-12-30_1798625681",
-      "releaseId": "503748018",
+      "version": "a2f340195@2027-01-01_1798843704",
+      "publishedAt": "2027-01-01T22:48:25Z",
+      "page": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402027-01-01_1798843704",
+      "releaseId": "506989799",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenMoHAA-a2f340195-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402026-12-30_1798625681/OpenMoHAA-a2f340195-anylinux-x86_64.AppImage",
-          "assetId": "970923786",
-          "size": 22500735,
-          "sha256": "df6b38bbf62a06c146033aeed9df85846c28f57539959abfcb2fdd53cf7c7d1f",
+          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402027-01-01_1798843704/OpenMoHAA-a2f340195-anylinux-x86_64.AppImage",
+          "assetId": "986311311",
+          "size": 22496992,
+          "sha256": "7ec03e07608a2d117717b8d3b1ac94b38220bc5d71544cbf8416812f79c059ea",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402026-12-30_1798625681"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402027-01-01_1798843704"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenMoHAA-a2f340195-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402026-12-30_1798625681/OpenMoHAA-a2f340195-anylinux-aarch64.AppImage",
-          "assetId": "970923798",
-          "size": 21573190,
-          "sha256": "e3ecd3a4f2903ad28e1dec7cb98e7b9ca6370bf8df3c0363652e5f53ad40a02e",
+          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402027-01-01_1798843704/OpenMoHAA-a2f340195-anylinux-aarch64.AppImage",
+          "assetId": "986311316",
+          "size": 21718285,
+          "sha256": "79a02d9cacb89a984250cb9af3ca8ee6df6c6402fb85a66762a8685515fccd0c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402026-12-30_1798625681"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402027-01-01_1798843704"
           }
         },
         {
           "architecture": "riscv64",
           "name": "OpenMoHAA-a2f340195-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402026-12-30_1798625681/OpenMoHAA-a2f340195-anylinux-riscv64.AppImage",
-          "assetId": "970923787",
-          "size": 19894900,
-          "sha256": "e75f06a825e9c7f2b383d5f9fd36dc66d229cd066185421829969117ff75174a",
+          "url": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/download/a2f340195%402027-01-01_1798843704/OpenMoHAA-a2f340195-anylinux-riscv64.AppImage",
+          "assetId": "986311313",
+          "size": 19893422,
+          "sha256": "7bf785876b3d1991298e3bfb22440a95df65b09c5fd3c60f2f3218f04d3f67c5",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402026-12-30_1798625681"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenMoHAA-AppImage/releases/tag/a2f340195%402027-01-01_1798843704"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.durasj.webamp_desktop",
   "releases": [
     {
-      "version": "0.3.0@2026-11-01_1793557558",
-      "publishedAt": "2026-11-01T18:25:59Z",
-      "page": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558",
-      "releaseId": "430771385",
+      "version": "0.3.0@2027-01-01_1798842324",
+      "publishedAt": "2027-01-01T22:25:26Z",
+      "page": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402027-01-01_1798842324",
+      "releaseId": "506970792",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Webamp_desktop-0.3.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402026-11-01_1793557558/Webamp_desktop-0.3.0-anylinux-x86_64.AppImage",
-          "assetId": "699147120",
-          "size": 118559847,
-          "sha256": "acbff9f0935135cf112eeee16b26f1535e26f327eb789e8468976346f4b43309",
+          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402027-01-01_1798842324/Webamp_desktop-0.3.0-anylinux-x86_64.AppImage",
+          "assetId": "986218644",
+          "size": 118123341,
+          "sha256": "de64e92a04a46f0651e54fc132e65d02b691a21cc2a8c566c27fd6c5454dc0ef",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 117052831
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 29003,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558"
+            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402027-01-01_1798842324"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Webamp_desktop-0.3.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402026-11-01_1793557558/Webamp_desktop-0.3.0-anylinux-aarch64.AppImage",
-          "assetId": "699147121",
-          "size": 118604730,
-          "sha256": "13d712f8e9edf48a2a87fbbb817d78849120828050c0c7ed121bd5f5a081ffef",
+          "url": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/download/0.3.0%402027-01-01_1798842324/Webamp_desktop-0.3.0-anylinux-aarch64.AppImage",
+          "assetId": "986218641",
+          "size": 118395138,
+          "sha256": "6c6d3c72ef33dd7a6e13adb76af1f26c3d42136e699bfab5886ae76f0458eddf",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 117226682
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 29004,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402026-11-01_1793557558"
+            "sourceUrl": "https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced/releases/tag/0.3.0%402027-01-01_1798842324"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "com.github.streamlink",
   "releases": [
     {
-      "version": "8.6.3-1@2026-12-22_1797965298",
-      "publishedAt": "2026-12-22T18:48:19Z",
-      "page": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.6.3-1%402026-12-22_1797965298",
-      "releaseId": "493355197",
+      "version": "8.7.0-1@2027-01-01_1798843071",
+      "publishedAt": "2027-01-01T22:37:53Z",
+      "page": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.7.0-1%402027-01-01_1798843071",
+      "releaseId": "506981013",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "streamlink-8.6.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.6.3-1%402026-12-22_1797965298/streamlink-8.6.3-1-anylinux-x86_64.AppImage",
-          "assetId": "923325315",
-          "size": 26793311,
-          "sha256": "ae535d78000fe8ee80534b0db7f14f01a9a68099f45f536a53ee3f20f7e96a4a",
+          "name": "streamlink-8.7.0-1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.7.0-1%402027-01-01_1798843071/streamlink-8.7.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986270274",
+          "size": 26804025,
+          "sha256": "f7fa53d05677f2b6552d1cf001443cccb602eb0459c5a1f2affa5361e0715078",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 9366,
+              "bytesUsed": 9255,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.6.3-1%402026-12-22_1797965298"
+            "sourceUrl": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.7.0-1%402027-01-01_1798843071"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "streamlink-8.6.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.6.3-1%402026-12-22_1797965298/streamlink-8.6.3-1-anylinux-aarch64.AppImage",
-          "assetId": "923325295",
-          "size": 24795250,
-          "sha256": "ed16f06607469f4299533612dd40890ed49a36cf137c1f787c1356feedba1c3a",
+          "name": "streamlink-8.7.0-1-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/download/8.7.0-1%402027-01-01_1798843071/streamlink-8.7.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986270273",
+          "size": 24816604,
+          "sha256": "d555b01e7b071f4f00e5322004c1e8215c7a060f4c763884c31928bd98013395",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 9364,
+              "bytesUsed": 9258,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.6.3-1%402026-12-22_1797965298"
+            "sourceUrl": "https://github.com/pkgforge-dev/Streamlink-AppImage/releases/tag/8.7.0-1%402027-01-01_1798843071"
           }
         }
       ]

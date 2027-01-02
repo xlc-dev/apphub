@@ -2,18 +2,18 @@
   "appId": "ai.aaif.goose",
   "releases": [
     {
-      "version": "1.64.0@2026-12-29_1798558572",
-      "publishedAt": "2026-12-29T15:36:14Z",
-      "page": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-29_1798558572",
-      "releaseId": "502608032",
+      "version": "1.64.0@2027-01-01_1798843150",
+      "publishedAt": "2027-01-01T22:39:12Z",
+      "page": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402027-01-01_1798843150",
+      "releaseId": "506982013",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Goose-1.64.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-29_1798558572/Goose-1.64.0-anylinux-x86_64.AppImage",
-          "assetId": "965913047",
-          "size": 193668928,
-          "sha256": "1482bd12191d763f87ff6d6b48faa900a7b0ae8e186f552874f3b615fa35066d",
+          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402027-01-01_1798843150/Goose-1.64.0-anylinux-x86_64.AppImage",
+          "assetId": "986275216",
+          "size": 193626391,
+          "sha256": "a641e90fecdb01d4eea400955e3e888a51d40b870c6925aea56a67fbd280cfdc",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-29_1798558572"
+            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402027-01-01_1798843150"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Goose-1.64.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402026-12-29_1798558572/Goose-1.64.0-anylinux-aarch64.AppImage",
-          "assetId": "965913058",
-          "size": 191299432,
-          "sha256": "4fa1ee17bc2427598c15744f5f3ef2797eefe1116dc9af4ff0c1a488fa2e9af7",
+          "url": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/download/1.64.0%402027-01-01_1798843150/Goose-1.64.0-anylinux-aarch64.AppImage",
+          "assetId": "986275227",
+          "size": 191223309,
+          "sha256": "9801f509db3c0b3606f4bc5e3728c774abd78886fc8ee72ca4a40548e59fab9d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402026-12-29_1798558572"
+            "sourceUrl": "https://github.com/pkgforge-dev/goose-Desktop-AppImage/releases/tag/1.64.0%402027-01-01_1798843150"
           }
         }
       ]

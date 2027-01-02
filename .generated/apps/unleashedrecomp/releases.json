@@ -2,18 +2,18 @@
   "appId": "io.github.hedge_dev.unleashedrecomp",
   "releases": [
     {
-      "version": "v1.0.3@2026-11-01_1793542306",
-      "publishedAt": "2026-11-01T14:11:47Z",
-      "page": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/tag/v1.0.3%402026-11-01_1793542306",
-      "releaseId": "430627724",
+      "version": "v1.0.3@2027-01-01_1798818963",
+      "publishedAt": "2027-01-01T15:56:05Z",
+      "page": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/tag/v1.0.3%402027-01-01_1798818963",
+      "releaseId": "506634036",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Unleashed_Recompiled-v1.0.3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/download/v1.0.3%402026-11-01_1793542306/Unleashed_Recompiled-v1.0.3-anylinux-x86_64.AppImage",
-          "assetId": "698528481",
-          "size": 78766643,
-          "sha256": "3390beb09285c28bcbca57ae7a218074959f68796ff581b9f419914252c1a101",
+          "url": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/download/v1.0.3%402027-01-01_1798818963/Unleashed_Recompiled-v1.0.3-anylinux-x86_64.AppImage",
+          "assetId": "984553714",
+          "size": 80221456,
+          "sha256": "d91d02ed91c069d4ae39f73ada820709917772d9df3a0a9fe46de05dd71614b4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 77259627
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 27362,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/tag/v1.0.3%402026-11-01_1793542306"
+            "sourceUrl": "https://github.com/pkgforge-dev/UnleashedRecomp-AppImage/releases/tag/v1.0.3%402027-01-01_1798818963"
           }
         }
       ]

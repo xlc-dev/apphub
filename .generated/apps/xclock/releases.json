@@ -2,18 +2,18 @@
   "appId": "org.freedesktop.gitlab.xclock",
   "releases": [
     {
-      "version": "1.2.1-1@2026-12-22_1797964098",
-      "publishedAt": "2026-12-22T18:28:20Z",
-      "page": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098",
-      "releaseId": "493329899",
+      "version": "1.2.1-1@2027-01-01_1798841886",
+      "publishedAt": "2027-01-01T22:18:08Z",
+      "page": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402027-01-01_1798841886",
+      "releaseId": "506965021",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "xclock-1.2.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-22_1797964098/xclock-1.2.1-1-anylinux-x86_64.AppImage",
-          "assetId": "923233956",
-          "size": 7594618,
-          "sha256": "e3db002717b08cdae7a7cf20cdd1ab71f36c23a950b54dbd4de114b97dbe4e1e",
+          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402027-01-01_1798841886/xclock-1.2.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986189211",
+          "size": 8267571,
+          "sha256": "680077c35ac782543b447317ff1715b85be36c4e7a55706a04c0e0bca5a3c7d7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1079,
+              "bytesUsed": 1110,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098"
+            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402027-01-01_1798841886"
           }
         },
         {
           "architecture": "aarch64",
           "name": "xclock-1.2.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402026-12-22_1797964098/xclock-1.2.1-1-anylinux-aarch64.AppImage",
-          "assetId": "923233957",
-          "size": 7046302,
-          "sha256": "7def13c1718f03bf8ffd85ca516469adc1dfafd010a6dd008ecde4d2b551221b",
+          "url": "https://github.com/pkgforge-dev/xclock-AppImage/releases/download/1.2.1-1%402027-01-01_1798841886/xclock-1.2.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986189213",
+          "size": 7723281,
+          "sha256": "1f923f3ff19b33295a52b24afdede5e133b54e14876c67786b33487a1f302ffd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1080,
+              "bytesUsed": 1111,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402026-12-22_1797964098"
+            "sourceUrl": "https://github.com/pkgforge-dev/xclock-AppImage/releases/tag/1.2.1-1%402027-01-01_1798841886"
           }
         }
       ]

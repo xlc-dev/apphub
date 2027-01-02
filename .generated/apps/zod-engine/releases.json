@@ -2,18 +2,18 @@
   "appId": "net.sourceforge.zod_engine",
   "releases": [
     {
-      "version": "2011-09-06@2026-11-01_1793547349",
-      "publishedAt": "2026-11-01T15:35:50Z",
-      "page": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402026-11-01_1793547349",
-      "releaseId": "430675536",
+      "version": "2011-09-06@2027-01-01_1798824489",
+      "publishedAt": "2027-01-01T17:28:10Z",
+      "page": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402027-01-01_1798824489",
+      "releaseId": "506717249",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Zod_Engine-2011-09-06-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/download/2011-09-06%402026-11-01_1793547349/Zod_Engine-2011-09-06-anylinux-x86_64.AppImage",
-          "assetId": "698730475",
-          "size": 59662951,
-          "sha256": "ed10a1d92e8ca6a145d7950a6d28c3586c86228b75cc103af25d48e06840ee66",
+          "url": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/download/2011-09-06%402027-01-01_1798824489/Zod_Engine-2011-09-06-anylinux-x86_64.AppImage",
+          "assetId": "984967775",
+          "size": 59092087,
+          "sha256": "3cd381c983ea4dc7d57934c7babd439cc6bab7365f488d50072c03c5322d5aed",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 58155935
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 42817,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402026-11-01_1793547349"
+            "sourceUrl": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402027-01-01_1798824489"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Zod_Engine-2011-09-06-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/download/2011-09-06%402026-11-01_1793547349/Zod_Engine-2011-09-06-anylinux-aarch64.AppImage",
-          "assetId": "698730471",
-          "size": 59149491,
-          "sha256": "5c1c1cd173910736a0c5d55288046be87884ff8e6e381c33b2ad95ad2f3a3065",
+          "url": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/download/2011-09-06%402027-01-01_1798824489/Zod_Engine-2011-09-06-anylinux-aarch64.AppImage",
+          "assetId": "984967771",
+          "size": 58824610,
+          "sha256": "53971b15ba3285c985c7fd46d12a426beee5c74d0b540096c5f7dab82b336c35",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 57771443
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 42818,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402026-11-01_1793547349"
+            "sourceUrl": "https://github.com/pkgforge-dev/Zod-Engine-AppImage/releases/tag/2011-09-06%402027-01-01_1798824489"
           }
         }
       ]

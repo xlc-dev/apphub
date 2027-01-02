@@ -2,18 +2,18 @@
   "appId": "io.github.mcarcady.lnp_forge_dwarf_fortress",
   "releases": [
     {
-      "version": "53.18-1@2026-12-30_1798623335",
-      "publishedAt": "2026-12-30T09:35:36Z",
-      "page": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335",
-      "releaseId": "503705145",
+      "version": "53.18-1@2027-01-01_1798842323",
+      "publishedAt": "2027-01-01T22:25:24Z",
+      "page": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402027-01-01_1798842323",
+      "releaseId": "506970778",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Dwarf_Fortress-53.18-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402026-12-30_1798623335/Dwarf_Fortress-53.18-1-anylinux-x86_64.AppImage",
-          "assetId": "970740301",
-          "size": 44487237,
-          "sha256": "1e753612920f5eac81e3bfc9c25f0685a3276f976ce80bd27de70a57a32aeca5",
+          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402027-01-01_1798842323/Dwarf_Fortress-53.18-1-anylinux-x86_64.AppImage",
+          "assetId": "986218549",
+          "size": 44490264,
+          "sha256": "6ceaf33e357196482f27e3c0dbc6f5d1ac9b2b28d5b1ecc29e2784fe7438a2d4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402027-01-01_1798842323"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Dwarf_Fortress-53.18-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402026-12-30_1798623335/Dwarf_Fortress-53.18-1-anylinux-riscv64.AppImage",
-          "assetId": "970740299",
-          "size": 31489606,
-          "sha256": "65a18dbcce2822bd866de7ffa9f44a5610c639744bac5d0560857429ac2a97c2",
+          "url": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/download/53.18-1%402027-01-01_1798842323/Dwarf_Fortress-53.18-1-anylinux-riscv64.AppImage",
+          "assetId": "986218546",
+          "size": 31486859,
+          "sha256": "00c872d19da72bf090ebe52c7a64d88d4023bfe254b7ca79c3dd9503bb3e0dfb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402026-12-30_1798623335"
+            "sourceUrl": "https://github.com/pkgforge-dev/Dwarf-Fortress-AppImage/releases/tag/53.18-1%402027-01-01_1798842323"
           }
         }
       ]

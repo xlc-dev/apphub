@@ -2,18 +2,18 @@
   "appId": "net.sourceforge.ExtremeTuxRacer",
   "releases": [
     {
-      "version": "0.8.4-3@2026-11-01_1793557758",
-      "publishedAt": "2026-11-01T18:29:20Z",
-      "page": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758",
-      "releaseId": "430773302",
+      "version": "0.8.4-3@2027-01-01_1798843761",
+      "publishedAt": "2027-01-01T22:49:23Z",
+      "page": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402027-01-01_1798843761",
+      "releaseId": "506990657",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Extreme_Tux_Racer-0.8.4-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402026-11-01_1793557758/Extreme_Tux_Racer-0.8.4-3-anylinux-x86_64.AppImage",
-          "assetId": "699155272",
-          "size": 61364995,
-          "sha256": "e4c509a207fc5e5cc6e64d1712d6b34fa6fbd980f1f234b5a848d1560a5c68f6",
+          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402027-01-01_1798843761/Extreme_Tux_Racer-0.8.4-3-anylinux-x86_64.AppImage",
+          "assetId": "986314959",
+          "size": 61183052,
+          "sha256": "98e64a8fd7e1a1326aa4e72a3151141fc028b8f921ed23fd74dd11d32e49ec29",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 59857979
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 6119,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758"
+            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402027-01-01_1798843761"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Extreme_Tux_Racer-0.8.4-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402026-11-01_1793557758/Extreme_Tux_Racer-0.8.4-3-anylinux-aarch64.AppImage",
-          "assetId": "699155271",
-          "size": 60712374,
-          "sha256": "0627e8c71419bd3ec9c212ff7b3074108863a080e1c2e897f5b0a2e9bb45be45",
+          "url": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/download/0.8.4-3%402027-01-01_1798843761/Extreme_Tux_Racer-0.8.4-3-anylinux-aarch64.AppImage",
+          "assetId": "986314960",
+          "size": 60818242,
+          "sha256": "a6c7232c4314dec27ae55eb1e224e18f870583ea54cb4141c62d1e06b3d607b0",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 59334326
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 6120,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402026-11-01_1793557758"
+            "sourceUrl": "https://github.com/pkgforge-dev/ExtremeTuxRacer-AppImage/releases/tag/0.8.4-3%402027-01-01_1798843761"
           }
         }
       ]

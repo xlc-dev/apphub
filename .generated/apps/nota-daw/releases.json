@@ -2,18 +2,18 @@
   "appId": "io.github.nota_daw.nota",
   "releases": [
     {
-      "version": "0.63.1@2026-12-22_1797965359",
-      "publishedAt": "2026-12-22T18:49:20Z",
-      "page": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/tag/0.63.1%402026-12-22_1797965359",
-      "releaseId": "493356546",
+      "version": "0.65.1@2027-01-01_1798843108",
+      "publishedAt": "2027-01-01T22:38:31Z",
+      "page": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/tag/0.65.1%402027-01-01_1798843108",
+      "releaseId": "506981513",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Nota-0.63.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/download/0.63.1%402026-12-22_1797965359/Nota-0.63.1-anylinux-x86_64.AppImage",
-          "assetId": "923329609",
-          "size": 84838971,
-          "sha256": "b721a41a1196db61bf39a1c6c974ba128d25f87a8435906c552f48d6fbdaf30f",
+          "name": "Nota-0.65.1-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/download/0.65.1%402027-01-01_1798843108/Nota-0.65.1-anylinux-x86_64.AppImage",
+          "assetId": "986272770",
+          "size": 86180470,
+          "sha256": "c4bcd37ee3f49aa6ea2620d6112938b8047cbb05173e79d265ea84ad4a25fba9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 6885,
+              "bytesUsed": 6922,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/tag/0.63.1%402026-12-22_1797965359"
+            "sourceUrl": "https://github.com/pkgforge-dev/Nota-DAW-AppImage-Enhanced/releases/tag/0.65.1%402027-01-01_1798843108"
           }
         }
       ]

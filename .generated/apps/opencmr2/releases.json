@@ -2,18 +2,18 @@
   "appId": "io.github.pablocpas.opencmr2",
   "releases": [
     {
-      "version": "c4c212636@2026-12-22_1797965730",
-      "publishedAt": "2026-12-22T18:55:32Z",
-      "page": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730",
-      "releaseId": "493364990",
+      "version": "feb8e8e60@2027-01-01_1798842670",
+      "publishedAt": "2027-01-01T22:31:11Z",
+      "page": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/feb8e8e60%402027-01-01_1798842670",
+      "releaseId": "506975503",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "OpenCMR2-c4c212636-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/c4c212636%402026-12-22_1797965730/OpenCMR2-c4c212636-anylinux-x86_64.AppImage",
-          "assetId": "923358247",
-          "size": 24759387,
-          "sha256": "7c5b115d3e1a23998b648e96a98a3fc9bfd46631fdc5605199ec81f52e012484",
+          "name": "OpenCMR2-feb8e8e60-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/feb8e8e60%402027-01-01_1798842670/OpenCMR2-feb8e8e60-anylinux-x86_64.AppImage",
+          "assetId": "986244070",
+          "size": 25027186,
+          "sha256": "46bb4f29c12627c47af2e4572f13851804f42218aa00de6d24002f98258229c8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 61070,
+              "bytesUsed": 61123,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/feb8e8e60%402027-01-01_1798842670"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "OpenCMR2-c4c212636-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/c4c212636%402026-12-22_1797965730/OpenCMR2-c4c212636-anylinux-aarch64.AppImage",
-          "assetId": "923358253",
-          "size": 25862582,
-          "sha256": "3c0a020599c8b08c5bbf730196db9e29923ae7352138445649b29be68a5ab447",
+          "name": "OpenCMR2-feb8e8e60-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/download/feb8e8e60%402027-01-01_1798842670/OpenCMR2-feb8e8e60-anylinux-aarch64.AppImage",
+          "assetId": "986244076",
+          "size": 26113810,
+          "sha256": "63640030af55fa06ff88ba9677d64b62b6adb1ae3f67c3d030ba4896182784d4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 61071,
+              "bytesUsed": 61124,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/c4c212636%402026-12-22_1797965730"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenCMR2-AppImage/releases/tag/feb8e8e60%402027-01-01_1798842670"
           }
         }
       ]

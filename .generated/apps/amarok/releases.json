@@ -2,18 +2,18 @@
   "appId": "org.kde.amarok",
   "releases": [
     {
-      "version": "3.3.3-1@2026-12-30_1798611754",
-      "publishedAt": "2026-12-30T06:22:36Z",
-      "page": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-12-30_1798611754",
-      "releaseId": "503514214",
+      "version": "3.3.3-1@2027-01-01_1798844078",
+      "publishedAt": "2027-01-01T22:54:40Z",
+      "page": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402027-01-01_1798844078",
+      "releaseId": "506994897",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Amarok-3.3.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-12-30_1798611754/Amarok-3.3.3-1-anylinux-x86_64.AppImage",
-          "assetId": "969849530",
-          "size": 205846336,
-          "sha256": "579f9a3b1e2ffbf35cba51f6d4be04f0407a70defcadd28c73ae7230f5498b8a",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402027-01-01_1798844078/Amarok-3.3.3-1-anylinux-x86_64.AppImage",
+          "assetId": "986335515",
+          "size": 205836661,
+          "sha256": "a5d80a80587ad5dbf47f940b0756c6e1139859c5f4551bd24f69544a8778997a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-12-30_1798611754"
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402027-01-01_1798844078"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Amarok-3.3.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-12-30_1798611754/Amarok-3.3.3-1-anylinux-aarch64.AppImage",
-          "assetId": "969849529",
-          "size": 199693054,
-          "sha256": "e2dd82b9a111ec348b531cfabea6454ba3dab812f61b1444370a8d4606962d1d",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402027-01-01_1798844078/Amarok-3.3.3-1-anylinux-aarch64.AppImage",
+          "assetId": "986335512",
+          "size": 199734244,
+          "sha256": "88ef636277ccf5a4cc76556e0a334705668d16aa6f3dd96eea2438f589be13e4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-12-30_1798611754"
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402027-01-01_1798844078"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Amarok-3.3.3-1-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402026-12-30_1798611754/Amarok-3.3.3-1-anylinux-riscv64.AppImage",
-          "assetId": "969849534",
-          "size": 203020031,
-          "sha256": "02148943907dba19cecf0d089c9e01aa6d8703526f429cddc9ac5ee9854132ba",
+          "url": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/download/3.3.3-1%402027-01-01_1798844078/Amarok-3.3.3-1-anylinux-riscv64.AppImage",
+          "assetId": "986335509",
+          "size": 203043240,
+          "sha256": "db7e18f2ba47de9ffd69db0187edf1f0f97b57efe04584a854587190bc233f80",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402026-12-30_1798611754"
+            "sourceUrl": "https://github.com/pkgforge-dev/Amarok-AppImage/releases/tag/3.3.3-1%402027-01-01_1798844078"
           }
         }
       ]

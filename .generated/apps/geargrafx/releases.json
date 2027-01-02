@@ -2,18 +2,18 @@
   "appId": "io.github.drhelius.geargrafx",
   "releases": [
     {
-      "version": "1.8.11@2026-12-22_1797965218",
-      "publishedAt": "2026-12-22T18:47:00Z",
-      "page": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.8.11%402026-12-22_1797965218",
-      "releaseId": "493353506",
+      "version": "1.9.2@2027-01-01_1798843787",
+      "publishedAt": "2027-01-01T22:49:48Z",
+      "page": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.9.2%402027-01-01_1798843787",
+      "releaseId": "506991022",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Geargrafx-1.8.11-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.8.11%402026-12-22_1797965218/Geargrafx-1.8.11-anylinux-x86_64.AppImage",
-          "assetId": "923319506",
-          "size": 20233148,
-          "sha256": "5fb9d71db0538e79b5a492049266da69c9517b2a82b29cfa0e37972a0667cb5e",
+          "name": "Geargrafx-1.9.2-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.9.2%402027-01-01_1798843787/Geargrafx-1.9.2-anylinux-x86_64.AppImage",
+          "assetId": "986316547",
+          "size": 20106489,
+          "sha256": "55112fbc88cae5eecba17a27cd91d1248d0e79263293d0f942237d32dd2bbf55",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 9608,
+              "bytesUsed": 9645,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.8.11%402026-12-22_1797965218"
+            "sourceUrl": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.9.2%402027-01-01_1798843787"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Geargrafx-1.8.11-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.8.11%402026-12-22_1797965218/Geargrafx-1.8.11-anylinux-aarch64.AppImage",
-          "assetId": "923319503",
-          "size": 19559254,
-          "sha256": "5a842c70880ed9b74937f54ef57c87e3c59b4b6e6f4a5d1f2da12da47569a05b",
+          "name": "Geargrafx-1.9.2-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/download/1.9.2%402027-01-01_1798843787/Geargrafx-1.9.2-anylinux-aarch64.AppImage",
+          "assetId": "986316548",
+          "size": 19391738,
+          "sha256": "47d0d506279fcda12c59b2518bb0b7729d0be9f413ace988d72e34963e685de4",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 9609,
+              "bytesUsed": 9646,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.8.11%402026-12-22_1797965218"
+            "sourceUrl": "https://github.com/pkgforge-dev/Geargrafx-AppImage/releases/tag/1.9.2%402027-01-01_1798843787"
           }
         }
       ]

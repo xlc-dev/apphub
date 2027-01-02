@@ -2,18 +2,18 @@
   "appId": "io.github.drhelius.geartowns",
   "releases": [
     {
-      "version": "1.0.15@2026-12-22_1797965754",
-      "publishedAt": "2026-12-22T18:55:56Z",
-      "page": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.15%402026-12-22_1797965754",
-      "releaseId": "493365488",
+      "version": "1.0.17@2027-01-01_1798843844",
+      "publishedAt": "2027-01-01T22:50:45Z",
+      "page": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.17%402027-01-01_1798843844",
+      "releaseId": "506991782",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Geartowns-1.0.15-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/download/1.0.15%402026-12-22_1797965754/Geartowns-1.0.15-anylinux-x86_64.AppImage",
-          "assetId": "923360257",
-          "size": 22412468,
-          "sha256": "c02c53d7a6a3f63852083f39ad35f1455a5de76aa4a25e4d7ecf8bce40171620",
+          "name": "Geartowns-1.0.17-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/download/1.0.17%402027-01-01_1798843844/Geartowns-1.0.17-anylinux-x86_64.AppImage",
+          "assetId": "986320310",
+          "size": 22543340,
+          "sha256": "07052b597f65f7317571add4f8e04bb0f37d9979a3e6ac504492cdc06879ac1c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 72244,
+              "bytesUsed": 72297,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.15%402026-12-22_1797965754"
+            "sourceUrl": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.17%402027-01-01_1798843844"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Geartowns-1.0.15-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/download/1.0.15%402026-12-22_1797965754/Geartowns-1.0.15-anylinux-aarch64.AppImage",
-          "assetId": "923360256",
-          "size": 21640890,
-          "sha256": "f2b1e8edc83ff66809636799c238db563eb6fcddf5cf8fae848993fbb08f52b7",
+          "name": "Geartowns-1.0.17-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/download/1.0.17%402027-01-01_1798843844/Geartowns-1.0.17-anylinux-aarch64.AppImage",
+          "assetId": "986320317",
+          "size": 21772539,
+          "sha256": "87a920366d604ebfc12f85fbc8b9b632b893f5d55a04b1a1de3abcc607a5bc1b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 72245,
+              "bytesUsed": 72298,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.15%402026-12-22_1797965754"
+            "sourceUrl": "https://github.com/pkgforge-dev/Geartowns-AppImage/releases/tag/1.0.17%402027-01-01_1798843844"
           }
         }
       ]

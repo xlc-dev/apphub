@@ -2,18 +2,18 @@
   "appId": "io.github.friskthefallenhuman.prey2006",
   "releases": [
     {
-      "version": "983b171cf@2026-12-22_1797959085",
-      "publishedAt": "2026-12-22T17:04:47Z",
-      "page": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085",
-      "releaseId": "493217384",
+      "version": "983b171cf@2027-01-01_1798824871",
+      "publishedAt": "2027-01-01T17:34:32Z",
+      "page": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402027-01-01_1798824871",
+      "releaseId": "506722921",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Prey_2006-983b171cf-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402026-12-22_1797959085/Prey_2006-983b171cf-anylinux-x86_64.AppImage",
-          "assetId": "922834140",
-          "size": 40983078,
-          "sha256": "1ca23d0690457666d0dc54b52867553d956e00a9438137a33ed4022482241e08",
+          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402027-01-01_1798824871/Prey_2006-983b171cf-anylinux-x86_64.AppImage",
+          "assetId": "984994023",
+          "size": 41087744,
+          "sha256": "387c55b1b97514fe6087f476128f93b88ed9214e84dd9e3701475ab7a5516148",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 60598,
+              "bytesUsed": 60640,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085"
+            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402027-01-01_1798824871"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Prey_2006-983b171cf-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402026-12-22_1797959085/Prey_2006-983b171cf-anylinux-aarch64.AppImage",
-          "assetId": "922834146",
-          "size": 41215225,
-          "sha256": "c5c48d783c62ab1e772b9f8aab46792a20f34f028dd274764f35ad8ea7d90414",
+          "url": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/download/983b171cf%402027-01-01_1798824871/Prey_2006-983b171cf-anylinux-aarch64.AppImage",
+          "assetId": "984994037",
+          "size": 41328433,
+          "sha256": "b74d7978d4758e613738e82f7ff8b80ec5f81c8506a93d7a659b340d8ae7a4d9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 60599,
+              "bytesUsed": 60641,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402026-12-22_1797959085"
+            "sourceUrl": "https://github.com/pkgforge-dev/Prey2006-AppImage/releases/tag/983b171cf%402027-01-01_1798824871"
           }
         }
       ]

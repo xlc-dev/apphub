@@ -2,18 +2,18 @@
   "appId": "org.flashrom.flashrom",
   "releases": [
     {
-      "version": "1.8.0-2@2026-12-22_1797965234",
-      "publishedAt": "2026-12-22T18:47:16Z",
-      "page": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402026-12-22_1797965234",
-      "releaseId": "493353863",
+      "version": "1.8.0-2@2027-01-01_1798843017",
+      "publishedAt": "2027-01-01T22:36:58Z",
+      "page": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402027-01-01_1798843017",
+      "releaseId": "506980275",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "flashrom-1.8.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402026-12-22_1797965234/flashrom-1.8.0-2-anylinux-x86_64.AppImage",
-          "assetId": "923320688",
-          "size": 6786669,
-          "sha256": "305cff13a631722a383361b020a15a90eb407592dbc25b689b0a99d8f1ad7336",
+          "url": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402027-01-01_1798843017/flashrom-1.8.0-2-anylinux-x86_64.AppImage",
+          "assetId": "986266798",
+          "size": 6793196,
+          "sha256": "f6eee1231d4d9849c461084a16893ee3a71ecea14ae67382880ce55c37438d49",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 35165,
+              "bytesUsed": 35218,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402026-12-22_1797965234"
+            "sourceUrl": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402027-01-01_1798843017"
           }
         },
         {
           "architecture": "aarch64",
           "name": "flashrom-1.8.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402026-12-22_1797965234/flashrom-1.8.0-2-anylinux-aarch64.AppImage",
-          "assetId": "923320693",
-          "size": 6795540,
-          "sha256": "7f086b5effad75c6802ba91bfe8c2781f262c49075dad21a74157fcb3122a140",
+          "url": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/download/1.8.0-2%402027-01-01_1798843017/flashrom-1.8.0-2-anylinux-aarch64.AppImage",
+          "assetId": "986266802",
+          "size": 6798464,
+          "sha256": "f17c1e12d50c00848969bbc9bb67870bab8ac48ff6580a54a345809c6f10521f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 35166,
+              "bytesUsed": 35219,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402026-12-22_1797965234"
+            "sourceUrl": "https://github.com/pkgforge-dev/Flashrom-AppImage/releases/tag/1.8.0-2%402027-01-01_1798843017"
           }
         }
       ]

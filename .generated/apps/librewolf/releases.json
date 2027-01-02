@@ -2,18 +2,18 @@
   "appId": "io.gitlab.librewolf-community",
   "releases": [
     {
-      "version": "162.0.1-1@2026-12-23_1798036583",
-      "publishedAt": "2026-12-23T14:36:24Z",
-      "page": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583",
-      "releaseId": "494726502",
+      "version": "162.0.1-1@2027-01-01_1798842944",
+      "publishedAt": "2027-01-01T22:35:45Z",
+      "page": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402027-01-01_1798842944",
+      "releaseId": "506979326",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "LibreWolf-162.0.1-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402026-12-23_1798036583/LibreWolf-162.0.1-1-anylinux-x86_64.AppImage",
-          "assetId": "928543086",
-          "size": 220255934,
-          "sha256": "626b283b32379754722e7f5769fbb4673bab55996cedaf7667ed0965956c0c88",
+          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402027-01-01_1798842944/LibreWolf-162.0.1-1-anylinux-x86_64.AppImage",
+          "assetId": "986262569",
+          "size": 220555915,
+          "sha256": "e7644815254107e1b23deab19ce090ca3b68ffdfaaf887460aedf7e5543fd448",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583"
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402027-01-01_1798842944"
           }
         },
         {
           "architecture": "aarch64",
           "name": "LibreWolf-162.0.1-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402026-12-23_1798036583/LibreWolf-162.0.1-1-anylinux-aarch64.AppImage",
-          "assetId": "928543089",
-          "size": 206239678,
-          "sha256": "b3d96e824d7f85bdc93929f035135d28b935b118a0ebeff08f717f7d213ddbbc",
+          "url": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/download/162.0.1-1%402027-01-01_1798842944/LibreWolf-162.0.1-1-anylinux-aarch64.AppImage",
+          "assetId": "986262566",
+          "size": 206543517,
+          "sha256": "cd1ee93035774abf33ada28aa00e9eeda689323fc839229ef494ae8c1295465e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402026-12-23_1798036583"
+            "sourceUrl": "https://github.com/pkgforge-dev/LibreWolf-AppImage-Enhanced/releases/tag/162.0.1-1%402027-01-01_1798842944"
           }
         }
       ]

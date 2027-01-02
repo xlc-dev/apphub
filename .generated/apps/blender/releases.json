@@ -2,18 +2,18 @@
   "appId": "org.blender.Blender",
   "releases": [
     {
-      "version": "5.3.1-2@2026-12-22_1797965793",
-      "publishedAt": "2026-12-22T18:56:34Z",
-      "page": "https://github.com/pkgforge-dev/Blender-AppImage/releases/tag/5.3.1-2%402026-12-22_1797965793",
-      "releaseId": "493366337",
+      "version": "5.3.1-2@2027-01-01_1798843380",
+      "publishedAt": "2027-01-01T22:43:02Z",
+      "page": "https://github.com/pkgforge-dev/Blender-AppImage/releases/tag/5.3.1-2%402027-01-01_1798843380",
+      "releaseId": "506985126",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Blender-5.3.1-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Blender-AppImage/releases/download/5.3.1-2%402026-12-22_1797965793/Blender-5.3.1-2-anylinux-x86_64.AppImage",
-          "assetId": "923363619",
-          "size": 498509521,
-          "sha256": "dcab5d468d6c2295f2eb14388b68acb25ae29af13c35d50e75e5d04b9bc31b0c",
+          "url": "https://github.com/pkgforge-dev/Blender-AppImage/releases/download/5.3.1-2%402027-01-01_1798843380/Blender-5.3.1-2-anylinux-x86_64.AppImage",
+          "assetId": "986290082",
+          "size": 499183126,
+          "sha256": "30cf5c23fb8aa9130787626377b1a4f0f077821a2c5d58cbc4411fa68ed193b3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 4505,
+              "bytesUsed": 4542,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Blender-AppImage/releases/tag/5.3.1-2%402026-12-22_1797965793"
+            "sourceUrl": "https://github.com/pkgforge-dev/Blender-AppImage/releases/tag/5.3.1-2%402027-01-01_1798843380"
           }
         }
       ]

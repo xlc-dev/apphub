@@ -2,18 +2,18 @@
   "appId": "net.imput.helium",
   "releases": [
     {
-      "version": "0.23.4.1@2026-12-23_1798036562",
-      "publishedAt": "2026-12-23T14:36:04Z",
-      "page": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402026-12-23_1798036562",
-      "releaseId": "494726009",
+      "version": "0.23.4.1@2027-01-01_1798842287",
+      "publishedAt": "2027-01-01T22:24:48Z",
+      "page": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402027-01-01_1798842287",
+      "releaseId": "506970288",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Helium-0.23.4.1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402026-12-23_1798036562/Helium-0.23.4.1-anylinux-x86_64.AppImage",
-          "assetId": "928541244",
-          "size": 198841594,
-          "sha256": "0e86c110183e740794d293c942ce1751bd9a6d7413b3122575239b10705068a1",
+          "url": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402027-01-01_1798842287/Helium-0.23.4.1-anylinux-x86_64.AppImage",
+          "assetId": "986215952",
+          "size": 198920354,
+          "sha256": "3fa4e34052f022fb787c1f34577fdc50b6a00e3cb39fc28244bf2b0c6601f198",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402026-12-23_1798036562"
+            "sourceUrl": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402027-01-01_1798842287"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Helium-0.23.4.1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402026-12-23_1798036562/Helium-0.23.4.1-anylinux-aarch64.AppImage",
-          "assetId": "928541242",
-          "size": 187166309,
-          "sha256": "48e276a2291579833bd5649a28ca8296b4e5212dd90debcce4693832785f3cfd",
+          "url": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/download/0.23.4.1%402027-01-01_1798842287/Helium-0.23.4.1-anylinux-aarch64.AppImage",
+          "assetId": "986215956",
+          "size": 187274567,
+          "sha256": "f7127c0e7104ee6e05c72289453e8ff753ffc4865a5bfe9a496088d25be4b42c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402026-12-23_1798036562"
+            "sourceUrl": "https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced/releases/tag/0.23.4.1%402027-01-01_1798842287"
           }
         }
       ]

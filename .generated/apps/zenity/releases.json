@@ -2,18 +2,18 @@
   "appId": "io.github.samueru_sama.zenity_gtk3_appimage_zenity",
   "releases": [
     {
-      "version": "3.44.5@2026-11-01_1793557966",
-      "publishedAt": "2026-11-01T18:32:47Z",
-      "page": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.5%402026-11-01_1793557966",
-      "releaseId": "430775314",
+      "version": "3.44.6@2027-01-01_1798843723",
+      "publishedAt": "2027-01-01T22:48:45Z",
+      "page": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.6%402027-01-01_1798843723",
+      "releaseId": "506990100",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "zenity-3.44.5-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.5%402026-11-01_1793557966/zenity-3.44.5-anylinux-x86_64.AppImage",
-          "assetId": "699164753",
-          "size": 17391978,
-          "sha256": "3c4ab765153feaf09048c485de106349d74b20a2938ced8594927cb6b6558f93",
+          "name": "zenity-3.44.6-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.6%402027-01-01_1798843723/zenity-3.44.6-anylinux-x86_64.AppImage",
+          "assetId": "986312525",
+          "size": 17885602,
+          "sha256": "37f4eaab3a91e4377810543782892a7d7dc844df7d68ffd89fa95f3fdb16d266",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 15884962
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 562,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.5%402026-11-01_1793557966"
+            "sourceUrl": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.6%402027-01-01_1798843723"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "zenity-3.44.5-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.5%402026-11-01_1793557966/zenity-3.44.5-anylinux-aarch64.AppImage",
-          "assetId": "699164751",
-          "size": 16885765,
-          "sha256": "27239f741a49a41081d7ed531497c8a9ed34a0277a6a136783175eef974d8c9f",
+          "name": "zenity-3.44.6-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/download/3.44.6%402027-01-01_1798843723/zenity-3.44.6-anylinux-aarch64.AppImage",
+          "assetId": "986312512",
+          "size": 17378017,
+          "sha256": "dac0471038e86af65d683bc1de011e4834f0cce7f51459fb48b712e79eabe978",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 15507717
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 561,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.5%402026-11-01_1793557966"
+            "sourceUrl": "https://github.com/pkgforge-dev/Zenity-GTK3-AppImage/releases/tag/3.44.6%402027-01-01_1798843723"
           }
         }
       ]

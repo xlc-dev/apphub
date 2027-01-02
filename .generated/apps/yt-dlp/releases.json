@@ -2,18 +2,18 @@
   "appId": "io.github.yt_dlp.yt_dlp",
   "releases": [
     {
-      "version": "2026.12.12-1@2026-12-22_1797965379",
-      "publishedAt": "2026-12-22T18:49:41Z",
-      "page": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379",
-      "releaseId": "493356998",
+      "version": "2026.12.12-1@2027-01-01_1798843376",
+      "publishedAt": "2027-01-01T22:42:57Z",
+      "page": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402027-01-01_1798843376",
+      "releaseId": "506985061",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "yt-dlp-2026.12.12-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402026-12-22_1797965379/yt-dlp-2026.12.12-1-anylinux-x86_64.AppImage",
-          "assetId": "923331174",
-          "size": 21192076,
-          "sha256": "5d3311f7ba75c799d38ddbdd0758f7d2db40a4e5f34671c2d38967fbdf81573c",
+          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402027-01-01_1798843376/yt-dlp-2026.12.12-1-anylinux-x86_64.AppImage",
+          "assetId": "986289779",
+          "size": 21161266,
+          "sha256": "1d0f181dc07d59039cf8b00e56e13de26543d289285a4afd174bfec17db9cb06",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10601,
+              "bytesUsed": 10639,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379"
+            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402027-01-01_1798843376"
           }
         },
         {
           "architecture": "aarch64",
           "name": "yt-dlp-2026.12.12-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402026-12-22_1797965379/yt-dlp-2026.12.12-1-anylinux-aarch64.AppImage",
-          "assetId": "923331167",
-          "size": 20899521,
-          "sha256": "05751f2e753aac9c74628f00befe4d55db5a4bcd7c65dfda312931d4dc29f2ce",
+          "url": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/download/2026.12.12-1%402027-01-01_1798843376/yt-dlp-2026.12.12-1-anylinux-aarch64.AppImage",
+          "assetId": "986289781",
+          "size": 20868454,
+          "sha256": "27b067c1b375e3e212496b6862bc2cbfed3f8c4f23da4ec61d014c1571a1d4e3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 10599,
+              "bytesUsed": 10637,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402026-12-22_1797965379"
+            "sourceUrl": "https://github.com/pkgforge-dev/yt-dlp-AppImage/releases/tag/2026.12.12-1%402027-01-01_1798843376"
           }
         }
       ]

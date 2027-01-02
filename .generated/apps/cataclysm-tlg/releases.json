@@ -2,18 +2,18 @@
   "appId": "com.cataclysm_tlg.cataclysm_tlg",
   "releases": [
     {
-      "version": "abab19c2d@2026-12-30_1798627544",
-      "publishedAt": "2026-12-30T10:45:45Z",
-      "page": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/abab19c2d%402026-12-30_1798627544",
-      "releaseId": "503782680",
+      "version": "77e23e95e@2027-01-01_1798842694",
+      "publishedAt": "2027-01-01T22:31:35Z",
+      "page": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/77e23e95e%402027-01-01_1798842694",
+      "releaseId": "506975830",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Cataclysm-TLG-abab19c2d-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/abab19c2d%402026-12-30_1798627544/Cataclysm-TLG-abab19c2d-anylinux-x86_64.AppImage",
-          "assetId": "971077241",
-          "size": 49363138,
-          "sha256": "4a76a546cc2709e880056f11de6c64fc767f1682c7c243feb19fe891241fc832",
+          "name": "Cataclysm-TLG-77e23e95e-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/77e23e95e%402027-01-01_1798842694/Cataclysm-TLG-77e23e95e-anylinux-x86_64.AppImage",
+          "assetId": "986245765",
+          "size": 49355265,
+          "sha256": "6774b56b29bb23a542454a3e9e3d72c3205d329726c08bb02ee08025e85b93c1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 31896,
+              "bytesUsed": 31893,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/abab19c2d%402026-12-30_1798627544"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/77e23e95e%402027-01-01_1798842694"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Cataclysm-TLG-abab19c2d-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/abab19c2d%402026-12-30_1798627544/Cataclysm-TLG-abab19c2d-anylinux-aarch64.AppImage",
-          "assetId": "971077245",
-          "size": 49135491,
-          "sha256": "0e0f00501d7360366f0b3cd306340948a040fdfde87705a8fac284d438b43401",
+          "name": "Cataclysm-TLG-77e23e95e-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/download/77e23e95e%402027-01-01_1798842694/Cataclysm-TLG-77e23e95e-anylinux-aarch64.AppImage",
+          "assetId": "986245773",
+          "size": 49129895,
+          "sha256": "b37e22546da331aefa63897da3494d78f677669248d26ec335926912653bf779",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 31898,
+              "bytesUsed": 31895,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/abab19c2d%402026-12-30_1798627544"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cataclysm-TLG-AppImage/releases/tag/77e23e95e%402027-01-01_1798842694"
           }
         }
       ]

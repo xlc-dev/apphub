@@ -2,18 +2,18 @@
   "appId": "io.github.bk_tn.sanicball",
   "releases": [
     {
-      "version": "0.8.2@2026-11-01_1793557752",
-      "publishedAt": "2026-11-01T18:29:13Z",
-      "page": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402026-11-01_1793557752",
-      "releaseId": "430773216",
+      "version": "0.8.2@2027-01-01_1798843440",
+      "publishedAt": "2027-01-01T22:44:01Z",
+      "page": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402027-01-01_1798843440",
+      "releaseId": "506986021",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Sanicball-0.8.2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/download/0.8.2%402026-11-01_1793557752/Sanicball-0.8.2-anylinux-x86_64.AppImage",
-          "assetId": "699154979",
-          "size": 134887697,
-          "sha256": "b9908548fa0077454ef95017e2665047e7bf3371bc50bd059778de0c3ed27f10",
+          "url": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/download/0.8.2%402027-01-01_1798843440/Sanicball-0.8.2-anylinux-x86_64.AppImage",
+          "assetId": "986294037",
+          "size": 134895803,
+          "sha256": "f9a6f72aaa9be93fc7a216554e0cbe38ce8ce7b02dbca219a6f3e74f09a91de1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 133380681
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 16487,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402026-11-01_1793557752"
+            "sourceUrl": "https://github.com/pkgforge-dev/Sanicball-AppImage/releases/tag/0.8.2%402027-01-01_1798843440"
           }
         }
       ]

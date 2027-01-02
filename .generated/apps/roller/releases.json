@@ -2,18 +2,18 @@
   "appId": "io.github.fataldecomp.roller",
   "releases": [
     {
-      "version": "306ee81ea@2026-12-30_1798620830",
-      "publishedAt": "2026-12-30T08:53:52Z",
-      "page": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830",
-      "releaseId": "503659345",
+      "version": "306ee81ea@2027-01-01_1798843694",
+      "publishedAt": "2027-01-01T22:48:15Z",
+      "page": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402027-01-01_1798843694",
+      "releaseId": "506989650",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Roller-306ee81ea-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-x86_64.AppImage",
-          "assetId": "970543929",
-          "size": 51810514,
-          "sha256": "53eaae06e9e4c1b94a5a6f2f941bfe4e8207b0765e77724fe92ae6efd422a06e",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402027-01-01_1798843694/Roller-306ee81ea-anylinux-x86_64.AppImage",
+          "assetId": "986310694",
+          "size": 51796956,
+          "sha256": "def07c80d341903e2a761d60eaf94c0558e5e908fc551654e408488b70a0bcad",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402027-01-01_1798843694"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Roller-306ee81ea-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-aarch64.AppImage",
-          "assetId": "970543935",
-          "size": 52930573,
-          "sha256": "435c793ae0215cda525c004432a0038ebd955502761c5ee32b6cdeddc8605e27",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402027-01-01_1798843694/Roller-306ee81ea-anylinux-aarch64.AppImage",
+          "assetId": "986310687",
+          "size": 52882162,
+          "sha256": "fecaf72894a27104dec3d6ffdfaf588a4c7b55b20ec54e1799e7cd16e4e9bf63",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402027-01-01_1798843694"
           }
         },
         {
           "architecture": "riscv64",
           "name": "Roller-306ee81ea-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402026-12-30_1798620830/Roller-306ee81ea-anylinux-riscv64.AppImage",
-          "assetId": "970543928",
-          "size": 44310821,
-          "sha256": "0219e40b46a47057b9f0b0a58574d636f9c1c6ad8e7eaea8c8d694ae690e4870",
+          "url": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/download/306ee81ea%402027-01-01_1798843694/Roller-306ee81ea-anylinux-riscv64.AppImage",
+          "assetId": "986310693",
+          "size": 44284290,
+          "sha256": "886ecff9bac772bbe6701b26a318ad309d6780f6e2b485bd5f448e19b82be8f8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402026-12-30_1798620830"
+            "sourceUrl": "https://github.com/pkgforge-dev/ROLLER-AppImage/releases/tag/306ee81ea%402027-01-01_1798843694"
           }
         }
       ]

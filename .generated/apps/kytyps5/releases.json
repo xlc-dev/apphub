@@ -2,18 +2,18 @@
   "appId": "io.github.kytyps5.kytyps5",
   "releases": [
     {
-      "version": "2026-12-04-d3e3251@2026-12-22_1797965527",
-      "publishedAt": "2026-12-22T18:52:08Z",
-      "page": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/tag/2026-12-04-d3e3251%402026-12-22_1797965527",
-      "releaseId": "493360423",
+      "version": "2026-12-04-d3e3251@2027-01-01_1798843722",
+      "publishedAt": "2027-01-01T22:48:43Z",
+      "page": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/tag/2026-12-04-d3e3251%402027-01-01_1798843722",
+      "releaseId": "506990081",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "KytyPS5-2026-12-04-d3e3251-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/download/2026-12-04-d3e3251%402026-12-22_1797965527/KytyPS5-2026-12-04-d3e3251-anylinux-x86_64.AppImage",
-          "assetId": "923342598",
-          "size": 56600483,
-          "sha256": "b14f3d171e81a5a0c586eebc6b622f39e842f9a90d16cce5131a48cabb83edca",
+          "url": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/download/2026-12-04-d3e3251%402027-01-01_1798843722/KytyPS5-2026-12-04-d3e3251-anylinux-x86_64.AppImage",
+          "assetId": "986312456",
+          "size": 56675163,
+          "sha256": "1f03f736808a78b791cfbd0717bccf2e06ab88314539d72ad34c8d174264bc34",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1419,
+              "bytesUsed": 1454,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/tag/2026-12-04-d3e3251%402026-12-22_1797965527"
+            "sourceUrl": "https://github.com/pkgforge-dev/KytyPS5-AppImage/releases/tag/2026-12-04-d3e3251%402027-01-01_1798843722"
           }
         }
       ]

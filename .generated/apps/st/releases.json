@@ -2,18 +2,18 @@
   "appId": "org.suckless.st.st",
   "releases": [
     {
-      "version": "0.9.3-1@2026-11-01_1793557798",
-      "publishedAt": "2026-11-01T18:30:00Z",
-      "page": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402026-11-01_1793557798",
-      "releaseId": "430773694",
+      "version": "0.9.3-1@2027-01-01_1798843448",
+      "publishedAt": "2027-01-01T22:44:10Z",
+      "page": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402027-01-01_1798843448",
+      "releaseId": "506986169",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "st-0.9.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/st-AppImage/releases/download/0.9.3-1%402026-11-01_1793557798/st-0.9.3-1-anylinux-x86_64.AppImage",
-          "assetId": "699156804",
-          "size": 7839477,
-          "sha256": "b86717f49d43178ced5a97d5330632a662d0c4b3884922c822aa87362d99d367",
+          "url": "https://github.com/pkgforge-dev/st-AppImage/releases/download/0.9.3-1%402027-01-01_1798843448/st-0.9.3-1-anylinux-x86_64.AppImage",
+          "assetId": "986294669",
+          "size": 8356702,
+          "sha256": "4baeed6b363fbe5f9f6c4a51fde7ce9193e0d16a98b31449fceccf03d6af089d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 6332461
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 893,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402026-11-01_1793557798"
+            "sourceUrl": "https://github.com/pkgforge-dev/st-AppImage/releases/tag/0.9.3-1%402027-01-01_1798843448"
           }
         }
       ]

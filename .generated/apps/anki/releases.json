@@ -2,18 +2,18 @@
   "appId": "net.ankiweb.Anki",
   "releases": [
     {
-      "version": "26.11-2@2026-12-22_1797965572",
-      "publishedAt": "2026-12-22T18:52:53Z",
-      "page": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572",
-      "releaseId": "493361408",
+      "version": "26.11-3@2027-01-01_1798843807",
+      "publishedAt": "2027-01-01T22:50:09Z",
+      "page": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-3%402027-01-01_1798843807",
+      "releaseId": "506991266",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Anki-26.11-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-x86_64.AppImage",
-          "assetId": "923345770",
-          "size": 185352191,
-          "sha256": "2bd3d8f10474d2e38d1216c3e22de42bf9ec03036bf0b6a15c35c06787a1d1c4",
+          "name": "Anki-26.11-3-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-3%402027-01-01_1798843807/Anki-26.11-3-anylinux-x86_64.AppImage",
+          "assetId": "986317819",
+          "size": 185396369,
+          "sha256": "cab49739faf426fa6dadef1ffc7ec98f93705a994640e110cff0288a053d1cf7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 35338,
+              "bytesUsed": 35376,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572"
+            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-3%402027-01-01_1798843807"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Anki-26.11-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-2%402026-12-22_1797965572/Anki-26.11-2-anylinux-aarch64.AppImage",
-          "assetId": "923345768",
-          "size": 179513605,
-          "sha256": "6bead18c5cf8aaec9c93b7fc22cb9444d43de8575a0cbdb869548b75cf19fe09",
+          "name": "Anki-26.11-3-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/anki-AppImage/releases/download/26.11-3%402027-01-01_1798843807/Anki-26.11-3-anylinux-aarch64.AppImage",
+          "assetId": "986317818",
+          "size": 179551079,
+          "sha256": "ceecc8e0752cdeb23d726896ccdc41f304b7f7045c3de19bc85ece5a01222edd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 35339,
+              "bytesUsed": 35377,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-2%402026-12-22_1797965572"
+            "sourceUrl": "https://github.com/pkgforge-dev/anki-AppImage/releases/tag/26.11-3%402027-01-01_1798843807"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.cuberite.cuberite",
   "releases": [
     {
-      "version": "r135@2026-12-22_1797954282",
-      "publishedAt": "2026-12-22T15:44:43Z",
-      "page": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402026-12-22_1797954282",
-      "releaseId": "493100995",
+      "version": "r135@2027-01-01_1798843715",
+      "publishedAt": "2027-01-01T22:48:36Z",
+      "page": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402027-01-01_1798843715",
+      "releaseId": "506989984",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Cuberite-r445-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402026-12-22_1797954282/Cuberite-r445-anylinux-x86_64.AppImage",
-          "assetId": "922450774",
-          "size": 11559332,
-          "sha256": "78f401b49daf7d100629f6f00fd3d551eb0e5417543beb124c99910d9fb99daf",
+          "url": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402027-01-01_1798843715/Cuberite-r445-anylinux-x86_64.AppImage",
+          "assetId": "986312052",
+          "size": 11558822,
+          "sha256": "8d9e30dfc28509002ba9a1051bef284b2a631c9ac9ee63d7da68c334e56f9123",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 18868,
+              "bytesUsed": 18907,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402026-12-22_1797954282"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402027-01-01_1798843715"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Cuberite-r135-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402026-12-22_1797954282/Cuberite-r135-anylinux-aarch64.AppImage",
-          "assetId": "922450773",
-          "size": 11595718,
-          "sha256": "87e612af95302354c8518c0a3e86714082e0d0f97286ce490445a4d85542c168",
+          "url": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/download/r135%402027-01-01_1798843715/Cuberite-r135-anylinux-aarch64.AppImage",
+          "assetId": "986312051",
+          "size": 11596436,
+          "sha256": "17a4e2cdb1d24fd05bf24a535424a5376549be4fa6239a43db1cdac784f0405e",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 18869,
+              "bytesUsed": 18908,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402026-12-22_1797954282"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cuberite-AppImage/releases/tag/r135%402027-01-01_1798843715"
           }
         }
       ]

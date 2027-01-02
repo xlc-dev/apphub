@@ -2,18 +2,18 @@
   "appId": "io.github.elasota.aerofoil",
   "releases": [
     {
-      "version": "fee191e5f@2026-12-30_1798623060",
-      "publishedAt": "2026-12-30T09:31:01Z",
-      "page": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402026-12-30_1798623060",
-      "releaseId": "503700111",
+      "version": "fee191e5f@2027-01-01_1798843150",
+      "publishedAt": "2027-01-01T22:39:12Z",
+      "page": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402027-01-01_1798843150",
+      "releaseId": "506982011",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Aerofoil-fee191e5f-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/fee191e5f%402026-12-30_1798623060/Aerofoil-fee191e5f-anylinux-x86_64.AppImage",
-          "assetId": "970719223",
-          "size": 28025599,
-          "sha256": "c56f3b91e8d01b6e0793c5ff5889d9b9fd1ff3229b43ff39c8cf37d3a4beaf88",
+          "url": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/fee191e5f%402027-01-01_1798843150/Aerofoil-fee191e5f-anylinux-x86_64.AppImage",
+          "assetId": "986275212",
+          "size": 28029625,
+          "sha256": "4ccff2e0e767b8f9becce8b72ad02a21ffb6e0d4c6f2db54a8cd8fda9342425d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402026-12-30_1798623060"
+            "sourceUrl": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402027-01-01_1798843150"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Aerofoil-fee191e5f-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/fee191e5f%402026-12-30_1798623060/Aerofoil-fee191e5f-anylinux-aarch64.AppImage",
-          "assetId": "970719224",
-          "size": 27256107,
-          "sha256": "db0134f0f7813555ad3f0f850b13c7e58ac5576e5dc69106b2b15b957250e6dc",
+          "url": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/download/fee191e5f%402027-01-01_1798843150/Aerofoil-fee191e5f-anylinux-aarch64.AppImage",
+          "assetId": "986275213",
+          "size": 27260965,
+          "sha256": "0fb4f7acfe62d10be176c804e6c7dea80dc0db431ce33747feaa5f4c691a7e9d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402026-12-30_1798623060"
+            "sourceUrl": "https://github.com/pkgforge-dev/Aerofoil-AppImage/releases/tag/fee191e5f%402027-01-01_1798843150"
           }
         }
       ]

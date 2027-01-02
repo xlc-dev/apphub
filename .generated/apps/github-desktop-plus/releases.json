@@ -2,18 +2,18 @@
   "appId": "io.github.pol_rivero.github_desktop_plus",
   "releases": [
     {
-      "version": "4.0.2.0@2026-12-22_1797965459",
-      "publishedAt": "2026-12-22T18:51:01Z",
-      "page": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459",
-      "releaseId": "493358774",
+      "version": "4.0.2.0@2027-01-01_1798843295",
+      "publishedAt": "2027-01-01T22:41:37Z",
+      "page": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402027-01-01_1798843295",
+      "releaseId": "506983971",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Desktop_Plus-4.0.2.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402026-12-22_1797965459/Desktop_Plus-4.0.2.0-anylinux-x86_64.AppImage",
-          "assetId": "923337523",
-          "size": 263991561,
-          "sha256": "6e2bda7da95e65dea0683622abe74f8dd7ee6843c40a2f69a411414a002b7601",
+          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402027-01-01_1798843295/Desktop_Plus-4.0.2.0-anylinux-x86_64.AppImage",
+          "assetId": "986284859",
+          "size": 264352186,
+          "sha256": "ce85186340d30e64ff72cafe1e63ddb1036710c81b65f0ae11f969ada159b817",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 43689,
+              "bytesUsed": 43727,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459"
+            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402027-01-01_1798843295"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Desktop_Plus-4.0.2.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402026-12-22_1797965459/Desktop_Plus-4.0.2.0-anylinux-aarch64.AppImage",
-          "assetId": "923337522",
-          "size": 224368838,
-          "sha256": "e14631e0926a753bfb4e507b4f583e57fcd847fcb4199416a50dc5c14b50385e",
+          "url": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/download/4.0.2.0%402027-01-01_1798843295/Desktop_Plus-4.0.2.0-anylinux-aarch64.AppImage",
+          "assetId": "986284865",
+          "size": 224568893,
+          "sha256": "df42b0780d14c5ef54d4a33031f7f45df489c03d81f54a44cd85a30a93bc0e77",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 43690,
+              "bytesUsed": 43728,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402026-12-22_1797965459"
+            "sourceUrl": "https://github.com/pkgforge-dev/GitHub-Desktop-Plus-AppImage-Enhanced/releases/tag/4.0.2.0%402027-01-01_1798843295"
           }
         }
       ]

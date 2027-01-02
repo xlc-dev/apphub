@@ -2,25 +2,25 @@
   "signatures": [
     {
       "keyid": "d815853716f890969be0c27ddedffc83736d55c39c716a4a7c7684f8bf2bddc0",
-      "sig": "e3fc4773d6a3d7a4d9668c72c6cc93867160a2c95b6f6d6306d2a246662bbb07e65df5a13cfc8ef5d5b0df4891f994d7aa1d023bf013dbcecc44a2f740cab20e"
+      "sig": "2a0c4147d99c8debcc1077e6eb3b8970a3108a92a30ba7bbd9ff2d4ad5b14f890524ac1794816f0775a541ff8da27fd8426db197ab082ce861dc8821482cc800"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.31",
-    "version": 189,
-    "expires": "2027-01-31T17:33:12.942Z",
+    "version": 190,
+    "expires": "2027-02-01T11:19:42.325Z",
     "targets": {
       "catalog.json": {
-        "length": 1121603,
+        "length": 1125065,
         "hashes": {
-          "sha256": "0deebbb8cbd7f5290374091c76bc75e0bbd6c3a657e43b58b57d30727e4116ca"
+          "sha256": "4cf4e2d6c069bd2e9d0b96c6213fb003218b68e93d7b5db07337dbe5bc6564ab"
         }
       },
       "catalog-v2.json": {
-        "length": 1129985,
+        "length": 1133447,
         "hashes": {
-          "sha256": "ee191268eb39dac5bdeeaa5070c6ba847e2348b375ab63088ee9f0ba3915f74c"
+          "sha256": "85efaafcd0c06f68c8c46fc131ead358b192c4942eb0f800a77a5d8961ee5c12"
         }
       }
     }

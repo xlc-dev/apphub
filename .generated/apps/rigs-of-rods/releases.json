@@ -2,18 +2,18 @@
   "appId": "io.github.rigsofrods.rigs_of_rods",
   "releases": [
     {
-      "version": "2026.01@2026-12-22_1797965601",
-      "publishedAt": "2026-12-22T18:53:22Z",
-      "page": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/tag/2026.01%402026-12-22_1797965601",
-      "releaseId": "493362085",
+      "version": "2026.01@2027-01-01_1798843714",
+      "publishedAt": "2027-01-01T22:48:35Z",
+      "page": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/tag/2026.01%402027-01-01_1798843714",
+      "releaseId": "506989957",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "RoR-2026.01-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/download/2026.01%402026-12-22_1797965601/RoR-2026.01-anylinux-x86_64.AppImage",
-          "assetId": "923347939",
-          "size": 143001719,
-          "sha256": "3c3dc200f8fa7b5b1bdc02560190bd30d0bea426ac59c85e282ff13cddcb544b",
+          "url": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/download/2026.01%402027-01-01_1798843714/RoR-2026.01-anylinux-x86_64.AppImage",
+          "assetId": "986311951",
+          "size": 143052722,
+          "sha256": "67424df10b2b3922ecb6e2d48846b6853e0722197ce2d2261c2caeb5b66eb048",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,13 +28,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 41719,
+              "bytesUsed": 41776,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/tag/2026.01%402026-12-22_1797965601"
+            "sourceUrl": "https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage/releases/tag/2026.01%402027-01-01_1798843714"
           }
         }
       ]

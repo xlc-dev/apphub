@@ -2,18 +2,18 @@
   "appId": "org.qemu.qemu",
   "releases": [
     {
-      "version": "11.2.0-1@2026-12-30_1798616904",
-      "publishedAt": "2026-12-30T07:48:25Z",
-      "page": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.2.0-1%402026-12-30_1798616904",
-      "releaseId": "503592751",
+      "version": "11.1.4-1@2027-01-01_1798842286",
+      "publishedAt": "2027-01-01T22:24:48Z",
+      "page": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.1.4-1%402027-01-01_1798842286",
+      "releaseId": "506970279",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "QEMU-11.2.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.2.0-1%402026-12-30_1798616904/QEMU-11.2.0-1-anylinux-x86_64.AppImage",
-          "assetId": "970243673",
-          "size": 176391330,
-          "sha256": "5318203cd8302b387baaabbf8826257725304f9e09bffadb66e594879d9d34ca",
+          "url": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.1.4-1%402027-01-01_1798842286/QEMU-11.2.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986215913",
+          "size": 176344867,
+          "sha256": "0c511e888162792f5d6d62357426b19bcfffac77ebf8bdebc43b98edcfd9be51",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.2.0-1%402026-12-30_1798616904"
+            "sourceUrl": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.1.4-1%402027-01-01_1798842286"
           }
         },
         {
           "architecture": "aarch64",
           "name": "QEMU-11.1.4-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.2.0-1%402026-12-30_1798616904/QEMU-11.1.4-1-anylinux-aarch64.AppImage",
-          "assetId": "970243676",
-          "size": 170134479,
-          "sha256": "13dc8c83111222eb142a31808eab105c64c233b6345b38c12fd0ec71a2b39e84",
+          "url": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/download/11.1.4-1%402027-01-01_1798842286/QEMU-11.1.4-1-anylinux-aarch64.AppImage",
+          "assetId": "986215903",
+          "size": 170151159,
+          "sha256": "d4ec4dc9ba0c0d38e389e7e74390717137608dfac55ed2ebdabca97a3887fdfb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.2.0-1%402026-12-30_1798616904"
+            "sourceUrl": "https://github.com/pkgforge-dev/QEMU-AppImage/releases/tag/11.1.4-1%402027-01-01_1798842286"
           }
         }
       ]

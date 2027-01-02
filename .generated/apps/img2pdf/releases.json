@@ -2,18 +2,18 @@
   "appId": "de.mister_muffin.img2pdf",
   "releases": [
     {
-      "version": "0.6.3-1@2026-12-22_1797965109",
-      "publishedAt": "2026-12-22T18:45:10Z",
-      "page": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402026-12-22_1797965109",
-      "releaseId": "493351090",
+      "version": "0.6.3-1@2027-01-01_1798842030",
+      "publishedAt": "2027-01-01T22:20:31Z",
+      "page": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402027-01-01_1798842030",
+      "releaseId": "506966885",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "img2pdf-0.6.3-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402026-12-22_1797965109/img2pdf-0.6.3-1-anylinux-x86_64.AppImage",
-          "assetId": "923311259",
-          "size": 40688881,
-          "sha256": "83327a038670919c3c8e7e4bd7914d739a9b8b74ed8ed9993b793b604d709d35",
+          "url": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402027-01-01_1798842030/img2pdf-0.6.3-1-anylinux-x86_64.AppImage",
+          "assetId": "986198078",
+          "size": 41324972,
+          "sha256": "6836b2f953848d1d8ecf3a7a0da05dc12eeb73b27406bb9bcb283aac1530c895",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 531,
+              "bytesUsed": 567,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402026-12-22_1797965109"
+            "sourceUrl": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402027-01-01_1798842030"
           }
         },
         {
           "architecture": "aarch64",
           "name": "img2pdf-0.6.3-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402026-12-22_1797965109/img2pdf-0.6.3-1-anylinux-aarch64.AppImage",
-          "assetId": "923311260",
-          "size": 37146477,
-          "sha256": "d690a9733b24d6d69ce53a46bd4e21f2008a8808613f26f7dedb41af07020edb",
+          "url": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/download/0.6.3-1%402027-01-01_1798842030/img2pdf-0.6.3-1-anylinux-aarch64.AppImage",
+          "assetId": "986198081",
+          "size": 37786058,
+          "sha256": "e7ca6cc20092aaef68944d08f5fecf83ba8fb5cf1e462b7d28678ee3f6000cc8",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 529,
+              "bytesUsed": 564,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402026-12-22_1797965109"
+            "sourceUrl": "https://github.com/pkgforge-dev/img2pdf-AppImage/releases/tag/0.6.3-1%402027-01-01_1798842030"
           }
         }
       ]

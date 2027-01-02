@@ -2,18 +2,18 @@
   "appId": "dev.bragefuglseth.Fretboard",
   "releases": [
     {
-      "version": "9.1-3@2026-12-22_1797965667",
-      "publishedAt": "2026-12-22T18:54:29Z",
-      "page": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402026-12-22_1797965667",
-      "releaseId": "493363635",
+      "version": "9.1-3@2027-01-01_1798842154",
+      "publishedAt": "2027-01-01T22:22:37Z",
+      "page": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402027-01-01_1798842154",
+      "releaseId": "506968553",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Fretboard-9.1-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/download/9.1-3%402026-12-22_1797965667/Fretboard-9.1-3-anylinux-x86_64.AppImage",
-          "assetId": "923353253",
-          "size": 23713804,
-          "sha256": "2883427666c4f04e904afce13d8ed46fd3cd988f0a4361a8657b4eff235c5d47",
+          "url": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/download/9.1-3%402027-01-01_1798842154/Fretboard-9.1-3-anylinux-x86_64.AppImage",
+          "assetId": "986207243",
+          "size": 23354016,
+          "sha256": "fb03a8605b7c0717452388211bea839a8853fd6d81115a2c3fa1f0006498fb23",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 2688,
+              "bytesUsed": 2722,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402026-12-22_1797965667"
+            "sourceUrl": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402027-01-01_1798842154"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Fretboard-9.1-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/download/9.1-3%402026-12-22_1797965667/Fretboard-9.1-3-anylinux-aarch64.AppImage",
-          "assetId": "923353254",
-          "size": 23152687,
-          "sha256": "c085616b1aba89740102a7ad420b9cd4d4f494ba38ae5f39ab9b5af9c7efa73a",
+          "url": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/download/9.1-3%402027-01-01_1798842154/Fretboard-9.1-3-anylinux-aarch64.AppImage",
+          "assetId": "986207239",
+          "size": 22866958,
+          "sha256": "651e2f188ffd587ea5964f310ad37ae3a56991221cec2814ecc989a6d5a9059f",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 2687,
+              "bytesUsed": 2719,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402026-12-22_1797965667"
+            "sourceUrl": "https://github.com/pkgforge-dev/Fretboard-AppImage/releases/tag/9.1-3%402027-01-01_1798842154"
           }
         }
       ]

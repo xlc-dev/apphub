@@ -2,18 +2,18 @@
   "appId": "io.github.nukeykt.nblood",
   "releases": [
     {
-      "version": "af094bfa6@2026-12-30_1798621284",
-      "publishedAt": "2026-12-30T09:01:25Z",
-      "page": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402026-12-30_1798621284",
-      "releaseId": "503667406",
+      "version": "af094bfa6@2027-01-01_1798842247",
+      "publishedAt": "2027-01-01T22:24:08Z",
+      "page": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402027-01-01_1798842247",
+      "releaseId": "506969788",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "NBlood-af094bfa6-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402026-12-30_1798621284/NBlood-af094bfa6-anylinux-x86_64.AppImage",
-          "assetId": "970579673",
-          "size": 29578142,
-          "sha256": "ffa097b4eb75b4b83f640642ddb7c191a5fb3d7411ced24e9260cf4602180c90",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402027-01-01_1798842247/NBlood-af094bfa6-anylinux-x86_64.AppImage",
+          "assetId": "986213275",
+          "size": 29908094,
+          "sha256": "99b8766ea3b68401031d177c0aea86f298fe49257bcbe0b23fd63e4562ee50d2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402026-12-30_1798621284"
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402027-01-01_1798842247"
           }
         },
         {
           "architecture": "aarch64",
           "name": "NBlood-af094bfa6-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402026-12-30_1798621284/NBlood-af094bfa6-anylinux-aarch64.AppImage",
-          "assetId": "970579680",
-          "size": 28778976,
-          "sha256": "832d04b0599ee3f2538059a830e61b63df0f16e096a9d2d2a3f3f011c1f89318",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402027-01-01_1798842247/NBlood-af094bfa6-anylinux-aarch64.AppImage",
+          "assetId": "986213271",
+          "size": 28777647,
+          "sha256": "c61201fe90117054d2ca7114465dc2b5bc578ff16be77c526c6845133e92568c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,16 +64,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402026-12-30_1798621284"
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402027-01-01_1798842247"
           }
         },
         {
           "architecture": "riscv64",
           "name": "NBlood-af094bfa6-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402026-12-30_1798621284/NBlood-af094bfa6-anylinux-riscv64.AppImage",
-          "assetId": "970579669",
-          "size": 18226849,
-          "sha256": "2f76fa70863d1691c84f8040d8d0e24054bdc0c4ce26e4028c76b217750c6971",
+          "url": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/download/af094bfa6%402027-01-01_1798842247/NBlood-af094bfa6-anylinux-riscv64.AppImage",
+          "assetId": "986213262",
+          "size": 18221480,
+          "sha256": "1938e08b1e85ccc55ebaa0801ea107d81dc09e5a94325d310aa3133823a9e461",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -94,7 +94,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402026-12-30_1798621284"
+            "sourceUrl": "https://github.com/pkgforge-dev/NBlood-AppImage/releases/tag/af094bfa6%402027-01-01_1798842247"
           }
         }
       ]

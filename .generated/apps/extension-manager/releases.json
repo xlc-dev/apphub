@@ -2,18 +2,18 @@
   "appId": "com.mattjakeman.ExtensionManager",
   "releases": [
     {
-      "version": "0.7.0-1@2026-12-22_1797965733",
-      "publishedAt": "2026-12-22T18:55:34Z",
-      "page": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733",
-      "releaseId": "493365028",
+      "version": "0.7.0-1@2027-01-01_1798844016",
+      "publishedAt": "2027-01-01T22:53:38Z",
+      "page": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402027-01-01_1798844016",
+      "releaseId": "506994077",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Extension_Manager-0.7.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402026-12-22_1797965733/Extension_Manager-0.7.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923358422",
-          "size": 44583347,
-          "sha256": "bbd45bfd9e4e1f1c8c5007ea7f582d3a3cfc837d5108532636656e7384407b9e",
+          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402027-01-01_1798844016/Extension_Manager-0.7.0-1-anylinux-x86_64.AppImage",
+          "assetId": "986331447",
+          "size": 44828032,
+          "sha256": "e574f8954497815d5449a37b5d1f4b3bff36c03f2fd2f5db7e6ebe8e532a8fc9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 3991,
+              "bytesUsed": 4032,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733"
+            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402027-01-01_1798844016"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Extension_Manager-0.7.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402026-12-22_1797965733/Extension_Manager-0.7.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923358420",
-          "size": 45743289,
-          "sha256": "fcc2f1f97ab5d72e1d81a16e368531f09ec2d08114f4dcb6f7fec6379f444e42",
+          "url": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/download/0.7.0-1%402027-01-01_1798844016/Extension_Manager-0.7.0-1-anylinux-aarch64.AppImage",
+          "assetId": "986331441",
+          "size": 45993842,
+          "sha256": "09a6512d42c3f00133b3ac5b74c9557bb44f3aeb9df9be3835adbce35eb14400",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 3991,
+              "bytesUsed": 4030,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402026-12-22_1797965733"
+            "sourceUrl": "https://github.com/pkgforge-dev/Extension-Manager-AppImage/releases/tag/0.7.0-1%402027-01-01_1798844016"
           }
         }
       ]

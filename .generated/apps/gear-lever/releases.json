@@ -2,18 +2,18 @@
   "appId": "it.mijorus.gearlever",
   "releases": [
     {
-      "version": "4.6.2-1@2026-12-22_1797965625",
-      "publishedAt": "2026-12-22T18:53:47Z",
-      "page": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965625",
-      "releaseId": "493362631",
+      "version": "4.6.2-1@2027-01-01_1798843857",
+      "publishedAt": "2027-01-01T22:50:59Z",
+      "page": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402027-01-01_1798843857",
+      "releaseId": "506991970",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Gear_Lever-4.6.2-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-22_1797965625/Gear_Lever-4.6.2-1-anylinux-x86_64.AppImage",
-          "assetId": "923350052",
-          "size": 71277365,
-          "sha256": "9842234512e22352d40b8480950129c2bdb9a21e0e54f37d1fbaaf52ebd7a203",
+          "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402027-01-01_1798843857/Gear_Lever-4.6.2-1-anylinux-x86_64.AppImage",
+          "assetId": "986321169",
+          "size": 71568155,
+          "sha256": "2c32a662f33d045c932c9939b0eceb5b8993ba71e9cd96e5ff032eb177dcac78",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 10878,
+              "bytesUsed": 10911,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965625"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402027-01-01_1798843857"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Gear_Lever-4.6.2-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402026-12-22_1797965625/Gear_Lever-4.6.2-1-anylinux-aarch64.AppImage",
-          "assetId": "923350055",
-          "size": 70746401,
-          "sha256": "2d795f7782fe1b4c436243fa24c2c08cd111c98f5c2da107075f19445a62c321",
+          "url": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/download/4.6.2-1%402027-01-01_1798843857/Gear_Lever-4.6.2-1-anylinux-aarch64.AppImage",
+          "assetId": "986321167",
+          "size": 70986815,
+          "sha256": "45a349cdec1afc32ce76593ac51da7f52541c59964e83dd69c9a91e1f805d5c9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 10877,
+              "bytesUsed": 10911,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402026-12-22_1797965625"
+            "sourceUrl": "https://github.com/pkgforge-dev/Gear-Lever-AppImage/releases/tag/4.6.2-1%402027-01-01_1798843857"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "org.mate.calc",
   "releases": [
     {
-      "version": "1.28.0-4@2026-11-01_1793557726",
-      "publishedAt": "2026-11-01T18:28:47Z",
-      "page": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402026-11-01_1793557726",
-      "releaseId": "430772965",
+      "version": "1.28.0-4@2027-01-01_1798843467",
+      "publishedAt": "2027-01-01T22:44:28Z",
+      "page": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402027-01-01_1798843467",
+      "releaseId": "506986442",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "MATE_Calculator-1.28.0-4-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/download/1.28.0-4%402026-11-01_1793557726/MATE_Calculator-1.28.0-4-anylinux-x86_64.AppImage",
-          "assetId": "699153944",
-          "size": 18853143,
-          "sha256": "846e5cba67915483d2feccd104980408ba3101b82a14148d0ce497c73b046888",
+          "url": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/download/1.28.0-4%402027-01-01_1798843467/MATE_Calculator-1.28.0-4-anylinux-x86_64.AppImage",
+          "assetId": "986295950",
+          "size": 19344273,
+          "sha256": "09809b7f71ab3f4d06d5917000b8cb456443b7621196460241489e5f755896a1",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 17346127
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 50487,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402026-11-01_1793557726"
+            "sourceUrl": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402027-01-01_1798843467"
           }
         },
         {
           "architecture": "aarch64",
           "name": "MATE_Calculator-1.28.0-4-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/download/1.28.0-4%402026-11-01_1793557726/MATE_Calculator-1.28.0-4-anylinux-aarch64.AppImage",
-          "assetId": "699153947",
-          "size": 18002524,
-          "sha256": "29aee9a2f4a4353be9bd4d48658d9afd084af58f38486171560a4c525f600db1",
+          "url": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/download/1.28.0-4%402027-01-01_1798843467/MATE_Calculator-1.28.0-4-anylinux-aarch64.AppImage",
+          "assetId": "986295949",
+          "size": 18773952,
+          "sha256": "f8ccb0001674d73362c186d671b9b3491ac7aa1eb3ef538f31c03d1a97fb5cd6",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 16624476
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 50488,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402026-11-01_1793557726"
+            "sourceUrl": "https://github.com/pkgforge-dev/MATE-Calculator-AppImage/releases/tag/1.28.0-4%402027-01-01_1798843467"
           }
         }
       ]

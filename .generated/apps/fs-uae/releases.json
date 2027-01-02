@@ -2,18 +2,18 @@
   "appId": "net.fsuae.FS-UAE",
   "releases": [
     {
-      "version": "3.2.35-2@2026-12-22_1797965698",
-      "publishedAt": "2026-12-22T18:54:59Z",
-      "page": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698",
-      "releaseId": "493364305",
+      "version": "3.2.35-2@2027-01-01_1798843168",
+      "publishedAt": "2027-01-01T22:39:29Z",
+      "page": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402027-01-01_1798843168",
+      "releaseId": "506982241",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "FS-UAE_Launcher-3.2.35-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402026-12-22_1797965698/FS-UAE_Launcher-3.2.35-2-anylinux-x86_64.AppImage",
-          "assetId": "923355754",
-          "size": 64365070,
-          "sha256": "3aaa7a5426761662ca2afdfdd58cd7981ff66faf58a1d8d53e62e0e8fe695cd9",
+          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402027-01-01_1798843168/FS-UAE_Launcher-3.2.35-2-anylinux-x86_64.AppImage",
+          "assetId": "986276432",
+          "size": 64408704,
+          "sha256": "598a8fac45f99cb5f6162c670d66a9b88b05daf4fecc0dc8940183fd9087e0a7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 14492,
+              "bytesUsed": 14530,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698"
+            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402027-01-01_1798843168"
           }
         },
         {
           "architecture": "aarch64",
           "name": "FS-UAE_Launcher-3.2.35-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402026-12-22_1797965698/FS-UAE_Launcher-3.2.35-2-anylinux-aarch64.AppImage",
-          "assetId": "923355755",
-          "size": 64338799,
-          "sha256": "243a930288f2e236ac1b352ea5f0c34c3cdebf68223b631716cb0d9f4e63ffa8",
+          "url": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/download/3.2.35-2%402027-01-01_1798843168/FS-UAE_Launcher-3.2.35-2-anylinux-aarch64.AppImage",
+          "assetId": "986276430",
+          "size": 64369757,
+          "sha256": "080b678a7c28685f2739936de4e15fd18d0b8d429c3035849d555eed466c8a42",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 14494,
+              "bytesUsed": 14531,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402026-12-22_1797965698"
+            "sourceUrl": "https://github.com/pkgforge-dev/FS-UAE-AppImage/releases/tag/3.2.35-2%402027-01-01_1798843168"
           }
         }
       ]

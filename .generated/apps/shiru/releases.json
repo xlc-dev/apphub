@@ -2,18 +2,18 @@
   "appId": "io.github.rockinchaos.shiru",
   "releases": [
     {
-      "version": "v6.8.0@2026-09-22_1790085680",
-      "publishedAt": "2026-09-22T14:01:21Z",
-      "page": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/tag/v6.8.0%402026-09-22_1790085680",
-      "releaseId": "393792361",
+      "version": "v6.11.0@2027-01-01_1798841490",
+      "publishedAt": "2027-01-01T22:11:31Z",
+      "page": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/tag/v6.11.0%402027-01-01_1798841490",
+      "releaseId": "506959658",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Shiru-v6.8.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/download/v6.8.0%402026-09-22_1790085680/Shiru-v6.8.0-anylinux-x86_64.AppImage",
-          "assetId": "581524470",
-          "size": 153147995,
-          "sha256": "9747b895770532ce26d8b85188ae50f1f6750c404834985a799271673d673144",
+          "name": "Shiru-v6.11.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/download/v6.11.0%402027-01-01_1798841490/Shiru-v6.11.0-anylinux-x86_64.AppImage",
+          "assetId": "986164154",
+          "size": 150855891,
+          "sha256": "d481b13b4e3267fb8de1ee896c28aa62aafc4e43d1b2c3e27483f97e955ca9b2",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1469984,
-              "bytesUsed": 151678011
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 61097,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/tag/v6.8.0%402026-09-22_1790085680"
+            "sourceUrl": "https://github.com/pkgforge-dev/Shiru-AppImage/releases/tag/v6.11.0%402027-01-01_1798841490"
           }
         }
       ]

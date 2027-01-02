@@ -2,18 +2,18 @@
   "appId": "io.github.phoboslab.wipeout_rewrite",
   "releases": [
     {
-      "version": "b425ecb3b@2026-12-22_1797965777",
-      "publishedAt": "2026-12-22T18:56:19Z",
-      "page": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777",
-      "releaseId": "493365983",
+      "version": "b425ecb3b@2027-01-01_1798842095",
+      "publishedAt": "2027-01-01T22:21:37Z",
+      "page": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402027-01-01_1798842095",
+      "releaseId": "506967744",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "wipEout_Rewrite-b425ecb3b-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402026-12-22_1797965777/wipEout_Rewrite-b425ecb3b-anylinux-x86_64.AppImage",
-          "assetId": "923362131",
-          "size": 157856385,
-          "sha256": "3aaa78881078e7154b82e9a640ef8475c6e6fbfd28396948ea93504e84b3cb07",
+          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402027-01-01_1798842095/wipEout_Rewrite-b425ecb3b-anylinux-x86_64.AppImage",
+          "assetId": "986202632",
+          "size": 157900576,
+          "sha256": "d772a33582815ff8beabdaba94589087aa1259e6c32061ab48e274b4bd273d33",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 12404,
+              "bytesUsed": 12443,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777"
+            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402027-01-01_1798842095"
           }
         },
         {
           "architecture": "aarch64",
           "name": "wipEout_Rewrite-b425ecb3b-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402026-12-22_1797965777/wipEout_Rewrite-b425ecb3b-anylinux-aarch64.AppImage",
-          "assetId": "923362137",
-          "size": 157278841,
-          "sha256": "2c0fe9f38ed4d801483d1b125d05cb02cfb822c30bba7d88faeb9d808ae3bf72",
+          "url": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/download/b425ecb3b%402027-01-01_1798842095/wipEout_Rewrite-b425ecb3b-anylinux-aarch64.AppImage",
+          "assetId": "986202636",
+          "size": 157314871,
+          "sha256": "858816aae82937db8cf18af5bfe24e158a64128ec425b2a31538c00e1ba09425",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 12405,
+              "bytesUsed": 12444,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402026-12-22_1797965777"
+            "sourceUrl": "https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage/releases/tag/b425ecb3b%402027-01-01_1798842095"
           }
         }
       ]

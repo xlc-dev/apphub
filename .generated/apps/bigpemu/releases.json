@@ -2,18 +2,18 @@
   "appId": "com.richwhitehouse.BigPEmu",
   "releases": [
     {
-      "version": "1.221@2026-11-01_1793557735",
-      "publishedAt": "2026-11-01T18:28:56Z",
-      "page": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402026-11-01_1793557735",
-      "releaseId": "430773055",
+      "version": "1.221@2027-01-01_1798843907",
+      "publishedAt": "2027-01-01T22:51:49Z",
+      "page": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402027-01-01_1798843907",
+      "releaseId": "506992677",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "BigPEmu-1.221-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402026-11-01_1793557735/BigPEmu-1.221-anylinux-x86_64.AppImage",
-          "assetId": "699154328",
-          "size": 26782671,
-          "sha256": "cd37fc51f7bf9d1827e8338679f31b4c6bcea5067f6773ce4ecdbeab390577e2",
+          "url": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402027-01-01_1798843907/BigPEmu-1.221-anylinux-x86_64.AppImage",
+          "assetId": "986324311",
+          "size": 25554443,
+          "sha256": "49edbeae4f4ef6958fdde0013bee2ad8f422bb3aad49380f8063f4f430944cfa",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 25275655
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 20826,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402026-11-01_1793557735"
+            "sourceUrl": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402027-01-01_1798843907"
           }
         },
         {
           "architecture": "aarch64",
           "name": "BigPEmu-1.221-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402026-11-01_1793557735/BigPEmu-1.221-anylinux-aarch64.AppImage",
-          "assetId": "699154335",
-          "size": 25557834,
-          "sha256": "9effb91f0b8a7965bca4f0f14dd64041e07c30d094e7cbfa8eeafde0f846d326",
+          "url": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/download/1.221%402027-01-01_1798843907/BigPEmu-1.221-anylinux-aarch64.AppImage",
+          "assetId": "986324312",
+          "size": 24607170,
+          "sha256": "3583e5f8be1ea4c2d48c07de0ac9fc1541a8e93060e734756af55a2194c7e3dd",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 24179786
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 20827,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402026-11-01_1793557735"
+            "sourceUrl": "https://github.com/pkgforge-dev/BigPEmu-AppImage/releases/tag/1.221%402027-01-01_1798843907"
           }
         }
       ]

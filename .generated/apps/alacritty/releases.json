@@ -2,18 +2,18 @@
   "appId": "org.alacritty.alacritty",
   "releases": [
     {
-      "version": "v0.17.0@2026-12-22_1797965187",
-      "publishedAt": "2026-12-22T18:46:30Z",
-      "page": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-22_1797965187",
-      "releaseId": "493352851",
+      "version": "v0.17.0@2027-01-01_1798843348",
+      "publishedAt": "2027-01-01T22:42:30Z",
+      "page": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402027-01-01_1798843348",
+      "releaseId": "506984663",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Alacritty-v0.17.0-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-22_1797965187/Alacritty-v0.17.0-anylinux-x86_64.AppImage",
-          "assetId": "923317162",
-          "size": 20147916,
-          "sha256": "b01a5cb2e1d22d3dfaea199918f5a2d044dcbafd1fee26ea9db28326c365a42f",
+          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402027-01-01_1798843348/Alacritty-v0.17.0-anylinux-x86_64.AppImage",
+          "assetId": "986288072",
+          "size": 20108064,
+          "sha256": "5105f400670a6e9724e938dec1673dbb8f75caabd5ca1a38bafbf96d55a79843",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 3745,
+              "bytesUsed": 3785,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-22_1797965187"
+            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402027-01-01_1798843348"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Alacritty-v0.17.0-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-22_1797965187/Alacritty-v0.17.0-anylinux-aarch64.AppImage",
-          "assetId": "923317173",
-          "size": 19500555,
-          "sha256": "e593c0fcdbd783f71f9681d25a1f815cb57312caa0e00df1175115890d2a8ff6",
+          "url": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402027-01-01_1798843348/Alacritty-v0.17.0-anylinux-aarch64.AppImage",
+          "assetId": "986288076",
+          "size": 19478758,
+          "sha256": "f5cbbc91a0adfac0bcf76a6955de0746801d437a2f6fd4b60d126a655fb7b5f7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 3746,
+              "bytesUsed": 3788,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402026-12-22_1797965187"
+            "sourceUrl": "https://github.com/pkgforge-dev/alacritty-AppImage/releases/tag/v0.17.0%402027-01-01_1798843348"
           }
         }
       ]

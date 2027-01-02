@@ -2,18 +2,18 @@
   "appId": "io.github.prolog.shadow_of_the_wyrm",
   "releases": [
     {
-      "version": "6e079f4a6@2026-12-22_1797965817",
-      "publishedAt": "2026-12-22T18:56:59Z",
-      "page": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817",
-      "releaseId": "493366911",
+      "version": "6e079f4a6@2027-01-01_1798843690",
+      "publishedAt": "2027-01-01T22:48:12Z",
+      "page": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402027-01-01_1798843690",
+      "releaseId": "506989593",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Shadow_Of_The_Wyrm-6e079f4a6-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402026-12-22_1797965817/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-x86_64.AppImage",
-          "assetId": "923365806",
-          "size": 153577806,
-          "sha256": "20436560512781825491001be47fdc12f9e28cb736deab5e44ad94354589744c",
+          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402027-01-01_1798843690/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-x86_64.AppImage",
+          "assetId": "986310404",
+          "size": 153574553,
+          "sha256": "c3258c45ea09d9104c360b600f74c4e58ed7f4b5aefed736739e785d38dbf4ca",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 18925,
+              "bytesUsed": 18964,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817"
+            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402027-01-01_1798843690"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Shadow_Of_The_Wyrm-6e079f4a6-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402026-12-22_1797965817/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-aarch64.AppImage",
-          "assetId": "923365808",
-          "size": 152868596,
-          "sha256": "df3e5f466e99002cd72545c403888b2aa84e6af25a47c70b5236a34ab06ea7c0",
+          "url": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/download/6e079f4a6%402027-01-01_1798843690/Shadow_Of_The_Wyrm-6e079f4a6-anylinux-aarch64.AppImage",
+          "assetId": "986310396",
+          "size": 152885374,
+          "sha256": "dfa52d3609f69a4ea8f98d2768da1bc191a0d66bda7b653a459a97cfb448e92d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 18927,
+              "bytesUsed": 18965,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402026-12-22_1797965817"
+            "sourceUrl": "https://github.com/pkgforge-dev/Shadow-of-the-Wyrm-AppImage/releases/tag/6e079f4a6%402027-01-01_1798843690"
           }
         }
       ]

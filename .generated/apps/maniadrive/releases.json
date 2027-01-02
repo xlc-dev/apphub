@@ -2,18 +2,18 @@
   "appId": "net.launchpad.maniadrive",
   "releases": [
     {
-      "version": "1.3custom@2026-11-01_1793557882",
-      "publishedAt": "2026-11-01T18:31:24Z",
-      "page": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402026-11-01_1793557882",
-      "releaseId": "430774510",
+      "version": "1.3custom@2027-01-01_1798843479",
+      "publishedAt": "2027-01-01T22:44:40Z",
+      "page": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402027-01-01_1798843479",
+      "releaseId": "506986604",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "ManiaDrive-1.3custom-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/download/1.3custom%402026-11-01_1793557882/ManiaDrive-1.3custom-anylinux-x86_64.AppImage",
-          "assetId": "699160734",
-          "size": 28544036,
-          "sha256": "b1f078ef142ef42af7c9b284b8d04e813ce44e2fc6e1b82d0733404b24a0a50f",
+          "url": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/download/1.3custom%402027-01-01_1798843479/ManiaDrive-1.3custom-anylinux-x86_64.AppImage",
+          "assetId": "986296784",
+          "size": 28841676,
+          "sha256": "7067cbbec183df39dc2489e6fb7f382f9aecea65e3e59ffb6dafa256a737c3af",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,13 +26,15 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 27037020
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 25933,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402026-11-01_1793557882"
+            "sourceUrl": "https://github.com/pkgforge-dev/ManiaDrive-AppImage/releases/tag/1.3custom%402027-01-01_1798843479"
           }
         }
       ]

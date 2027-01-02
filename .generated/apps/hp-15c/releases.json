@@ -2,18 +2,18 @@
   "appId": "de.hp_15c_simulator.hp15c",
   "releases": [
     {
-      "version": "5.1.00@2026-10-25_1792907024",
-      "publishedAt": "2026-10-25T05:43:45Z",
-      "page": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402026-10-25_1792907024",
-      "releaseId": "423172675",
+      "version": "5.1.00@2027-01-01_1798843129",
+      "publishedAt": "2027-01-01T22:38:50Z",
+      "page": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402027-01-01_1798843129",
+      "releaseId": "506981750",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "HP-15C-5.1.00-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402026-10-25_1792907024/HP-15C-5.1.00-anylinux-x86_64.AppImage",
-          "assetId": "674216202",
-          "size": 9463139,
-          "sha256": "f5ec6835d8436b1c19958dc0ab6cb2091a2684a65c7e40cbc9144f1082aefe66",
+          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402027-01-01_1798843129/HP-15C-5.1.00-anylinux-x86_64.AppImage",
+          "assetId": "986273961",
+          "size": 9375325,
+          "sha256": "4448170e9f9f1b1ad6a69930696981b0c79fbde1460ceb47198f79b3068e930c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 7956123
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 17845,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402026-10-25_1792907024"
+            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402027-01-01_1798843129"
           }
         },
         {
           "architecture": "aarch64",
           "name": "HP-15C-5.1.00-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402026-10-25_1792907024/HP-15C-5.1.00-anylinux-aarch64.AppImage",
-          "assetId": "674216208",
-          "size": 8933650,
-          "sha256": "f380f6a0e158d0782bb281d1180e1404c36f496cba8ef77fc1f4a3cfc4d115fa",
+          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402027-01-01_1798843129/HP-15C-5.1.00-anylinux-aarch64.AppImage",
+          "assetId": "986273972",
+          "size": 8837400,
+          "sha256": "0e9d552bcc3d69b71a9eb04e24c1efb0302790cf92b2c1a6a0c062ebedbf8b1b",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,22 +56,24 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 7555602
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 17846,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402026-10-25_1792907024"
+            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402027-01-01_1798843129"
           }
         },
         {
           "architecture": "riscv64",
           "name": "HP-15C-5.1.00-anylinux-riscv64.AppImage",
-          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402026-10-25_1792907024/HP-15C-5.1.00-anylinux-riscv64.AppImage",
-          "assetId": "674216204",
-          "size": 7827846,
-          "sha256": "7d50ae2df89d5b1655a74c93a1ec666ce766d107b7ebe3c93452ba71b3e419e9",
+          "url": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/download/5.1.00%402027-01-01_1798843129/HP-15C-5.1.00-anylinux-riscv64.AppImage",
+          "assetId": "986273969",
+          "size": 7605059,
+          "sha256": "a31ee74f2dd81a6d72a470761e4b4d45c80ed618a58ab3326be431f1bf35d7f3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -82,13 +86,15 @@
             "elfClass": 64,
             "elfMachine": 243,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1531512,
-              "bytesUsed": 6296334
+              "format": "squashfs",
+              "offset": 1507328,
+              "bytesUsed": 17846,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402026-10-25_1792907024"
+            "sourceUrl": "https://github.com/pkgforge-dev/HP-15C-Simulator-AppImage/releases/tag/5.1.00%402027-01-01_1798843129"
           }
         }
       ]

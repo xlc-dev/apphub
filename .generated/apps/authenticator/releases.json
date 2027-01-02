@@ -2,18 +2,18 @@
   "appId": "com.belmoussaoui.Authenticator",
   "releases": [
     {
-      "version": "4.6.2-3@2026-12-22_1797965914",
-      "publishedAt": "2026-12-22T18:58:36Z",
-      "page": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402026-12-22_1797965914",
-      "releaseId": "493369058",
+      "version": "4.6.2-3@2027-01-01_1798843843",
+      "publishedAt": "2027-01-01T22:50:44Z",
+      "page": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402027-01-01_1798843843",
+      "releaseId": "506991768",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Authenticator-4.6.2-3-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-22_1797965914/Authenticator-4.6.2-3-anylinux-x86_64.AppImage",
-          "assetId": "923373474",
-          "size": 57640092,
-          "sha256": "5ba58e06ac18d9c458d0d951b3a8d0484372e02419d8213a5aed8e3b3f75482c",
+          "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402027-01-01_1798843843/Authenticator-4.6.2-3-anylinux-x86_64.AppImage",
+          "assetId": "986320237",
+          "size": 57305659,
+          "sha256": "fbdc5979294d52bf4db165ceebc238b7ad853821d9ded49d7434fa7fc26f4ea7",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 11052,
+              "bytesUsed": 11092,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402026-12-22_1797965914"
+            "sourceUrl": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402027-01-01_1798843843"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Authenticator-4.6.2-3-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402026-12-22_1797965914/Authenticator-4.6.2-3-anylinux-aarch64.AppImage",
-          "assetId": "923373477",
-          "size": 56680677,
-          "sha256": "978c9f84f682c036af1ecb78d620d720e35220548e0555b80061736684659a85",
+          "url": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/download/4.6.2-3%402027-01-01_1798843843/Authenticator-4.6.2-3-anylinux-aarch64.AppImage",
+          "assetId": "986320238",
+          "size": 56214953,
+          "sha256": "64d53ae100ebfef3006d3515000ae9611c5a61012f33d5d2e18322f111c435c9",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 11051,
+              "bytesUsed": 11092,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402026-12-22_1797965914"
+            "sourceUrl": "https://github.com/pkgforge-dev/Authenticator-AppImage/releases/tag/4.6.2-3%402027-01-01_1798843843"
           }
         }
       ]

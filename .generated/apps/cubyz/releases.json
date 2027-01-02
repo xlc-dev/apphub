@@ -2,18 +2,18 @@
   "appId": "io.github.pixelguys.cubyz",
   "releases": [
     {
-      "version": "0.5.0-1@2026-12-22_1797961133",
-      "publishedAt": "2026-12-22T17:38:54Z",
-      "page": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133",
-      "releaseId": "493264416",
+      "version": "0.5.0@2027-01-01_1798844576",
+      "publishedAt": "2027-01-01T23:02:57Z",
+      "page": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0%402027-01-01_1798844576",
+      "releaseId": "507001663",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "Cubyz-0.5.0-1-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0-1%402026-12-22_1797961133/Cubyz-0.5.0-1-anylinux-x86_64.AppImage",
-          "assetId": "923000501",
-          "size": 132864507,
-          "sha256": "c4d4c80a8136cc7ff6b1d0b978ffe3b49bf06547898b063f2d4bcc61a0334090",
+          "name": "Cubyz-0.5.0-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0%402027-01-01_1798844576/Cubyz-0.5.0-anylinux-x86_64.AppImage",
+          "assetId": "986367092",
+          "size": 132939901,
+          "sha256": "9a39be172e57608f83bd167898db84b1de84311189c92c19b6f4c723e452c0ce",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 18754,
+              "bytesUsed": 18772,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0%402027-01-01_1798844576"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "Cubyz-0.5.0-1-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0-1%402026-12-22_1797961133/Cubyz-0.5.0-1-anylinux-aarch64.AppImage",
-          "assetId": "923000503",
-          "size": 133224718,
-          "sha256": "3755e25c733e8027e2b60ad9671aa9f0792fac170623d0add28694073ce637e2",
+          "name": "Cubyz-0.5.0-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/download/0.5.0%402027-01-01_1798844576/Cubyz-0.5.0-anylinux-aarch64.AppImage",
+          "assetId": "986367091",
+          "size": 133263494,
+          "sha256": "2c00e700ab995abee29fac604bd167bb26321567327ccbe55d786811a4debcd3",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 18756,
+              "bytesUsed": 18773,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0-1%402026-12-22_1797961133"
+            "sourceUrl": "https://github.com/pkgforge-dev/Cubyz-AppImage/releases/tag/0.5.0%402027-01-01_1798844576"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.schellingb.dosbox_pure_dosbox_pure_unleashed",
   "releases": [
     {
-      "version": "9c4e2067a@2026-12-22_1797954307",
-      "publishedAt": "2026-12-22T15:45:09Z",
-      "page": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/9c4e2067a%402026-12-22_1797954307",
-      "releaseId": "493101687",
+      "version": "8388da982@2027-01-01_1798824429",
+      "publishedAt": "2027-01-01T17:27:10Z",
+      "page": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/8388da982%402027-01-01_1798824429",
+      "releaseId": "506716361",
       "artifacts": [
         {
           "architecture": "x86_64",
-          "name": "DOSBox_Pure_Unleashed-9c4e2067a-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/9c4e2067a%402026-12-22_1797954307/DOSBox_Pure_Unleashed-9c4e2067a-anylinux-x86_64.AppImage",
-          "assetId": "922452633",
-          "size": 17944583,
-          "sha256": "69665f475789a813ddf96fe9dbadfb523f9a61d1ebfbdd8807da8742a17c495e",
+          "name": "DOSBox_Pure_Unleashed-8388da982-anylinux-x86_64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/8388da982%402027-01-01_1798824429/DOSBox_Pure_Unleashed-8388da982-anylinux-x86_64.AppImage",
+          "assetId": "984963280",
+          "size": 17990864,
+          "sha256": "45d2dd334280cf791a416c29a90443566895f704b17c003f0333fbcda02d88cb",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 22101,
+              "bytesUsed": 22141,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/9c4e2067a%402026-12-22_1797954307"
+            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/8388da982%402027-01-01_1798824429"
           }
         },
         {
           "architecture": "aarch64",
-          "name": "DOSBox_Pure_Unleashed-9c4e2067a-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/9c4e2067a%402026-12-22_1797954307/DOSBox_Pure_Unleashed-9c4e2067a-anylinux-aarch64.AppImage",
-          "assetId": "922452632",
-          "size": 17213068,
-          "sha256": "377002fd976e7a27b6429042448014e2e0b4e6da0ba54e5661390334e2186c11",
+          "name": "DOSBox_Pure_Unleashed-8388da982-anylinux-aarch64.AppImage",
+          "url": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/download/8388da982%402027-01-01_1798824429/DOSBox_Pure_Unleashed-8388da982-anylinux-aarch64.AppImage",
+          "assetId": "984963279",
+          "size": 17252975,
+          "sha256": "2e17bb2ae42fe24ee952f1fa90fa28298ecf2f7775f60252b0a13c03f36c429c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 22102,
+              "bytesUsed": 22142,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/9c4e2067a%402026-12-22_1797954307"
+            "sourceUrl": "https://github.com/pkgforge-dev/DOSBox-Pure-Unleashed-AppImage/releases/tag/8388da982%402027-01-01_1798824429"
           }
         }
       ]

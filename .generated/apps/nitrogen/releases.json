@@ -2,18 +2,18 @@
   "appId": "io.github.l3ib.nitrogen",
   "releases": [
     {
-      "version": "1.6.1-6@2026-11-01_1793557547",
-      "publishedAt": "2026-11-01T18:25:48Z",
-      "page": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402026-11-01_1793557547",
-      "releaseId": "430771293",
+      "version": "1.6.1-6@2027-01-01_1798843557",
+      "publishedAt": "2027-01-01T22:45:58Z",
+      "page": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402027-01-01_1798843557",
+      "releaseId": "506987699",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "nitrogen-1.6.1-6-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/download/1.6.1-6%402026-11-01_1793557547/nitrogen-1.6.1-6-anylinux-x86_64.AppImage",
-          "assetId": "699146641",
-          "size": 18266247,
-          "sha256": "b1a5b87a044abfba6e0750ea215edd6ce410608e81f0726c426a276b5d1bee36",
+          "url": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/download/1.6.1-6%402027-01-01_1798843557/nitrogen-1.6.1-6-anylinux-x86_64.AppImage",
+          "assetId": "986302149",
+          "size": 18099524,
+          "sha256": "bf66964a554de07254bc95ac4cf3523771db897eadb654b1c3dec71b42f6cf56",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -26,22 +26,24 @@
             "elfClass": 64,
             "elfMachine": 62,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1507016,
-              "bytesUsed": 16759231
+              "format": "squashfs",
+              "offset": 1500392,
+              "bytesUsed": 22262,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402026-11-01_1793557547"
+            "sourceUrl": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402027-01-01_1798843557"
           }
         },
         {
           "architecture": "aarch64",
           "name": "nitrogen-1.6.1-6-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/download/1.6.1-6%402026-11-01_1793557547/nitrogen-1.6.1-6-anylinux-aarch64.AppImage",
-          "assetId": "699146631",
-          "size": 17364606,
-          "sha256": "25cb6907b9ccf3186ed88021daec712aeb3ad28eb5823e3a28ce77389d3e7fe0",
+          "url": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/download/1.6.1-6%402027-01-01_1798843557/nitrogen-1.6.1-6-anylinux-aarch64.AppImage",
+          "assetId": "986302151",
+          "size": 17393077,
+          "sha256": "5ca39728c8f3716b7aaf9b4b5cb11a26b220d4af80af78d3d52361feec438940",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -54,13 +56,15 @@
             "elfClass": 64,
             "elfMachine": 183,
             "archive": {
-              "format": "dwarfs",
-              "offset": 1378048,
-              "bytesUsed": 15986558
+              "format": "squashfs",
+              "offset": 1373592,
+              "bytesUsed": 22263,
+              "inodes": 4,
+              "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402026-11-01_1793557547"
+            "sourceUrl": "https://github.com/pkgforge-dev/Nitrogen-AppImage/releases/tag/1.6.1-6%402027-01-01_1798843557"
           }
         }
       ]

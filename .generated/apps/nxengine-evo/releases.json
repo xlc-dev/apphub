@@ -2,18 +2,18 @@
   "appId": "io.github.nxengine.nxengine_evo",
   "releases": [
     {
-      "version": "decfe2406@2026-12-22_1797965009",
-      "publishedAt": "2026-12-22T18:43:31Z",
-      "page": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009",
-      "releaseId": "493349075",
+      "version": "decfe2406@2027-01-01_1798842511",
+      "publishedAt": "2027-01-01T22:28:33Z",
+      "page": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402027-01-01_1798842511",
+      "releaseId": "506973184",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Cave_Story_NX-evo-decfe2406-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402026-12-22_1797965009/Cave_Story_NX-evo-decfe2406-anylinux-x86_64.AppImage",
-          "assetId": "923304401",
-          "size": 28526206,
-          "sha256": "00880e37ae1e527fc76a58819585c7d2dfa0eb2555f5529bc83d426e8c03ea81",
+          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402027-01-01_1798842511/Cave_Story_NX-evo-decfe2406-anylinux-x86_64.AppImage",
+          "assetId": "986232408",
+          "size": 28574743,
+          "sha256": "216b619ebb2c1918fd17c28c40f0e907539e5827043e8b83492a4d791a071d0a",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 1319,
+              "bytesUsed": 1355,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009"
+            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402027-01-01_1798842511"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Cave_Story_NX-evo-decfe2406-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402026-12-22_1797965009/Cave_Story_NX-evo-decfe2406-anylinux-aarch64.AppImage",
-          "assetId": "923304399",
-          "size": 27778640,
-          "sha256": "dcafe7e8c4a3bbe7edac584ac6658247e9ba327d0dd78ee7c83b7f2f9adcb416",
+          "url": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/download/decfe2406%402027-01-01_1798842511/Cave_Story_NX-evo-decfe2406-anylinux-aarch64.AppImage",
+          "assetId": "986232404",
+          "size": 27816068,
+          "sha256": "6cf6fb091363572989915ece256012614d64be4d0a2948509caab75d3157233d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 1318,
+              "bytesUsed": 1354,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402026-12-22_1797965009"
+            "sourceUrl": "https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced/releases/tag/decfe2406%402027-01-01_1798842511"
           }
         }
       ]

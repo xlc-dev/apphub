@@ -2,18 +2,18 @@
   "appId": "io.github.corepunch.open_realm",
   "releases": [
     {
-      "version": "0.0.12-alpha@2026-12-22_1797965826",
-      "publishedAt": "2026-12-22T18:57:07Z",
-      "page": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826",
-      "releaseId": "493367113",
+      "version": "0.0.12-alpha@2027-01-01_1798843240",
+      "publishedAt": "2027-01-01T22:40:41Z",
+      "page": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402027-01-01_1798843240",
+      "releaseId": "506983227",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "OpenRealm-0.0.12-alpha-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402026-12-22_1797965826/OpenRealm-0.0.12-alpha-anylinux-x86_64.AppImage",
-          "assetId": "923366549",
-          "size": 45726769,
-          "sha256": "4a1fb1c049604eb68e11ca68c6b943d52a327bbbf087d334f7db5d180c0cf767",
+          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402027-01-01_1798843240/OpenRealm-0.0.12-alpha-anylinux-x86_64.AppImage",
+          "assetId": "986281024",
+          "size": 45776300,
+          "sha256": "bd24155e45c572e4a6df745da23c1049b3e39de7b5b865df48f9fb95ce6a19fe",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 84523,
+              "bytesUsed": 84563,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402027-01-01_1798843240"
           }
         },
         {
           "architecture": "aarch64",
           "name": "OpenRealm-0.0.12-alpha-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402026-12-22_1797965826/OpenRealm-0.0.12-alpha-anylinux-aarch64.AppImage",
-          "assetId": "923366555",
-          "size": 44603997,
-          "sha256": "6bfcf76d2dcbeb34d328e1fc19985b70f1baafad22b5b9f3dc8d9e465365ab50",
+          "url": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/download/0.0.12-alpha%402027-01-01_1798843240/OpenRealm-0.0.12-alpha-anylinux-aarch64.AppImage",
+          "assetId": "986281040",
+          "size": 44639917,
+          "sha256": "b1cb7509657478894b6211bc2490f6d25a5fab8334a905a50478c7bf72693a3d",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 84524,
+              "bytesUsed": 84564,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402026-12-22_1797965826"
+            "sourceUrl": "https://github.com/pkgforge-dev/OpenRealm-AppImage/releases/tag/0.0.12-alpha%402027-01-01_1798843240"
           }
         }
       ]

@@ -2,18 +2,18 @@
   "appId": "io.github.dalerank.Akhenaten",
   "releases": [
     {
-      "version": "ra2611@2026-12-30_1798624067",
-      "publishedAt": "2026-12-30T09:47:49Z",
-      "page": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402026-12-30_1798624067",
-      "releaseId": "503718337",
+      "version": "ra2611@2027-01-01_1798842864",
+      "publishedAt": "2027-01-01T22:34:25Z",
+      "page": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402027-01-01_1798842864",
+      "releaseId": "506978230",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Akhenaten-ra2611-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402026-12-30_1798624067/Akhenaten-ra2611-anylinux-x86_64.AppImage",
-          "assetId": "970795997",
-          "size": 35379867,
-          "sha256": "72d56c2e8e8b27b3891b911bdefff96c03d87c069e1d5ad3361123c4ded7c3b0",
+          "url": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402027-01-01_1798842864/Akhenaten-ra2611-anylinux-x86_64.AppImage",
+          "assetId": "986257781",
+          "size": 35383621,
+          "sha256": "8aa0a61f783e0cda851c087b434fc6f886a99fbc23fbcae01692ce1abed302bf",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -34,16 +34,16 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402026-12-30_1798624067"
+            "sourceUrl": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402027-01-01_1798842864"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Akhenaten-ra2611-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402026-12-30_1798624067/Akhenaten-ra2611-anylinux-aarch64.AppImage",
-          "assetId": "970796001",
-          "size": 36442086,
-          "sha256": "e3ecf08881808ebd89d6714d790551330f6bf43b9dc264b887efed07d5768c98",
+          "url": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/download/ra2611%402027-01-01_1798842864/Akhenaten-ra2611-anylinux-aarch64.AppImage",
+          "assetId": "986257774",
+          "size": 36453110,
+          "sha256": "d1fd4c068a621dfd6e51936528b943ecf7d0cc774dde84713f8b6ed91572c87c",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -64,7 +64,7 @@
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402026-12-30_1798624067"
+            "sourceUrl": "https://github.com/pkgforge-dev/Akhenaten-AppImage/releases/tag/ra2611%402027-01-01_1798842864"
           }
         }
       ]

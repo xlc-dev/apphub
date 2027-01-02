@@ -2,18 +2,18 @@
   "appId": "org.kde.kdenlive",
   "releases": [
     {
-      "version": "26.12.0-2@2026-12-22_1797965763",
-      "publishedAt": "2026-12-22T18:56:05Z",
-      "page": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402026-12-22_1797965763",
-      "releaseId": "493365710",
+      "version": "26.12.0-2@2027-01-01_1798842731",
+      "publishedAt": "2027-01-01T22:32:12Z",
+      "page": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402027-01-01_1798842731",
+      "releaseId": "506976385",
       "artifacts": [
         {
           "architecture": "x86_64",
           "name": "Kdenlive-26.12.0-2-anylinux-x86_64.AppImage",
-          "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-x86_64.AppImage",
-          "assetId": "923361086",
-          "size": 200822633,
-          "sha256": "1884955b81266a4b1b21ee2b80bf896112f6f4a1d23a58fd4633d55e04f22c42",
+          "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402027-01-01_1798842731/Kdenlive-26.12.0-2-anylinux-x86_64.AppImage",
+          "assetId": "986248399",
+          "size": 201236675,
+          "sha256": "ef9625b8403bb30a87494bc83455ef99f359a60dc95b330476f675ff1f32bdac",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -28,22 +28,22 @@
             "archive": {
               "format": "squashfs",
               "offset": 1500392,
-              "bytesUsed": 7577,
+              "bytesUsed": 7614,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402026-12-22_1797965763"
+            "sourceUrl": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402027-01-01_1798842731"
           }
         },
         {
           "architecture": "aarch64",
           "name": "Kdenlive-26.12.0-2-anylinux-aarch64.AppImage",
-          "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402026-12-22_1797965763/Kdenlive-26.12.0-2-anylinux-aarch64.AppImage",
-          "assetId": "923361093",
-          "size": 176349661,
-          "sha256": "842a42daf3305cf0d76fccefeba1c94a6093795a1ed5829067f4a9d55325f89a",
+          "url": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.12.0-2%402027-01-01_1798842731/Kdenlive-26.12.0-2-anylinux-aarch64.AppImage",
+          "assetId": "986248398",
+          "size": 176610156,
+          "sha256": "3043a71a55e2f0470271ff86798c22e746c83a7f4c6c72a56ef4a407838aa682",
           "capabilities": {
             "runtimeType": 2,
             "fuse": false,
@@ -58,13 +58,13 @@
             "archive": {
               "format": "squashfs",
               "offset": 1373592,
-              "bytesUsed": 7577,
+              "bytesUsed": 7613,
               "inodes": 4,
               "blockSize": 131072
             }
           },
           "checksumEvidence": {
-            "sourceUrl": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402026-12-22_1797965763"
+            "sourceUrl": "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/tag/26.12.0-2%402027-01-01_1798842731"
           }
         }
       ]
